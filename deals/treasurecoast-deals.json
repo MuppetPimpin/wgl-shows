@@ -1,6 +1,408 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Treasure Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-24",
-  "deals": [],
-  "pending": []
+  "updated": "2026-11-28",
+  "deals": [
+    {
+      "category": "Adventures",
+      "name": "Elliott Museum & House of Refuge",
+      "deal": "Free admission for U.S. veterans and active-duty military with ID",
+      "details": "Complimentary admission with proper ID at both the Elliott Museum and the House of Refuge. Regular adult admission is $20 (Elliott), $12 (House of Refuge) or $30 (combo).",
+      "town": "Stuart",
+      "location": "Hutchinson Island · 825 NE Ocean Blvd",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://hsmc-fl.com/ticketing/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-225-1961"
+    },
+    {
+      "category": "Adventures",
+      "name": "Florida Oceanographic Coastal Center",
+      "deal": "$18 admission for active and retired military (reg. $20)",
+      "details": "Military rate is available in person only. Children 3-12 are $10; children 2 and under are free.",
+      "town": "Stuart",
+      "location": "Hutchinson Island · 890 NE Ocean Blvd",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.floridaocean.org/coastal-center",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Heathcote Botanical Gardens",
+      "deal": "Free admission for veterans and first responders",
+      "details": "Regular admission is $12 adults, $10 seniors, $5 children 6-17; children under 6 are free.",
+      "town": "Fort Pierce",
+      "location": "210 Savannah Rd",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://heathcotebotanicalgardens.org/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-464-4672"
+    },
+    {
+      "category": "Adventures",
+      "name": "National Navy UDT-SEAL Museum",
+      "deal": "$13 admission for seniors 65+, veterans and first responders (adults $16)",
+      "details": "Children 6-12 are $8; children 5 and under are free. The museum is closed Mondays.",
+      "town": "Fort Pierce",
+      "location": "3300 N Highway A1A",
+      "days": "Tue-Sun",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.navysealmuseum.org/visit",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Vero Beach Museum of Art",
+      "deal": "Free admission on the second Saturday of every month",
+      "details": "Admission is also free for U.S. veterans and active-duty military with valid ID, members and children 17 and under. Regular adult admission is $12.",
+      "town": "Vero Beach",
+      "location": "3001 Riverside Park Dr",
+      "days": "Second Saturday",
+      "hours": "10 AM-4:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://vbmuseum.org/visit",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "2nd Street Bistro",
+      "deal": "$3 domestic beers, $4 imports, $5 house wine, well and frozen cocktails, daily 2-6 PM and 9 PM-close",
+      "details": "Everyday happy hour 2-6 PM and late-night happy hour 9 PM to close, with happy hour food specials.",
+      "town": "Fort Pierce",
+      "location": "Downtown · 122 N 2nd St",
+      "days": "Daily",
+      "hours": "2-6 PM, 9 PM-close",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://2ndstreetbistro.com/wp-content/uploads/2025/08/HAPPY-HOUR.pdf",
+      "checked": "2026-11-28",
+      "link": "https://2ndstreetbistro.com/",
+      "phone": "772-293-9191"
+    },
+    {
+      "category": "Drinks",
+      "name": "Chive Restaurant & Bar",
+      "deal": "All-day happy hour: $4.99 margaritas, $5.99 Tito's and Captain Morgan, $2.99 Busch Light drafts",
+      "details": "Happy hour runs all day, every day, with $8.99 bar appetizers. Frozen smoothies are buy one, get one free daily 2-4 PM. Specials are dine-in only.",
+      "town": "Vero Beach",
+      "location": "Miracle Mile · 390 21st St #104",
+      "days": "Daily",
+      "hours": "All day",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.chiveverobeach.com/specials2",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-999-5452"
+    },
+    {
+      "category": "Drinks",
+      "name": "Conchy Joe's Seafood",
+      "deal": "2-for-1 drinks daily 3-6 PM",
+      "details": "Happy hour pricing applies to orders from the bar, raw bar room, lounge and band room. Ladies Night is Thursdays 6-10 PM with half off ladies' drinks at the bar.",
+      "town": "Jensen Beach",
+      "location": "3945 NE Indian River Dr",
+      "days": "Daily",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://conchyjoes.com/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-334-1131"
+    },
+    {
+      "category": "Drinks",
+      "name": "Costa d'Este Beach Resort",
+      "deal": "Daily happy hour 3-5 PM at the Cabana Bar and Wave Kitchen & Bar",
+      "details": "Happy hour drinks and bites daily. The resort is cashless.",
+      "town": "Vero Beach",
+      "location": "Oceanfront · 3244 Ocean Dr",
+      "days": "Daily",
+      "hours": "3-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.costadeste.com/events/daily-happy-hour/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-562-9919"
+    },
+    {
+      "category": "Drinks",
+      "name": "Drift Kitchen & Bar",
+      "deal": "Daily happy hour 3-6 PM",
+      "details": "Happy hour runs daily, excluding holidays. At Hutchinson Shores Resort & Spa.",
+      "town": "Jensen Beach",
+      "location": "Hutchinson Island",
+      "days": "Daily",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.opalcollection.com/hutchinson-shores/restaurants/drift/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Mulligan's Beach House",
+      "deal": "Daily happy hour 3-6 PM",
+      "details": "Happy hour daily at the Vero Beach location.",
+      "town": "Vero Beach",
+      "location": "1025 Beachland Blvd",
+      "days": "Daily",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.mulligansbeachhouse.com/vero-beach/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Ocean Republic Brewing",
+      "deal": "$1 off craft beers, $2 off wine and liquor, weekdays 3-5:30 PM",
+      "details": "Weekday happy hour at the brewery.",
+      "town": "Stuart",
+      "location": "1630 SE Federal Hwy",
+      "days": "Mon-Fri",
+      "hours": "3-5:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://oceanrepublicbrewing.com/happy-hour-menu/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-600-5596"
+    },
+    {
+      "category": "Drinks",
+      "name": "Pierced Ciderworks",
+      "deal": "$5 ciders, Mon-Fri 3-6 PM",
+      "details": "Weekday happy hour at the cidery.",
+      "town": "Fort Pierce",
+      "location": "Downtown · 411 N 2nd St",
+      "days": "Mon-Fri",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://piercedciderworks.com/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Riverside Cafe",
+      "deal": "Daily happy hour 4-7 PM",
+      "details": "Happy hour daily; live music seven days a week.",
+      "town": "Vero Beach",
+      "location": "3341 Bridge Plaza Dr",
+      "days": "Daily",
+      "hours": "4-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.riversidecafe.com/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-234-5550"
+    },
+    {
+      "category": "Drinks",
+      "name": "Stringers Tavern & Oyster Bar",
+      "deal": "$3 off liquor drinks and wine by the glass, $5 craft drafts, $3 domestic drafts, daily 3-6 PM",
+      "details": "Daily happy hour with appetizer specials.",
+      "town": "Stuart",
+      "location": "3754 SE Ocean Blvd",
+      "days": "Daily",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://stringerstavern.com/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-210-2876"
+    },
+    {
+      "category": "Food",
+      "name": "Chive Restaurant & Bar",
+      "deal": "Kids eat free Mondays, 4 PM-close, with an adult entrée",
+      "details": "One kids meal free with purchase of an adult entrée. Dine-in only.",
+      "town": "Vero Beach",
+      "location": "Miracle Mile · 390 21st St #104",
+      "days": "Mon",
+      "hours": "4 PM-close",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.chiveverobeach.com/specials2",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-999-5452"
+    },
+    {
+      "category": "Food",
+      "name": "Chive Restaurant & Bar",
+      "deal": "Taco Tuesday $3.49 tacos; Wing Wednesday 75-cent wings; Thursday $10 smashburger with fries",
+      "details": "All 4-7 PM, dine-in only. Taco price requires a drink purchase, limit 6 per person; Wednesday and Thursday also have $12 domestic draft pitchers.",
+      "town": "Vero Beach",
+      "location": "Miracle Mile · 390 21st St #104",
+      "days": "Tue-Thu",
+      "hours": "4-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.chiveverobeach.com/specials2",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-999-5452"
+    },
+    {
+      "category": "Food",
+      "name": "Ocean Republic Brewing",
+      "deal": "50% off select appetizers, weekdays 3-5:30 PM",
+      "details": "Happy hour appetizers include quesadillas, nachos, spinach and artichoke dip, pretzel bites and boneless wings.",
+      "town": "Stuart",
+      "location": "1630 SE Federal Hwy",
+      "days": "Mon-Fri",
+      "hours": "3-5:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://oceanrepublicbrewing.com/happy-hour-menu/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-600-5596"
+    },
+    {
+      "category": "Food",
+      "name": "Stringers Tavern & Oyster Bar",
+      "deal": "Half-price house oysters daily 3-6 PM",
+      "details": "Offered during daily happy hour.",
+      "town": "Stuart",
+      "location": "3754 SE Ocean Blvd",
+      "days": "Daily",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://stringerstavern.com/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-210-2876"
+    },
+    {
+      "category": "Food",
+      "name": "The Dolphin Bar & Shrimp House",
+      "deal": "Half-price select appetizers at the bar, daily 3-7 PM and 9-11 PM",
+      "details": "Happy hour at the bar only.",
+      "town": "Jensen Beach",
+      "location": "1401 NE Indian River Dr",
+      "days": "Daily",
+      "hours": "3-7 PM, 9-11 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://dolphinbar.com/happy-hour/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-781-5136"
+    },
+    {
+      "category": "Food",
+      "name": "The Magic Oyster",
+      "deal": "$1 oysters and clams, daily 3-6 PM",
+      "details": "Buck-a-Shuck at the bar and patio, with 50 cents off specialty oysters, $7-$9 appetizer specials and $1 off liquor, beer and wine.",
+      "town": "Jensen Beach",
+      "location": "Hutchinson Island · 10999 S Ocean Dr",
+      "days": "Daily",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://themagicoyster.com/menus/happy-hour/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "772-877-3139"
+    }
+  ],
+  "pending": [
+    {
+      "name": "Fresh Catch Seafood Grill (Stuart)",
+      "note": "last-known: happy hour daily 3-6 PM, $5 house wine and well drinks, $4 domestic beer (treasurecoast.com guide). Own page freshcatchstuart.com/happy-hour shows no details in text. Confirm + find source."
+    },
+    {
+      "name": "Stuart Boathouse (Stuart)",
+      "note": "last-known: happy hour Mon-Fri 2-6 PM at the bar, $3 beer, $5 house wine and cocktails (treasurecoast.com guide). stuartboathouse.com returned 403. Confirm + find source."
+    },
+    {
+      "name": "Sailor's Return (Stuart)",
+      "note": "last-known: happy hour 3:30-6 PM bar only, $4 domestic beer, $7 house wine (treasurecoast.com guide). sailorsreturn.com blocked by bot check. Confirm + find source."
+    },
+    {
+      "name": "Hudson's on the River (Stuart)",
+      "note": "last-known: happy hour 2-6 PM, $4 beer, $5 house wine, 50% off appetizers (treasurecoast.com guide). No own site found. Confirm + find source."
+    },
+    {
+      "name": "Black Marlin (Stuart)",
+      "note": "last-known: happy hour daily 4-6 PM, half-off house wine and beer (treasurecoast.com guide). No own site found. Confirm + find source."
+    },
+    {
+      "name": "Manatee Island Bar & Grill (Fort Pierce)",
+      "note": "last-known: happy hour Mon-Fri 3-6 PM, $3.50 domestic bottles, $9 appetizers (treasurecoast.com guide). manateeislandbarandgrill.com returned 403. Confirm + find source."
+    },
+    {
+      "name": "The Funky Cuda Bar & Grill (Fort Pierce)",
+      "note": "last-known: $1 wings and peel-and-eat shrimp, Mon all day and Tue-Fri 3-6 PM (treasurecoast.com guide). thefunkycuda.com loads no readable text. Confirm + find source."
+    },
+    {
+      "name": "Thirsty Turtle Seagrill (Fort Pierce)",
+      "note": "last-known: happy hour daily 2-7 PM, $6 dozen steamed clams, $3.25 drafts (treasurecoast.com guide). No own site found. Confirm + find source."
+    },
+    {
+      "name": "Cobb's Landing (Fort Pierce)",
+      "note": "last-known: happy hour daily 4-7 PM with nightly specials (treasurecoast.com guide). No own site found. Confirm + find source."
+    },
+    {
+      "name": "Tako Tiki (Jensen Beach)",
+      "note": "last-known: 2-for-1 beer, wine, cocktails and frozen drinks daily 3-7 PM (treasurecoast.com guide). No own site found. Confirm + find source."
+    },
+    {
+      "name": "Port Barna (Jensen Beach)",
+      "note": "last-known: happy hour daily 3-6 PM, half-price beers, $4.50 wine (treasurecoast.com guide). portbarna.com loads no readable text. Confirm + find source."
+    },
+    {
+      "name": "Miller's Ale House (Jensen Beach)",
+      "note": "last-known: happy hour Mon-Thu 3-6 PM, Fri 3-5 PM, drinks $3-$6 (treasurecoast.com guide). Own location pages list no prices or hours. Confirm + find source."
+    },
+    {
+      "name": "Kyle G's (Jensen Beach)",
+      "note": "last-known: daily happy hour and wine Tuesday specials (mentioned on The Lucie's dining page). No own site found. Confirm + find source."
+    },
+    {
+      "name": "Waldo's Restaurant (Vero Beach)",
+      "note": "last-known: happy hour daily 4-7 PM with drink specials (treasurecoast.com guide). Site blocked by bot check. Confirm + find source."
+    },
+    {
+      "name": "Fishack (Vero Beach)",
+      "note": "last-known: buy one drink, get a second for $1, daily 4-6 PM (treasurecoast.com guide). fishackverobeach.com mentions weekly specials but no details. Confirm + find source."
+    },
+    {
+      "name": "McKee Botanical Garden",
+      "note": "last-known: $5 admission for Indian River County residents on Community Days, Feb 20-21 and Apr 17-18 Page gives Community Day dates without a year. Confirm the 2027 dates."
+    }
+  ]
 }

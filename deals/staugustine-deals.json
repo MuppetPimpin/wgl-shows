@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for St. Augustine. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-24",
+  "updated": "2026-11-28",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lightnermuseum.org/hours-admission/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Ripley's Believe It or Not! St. Augustine",
+      "deal": "50% off for St. Johns County residents; 30% off for military and veterans",
+      "details": "Residents bring ID and buy at the door. Military discount covers active military, veterans and immediate family at the ticket counter only. Seniors over 55 get a second ticket at 50% off.",
+      "town": "St. Augustine",
+      "location": "Downtown St. Augustine",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.ripleys.com/attractions/ripleys-believe-it-or-not-st-augustine/faq",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -30,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ripleys.com/attractions/ripleys-red-train-tours-st-augustine/faq",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -46,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ripleys.com/attractions/ripleys-red-train-tours-st-augustine/faq",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -62,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://alligatorfarm.com/tickets-info/ticket-pricing",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -77,8 +93,40 @@
       "hours": "10:30 AM-5:30 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.staugustinedistillery.com/self-guided-tours",
-      "checked": "2026-11-24",
+      "source": "https://staugustinedistillery.com/self-guided-tours",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "St. Augustine Lighthouse & Maritime Museum",
+      "deal": "15% off general admission bought online with code LH15",
+      "details": "Code applies to general admission only and must be used in advance online. A printable 10% off coupon is also offered on the museum's site.",
+      "town": "St. Augustine",
+      "location": "Anastasia Island",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.staugustinelighthouse.org/visit/",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Villa Zorayda Museum",
+      "deal": "50% off adult admission for St. Johns County residents",
+      "details": "Bring photo ID with a current St. Johns County address; redeem in person. Military (active and retired) pay $15, seniors over 60 $16 and students $13; adult admission is $17.",
+      "town": "St. Augustine",
+      "location": "Downtown St. Augustine",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://villazorayda.com/admission/",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -94,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.aquagrill.net/menu/happy-hour/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -110,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://iceplantbar.com/menu/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -126,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kingfishgrill.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -142,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mojobbq.com/mojo-bbq-old-city/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -150,7 +198,7 @@
       "category": "Drinks",
       "name": "Pizzalley's Chianti Room",
       "deal": "Half off draft beer, house wine and single well liquor, Mon-Fri 3-6 PM",
-      "details": "Happy hour applies with alcoholic drink purchase and may not be valid on certain holidays and special events.",
+      "details": "Happy hour applies with alcoholic drink purchase and may not be valid on certain holidays and special events. Pizza and pasta are also discounted.",
       "town": "St. Augustine",
       "location": "60 Charlotte St",
       "days": "Mon-Fri",
@@ -158,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pizzalleyschiantiroom.com/wp-content/uploads/2025/02/Drink-Selection.pdf",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -174,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tacolibrestaugustine.com/optimamedia/products/P_24856/5c99eb92-0b7b-4efa-b57d-24ef30b25d6d.pdf",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -190,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://theboathousesta.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -206,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://originalcafe11.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -222,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thereefstaugustine.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -238,7 +286,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.aquagrill.net/menu/happy-hour/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Kingfish Grill",
+      "deal": "$18 early bird specials, 4-6 PM",
+      "details": "Choice of a sushi roll with ginger seaweed salad and wonton chips, or an entree such as fish and chips or chicken marsala with a small house salad and baguette. Closed Tuesdays.",
+      "town": "St. Augustine",
+      "location": "504 W Geoffrey St",
+      "days": "Wed-Mon",
+      "hours": "4-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://kingfishgrill.com/early-bird-specials/",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -254,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mulliganspvbpub.com/menu",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -270,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tacolibrestaugustine.com/optimamedia/products/P_24856/5c99eb92-0b7b-4efa-b57d-24ef30b25d6d.pdf",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -286,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://theboathousesta.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -302,23 +366,19 @@
       "valid_through": "",
       "featured": false,
       "source": "https://theboathousesta.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     }
   ],
   "pending": [
     {
-      "name": "Harry's Seafood Bar & Grille",
-      "note": "Harry's own blog (hookedonharrys.com/?p=17991) states 'Happy Hour not available in our St. Augustine location.' No other St. Augustine deal found. Suggest dropping."
-    },
-    {
       "name": "Cap's on the Water",
       "note": "capsonthewater.com events and menus pages checked 2026-11-24: no happy hour or specials listed. Hours Mon-Fri 4 PM-close, Sat-Sun 11:30 AM-close. Homepage fetch blocked."
     },
     {
       "name": "Salt Life Food Shack",
-      "note": "saltlifefoodshack.com St. Augustine location page failed to load 2026-11-24. Try https://saltlifefoodshack.com/st-augustine-beach/menu-st-aug next week."
+      "note": "saltlifefoodshack.com/st-augustine-beach checked 2026-11-28: no happy hour or specials stated (321 A1A Beach Blvd). Try the St. Augustine Beach menu page next week."
     },
     {
       "name": "Milltop Tavern",
@@ -326,7 +386,7 @@
     },
     {
       "name": "Boat Drinks",
-      "note": "boatdrinksbar.com has a 'Happy Hour' menu section (e.g. Motorboatin Mule) but pages failed to load 2026-11-24. Confirm terms."
+      "note": "boatdrinksbar.com has a 'Happy Hour' menu section (e.g. Motorboatin Mule) but the drink menu page failed to load 2026-11-24 and 2026-11-28. Confirm terms."
     },
     {
       "name": "Shaughnessy's Sports Grill",
@@ -346,27 +406,31 @@
     },
     {
       "name": "Valley Smoke BBQ",
-      "note": "valleysmoke.com/happy-hour/ lists $5 house single mix drink, $4 Yuengling draft, $4 Bud Light/Miller Lite, $5 Windstorm wines but gives no happy hour times; a 2020 blog post says Mon-Thu 4-6:30 PM. Confirm current hours before listing."
+      "note": "valleysmoke.com/happy-hour/ (rechecked 2026-11-28) lists $5 house single mix drink, $4 Yuengling draft, $4 Bud Light/Miller Lite, $5 Windstorm wines but gives no happy hour days or times. Confirm hours before listing."
     },
     {
       "name": "Beaches at Vilano",
-      "note": "beachesatvilano.com states 'Happy Hour Monday-Friday 3pm-7pm' (254 Vilano Rd) but no prices; terms may be in drink menu PDF. Confirm terms."
+      "note": "beachesatvilano.com states 'Happy Hour Monday-Friday 3pm-7pm' (254 Vilano Rd) but no prices; cocktail menu PDF checked 2026-11-28 has no happy hour pricing. Confirm terms."
     },
     {
       "name": "Crabby's Beachside",
-      "note": "crabbysbeachside.com mentions daily happy hour drink specials with no terms (361 A1A Beach Blvd). Confirm terms."
+      "note": "crabbysbeachside.com (rechecked 2026-11-28) says only 'daily Happy Hour drink specials' with no days, hours or prices (361 A1A Beach Blvd). Confirm terms."
     },
     {
       "name": "St. Augustine Pirate & Treasure Museum",
-      "note": "thepiratemuseum.com/visit says 'Purchase tickets online and save!' with adult online admission $18.99, but no walk-up price or savings amount stated. Confirm the saving."
-    },
-    {
-      "name": "St. Augustine Lighthouse & Maritime Museum",
-      "note": "staugustinelighthouse.org/visit-old/ (last modified 2024) mentions discounts for veterans, local first responders, students, members with no amounts. Find current admission page."
+      "note": "thepiratemuseum.com/visit (rechecked 2026-11-28) says 'Purchase tickets online and save!' with adult online admission $18.99, but no walk-up price or savings amount stated. Confirm the saving."
     },
     {
       "name": "Old Town Trolley Tours",
-      "note": "trolleytours.com/st-augustine/coupons-promotions lists only discount parking packages, military tickets via NAS JAX/Mayport, Veterans Day (past) and a sold-out resident pass. No current confirmable discount amount."
+      "note": "trolleytours.com/st-augustine/coupons-promotions (rechecked 2026-11-28): Veterans Day offer past, resident pass sold out, military tickets only via base offices, discount packages with no amounts. No confirmable discount."
+    },
+    {
+      "name": "Fountain of Youth Archaeological Park",
+      "note": "fountainofyouthflorida.com/visit/ (2026-11-28) says it offers discounts to active-duty military and AAA cardholders but states no amounts. Adults $22.95, seniors 60+ $20.95. Confirm discount amount."
+    },
+    {
+      "name": "St. Augustine City Walks",
+      "note": "Visitor-bureau deals page lists a free Nights of Lights walking tour Nov 28, 2026-Jan 16, 2027; business's own site not found 2026-11-28. Confirm on operator's page before listing (would need valid_through)."
     }
   ]
 }

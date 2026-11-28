@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Cocoa Beach & the Space Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-24",
+  "updated": "2026-11-28",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "2026-12-24",
       "featured": false,
       "source": "https://brevardzoo.org/event/senior-discount/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": "",
       "price_chip": "$18"
@@ -31,7 +31,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://brevardzoo.org/visit/discounts/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": "321-254-9453",
       "price_chip": "$5 OFF"
@@ -48,7 +48,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cocoabeachkayaking.com/our-tours/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": "",
       "price_chip": "$5 OFF"
@@ -65,7 +65,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cocoakayaking.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -81,7 +81,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cocoakayaking.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "https://www.cocoakayaking.com/",
       "phone": "321-415-9183"
     },
@@ -97,7 +97,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kennedyspacecenter.com/info/while-youre-here/faqs/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -113,10 +113,27 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thealibicocktailsandbites.com/menu/happy-hour/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": "",
       "price_chip": "HALF-OFF WINE"
+    },
+    {
+      "category": "Drinks",
+      "name": "Brano's Italian Grill",
+      "deal": "50% off house wine, well liquor and draft beer, daily 3-6 PM",
+      "details": "Happy hour runs daily from 3 to 6 PM. Wine Wednesday is $10 off any bottle.",
+      "town": "Cocoa Beach",
+      "location": "3680 N Atlantic Ave",
+      "days": "Daily",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.branositaliangrill.com/cocoa-beach-brano-s-italian-grill-happy-hours-specials",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "321-613-2886",
+      "price_chip": "50% OFF"
     },
     {
       "category": "Drinks",
@@ -130,7 +147,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://fireandbloomcoastalkitchen.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -146,7 +163,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fishlipswaterfront.com/events",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": "(321) 784-4533"
     },
@@ -162,7 +179,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://floridasfreshgrill.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -178,7 +195,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.frigateswaterfront.com/melbourne",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": "",
       "price_chip": "$3 BEER"
@@ -195,7 +212,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.longdoggers.com/menu/beverage-menu-cocoa-beach/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -211,7 +228,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.megomalleys.com/event/happiest-o-hours/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": "(321) 952-5510",
       "price_chip": "$3 GUINNESS"
@@ -228,7 +245,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.sharkpitgrill.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
     },
@@ -244,7 +261,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.squidlipsgrill.com/melbourne-weekly-specials/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": "",
       "price_chip": "HALF OFF"
@@ -261,9 +278,26 @@
       "valid_through": "",
       "featured": false,
       "source": "https://timeoutplussportsbar.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Brano's Italian Grill",
+      "deal": "$19.50 early bird dinner entrees, daily 3-6 PM",
+      "details": "Any of the first 10 dinner entrees except veal dinners. Senior Monday prices the same entrees at $18.50, and kids eat free on Tuesday.",
+      "town": "Cocoa Beach",
+      "location": "3680 N Atlantic Ave",
+      "days": "Daily",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.branositaliangrill.com/cocoa-beach-brano-s-italian-grill-happy-hours-specials",
+      "checked": "2026-11-28",
+      "link": "",
+      "phone": "321-613-2886",
+      "price_chip": "$19.50"
     },
     {
       "category": "Food",
@@ -277,7 +311,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cajunsoulbistro.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": "",
       "price_chip": "$1 WINGS"
@@ -294,7 +328,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.longdoggers.com/news-item/happy-hour-food-specials/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "https://www.longdoggers.com/",
       "phone": ""
     },
@@ -310,7 +344,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rustysseafood.com/menu/index",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": "321-783-2033",
       "price_chip": "$14"
@@ -327,7 +361,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.squidlipsgrill.com/melbourne-weekly-specials/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": "",
       "price_chip": "$6.99"
@@ -336,7 +370,7 @@
       "category": "Food",
       "name": "The Fat Snook",
       "deal": "Half-priced starters, Mon-Fri 4-6 PM (excludes oysters)",
-      "details": "Happy hour starters include seared scallops ($10) and grilled tiger shrimp ($9.50), with $7 house wines and $6-$7 rotating drafts.",
+      "details": "Happy hour starters include seared scallops ($10) and grilled tiger shrimp ($9.50), with $7 house wines and $7 rotating drafts.",
       "town": "Cocoa Beach",
       "location": "2464 S Atlantic Ave",
       "days": "Mon-Fri",
@@ -344,7 +378,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thefatsnook.com/menu",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": "",
       "price_chip": "HALF OFF"
@@ -361,7 +395,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://timeoutplussportsbar.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-28",
       "link": "",
       "phone": "",
       "price_chip": "$8.95"
@@ -370,47 +404,47 @@
   "pending": [
     {
       "name": "Coconuts on the Beach",
-      "note": "last-known: happy hour Mon-Fri 4-7 PM and 11 PM-close (vibeanddine.com). Own drink menu PDF shows only souvenir-glass refills ($12 beer, $6 refills). Confirm current deal + find source."
+      "note": "last-known: happy hour Mon-Fri 4-7 PM and 11 PM-close (vibeanddine.com). Own drink menu PDF shows only souvenir-glass refills ($12 beer, $6 refills). Confirm current deal + find source. Homepage checked 2026-11-28: no happy hour listed."
     },
     {
       "name": "Sandbar Sports Grill",
-      "note": "last-known: happy hour 2-5 PM, daily specials on Facebook (vibeanddine.com). Confirm current deal + find source."
+      "note": "last-known: happy hour 2-5 PM, daily specials on Facebook (vibeanddine.com). Confirm current deal + find source. sandbarcocoabeach.com did not respond on 2026-11-28."
     },
     {
       "name": "Salty Sisters",
-      "note": "saltysisterscocoabeach.com returned Cloudflare 522 on 2026-11-24 (domain unverified). Confirm current deal + find source."
+      "note": "saltysisterscocoabeach.com returned Cloudflare 522 on 2026-11-24 and 2026-11-28 (domain unverified). Confirm current deal + find source."
     },
     {
       "name": "Squid Lips (Cocoa Beach)",
-      "note": "last-known: own page lists daily drink happy hour 3-6 PM and weekly specials ($15.99 Mon fish and chips, $15.99 Tue shrimp, $20.99 Thu prime rib), but Visit Space Coast says it is temporarily closed with a December reopening target. Confirm reopening + current deal."
+      "note": "last-known: own weekly specials page (squidlipsgrill.com/cocoa-beach-weekly-specials/) still lists daily drink happy hour Mon-Sun 3-6 PM and weekly specials ($15.99 Mon fish and chips, $15.99 Tue shrimp, $20.99 Thu prime rib), but Visit Space Coast said it was temporarily closed with a December reopening target; reopening not confirmed as of 2026-11-28. Confirm reopening + current deal."
     },
     {
       "name": "Boardwalk Bar / Riki Tiki Tavern (Westgate Cocoa Beach Pier)",
-      "note": "last-known: Riki Tiki happy hour Mon-Fri 4-7 PM (vibeanddine.com); pier site says only 'best happy hour on Cocoa Beach' with no details. Confirm current deal + find source."
+      "note": "last-known: Riki Tiki happy hour Mon-Fri 4-7 PM (vibeanddine.com); pier dining page (2026-11-28) says only 'home of the best happy hour on Cocoa Beach' with no details. Confirm current deal + find source."
     },
     {
       "name": "Ryan's Pizza and Pub (Cocoa Village)",
-      "note": "last-known: 'Wings Wednesday' event page on ryanspizzaandpub.com (page failed to load). Confirm current deal + find source."
+      "note": "last-known: 'Wings Wednesday' event page on ryanspizzaandpub.com. Site returned 403 on 2026-11-28. Confirm current deal + find source."
     },
     {
       "name": "Cocoa Beach Dolphin Tours (Island Boat Lines)",
-      "note": "last-known: Groupon $19 two-hour Thousand Islands boat tour. Operator site cocoabeachdolphintours.com could not be fetched. Confirm operator's own standing offer."
+      "note": "Operator site cocoabeachdolphintours.com loads (2026-11-28) but lists only regular prices (tours from $28.99) and discounted parking for customers; no standing discount offer. Groupon $19 lead not confirmed on operator site."
     },
     {
       "name": "Andretti Thrill Park",
-      "note": "andrettithrillpark.com/special-offers/ returned Cloudflare 522 on 2026-11-24."
+      "note": "andrettithrillpark.com/special-offers/ returned Cloudflare 522 on 2026-11-24 and again on 2026-11-28."
     },
     {
       "name": "Cocoa Kayaking (GIVETHANKS code)",
-      "note": "Banner still shows GIVETHANKS for 20% off all guided tours on 2026-11-24, with no end date stated. Keep out until an end date is posted."
+      "note": "Banner still shows GIVETHANKS for 20% off all guided tours on 2026-11-28, with no end date stated. Keep out until an end date is posted."
     },
     {
       "name": "Grills Seafood Deck & Tiki Bar (Port Canaveral)",
-      "note": "last-known: 'Happy Hour' event tag on grillsseafood.com, no details. Confirm current deal + find source."
+      "note": "grillsseafood.com/happy-hour/ (2026-11-28) says only 'Visit us during Happy Hour at any of our Locations! Prices current as of 6/21/2024', no days, hours or prices; $10 Taco Tuesdays post is dated 2014. Confirm current deal + find source."
     },
     {
-      "name": "Island Time Marina / Jonathan's Pub / Branos Italian Grill / Sunset Waterfront Cafe",
-      "note": "last-known: happy hours listed on vibeanddine.com (Island Time Mon-Fri 11-6; Jonathan's daily 4-7; Branos Mon-Fri 4-6; Sunset daily 4-7). Confirm current deal + find source."
+      "name": "Island Time Marina / Jonathan's Pub / Sunset Waterfront Cafe",
+      "note": "last-known: happy hours listed on vibeanddine.com (Island Time Mon-Fri 11-6; Jonathan's daily 4-7; Sunset daily 4-7). Guessed own-site domains did not respond on 2026-11-28. Confirm current deal + find source. (Brano's confirmed and moved to deals 2026-11-28.)"
     }
   ]
 }
