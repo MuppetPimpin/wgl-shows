@@ -1,6 +1,172 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Crystal Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-24",
-  "deals": [],
-  "pending": []
+  "updated": "2026-11-29",
+  "deals": [
+    {
+      "category": "Adventures",
+      "name": "Island Ferry Adventures",
+      "deal": "Carrot Island ferry $10 adults, $5 ages 3-11; ages 2 and under and pets ride free",
+      "details": "Winter hours: trips every hour on the hour from 10 AM; last boat leaves the dock at 3 PM.",
+      "town": "Beaufort",
+      "location": "Beaufort waterfront",
+      "days": "Daily",
+      "hours": "10 AM-3 PM (winter)",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://islandferryadventures.com/rates/",
+      "checked": "2026-11-29",
+      "link": "https://islandferryadventures.com/rates/",
+      "phone": "(252) 728-4129"
+    },
+    {
+      "category": "Drinks",
+      "name": "Aqua",
+      "deal": "$15 wine tastings, twice a month on Tuesdays",
+      "details": "Wine tastings held twice monthly on Tuesdays.",
+      "town": "Beaufort",
+      "location": "114 Middle Lane",
+      "days": "Tue (twice monthly)",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://aquaexperience.com/",
+      "checked": "2026-11-29",
+      "link": "",
+      "phone": "252-728-7777"
+    },
+    {
+      "category": "Food",
+      "name": "Aqua",
+      "deal": "$6 select tapas, Wed & Thu 5:30-7 PM",
+      "details": "Select tapas for $6 each from 5:30 to 7 PM every Wednesday and Thursday.",
+      "town": "Beaufort",
+      "location": "114 Middle Lane",
+      "days": "Wed-Thu",
+      "hours": "5:30-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://aquaexperience.com/",
+      "checked": "2026-11-29",
+      "link": "",
+      "phone": "252-728-7777"
+    },
+    {
+      "category": "Food",
+      "name": "Caribsea Restaurant",
+      "deal": "$10 Sushi Night + kids eat free with an adult entree, Wednesdays",
+      "details": "Every Wednesday: $10 sushi night, and kids eat free with the purchase of an adult entree.",
+      "town": "Emerald Isle",
+      "location": "",
+      "days": "Wed",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://caribsearestaurant.com/menu/",
+      "checked": "2026-11-29",
+      "link": "https://caribsearestaurant.com/menu/",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Circa 81",
+      "deal": "$120 gift card for $100 this holiday season",
+      "details": "Bonus dollars are added to every gift card sale during the holiday season.",
+      "town": "Morehead City",
+      "location": "",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://circa81.com/",
+      "checked": "2026-11-29",
+      "link": "https://circa81.com/store/p/gift-card",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Island Grille",
+      "deal": "Buy one entree, get one free, Mon & Tue nights",
+      "details": "BOGO entrees every Monday and Tuesday night. Open daily 5-9 PM year-round.",
+      "town": "Atlantic Beach",
+      "location": "401 Money Island Drive",
+      "days": "Mon-Tue",
+      "hours": "5-9 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.islandgrillenc.com/contact/",
+      "checked": "2026-11-29",
+      "link": "https://www.islandgrillenc.com/",
+      "phone": "252.240.0000"
+    }
+  ],
+  "pending": [
+    {
+      "name": "Amos Mosquito's (Atlantic Beach)",
+      "note": "Lead (atlanticbeachnc.org guide): Wednesday Locals Night, 25% off adult dine-in entrees. Not stated on amosmosquitos.com; site shows reduced winter days. Confirm on amosmosquitos.com."
+    },
+    {
+      "name": "Caribsea Restaurant (Emerald Isle)",
+      "note": "Lead (emeraldislenc.co guide): 15% off for active and retired military, every day. Not found on caribsearestaurant.com. Also confirm whether the Sun-Thu 5-7 PM bar bites menu has drink pricing."
+    },
+    {
+      "name": "Full Moon Oyster Bar (Atlantic Beach)",
+      "note": "Lead: Tuesday crab leg special. fullmoonoysterbar.com appears to be a different (Greensboro/Clemmons) location; find the Atlantic Beach Causeway location's own page."
+    },
+    {
+      "name": "Ruddy Duck Tavern (Morehead City)",
+      "note": "Known happy hour spot on Evans Street. ruddyducktavern.com could not be read. Confirm happy hour days/hours/prices."
+    },
+    {
+      "name": "Shark's Den Sports Bar & Grill (Emerald Isle)",
+      "note": "Described as a happy hour spot. sharksdensportsbar.com blocked by a bot check. Confirm deal on the site."
+    },
+    {
+      "name": "Surf's Up Grill & Bar (Emerald Isle)",
+      "note": "Bogue Inlet Pier site says it serves drink specials and stays open in winter. surfsupemeraldisle.com blocked by a bot check. Confirm specifics."
+    },
+    {
+      "name": "Tackle Box Tavern (Atlantic Beach)",
+      "note": "Lead: daily drink specials, no prices given. No business site found. Confirm on an official page."
+    },
+    {
+      "name": "Tipsy Turtle Tavern (Atlantic Beach)",
+      "note": "Lead: daily drink specials, no prices given. tipsyturtletavern.com returned a stub page. Confirm on an official page."
+    },
+    {
+      "name": "Moonrakers (Beaufort)",
+      "note": "moonrakersbeaufort.com lists Monday Sushi Night and Thursday Seafood Boil as seasonal with no prices. Confirm if running and pricing."
+    },
+    {
+      "name": "Tight Lines Pub & Brewing (Morehead City)",
+      "note": "Only a Facebook page is linked as its website. Look for an official page stating a happy hour or pint deal."
+    },
+    {
+      "name": "Shark Shack (Atlantic Beach)",
+      "note": "Happy hour mentioned in directory listings. sharkshacknc.com blocked by a bot check. Confirm."
+    },
+    {
+      "name": "Monkey Bar & Grill (Atlantic Beach)",
+      "note": "Lead: daily lunch specials that include a drink, no prices given. Find the business's own page."
+    },
+    {
+      "name": "Crystal Coast Lady Cruises (Morehead City)",
+      "note": "Site says the 2026 season is over and tours return in 2027. Re-check in spring for a standing discount."
+    },
+    {
+      "name": "Bogue Inlet Fishing Pier (Emerald Isle)",
+      "note": "Closed for the season; reopens Thursday, March 12. Daily pass $17.50 per bogueinletpier.com. Re-check in March."
+    },
+    {
+      "name": "Brandywine Bay Golf Club (Morehead City)",
+      "note": "Check for a twilight rate. brandywinebay.golf could not be reached."
+    },
+    {
+      "name": "Cru Wine Bar (Beaufort)",
+      "note": "beaufortcru.com renders by script only and could not be read. Check for a happy hour or wine deal."
+    },
+    {
+      "name": "Island Express Ferry Service",
+      "note": "Regular Shackleford Banks ferry fare ($24) only, no discount stated. List only if a real deal appears (islandexpressferryservices.com)."
+    }
+  ]
 }

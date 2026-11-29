@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Ocean City, MD. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-24",
+  "updated": "2026-11-29",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://uptown.alleyoopsoc.com/specials/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Alley Oops (Midtown and Uptown)",
+      "deal": "Free $20 game card with a $50 gift card; free $50 game card with a $100 gift card",
+      "details": "Gift card sale November 30 to December 24, 2026, in person or online.",
+      "town": "Ocean City",
+      "location": "5509 and 13101 Coastal Highway",
+      "days": "Daily",
+      "hours": "",
+      "valid_through": "2026-12-24",
+      "featured": false,
+      "source": "https://uptown.alleyoopsoc.com/specials/",
+      "checked": "2026-11-29",
       "link": "",
       "phone": ""
     },
@@ -22,7 +38,7 @@
       "category": "Adventures",
       "name": "Alley Oops Midtown",
       "deal": "Half-price bowling",
-      "details": "Half-price bowling Monday through Thursday (closed Tuesdays at Midtown). Dine-in specials exclude holidays and special event weekends.",
+      "details": "Half-price bowling Monday through Thursday. Midtown's posted hours do not include Tuesday. Dine-in specials exclude holidays and special event weekends.",
       "town": "Ocean City",
       "location": "5509 Coastal Highway",
       "days": "Mon, Wed, Thu",
@@ -30,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://midtown.alleyoopsoc.com/specials/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": "443-664-7084"
     },
@@ -46,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://uptown.alleyoopsoc.com/specials/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": ""
     },
@@ -62,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ocmuseum.org/visit",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": ""
     },
@@ -78,7 +94,7 @@
       "valid_through": "2027-01-02",
       "featured": false,
       "source": "https://www.ococean.com/winterfest/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": "410-289-2800"
     },
@@ -94,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://uptown.alleyoopsoc.com/specials/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": ""
     },
@@ -110,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://midtown.alleyoopsoc.com/specials/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": "443-664-7084"
     },
@@ -126,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hookedoc.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": ""
     },
@@ -142,15 +158,31 @@
       "valid_through": "",
       "featured": false,
       "source": "https://nantucketsrestaurant.com/specials/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": "302-539-2607"
+    },
+    {
+      "category": "Drinks",
+      "name": "Seacrets",
+      "deal": "$4 Naturals, $6 domestics, $7 drafts and imports, $8 Beachin' Cocktails",
+      "details": "Happy hour 4-7 PM, Thursday through Sunday in the off-season.",
+      "town": "Ocean City",
+      "location": "117 49th Street",
+      "days": "Thu-Sun",
+      "hours": "4-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://seacrets.com/special/4-7pm-happy-hour-beer-seacrets-beachin-cocktails-specials/",
+      "checked": "2026-11-29",
+      "link": "https://seacrets.com/specials/",
+      "phone": "410-524-4900"
     },
     {
       "category": "Food",
       "name": "Alley Oops Midtown",
       "deal": "Daily food specials, including half-price entrees on Mondays",
-      "details": "Monday half-price entrees; Wednesday half-price quesadillas; Thursday half-price smash burgers (sides and toppings extra); Friday one appetizer, one entree and a $10 game card for $35; Sunday half-price appetizers. Dine-in only; excludes holidays and special event weekends. Closed Tuesdays.",
+      "details": "Monday half-price entrees; Wednesday half-price quesadillas; Thursday half-price smash burgers (sides and toppings extra); Friday one appetizer, one entree and a $10 game card for $35; Saturday half-price wings and egg rolls during college football; Sunday half-price appetizers. Dine-in only; excludes holidays and special event weekends.",
       "town": "Ocean City",
       "location": "5509 Coastal Highway",
       "days": "Mon, Wed-Sun",
@@ -158,9 +190,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://midtown.alleyoopsoc.com/specials/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": "443-664-7084"
+    },
+    {
+      "category": "Food",
+      "name": "Alley Oops Uptown",
+      "deal": "Half-price entrees on Tuesdays",
+      "details": "Tuesday half-price entrees at the Uptown location, dine-in only. Excludes holidays and special event weekends.",
+      "town": "Ocean City",
+      "location": "13101 Coastal Highway",
+      "days": "Tue",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://uptown.alleyoopsoc.com/specials/",
+      "checked": "2026-11-29",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Food",
@@ -174,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fagers.com/menu4",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": "410-524-5500"
     },
@@ -190,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hookedoc.com/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": ""
     },
@@ -206,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://nantucketsrestaurant.com/specials/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": "302-539-2607"
     },
@@ -222,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://seacrets.com/specials/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": "410-524-4900"
     },
@@ -238,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://seacrets.com/specials/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": "410-524-4900"
     }
@@ -246,83 +294,71 @@
   "pending": [
     {
       "name": "Seacrets",
-      "note": "Page lists 4-7 PM happy hour beer and Beachin' Cocktails specials Thu-Sun and 'Seacrets Spirits and Frozens on special all day' with no prices; also '25% off Lite Fare 4-9 PM Fridays starting 12/4'. Confirm drink prices (seacrets.com/specials/); add Friday Lite Fare deal after Dec 4."
+      "note": "Drink happy hour prices now confirmed and listed. Still pending: '25% off Lite Fare 4-9 PM Fridays starting 12/4' (year not stated) and 'Seacrets Spirits and Frozens on special all day' with no prices. Add the Friday Lite Fare deal after Dec 4 (seacrets.com/specials/)."
     },
     {
       "name": "Coconuts Beach Bar (Castle in the Sand)",
-      "note": "Own page states daily 2-for-1 drinks 5-6 PM, but off-season entertainment ended Oct 25, 2026 and current open status is unclear. Confirm open (castleinthesand.com)."
+      "note": "castleinthesand.com homepage (2026-11-29) shows only hotel offers, no Coconuts happy hour; off-season entertainment ended Oct 25, 2026. Confirm open and current deal."
     },
     {
       "name": "Fager's Island",
-      "note": "Happy hour page says only 'open every day at 11AM' with no terms. Confirm happy hour terms (fagers.com)."
+      "note": "Happy hour page (fagers.com/menu9) is image-only; text says only 'open every day at 11AM'. Confirm happy hour terms."
     },
     {
       "name": "Bad Monkey (58th St and West OC)",
-      "note": "Own site lists a 2-for-1 happy hour with no days or times. Confirm hours (badmonkeyoc.com)."
+      "note": "Own site (2026-11-29) lists '2-for-1 happy hour' with no days or times. Visitor bureau listing says 3-5 PM, September 1 to November 30, 2026, so it may end after Nov 30. Confirm on badmonkeyoc.com."
     },
     {
       "name": "Hooked",
-      "note": "Happy hour Mon-Fri 4:30-6 PM stated but no items or prices. Confirm terms (hookedoc.com)."
+      "note": "Homepage says happy hour Mon-Fri 4:30-6 PM; the happy hour menu page (hookedoc.com/happyhourmenu) says 'Happy hour daily 3-6 PM' with food prices (oysters $2 each, half-dozen minimum; fish or shrimp tacos $12) but no drink prices. Hours conflict; confirm before listing."
     },
     {
       "name": "Nantuckets",
-      "note": "Happy hour 4-6 PM every day stated but no items or prices; also confirm current open days in the off-season (nantucketsrestaurant.com)."
+      "note": "Specials page says happy hour 4-6 PM every day but lists no items or prices; off-season open days not stated (nantucketsrestaurant.com)."
     },
     {
       "name": "OC Wasabi",
-      "note": "Site mentions off-season daily lunch specials but says to call; lead list shows Tue wine, Wed $26 three rolls, Thu 20% off food, Sun 30% off entrees. Confirm (ocwasabi.com)."
+      "note": "ocwasabi.com/specials/ (2026-11-29) has no specials text; says open Tue-Sun 3-10 PM, closed Monday. Lead list shows Tue wine, Wed $26 three rolls, Thu 20% off food, Sun 30% off entrees. Confirm."
     },
     {
       "name": "Harborside Bar & Grill (West OC)",
-      "note": "last-known (newsletter): Mon 40% off entrees, Thu $23.99 all-you-can-eat ribs and shrimp. Specials page blocked by bot check. Confirm (weocharborside.com/specials)."
+      "note": "Own site (weocharborside.com/specials, /happy-hour) returns 403 to fetch. Visitor bureau listing (lead): happy hour 3-6 PM Nov 1, 2026-Apr 30, 2027 ($3.75 domestic drafts and rails, $5.50 wine, $8 Orange Crush, $10.99 half-pound steamed shrimp); Sun 40% off entrees (through Mar 31, 2027); Mon 40% off entrees 4-9 PM; Tue $22.99 all-you-can-eat wings; Thu $24.99 all-you-can-eat ribs and shrimp (through Dec 30, 2026). Confirm on own site."
     },
     {
       "name": "Waterman's Seafood Company (West OC)",
-      "note": "last-known (newsletter): daily drink and dinner specials. Site menu page failed to load. Confirm (watermansoc.com)."
+      "note": "last-known (newsletter): daily drink and dinner specials. watermansoc.com returns 403 to fetch (2026-11-29). Confirm."
     },
     {
       "name": "The Original Greene Turtle",
-      "note": "last-known (newsletter): Mon half-off burgers, Tue tacos, Wed soups/salads, Thu cheesesteaks. Homepage fetch not permitted; calendar page has no recurring specials. Confirm (originalgreeneturtle.com)."
+      "note": "last-known (newsletter): Mon half-off burgers, Tue tacos, Wed soups/salads, Thu cheesesteaks. Homepage and /menu (2026-11-29) show a 'Specials' heading with no readable text. Confirm (originalgreeneturtle.com)."
     },
     {
-      "name": "Alley Oops (both locations)",
-      "note": "Gift card bonus: $50 gift card gets a free $20 game card, $100 gets a free $50 game card, Nov 30-Dec 24. Add once it starts (alleyoopsoc.com/specials)."
+      "name": "Longboard Cafe",
+      "note": "Own site (longboardcafe.net/menus/specials) returns 403 to fetch. Visitor bureau listing (lead): Mon half-price burgers and tacos 11 AM-9 PM; Wed 35% off wings 5-9 PM; Sun buy 2 entrees get an appetizer free plus 35% off wine bottles; daily 2-for-1 drinks 5-6 PM; Nov 12-Dec 30, 2026, dine-in only. Confirm on own site."
     },
     {
-      "name": "Jolly Roger Amusement Parks",
-      "note": "Black Friday sale page (50% off passes, 30% off multi-park) is undated and its 'Friday, November 28' does not match 2026. Confirm 2026 date (jollyrogerpark.com)."
+      "name": "Nick's House of Ribs",
+      "note": "Visitor bureau listing (lead): happy hour 4-7 PM in bar areas through Dec 30, 2026 ($4 rails, half-price house wine, $3 Miller Lite or Yuengling drafts, $10 food items). Own site (nicks145.com) says only 'Check daily for specials'; its football all-you-can-eat post is from 2018. Find a current own source."
+    },
+    {
+      "name": "Harpoon Hanna's",
+      "note": "Own specials page (harpoonhannasrestaurant.com/specials/, 2026-11-29): happy hour Mon-Fri 3-6 PM (excludes holidays), Chicken Parm Night Mon and Tue, Prime Rib Night Wed and Thu, with no items or prices. List once prices are posted."
+    },
+    {
+      "name": "Shotti's Point",
+      "note": "Visitor bureau blog (lead) lists Wednesday $10 two-topping wood-fired pizza. Own specials page (shottispoint.com/specials) lists drinks only, with no prices or days. Confirm."
     },
     {
       "name": "BJ's on the Water",
       "note": "bjsonthewater.com appears to host unrelated content (chain menu articles); no deals confirmable. Find official page or social post."
     },
     {
-      "name": "Fins Ale House, Mio Fratello, Ropewalk, Saltwater 75, J.R.'s Seafood Shack, The Station Coastal Kitchen",
-      "note": "Off-season specials listed in Ocean City Vibes newsletter (lead only); own sites not found within fetch budget."
+      "name": "Fins Ale House, Mio Fratello, Ropewalk, Saltwater 75, J.R.'s Seafood Shack, The Station Coastal Kitchen, Papi's Taco Joint, Surfin' Betty's",
+      "note": "Off-season specials listed in Ocean City Vibes newsletter and the visitor bureau blog (leads only); own sites not found or not readable within fetch budget."
     },
     {
       "name": "Taphouse West",
-      "note": "octaphouses.com menu pages (taphouse-west-daily-specials, taphouse-west-happy-hour) re-read 2026-11-24: content is image-only with no readable text, so none of the last-known terms (weeknight $12 Taphouse Classic/$27 brisket/$12 cheesesteak/$35 prime rib; happy hour food from $8; $1.50 Natty and Busch Light drafts, $4 rails; Tue half-price wine bottles, Mon $5 margaritas, Thu $5 rails) could be confirmed. Find a text source."
-    },
-    {
-      "name": "Taphouse West",
-      "note": "octaphouses.com menu pages (taphouse-west-daily-specials, taphouse-west-happy-hour) re-read 2026-11-24: content is image-only with no readable text, so none of the last-known terms (weeknight $12 Taphouse Classic/$27 brisket/$12 cheesesteak/$35 prime rib; happy hour food from $8; $1.50 Natty and Busch Light drafts, $4 rails; Tue half-price wine bottles, Mon $5 margaritas, Thu $5 rails) could be confirmed. Find a text source."
-    },
-    {
-      "name": "45th Street Taphouse",
-      "note": "octaphouses.com/menu?menu=45th-st-specials--happy-hour re-read 2026-11-24: image-only, no readable text. Last-known: $16 burger and beer; $50 date night for two; industry night $5 select drafts and $12 cheesesteaks. Find a text source."
-    },
-    {
-      "name": "Taphouse Tavern",
-      "note": "octaphouses.com menu pages (taphouse-tavern-daily-specials, taphouse-tavern-happy-hour) re-read 2026-11-24: image-only, no readable text. Last-known: $12 burgers, 20% off tacos/seafood/appetizers; $2.50 Natural Light and Natty Boh, $5 rails. Find a text source."
-    },
-    {
-      "name": "Taphouse West",
-      "note": "octaphouses.com menu pages (taphouse-west-daily-specials, taphouse-west-happy-hour) re-read 2026-11-24: content is image-only with no readable text, so none of the last-known terms (weeknight $12 Taphouse Classic/$27 brisket/$12 cheesesteak/$35 prime rib; happy hour food from $8; $1.50 Natty and Busch Light drafts, $4 rails; Tue half-price wine bottles, Mon $5 margaritas, Thu $5 rails) could be confirmed. Find a text source."
-    },
-    {
-      "name": "Taphouse West",
-      "note": "octaphouses.com menu pages (taphouse-west-daily-specials, taphouse-west-happy-hour) re-read 2026-11-24: content is image-only with no readable text, so none of the last-known terms (weeknight $12 Taphouse Classic/$27 brisket/$12 cheesesteak/$35 prime rib; happy hour food from $8; $1.50 Natty and Busch Light drafts, $4 rails; Tue half-price wine bottles, Mon $5 margaritas, Thu $5 rails) could be confirmed. Find a text source."
+      "note": "octaphouses.com menu pages (taphouse-west-daily-specials, taphouse-west-happy-hour) re-read 2026-11-24: content is image-only with no readable text, so none of the last-known terms (weeknight $12 Taphouse Classic/$27 brisket/$12 cheesesteak/$35 prime rib; happy hour food from $8; $1.50 Natty and Busch Light drafts, $4 rails; Tue half-price wine bottles, Mon $5 margaritas, Thu $5 rails) could be confirmed. Find a text source. 2026-11-29: Chamber hot deals page (lead only) lists Mon $14 smashburger and $8 cheese pizza, Tue half-price tacos and $5 margaritas, Wed 15% off entrees and 5 wings for $5, Thu $13 cheesesteaks and $5 rails, happy hour 3-6 PM and 10 PM-close."
     },
     {
       "name": "Taphouse Tavern",

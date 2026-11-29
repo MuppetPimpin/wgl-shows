@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Outer Banks. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-24",
+  "updated": "2026-11-29",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kittyhawk.com/groups/military",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kittyhawk.com/gift-certificates-sales/",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": ""
     },
@@ -46,15 +46,31 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kittyhawk.com/adventures/kayak-tours/offseason-kayak-tours",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": ""
     },
     {
       "category": "Adventures",
+      "name": "Kitty Hawk Kites",
+      "deal": "$5 off per person on Corolla wild horse tours booked for Sunday, Monday or Tuesday",
+      "details": "Mention the offer when booking by phone or use code OBXTW5 online. Regular price $65 adults, $45 children 12 and under; subject to availability.",
+      "town": "Corolla",
+      "location": "Kitty Hawk Kites Corolla wild horse tours",
+      "days": "Sun-Tue",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.kittyhawk.com/adventures/wild-horse-tours/",
+      "checked": "2026-11-29",
+      "link": "",
+      "phone": "252-441-4124"
+    },
+    {
+      "category": "Adventures",
       "name": "Roanoke Island Festival Park",
       "deal": "25% off admission for groups of 10 or more",
-      "details": "Group rate of $11.25 ages 13 and up and $9.75 ages 3-12 (regular $15 and $13) for 10 or more paying visitors who book ahead and pay together. Park open Tuesday-Saturday 9 AM-5 PM through December 31, 2026.",
+      "details": "Group rate of $11.25 ages 13 and up and $9.75 ages 3-12 for 10 or more paying visitors who book ahead and pay together. Park open Tuesday-Saturday 9 AM-5 PM through December 31, 2026; the boardwalk is closed for replacement.",
       "town": "Manteo",
       "location": "1 Festival Park, Manteo",
       "days": "Tue-Sat",
@@ -62,7 +78,7 @@
       "valid_through": "2026-12-31",
       "featured": false,
       "source": "https://roanokeisland.com/tours-programs/group-tours",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": "252-423-5200"
     },
@@ -94,7 +110,7 @@
       "valid_through": "2026-11-29",
       "featured": false,
       "source": "https://captaingeorges.com",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": ""
     },
@@ -110,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://captaingeorges.com",
-      "checked": "2026-11-24",
+      "checked": "2026-11-29",
       "link": "",
       "phone": ""
     },
@@ -127,6 +143,22 @@
       "featured": false,
       "source": "https://www.hurricanemosbeachsidebarandgrill.com/copy-of-lunch-menu-1",
       "checked": "2026-11-24",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Jack Brown's Beer & Burger Joint",
+      "deal": "$12.49 burger of the day",
+      "details": "A different specialty burger each day of the week for $12.49; the Saturday Freestyle Burger toppings change weekly.",
+      "town": "Kill Devil Hills",
+      "location": "Kill Devil Hills",
+      "days": "Daily",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.jackbrownsjoint.com/kdh-mobile-menu/",
+      "checked": "2026-11-29",
       "link": "",
       "phone": ""
     },
@@ -150,15 +182,15 @@
       "category": "Food",
       "name": "Outer Banks Brewing Station",
       "deal": "$2 oysters, $3 grilled oysters, $7 smash burger, $1 wings at happy hour",
-      "details": "Happy hour 3-6 PM with Little Star oysters half shell or steamed $2 each, garlic-butter grilled oysters and Oysters Rockefeller $3 each (minimum 3 per style and 4 wings). Listed on the brewery calendar on multiple dates, including Nov 24-27.",
+      "details": "Happy hour 3-6 PM with Little Star oysters half shell or steamed $2 each, garlic-butter grilled oysters and Oysters Rockefeller $3 each (minimum 3 per style and 4 wings). Listed on the brewery calendar Tuesday to Saturday, including Dec 1-5.",
       "town": "Kill Devil Hills",
       "location": "600 S Croatan Hwy",
-      "days": "",
+      "days": "Tue-Sat",
       "hours": "3-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.obbrewing.com/events/happy-hour-2026-11-24-15-00",
-      "checked": "2026-11-24",
+      "source": "https://www.obbrewing.com/events/happy-hour-2026-12-01-15-00",
+      "checked": "2026-11-29",
       "link": "",
       "phone": ""
     }
@@ -166,11 +198,11 @@
   "pending": [
     {
       "name": "Outer Banks Brewing Station (Thirsty Thursday)",
-      "note": "Rechecked obbrewing.com homepage 2026-11-24: no Thirsty Thursday mentioned. Still lead-only."
+      "note": "Lead (obxguides promotions page, 2026-11-29): 'Thirsty Thursday: half off wine and $5 pints.' Not on obbrewing.com calendar or specials page (specials page lists no deals). Still lead-only."
     },
     {
       "name": "Mulligan's Raw Bar & Grille (Nags Head)",
-      "note": "last-known: 'rotation of daily drink and food specials' with no terms (obxguides lead). mulligansobx.com blocked by a bot check. Confirm current deal + find source (mulligansobx.com)."
+      "note": "last-known: 'rotation of daily drink and food specials' with no terms (obxguides lead). mulligansobx.com blocked by a bot check. Confirm current deal + find source (mulligansobx.com). obxguides daily-specials page rechecked 2026-11-29: still 'rotation of daily drink and food specials', no terms."
     },
     {
       "name": "Dajio Restaurant (Ocracoke)",
@@ -186,15 +218,11 @@
     },
     {
       "name": "Fish Heads Bar & Grill (Nags Head)",
-      "note": "Own site: open Wed-Sun 11 AM-9 PM, last day of season Sat Nov 28, 2026. Daily specials are a download sheet only; no deal terms read. Recheck when it reopens in 2027 (fishheadsobx.com)."
+      "note": "Own site: closed for the season after Sat Nov 28, 2026. Recheck when it reopens in 2027 (fishheadsobx.com). 2019 lead: Shrimp Happy Hour 4-6 PM."
     },
     {
       "name": "Black Pelican (Kitty Hawk)",
       "note": "Own site not surfaced by search this run; not rechecked."
-    },
-    {
-      "name": "Chilli Peppers Grill (Kill Devil Hills)",
-      "note": "Own site found: chilli-peppers.com (Milepost 5.5, 3001 N. Croatan Hwy). Specials page lists weekly nights (Mon Pasta Night, Wed Pizza Night, Fri Fish Fry, Sat Burger Night) with no prices or happy hour terms. Not confirmable."
     },
     {
       "name": "Sandbar & Grille (Kill Devil Hills)",
@@ -218,11 +246,11 @@
     },
     {
       "name": "Roanoke Island Festival Park",
-      "note": "25% off groups of 10+ confirmed. '$1 off admission for military and seniors' NOT confirmed: admission page lists no military/senior discount; FAQ mentions only a printable $1-off general admission coupon (terms not read). Keep the $1-off entry in pending."
+      "note": "25% off groups of 10+ is listed in deals. The $1-off general admission coupon linked from the FAQ (roanokeisland.com/coupon/open) shows 'Expires: December 31, 2022' - do not list. No military/senior discount found."
     },
     {
       "name": "Sandbars Raw Bar & Grill",
-      "note": "last-known (2019 article lead): daily 3-6 PM half-price raw bar items, 60-cent oysters, $2 sliders; Margarita Monday, Wine Wednesday. Own page https://sandbarsouterbanks.com/daily-specials could not be read (robots.txt unreachable). Confirm current deal + town."
+      "note": "last-known (2019 article lead): daily 3-6 PM half-price raw bar items, 60-cent oysters, $2 sliders; Margarita Monday, Wine Wednesday. Own page https://sandbarsouterbanks.com/daily-specials could not be read (robots.txt unreachable). Confirm current deal + town. Still unreadable 2026-11-29 (robots.txt unreachable)."
     },
     {
       "name": "New York Pizza Pub (Nags Head)",
@@ -231,6 +259,26 @@
     {
       "name": "Chilli Peppers Coastal Grill (Kill Devil Hills)",
       "note": "Own specials page (https://chilli-peppers.com/specials/) lists Mon Pasta Night, Wed Pizza Night, Fri Fish Fry, Sat Burger Night with no prices. Confirm prices."
+    },
+    {
+      "name": "Kill Devil Grill (Kill Devil Hills)",
+      "note": "Lead (outerbanks.com listing, 2026-11-29): half-price bottles of wine Wednesday, dollar drafts Thursday. No own site found (only a Toast ordering page). Confirm on an own page."
+    },
+    {
+      "name": "Plaza Azteca (Kill Devil Hills)",
+      "note": "Lead (outerbanks.com listing, 2026-11-29): 15% off early bird 3-5 PM; $5 off an entree with purchase of a second entree and drinks. 1502 S. Croatan Hwy. Find own page that states it."
+    },
+    {
+      "name": "Wild Horse Adventure Tours (Corolla)",
+      "note": "Own page wildhorsetour.com/book-horse-tour lists off-season rates ($69 adult/$49 child) only through Nov 28 and '$5 Friday Discounts' with no terms. Recheck for spring 2027 dates."
+    },
+    {
+      "name": "Captain George's Seafood Restaurant (Winter Feast)",
+      "note": "Own homepage lists Winter Feast $46.99 for Jan 1-31, 2027. Add in January with valid_through 2027-01-31 if still stated."
+    },
+    {
+      "name": "North Carolina Aquarium on Roanoke Island (Manteo)",
+      "note": "Own info page mentions military, NC EBT and AZA reciprocal discounts with matching ID, but no amounts. Confirm amounts before listing."
     }
   ]
 }
