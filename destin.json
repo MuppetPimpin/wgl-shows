@@ -1,30 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Destin. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Jeff Badarak",
-      "venue": "LuLu's Destin",
-      "town": "Destin",
-      "when": "Fri Nov 27 · 4 PM",
-      "start": "2026-11-27T16:00",
-      "end": "2026-11-27T20:00",
-      "address": "4607 Legendary Marina Dr, Destin, FL 32541",
-      "source": "https://lulusfunfoodmusic.com/event/jeff-badarak-destin/2026-11-27/"
-    },
-    {
-      "kind": "free",
-      "band": "Martin Lane",
-      "venue": "LuLu's Destin",
-      "town": "Destin",
-      "when": "Sun Nov 29 · 1 PM",
-      "start": "2026-11-29T13:00",
-      "end": "2026-11-29T17:00",
-      "address": "4607 Legendary Marina Dr, Destin, FL 32541",
-      "source": "https://lulusfunfoodmusic.com/event/martin-lane-destin-2/2026-11-29/",
-      "details": "Acoustic duo"
-    },
     {
       "kind": "free",
       "band": "Roman Street",
@@ -33,8 +10,9 @@
       "when": "Wed Dec 2 · 4 PM",
       "start": "2026-12-02T16:00",
       "end": "2026-12-02T18:00",
-      "source": "https://www.homeownerscollection.com/seaside-events/outdoor-activities/sounds-seaside-concert-series-roman-street-3",
-      "tag": "Sounds of Seaside concert series"
+      "tag": "Sounds of Seaside concert series",
+      "address": "Seaside Amphitheater, Seaside, FL 32459",
+      "source": "https://www.homeownerscollection.com/seaside-events/outdoor-activities/sounds-seaside-concert-series-roman-street-3"
     },
     {
       "kind": "free",
@@ -44,10 +22,33 @@
       "when": "Wed Dec 2 · 6 PM",
       "start": "2026-12-02T18:00",
       "end": "2026-12-02T20:00",
+      "tag": "Wednesday Night Concert Series, holiday edition",
+      "address": "9092 Baytowne Ave W, Miramar Beach, FL 32550",
       "source": "https://www.baytownewharf.com/what_to_do.php?month=12",
-      "free": true,
-      "tag": "Wednesday Night Concert Series, Holiday Edition",
-      "details": "Visits with Santa"
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Gypsy Pearl Duo",
+      "venue": "LuLu's Destin",
+      "town": "Destin",
+      "when": "Thu Dec 3 · 4 PM",
+      "start": "2026-12-03T16:00",
+      "end": "2026-12-03T20:00",
+      "address": "4607 Legendary Marina Dr, Destin, FL 32541",
+      "source": "https://lulusfunfoodmusic.com/event/gypsy-pearl-destin-2/2026-12-03/"
+    },
+    {
+      "kind": "free",
+      "band": "The Will Thompson Band",
+      "venue": "Grand Park at Grand Boulevard",
+      "town": "Miramar Beach",
+      "when": "Fri Dec 4 · 5 PM",
+      "start": "2026-12-04T17:00",
+      "end": "2026-12-04T19:30",
+      "tag": "Live Music on the BLVD",
+      "address": "585 Grand Blvd, Miramar Beach, FL 32550",
+      "source": "https://grandboulevard.com/event/live-music-on-the-blvd-the-will-thompson-band/"
     },
     {
       "kind": "free",
@@ -68,9 +69,9 @@
       "when": "Wed Dec 9 · 4 PM",
       "start": "2026-12-09T16:00",
       "end": "2026-12-09T18:00",
-      "source": "https://sowal.com/node/156158",
-      "free": true,
-      "tag": "Sounds of Seaside concert series"
+      "tag": "Sounds of Seaside concert series",
+      "address": "Seaside Amphitheater, Seaside, FL 32459",
+      "source": "https://www.homeownerscollection.com/seaside-events/outdoor-activities/sounds-seaside-concert-series-max-mccann-4"
     },
     {
       "kind": "free",
@@ -80,10 +81,10 @@
       "when": "Wed Dec 9 · 6 PM",
       "start": "2026-12-09T18:00",
       "end": "2026-12-09T20:00",
+      "tag": "Wednesday Night Concert Series, holiday edition",
+      "address": "9092 Baytowne Ave W, Miramar Beach, FL 32550",
       "source": "https://www.baytownewharf.com/what_to_do.php?month=12",
-      "free": true,
-      "tag": "Wednesday Night Concert Series, Holiday Edition",
-      "details": "Visits with Santa"
+      "free": true
     },
     {
       "kind": "concert",
@@ -94,20 +95,20 @@
       "start": "2026-12-10T19:30",
       "end": "2026-12-10T21:30",
       "address": "100 College Blvd E, Niceville, FL 32578",
-      "source": "https://mattiekellyartscenter.org/event/celtic-angels-christmas/",
-      "tickets": "https://www.simpletix.com/e/celtic-angels-christmas-tickets-279385"
+      "tickets": "https://www.simpletix.com/e/celtic-angels-christmas-tickets-279385",
+      "source": "https://mattiekellyartscenter.org/event/celtic-angels-christmas/"
     },
     {
       "kind": "concert",
       "band": "The Broadway Boys with Sinfonia Gulf Coast",
       "venue": "Destin-Fort Walton Beach Convention Center",
-      "town": "Okaloosa Island",
+      "town": "Fort Walton Beach",
       "when": "Thu Dec 10 · 7:30 PM",
       "start": "2026-12-10T19:30",
       "end": "2026-12-10T22:30",
-      "address": "1250 Miracle Strip Pkwy SE, Fort Walton Beach, FL 32548",
-      "source": "https://business.destinchamber.com/news/details/news-release-9-2-2026-5605",
-      "tag": "Holiday Pops"
+      "tag": "Holiday Pops",
+      "details": "Tickets $45–$69.50; $25 students and military",
+      "source": "https://business.destinchamber.com/news/details/news-release-9-2-2026-5605"
     },
     {
       "kind": "free",
@@ -119,6 +120,55 @@
       "end": "2026-12-12T20:00",
       "address": "4607 Legendary Marina Dr, Destin, FL 32541",
       "source": "https://lulusfunfoodmusic.com/event/patrick-duo-destin-2/2026-12-12/"
+    },
+    {
+      "kind": "free",
+      "band": "Tuba Christmas",
+      "venue": "Village of Baytowne Wharf",
+      "town": "Miramar Beach",
+      "when": "Sat Dec 12 · 5 PM",
+      "start": "2026-12-12T17:00",
+      "end": "2026-12-12T19:00",
+      "address": "9092 Baytowne Ave W, Miramar Beach, FL 32550",
+      "source": "https://www.baytownewharf.com/what_to_do.php?month=12",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Fred Domulot",
+      "venue": "Seaside Amphitheater",
+      "town": "Seaside",
+      "when": "Wed Dec 16 · 4 PM",
+      "start": "2026-12-16T16:00",
+      "end": "2026-12-16T18:00",
+      "tag": "Sounds of Seaside concert series",
+      "address": "Seaside Amphitheater, Seaside, FL 32459",
+      "source": "https://www.homeownerscollection.com/seaside-events/outdoor-activities/sounds-seaside-concert-series-fred-domulot-3"
+    },
+    {
+      "kind": "free",
+      "band": "Fort Walton Beach Choir",
+      "venue": "Village of Baytowne Wharf",
+      "town": "Miramar Beach",
+      "when": "Wed Dec 16 · 6 PM",
+      "start": "2026-12-16T18:00",
+      "end": "2026-12-16T20:00",
+      "tag": "Wednesday Night Concert Series, holiday edition",
+      "address": "9092 Baytowne Ave W, Miramar Beach, FL 32550",
+      "source": "https://www.baytownewharf.com/what_to_do.php?month=12",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Light Travelers",
+      "venue": "LuLu's Destin",
+      "town": "Destin",
+      "when": "Thu Dec 17 · 4 PM",
+      "start": "2026-12-17T16:00",
+      "end": "2026-12-17T20:00",
+      "address": "4607 Legendary Marina Dr, Destin, FL 32541",
+      "details": "Acoustic duo",
+      "source": "https://lulusfunfoodmusic.com/event/light-travelers-destin/2026-12-17/"
     }
   ]
 }

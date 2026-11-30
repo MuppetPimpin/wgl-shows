@@ -1,57 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Tampa. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-23",
+  "updated": "2026-11-30",
   "shows": [
-    {
-      "kind": "concert",
-      "band": "The Stray Cats",
-      "with": "The Midnight Cowgirls",
-      "venue": "Ruth Eckerd Hall",
-      "town": "Clearwater",
-      "when": "Tue Nov 24 · 7:30 PM",
-      "start": "2026-11-24T19:30",
-      "end": "2026-11-24T22:30",
-      "address": "1111 McMullen Booth Rd, Clearwater, FL 33759",
-      "source": "https://www.rutheckerdhall.com/home"
-    },
-    {
-      "kind": "free",
-      "band": "Apple Strudel Band",
-      "venue": "Green Bench Brewing Co.",
-      "town": "St. Petersburg",
-      "when": "Wed Nov 25 · 6 PM",
-      "start": "2026-11-25T18:00",
-      "end": "2026-11-25T21:00",
-      "address": "1133 Baum Ave N, St. Petersburg, FL 33705",
-      "source": "https://greenbenchbrewing.com/events-calendar",
-      "tag": "Tree lighting ceremony",
-      "details": "Band at 6 PM; tree lighting at 7 PM."
-    },
-    {
-      "kind": "free",
-      "band": "Rich Whiteley Band",
-      "venue": "Skipper's Smokehouse",
-      "town": "Tampa",
-      "when": "Sat Nov 28 · 8 PM",
-      "start": "2026-11-28T20:00",
-      "end": "2026-11-28T23:00",
-      "address": "910 Skipper Rd, Tampa, FL 33613",
-      "source": "https://skipperssmokehouse.com/events/category/concerts/list",
-      "details": "$10"
-    },
-    {
-      "kind": "free",
-      "band": "Rev Billy C. Wirtz & Marvelous Marvin",
-      "venue": "Skipper's Smokehouse",
-      "town": "Tampa",
-      "when": "Sun Nov 29 · 1 PM",
-      "start": "2026-11-29T13:00",
-      "end": "2026-11-29T16:00",
-      "address": "910 Skipper Rd, Tampa, FL 33613",
-      "source": "https://skipperssmokehouse.com/events/category/concerts/list",
-      "free": true,
-      "tag": "Acoustic Sunday Brunch"
-    },
     {
       "kind": "concert",
       "band": "Croce Plays Croce",
@@ -61,8 +11,62 @@
       "start": "2026-11-30T20:00",
       "end": "2026-11-30T23:00",
       "address": "711 N Franklin St, Tampa, FL 33602",
-      "source": "https://www.rutheckerdhall.com/home",
-      "details": "Presented by Ruth Eckerd Hall On The Road."
+      "source": "https://www.rutheckerdhall.com/events"
+    },
+    {
+      "kind": "free",
+      "band": "Western Gypsies",
+      "venue": "The North End Taphouse",
+      "town": "Gulfport",
+      "when": "Wed Dec 2 · 7 PM",
+      "start": "2026-12-02T19:00",
+      "end": "2026-12-02T22:00",
+      "address": "2908 Beach Blvd S, Gulfport, FL",
+      "source": "https://www.baselocal.com/fl/st-petersburg/events/live-music/"
+    },
+    {
+      "kind": "free",
+      "band": "The Fulcos",
+      "venue": "Daiquiri Shak",
+      "town": "Madeira Beach",
+      "when": "Thu Dec 3 · 7 PM",
+      "start": "2026-12-03T19:00",
+      "end": "2026-12-03T22:00",
+      "address": "14995 Gulf Blvd, Madeira Beach, FL",
+      "source": "https://www.baselocal.com/fl/st-petersburg/events/live-music/"
+    },
+    {
+      "kind": "concert",
+      "band": "Holey Miss Moley",
+      "venue": "The Moon Tower at Dunedin Brewery",
+      "town": "Dunedin",
+      "when": "Thu Dec 3 · 8 PM",
+      "start": "2026-12-03T20:00",
+      "end": "2026-12-03T23:00",
+      "address": "937 Douglas Ave, Dunedin, FL 34698",
+      "source": "https://www.eventbrite.com/e/holey-miss-moley-at-the-moon-tower-tickets-2004084612023"
+    },
+    {
+      "kind": "free",
+      "band": "Crossfire Creek",
+      "venue": "SkyBeach Resort",
+      "town": "St. Petersburg",
+      "when": "Fri Dec 4 · 6 PM",
+      "start": "2026-12-04T18:00",
+      "end": "2026-12-04T22:00",
+      "address": "6800 Sunshine Skyway Ln S, St. Petersburg, FL",
+      "source": "https://www.baselocal.com/fl/st-petersburg/events/live-music/"
+    },
+    {
+      "kind": "free",
+      "band": "City Loud",
+      "venue": "First Friday St. Pete",
+      "town": "St. Petersburg",
+      "when": "Fri Dec 4 · 6 PM",
+      "start": "2026-12-04T18:00",
+      "end": "2026-12-04T21:00",
+      "address": "2nd St S & Central Ave, St. Petersburg, FL",
+      "source": "https://www.baselocal.com/fl/st-petersburg/events/live-music/"
     },
     {
       "kind": "concert",
@@ -72,59 +76,57 @@
       "when": "Fri Dec 4 · 7:30 PM",
       "start": "2026-12-04T19:30",
       "end": "2026-12-04T22:30",
+      "with": "Cedric Burnside, Daddy Long Legs",
+      "tag": "Shake 'Em on Down Tour",
       "address": "405 Cleveland St, Clearwater, FL 33755",
-      "source": "https://www.rutheckerdhall.com/home"
-    },
-    {
-      "kind": "concert",
-      "band": "Mike Zito",
-      "venue": "Safety Harbor Art and Music Center",
-      "town": "Safety Harbor",
-      "when": "Fri Dec 4 · 7:30 PM",
-      "start": "2026-12-04T19:30",
-      "end": "2026-12-04T21:30",
-      "address": "706 2nd St N, Safety Harbor, FL 34695",
-      "source": "https://happeningnext.com/event/mike-zito-in-concert-eid1ef0l4b7wk5a",
-      "details": "Doors 7 PM."
+      "source": "https://www.rutheckerdhall.com/events"
     },
     {
       "kind": "concert",
       "band": "Dave Koz & Friends Christmas Tour",
-      "with": "Jonathan Butler, Haley Reinhart, Dylan Chambers, Erin Stevenson",
       "venue": "Ruth Eckerd Hall",
       "town": "Clearwater",
       "when": "Fri Dec 4 · 8 PM",
       "start": "2026-12-04T20:00",
       "end": "2026-12-04T23:00",
-      "address": "1111 McMullen Booth Rd, Clearwater, FL 33759",
-      "source": "https://www.rutheckerdhall.com/events/detail/dave-koz-christmas",
-      "tickets": "https://secure.rutheckerdhall.com/33751/33752",
-      "details": "Doors 7 PM."
-    },
-    {
-      "kind": "free",
-      "band": "Uncle John's Band",
-      "venue": "Skipper's Smokehouse",
-      "town": "Tampa",
-      "when": "Fri Dec 4 · 8 PM",
-      "start": "2026-12-04T20:00",
-      "end": "2026-12-04T23:00",
-      "address": "910 Skipper Rd, Tampa, FL 33613",
-      "source": "https://skipperssmokehouse.com/events/category/concerts/list",
-      "tag": "Grateful Dead Nite",
-      "details": "$10"
+      "address": "1111 N McMullen Booth Rd, Clearwater, FL 33759",
+      "source": "https://www.rutheckerdhall.com/events/detail/dave-koz-christmas"
     },
     {
       "kind": "concert",
-      "band": "Lowdown Brass Band",
-      "venue": "Safety Harbor Art and Music Center",
-      "town": "Safety Harbor",
-      "when": "Sat Dec 5 · 4:30 PM",
-      "start": "2026-12-05T16:30",
-      "end": "2026-12-05T18:30",
-      "address": "706 2nd St N, Safety Harbor, FL 34695",
-      "source": "https://happeningnext.com/event/lowdown-brass-band-in-concert-eid1ef0l5fqbmba",
-      "details": "Doors 4 PM."
+      "band": "Melody Trucks & The Fitzkee Brothers",
+      "venue": "The Moon Tower at Dunedin Brewery",
+      "town": "Dunedin",
+      "when": "Fri Dec 4 · 8 PM",
+      "start": "2026-12-04T20:00",
+      "end": "2026-12-04T23:00",
+      "with": "Berry Oakley Jr.",
+      "address": "937 Douglas Ave, Dunedin, FL 34698",
+      "source": "https://www.eventbrite.com/e/melody-trucks-and-the-fitzkee-brothers-w-special-guest-berry-oakley-jr-tickets-2003970627091"
+    },
+    {
+      "kind": "concert",
+      "band": "Honeymoon Island Bluegrass Festival",
+      "venue": "Honeymoon Island State Park",
+      "town": "Dunedin",
+      "when": "Sat Dec 5 · 11 AM",
+      "start": "2026-12-05T11:00",
+      "end": "2026-12-05T17:00",
+      "with": "Red Camel Collective, The Bay Mountain Cut-Ups, Ian Lane and Southern Flavor",
+      "source": "https://www.baselocal.com/fl/clearwater/events/live-music/"
+    },
+    {
+      "kind": "concert",
+      "band": "Al Jardine & The Pet Sounds Band",
+      "venue": "Ruth Eckerd Hall",
+      "town": "Clearwater",
+      "when": "Sat Dec 5 · 7 PM",
+      "start": "2026-12-05T19:00",
+      "end": "2026-12-05T22:00",
+      "with": "Peter Noone",
+      "tag": "Pet Sounds 60th Anniversary",
+      "address": "1111 N McMullen Booth Rd, Clearwater, FL 33759",
+      "source": "https://www.rutheckerdhall.com/events"
     },
     {
       "kind": "concert",
@@ -134,22 +136,18 @@
       "when": "Sat Dec 5 · 7 PM",
       "start": "2026-12-05T19:00",
       "end": "2026-12-05T22:00",
-      "address": "255 Drew St, Clearwater, FL 33755",
-      "source": "https://www.rutheckerdhall.com/events/detail/dark-star-orchestra",
-      "tickets": "https://secure.rutheckerdhall.com/33856/33935",
-      "details": "Doors 5:30 PM."
+      "source": "https://www.rutheckerdhall.com/events"
     },
     {
-      "kind": "concert",
-      "band": "Al Jardine & The Pet Sounds Band",
-      "with": "Peter Noone",
-      "venue": "Ruth Eckerd Hall",
-      "town": "Clearwater",
-      "when": "Sat Dec 5 · 7 PM",
-      "start": "2026-12-05T19:00",
-      "end": "2026-12-05T22:00",
-      "address": "1111 McMullen Booth Rd, Clearwater, FL 33759",
-      "source": "https://www.rutheckerdhall.com/home"
+      "kind": "free",
+      "band": "SoulFish",
+      "venue": "Bauser's",
+      "town": "Dunedin",
+      "when": "Sat Dec 5 · 9 PM",
+      "start": "2026-12-05T21:00",
+      "end": "2026-12-06T00:00",
+      "address": "520 Douglas Ave, Dunedin, FL",
+      "source": "https://www.baselocal.com/fl/clearwater/events/live-music/"
     },
     {
       "kind": "concert",
@@ -160,7 +158,7 @@
       "start": "2026-12-06T19:00",
       "end": "2026-12-06T22:00",
       "address": "405 Cleveland St, Clearwater, FL 33755",
-      "source": "https://www.rutheckerdhall.com/home"
+      "source": "https://www.rutheckerdhall.com/events"
     },
     {
       "kind": "concert",
@@ -170,9 +168,9 @@
       "when": "Thu Dec 10 · 8 PM",
       "start": "2026-12-10T20:00",
       "end": "2026-12-10T23:00",
+      "tag": "I Can't Wait for Christmas",
       "address": "405 Cleveland St, Clearwater, FL 33755",
-      "source": "https://www.rutheckerdhall.com/home",
-      "tag": "I Can't Wait for Christmas"
+      "source": "https://www.rutheckerdhall.com/events"
     }
   ]
 }
