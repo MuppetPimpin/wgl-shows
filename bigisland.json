@@ -1,5 +1,43 @@
 {
   "_readme": "What's Good Local weekly show feed for the Big Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-24",
-  "shows": []
+  "updated": "2026-11-30",
+  "shows": [
+    {
+      "kind": "concert",
+      "band": "The Blind Boys of Alabama",
+      "venue": "Palace Theater",
+      "town": "Hilo",
+      "when": "Tue Dec 8 · 7 PM",
+      "start": "2026-12-08T19:00",
+      "end": "2026-12-08T22:00",
+      "address": "38 Haili St, Hilo, HI 96720",
+      "details": "Doors 6 PM. Tickets $45–$60.",
+      "tickets": "https://ticketing.uswest.veezi.com/purchase/1550?siteToken=gm8khysj2xp8q7h501dqxk57cg",
+      "source": "https://hilopalace.com/palace-event/the-blind-boys-of-alabama/"
+    },
+    {
+      "kind": "concert",
+      "band": "Orchid Isle Orchestra String Quartet",
+      "venue": "Palace Theater",
+      "town": "Hilo",
+      "when": "Thu Dec 17 · 7 PM",
+      "start": "2026-12-17T19:00",
+      "end": "2026-12-17T22:00",
+      "address": "38 Haili St, Hilo, HI 96720",
+      "details": "Doors 6 PM. $15 in advance, $20 day of show.",
+      "source": "https://hilopalace.com/palace-event/orchid-isle-orchestra-string-quartet-concert/"
+    },
+    {
+      "kind": "concert",
+      "band": "Jake Shimabukuro",
+      "venue": "Palace Theater",
+      "town": "Hilo",
+      "when": "Sun Dec 20 · 7 PM",
+      "start": "2026-12-20T19:00",
+      "end": "2026-12-20T22:00",
+      "address": "38 Haili St, Hilo, HI 96720",
+      "details": "Also a 3 PM show.",
+      "source": "https://hilopalace.com/palace-event/jake-shimabukuro/"
+    }
+  ]
 }

@@ -1,5 +1,62 @@
 {
   "_readme": "What's Good Local weekly show feed for Maui. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-24",
-  "shows": []
+  "updated": "2026-11-30",
+  "shows": [
+    {
+      "kind": "concert",
+      "band": "Maui Pops Orchestra",
+      "venue": "Maui Arts & Cultural Center (Castle Theater)",
+      "town": "Kahului",
+      "when": "Sun Dec 6 · 3 PM",
+      "start": "2026-12-06T15:00",
+      "end": "2026-12-06T18:00",
+      "address": "1 Cameron Way, Kahului, HI 96732",
+      "tag": "Holiday Pops",
+      "details": "Tickets $37–$80.",
+      "tickets": "https://mauiarts.org/show-details/maui-pops-orchestra-holiday-pops-2026",
+      "source": "https://mauiarts.org/show-details/maui-pops-orchestra-holiday-pops-2026",
+      "with": "Alli Mauzey"
+    },
+    {
+      "kind": "concert",
+      "band": "Led Kaapana, Shem Kahawaii & Wainani",
+      "venue": "Napili Kai Beach Resort (Aloha Pavilion)",
+      "town": "Nāpili",
+      "when": "Wed Dec 9 · 6:30 PM",
+      "start": "2026-12-09T18:30",
+      "end": "2026-12-09T20:00",
+      "address": "5900 Lower Honoapiilani Rd, Lahaina, HI 96761",
+      "tag": "The Slack Key Show",
+      "details": "Doors 5:45 PM. All ages.",
+      "tickets": "https://events.leapevents.com/event/led-shem-december-9-2026",
+      "source": "https://events.leapevents.com/event/led-shem-december-9-2026"
+    },
+    {
+      "kind": "concert",
+      "band": "The Blind Boys of Alabama",
+      "venue": "Maui Arts & Cultural Center (Castle Theater)",
+      "town": "Kahului",
+      "when": "Thu Dec 10 · 7 PM",
+      "start": "2026-12-10T19:00",
+      "end": "2026-12-10T22:00",
+      "address": "1 Cameron Way, Kahului, HI 96732",
+      "details": "Tickets $29–$89.",
+      "tickets": "https://mauiarts.org/show-details/the-blind-boys-of-alabama",
+      "source": "https://mauiarts.org/show-details/the-blind-boys-of-alabama"
+    },
+    {
+      "kind": "concert",
+      "band": "Jake Shimabukuro",
+      "venue": "Maui Arts & Cultural Center (Castle Theater)",
+      "town": "Kahului",
+      "when": "Tue Dec 15 · 7:30 PM",
+      "start": "2026-12-15T19:30",
+      "end": "2026-12-15T22:30",
+      "address": "1 Cameron Way, Kahului, HI 96732",
+      "tag": "Holidays in Hawaiʻi",
+      "details": "Tickets $37–$137.",
+      "tickets": "https://mauiarts.org/show-details/jake-shimabukuros-holidays-in-hawaii_2026",
+      "source": "https://mauiarts.org/show-details/jake-shimabukuros-holidays-in-hawaii_2026"
+    }
+  ]
 }

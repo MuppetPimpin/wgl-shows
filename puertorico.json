@@ -1,5 +1,69 @@
 {
   "_readme": "What's Good Local weekly show feed for Puerto Rico. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-24",
-  "shows": []
+  "updated": "2026-11-30",
+  "shows": [
+    {
+      "kind": "concert",
+      "band": "Tuna de la Universidad de Puerto Rico",
+      "venue": "Teatro UPR",
+      "town": "San Juan",
+      "when": "Thu Dec 3 · 7 PM",
+      "start": "2026-12-03T19:00",
+      "end": "2026-12-03T22:00",
+      "tag": "Encuentro Internacional de Tunas",
+      "details": "Río Piedras.",
+      "source": "https://www.plateapr.com/eventos/encuentro-internacional-de-tunas-2026-12-03",
+      "with": "Tunas from Spain and Portugal"
+    },
+    {
+      "kind": "concert",
+      "band": "Cimafunk",
+      "venue": "Cuartel de Ballajá",
+      "town": "San Juan",
+      "when": "Sat Dec 5 · 4 PM",
+      "start": "2026-12-05T16:00",
+      "end": "2026-12-05T19:00",
+      "address": "Calle Norzagaray, Old San Juan, PR 00926",
+      "details": "Doors 4 PM. Ages 21+. Part of the High Times Cup Puerto Rico.",
+      "tickets": "https://www.eventbrite.com/e/2003297704361",
+      "source": "https://www.eventbrite.com/e/2003297704361"
+    },
+    {
+      "kind": "concert",
+      "band": "Tuna de la Universidad de Puerto Rico",
+      "venue": "Teatro UPR",
+      "town": "San Juan",
+      "when": "Sun Dec 6 · 4 PM",
+      "start": "2026-12-06T16:00",
+      "end": "2026-12-06T19:00",
+      "tag": "Concierto Generacional",
+      "details": "Río Piedras. $20 plus fees.",
+      "source": "https://www.plateapr.com/eventos/concierto-generacional-de-la-tuna-upr-2026-12-06"
+    },
+    {
+      "kind": "free",
+      "band": "The Eddie Palmieri Experience",
+      "venue": "La Placita de Santurce",
+      "town": "San Juan",
+      "when": "Fri Dec 18 · 4 PM",
+      "start": "2026-12-18T16:00",
+      "end": "2026-12-19T00:00",
+      "tag": "Navidad en La Placita",
+      "free": true,
+      "source": "https://www.discoverpuertorico.com/event/navidad-en-la-placita-2026-eddie-palmieri-experience/2849",
+      "with": "Plena Libre, Julio César Sanabria"
+    },
+    {
+      "kind": "concert",
+      "band": "Nayeli Selene's Quartet",
+      "venue": "La Caverna",
+      "town": "San Juan",
+      "when": "Fri Dec 18 · 8 PM",
+      "start": "2026-12-18T20:00",
+      "end": "2026-12-18T23:00",
+      "tag": "Sato Jazz Night",
+      "details": "Santurce. From $12.",
+      "source": "https://www.plateapr.com/eventos/sato-jazz-night-nayeli-selene-s-quartet-2026-12-18"
+    }
+  ]
 }
