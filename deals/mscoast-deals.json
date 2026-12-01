@@ -1,6 +1,264 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Mississippi Gulf Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-24",
-  "deals": [],
-  "pending": []
+  "updated": "2026-12-01",
+  "deals": [
+    {
+      "category": "Adventures",
+      "name": "INFINITY Science Center",
+      "deal": "$10 admission on Wednesdays for seniors 65+, military and first responders (general admission $18); ages 3 and under free",
+      "details": "Science center off I-10 at exit 2 near the Louisiana line, west of Bay St. Louis. Open Wed-Sat 9 AM-4 PM, August-May.",
+      "town": "Pearlington",
+      "location": "1 Discovery Circle, Pearlington, MS 39572",
+      "days": "Wed",
+      "hours": "9 AM-4 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.visitinfinity.com/visit-infinity/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Margaritaville Resort Biloxi",
+      "deal": "WooHoo Wednesday: 50% off green card reader games at Escape Family Entertainment Center",
+      "details": "Half-price arcade play every Wednesday at the resort's family entertainment center.",
+      "town": "Biloxi",
+      "location": "Margaritaville Resort Biloxi, Beach Blvd",
+      "days": "Wed",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.margaritavilleresortbiloxi.com/stay/specials/woohoo-wednesday",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Maritime & Seafood Industry Museum",
+      "deal": "$8 admission for seniors 60+, military and AAA (adults $10); students 5-15 $6",
+      "details": "Standing admission rates for the Biloxi museum.",
+      "town": "Biloxi",
+      "location": "115 1st St, Biloxi, MS 39530",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.maritimemuseum.org/visit",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Mississippi Aquarium",
+      "deal": "10% off general admission for military members and veterans",
+      "details": "In person only with valid military ID; one transaction; also applies to annual passes.",
+      "town": "Gulfport",
+      "location": "2100 E Beach Blvd, Gulfport, MS 39501",
+      "days": "Daily",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.msaquarium.org/p/plan-your-visit1/offers-and-promotions",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": "228-241-1300"
+    },
+    {
+      "category": "Adventures",
+      "name": "Ohr-O'Keefe Museum of Art",
+      "deal": "$10 admission for seniors 60+, military, AAA and AARP (adults $12); children under 6 free",
+      "details": "Gallery admission rates; ID required for discounts.",
+      "town": "Biloxi",
+      "location": "386 Beach Blvd, Biloxi, MS 39530",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://georgeohr.org/visit/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Walter Anderson Museum of Art",
+      "deal": "$10 admission for AAA, military and seniors with ID (adults $12); free for ages 5 and under",
+      "details": "Standing admission rates in downtown Ocean Springs.",
+      "town": "Ocean Springs",
+      "location": "510 Washington Ave, Ocean Springs, MS 39564",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.walterandersonmuseum.org/visit",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Chandeleur Island Brewing Company",
+      "deal": "Hoppy Hour: $5 pint (changes weekly) and snack specials, daily 4-6 PM",
+      "details": "Taproom in downtown Gulfport.",
+      "town": "Gulfport",
+      "location": "2711 14th St, Gulfport, MS",
+      "days": "Daily",
+      "hours": "4-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://chandeleurbrew.com/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Felix's Restaurant & Oyster Bar",
+      "deal": "Half-price domestic draft beer, $4 house wine and $4 house liquor, Mon-Fri 3-6 PM",
+      "details": "Happy hour at the Gulfport location on Beach Drive.",
+      "town": "Gulfport",
+      "location": "942 Beach Dr, Gulfport, MS 39507",
+      "days": "Mon-Fri",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://felixs.com/happy-hour/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": "228-284-3710"
+    },
+    {
+      "category": "Drinks",
+      "name": "Margaritaville Resort Biloxi",
+      "deal": "$5 Bloody Marys and mimosas at Lost Key Bar, Sun 11 AM-2 PM",
+      "details": "Sunday offer at the resort's Lost Key Bar.",
+      "town": "Biloxi",
+      "location": "Margaritaville Resort Biloxi, Beach Blvd",
+      "days": "Sun",
+      "hours": "11 AM-2 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.margaritavilleresortbiloxi.com/stay/specials/marys-mimosas",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Murky Waters Blues & BBQ",
+      "deal": "Pint Night: $5 draft beer, $5 house margaritas and $7 half nachos, Tue from 5 PM",
+      "details": "Weekly Tuesday special.",
+      "town": "Gulfport",
+      "location": "1320 27th Ave, Gulfport, MS 39501",
+      "days": "Tue",
+      "hours": "5-9 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://murkywatersbbq.com/specials",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Chandeleur Island Brewing Company",
+      "deal": "Hair of the Dog: $10 quesadilla and beer, Sat-Sun",
+      "details": "Weekend special at the downtown Gulfport taproom.",
+      "town": "Gulfport",
+      "location": "2711 14th St, Gulfport, MS",
+      "days": "Sat-Sun",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://chandeleurbrew.com/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Felix's Restaurant & Oyster Bar",
+      "deal": "$1 raw oysters and $2 chargrilled oysters (each) during happy hour, Mon-Fri 3-6 PM",
+      "details": "Oyster pricing from the Gulfport location's happy hour menu.",
+      "town": "Gulfport",
+      "location": "942 Beach Dr, Gulfport, MS 39507",
+      "days": "Mon-Fri",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://felixs.com/happy-hour/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": "228-284-3710"
+    },
+    {
+      "category": "Food",
+      "name": "Murky Waters Blues & BBQ",
+      "deal": "Wing Wednesday: $0.85 wings, plus $15 craft beer and margarita pitchers and $10 domestic pitchers, Wed from 4 PM",
+      "details": "Weekly special listed for all locations; the Gulf Coast location is in downtown Gulfport.",
+      "town": "Gulfport",
+      "location": "1320 27th Ave, Gulfport, MS 39501",
+      "days": "Wed",
+      "hours": "4-9 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://murkywatersbbq.com/specials",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Salute Italian & Seafood",
+      "deal": "Weeknight Date Night: one appetizer, two entrees and one dessert for $49, Mon-Thu",
+      "details": "Dinner for two in downtown Gulfport.",
+      "town": "Gulfport",
+      "location": "1712 15th St, Gulfport, MS 39501",
+      "days": "Mon-Thu",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.saluteitalian.com/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": "228-864-2500"
+    }
+  ],
+  "pending": [
+    {
+      "name": "Margaritaville Resort Biloxi (Happy Happy Hour)",
+      "note": "Specials page lists $3 domestic beers and $6 margaritas during Happy Happy Hour but gives no days, hours or bar (checked 2026-12-01). Also a Stocking Stuffer Special at Escape FEC: buy four $25 game cards, get a fifth free, Nov 27-Dec 24 (not added; business already has 2 entries). Confirm terms."
+    },
+    {
+      "name": "Shaggy's (Biloxi Beach, Pass Christian Harbor)",
+      "note": "Location pages say Happy Hour Monday through Friday with daily food and drink specials, but list no prices (checked 2026-12-01). Confirm terms."
+    },
+    {
+      "name": "Half Shell Oyster House (Gulfport/Biloxi)",
+      "note": "Site mentions a daily happy hour on martinis, wine, draft and bottled beer but gives no hours or prices (checked 2026-12-01). Confirm terms."
+    },
+    {
+      "name": "Hooters Gulfport",
+      "note": "Location page says daily happy hour specials but lists no terms (checked 2026-12-01). Confirm terms."
+    },
+    {
+      "name": "Chandeleur Island Brewing ($3 wine Wednesday / 15% military Monday)",
+      "note": "Homepage also lists $3 wine on Wednesday and a 15% military discount on Monday (trivia night); not added due to 2-entry cap (checked 2026-12-01)."
+    },
+    {
+      "name": "Murky Waters (Half Rack Thursday)",
+      "note": "Specials page also lists $10 half rack with fries and half off all bourbon, Thursdays from 5 PM at all locations; not added due to 2-entry cap (checked 2026-12-01)."
+    },
+    {
+      "name": "Bay St. Louis / Pass Christian / Ocean Springs bars (Cuz's Old Town Oyster Bar, Bacchus on the Beach, Knuckleheads, Charred, Capone's, Adventures Pub, Ole Biloxi Fillin Station)",
+      "note": "A 2021 article lists happy hours at these, but no business-owned page with current terms could be loaded; most post specials only on Facebook (checked 2026-12-01). Confirm terms."
+    },
+    {
+      "name": "Shrimp Basket (Gulfport)",
+      "note": "shrimpbasket.com/promo (checked 2026-12-01) lists chain-wide Sun-Thu all-you-can-eat nights (no price) and Mon-Fri 2-5 PM happy hour ($3 domestic bottles/drafts, house margaritas and wines). Confirm the Gulfport location takes part."
+    }
+  ]
 }

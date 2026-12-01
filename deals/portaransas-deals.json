@@ -1,6 +1,184 @@
 {
   "_readme": "What's Good Local weekly deals feed for Port Aransas & Mustang Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-24",
-  "deals": [],
-  "pending": []
+  "updated": "2026-12-01",
+  "deals": [
+    {
+      "category": "Adventures",
+      "name": "Fisherman's Wharf Jetty Boat",
+      "deal": "Kids ride for less: $12 ages 6-12, free ages 5 and under ($25 ages 13+), round trip to San Jose Island",
+      "details": "The Jetty Boat runs daily from Fisherman's Wharf to the North Jetty on San Jose Island. No reservations; tickets are sold at the marina building. The island has no facilities.",
+      "town": "Port Aransas",
+      "location": "Fisherman's Wharf, Port Aransas",
+      "days": "Daily",
+      "hours": "Winter departures from 7 AM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.fishermanswharfporta.com/boats/jetty-boat/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Mustang Island State Park",
+      "deal": "Kids 12 and under get in free; adults $7 daily entry",
+      "details": "The state park on Mustang Island has beach access, camping and paddling trails. Open daily 8 AM-5 PM per the park page.",
+      "town": "Port Aransas",
+      "location": "Mustang Island (SH 361)",
+      "days": "Daily",
+      "hours": "8 AM-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://tpwd.texas.gov/state-parks/mustang-island",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Port Aransas Nature Preserve",
+      "deal": "Free entry to four nature sites, including the Leonabelle Turnbull Birding Center, sunrise to sunset",
+      "details": "The city's preserve covers the Nature Preserve at Charlie's Pasture, Joan and Scott Holt Paradise Pond, Leonabelle Turnbull Birding Center and Wetland Park. Visitors stay on designated trails.",
+      "town": "Port Aransas",
+      "location": "Port Aransas",
+      "days": "Daily",
+      "hours": "Sunrise-sunset",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://cityofportaransas.org/departments/parks-and-recreation/nature-preserve/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Bernie's Beach House",
+      "deal": "$1 and $2 select drafts, $3 domestic bottles and wells, $4/$5 select liquors until 7 PM daily",
+      "details": "Happy hour pricing runs from opening until 7 PM every day. The site notes specials are subject to change.",
+      "town": "Port Aransas",
+      "location": "730 Trout St",
+      "days": "Daily",
+      "hours": "Open-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.berniesporta.com/bernies-bar",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": "(361) 749-4440"
+    },
+    {
+      "category": "Drinks",
+      "name": "Castaway's Seafood & Grill",
+      "deal": "$5 house margaritas, rum punch and piña coladas, $4 house wine, $1 off draft beer; daily 3-6 PM and all day Tuesday",
+      "details": "Happy hour runs daily from 3 to 6 PM and all day on Tuesday. The drinks menu also lists all wine bottles at half price every Monday and Thursday.",
+      "town": "Port Aransas",
+      "location": "337 N Alister St",
+      "days": "Daily (all day Tue)",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://castawaysporta.com/menu-drinks/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Grumbles Seafood Co.",
+      "deal": "$1 off draft beer and $3.50 well liquors, Mon-Fri 2-6 PM",
+      "details": "Weekday happy hour also lists appetizers such as bacon-wrapped shrimp ($12.99) and calamari ($13.99). The restaurant is closed Wednesdays.",
+      "town": "Port Aransas",
+      "location": "Port Aransas",
+      "days": "Mon-Fri (closed Wed)",
+      "hours": "2-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://grumblesseafoodco.com/specials-menu/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Castaway's Seafood & Grill",
+      "deal": "Raw oysters half price during happy hour, Mon-Fri 3-6 PM",
+      "details": "Half-price raw oysters are part of the daily 3-6 PM happy hour, Monday through Friday only. Oysters are listed at market price.",
+      "town": "Port Aransas",
+      "location": "337 N Alister St",
+      "days": "Mon-Fri",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://castawaysporta.com/menu-drinks/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Kody's Restaurant",
+      "deal": "All-you-can-eat fried shrimp on Wednesdays from 4 PM",
+      "details": "Weekly all-you-can-eat fried shrimp night. The website does not list a price.",
+      "town": "Port Aransas",
+      "location": "2034 State Hwy 361",
+      "days": "Wed",
+      "hours": "from 4 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.kodysrestaurant.com/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": "(361) 749-8226"
+    },
+    {
+      "category": "Food",
+      "name": "Port A Pizzeria",
+      "deal": "All-day buffet: $14 adults, $8 kids 4-13",
+      "details": "The buffet includes pizza, calzones, pasta, salad, soup, dessert and a fountain drink, open to close every day.",
+      "town": "Port Aransas",
+      "location": "407 E Avenue G",
+      "days": "Daily",
+      "hours": "11 AM-10 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.portapizzeria.com/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": "361-749-5226"
+    }
+  ],
+  "pending": [
+    {
+      "name": "Bierhaus PortA",
+      "note": "Site links a 'Daily Specials & Happy Hour' page (bierhausporta.com/custom/page/specials) but it returns a not-found page; no terms on the homepage (checked 2026-12-01). Confirm terms."
+    },
+    {
+      "name": "Bernie's Beach House (weeknight specials)",
+      "note": "Homepage says 'Drink Specials Monday, Tuesday, Wednesday Nights' and 'Free Pool All Day and Night Tuesdays' with no prices (checked 2026-12-01). Confirm terms."
+    },
+    {
+      "name": "Kody's Restaurant (Prime Rib Thursdays)",
+      "note": "Homepage lists 'Prime Rib Thursdays 5 p.m.' and 'Fried Catfish Fridays' with no price or discount (checked 2026-12-01). Confirm terms."
+    },
+    {
+      "name": "Doc's Seafood & Steaks (North Padre Island)",
+      "note": "Visit Corpus Christi blog mentions rotating happy hour specials (margarita nights, wine-down Wednesdays); docsseafoodandsteaks.com menu shows no happy hour terms (checked 2026-12-01). Confirm terms."
+    },
+    {
+      "name": "Hometown Seafood Company (North Padre Island)",
+      "note": "Visit Corpus Christi blog lists happy hour Mon-Fri 3-7 PM; hometownseafoodcompany.com renders no readable text (checked 2026-12-01). Confirm terms."
+    },
+    {
+      "name": "Beach Bums Sports Bar",
+      "note": "A local blog mentions $2 Margarita Monday promos, sourced to Facebook; no business website found (checked 2026-12-01). Confirm terms."
+    },
+    {
+      "name": "Fins Grill & Icehouse / Tortuga's Saltwater Grill / Lelo's Island Bar",
+      "note": "Official sites return 403 to automated fetch (checked 2026-12-01). Check for happy hour pages."
+    },
+    {
+      "name": "Shorty's Place / The Gaff / Stingrays / Woody's / Port A Brewing",
+      "note": "Sites are JavaScript-only, parked, or unreachable; no readable specials (checked 2026-12-01)."
+    }
+  ]
 }
