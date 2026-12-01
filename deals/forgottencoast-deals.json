@@ -1,6 +1,180 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Forgotten Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-24",
-  "deals": [],
-  "pending": []
+  "updated": "2026-12-01",
+  "deals": [
+    {
+      "category": "Adventures",
+      "name": "AquaBear Adventures",
+      "deal": "Sunset cruise $35; kids 2 and under $15",
+      "details": "Ninety-minute sightseeing cruise around Port St. Joe for $35 plus 7% tax, with kids 2 and under at $15. Call or check the booking calendar for winter trip dates.",
+      "town": "Port St. Joe",
+      "location": "Jetty Park Dr, Port St. Joe",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://aquabearadventures.com/trips-rates/",
+      "checked": "2026-12-01",
+      "link": "https://aquabearadventures.com/",
+      "phone": "(850) 227-8200"
+    },
+    {
+      "category": "Adventures",
+      "name": "Journeys of St. George Island",
+      "deal": "Off-season kayak and paddleboard rates: rent one week, get three free (Dec-Feb)",
+      "details": "Off-season offer posted on the kayak and paddleboard rentals page for December, January and February; call to confirm terms. Free delivery on multi-day rentals.",
+      "town": "St. George Island",
+      "location": "240 E 3rd St, St. George Island",
+      "days": "Dec-Feb",
+      "hours": "",
+      "valid_through": "2027-02-28",
+      "featured": false,
+      "source": "https://www.sgislandjourneys.com/rentals/kayak-sup/",
+      "checked": "2026-12-01",
+      "link": "https://www.sgislandjourneys.com/rentals/kayak-sup/",
+      "phone": "(850) 927-3259"
+    },
+    {
+      "category": "Adventures",
+      "name": "St. George Island Lighthouse",
+      "deal": "Kids 6 and under climb free; military and veterans $5",
+      "details": "Climbing fees are $7 for adults and $5 for ages 7 to 12, and the museum and gift shop are free. Winter hours (Nov 1 to Feb 28) are Tuesday to Sunday, noon to 5 PM, with the last climb by 4:45 PM.",
+      "town": "St. George Island",
+      "location": "St. George Lighthouse Park",
+      "days": "Tue-Sun",
+      "hours": "Noon-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://stgeorgelight.org/visit-us/admission/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Mango Marley's",
+      "deal": "Happy hour Mon-Fri 2-5:30 PM CT",
+      "details": "Happy hour Monday to Friday, 2 to 5:30 PM Central time. Bloody Mary bar Saturday and Sunday until 4 PM.",
+      "town": "Mexico Beach",
+      "location": "3102 Hwy 98, Mexico Beach",
+      "days": "Mon-Fri",
+      "hours": "2-5:30 PM CT",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://mangomarleys.com/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": "(850) 648-5000"
+    },
+    {
+      "category": "Drinks",
+      "name": "The Tap Room at Owl Café",
+      "deal": "$5 drafts, $6 wells, $7 wine, Mon-Fri 4-6:30 PM",
+      "details": "Happy hour Monday to Friday, 4 to 6:30 PM.",
+      "town": "Apalachicola",
+      "location": "Downtown Apalachicola",
+      "days": "Mon-Fri",
+      "hours": "4-6:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.owlcafeflorida.com/tap-room",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": "(850) 270-6259"
+    },
+    {
+      "category": "Food",
+      "name": "Mango Marley's",
+      "deal": "Lunch specials $12.99 with a drink, Mon-Fri",
+      "details": "Weekday lunch specials are $12.99 and include a drink.",
+      "town": "Mexico Beach",
+      "location": "3102 Hwy 98, Mexico Beach",
+      "days": "Mon-Fri",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://mangomarleys.com/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": "(850) 648-5000"
+    },
+    {
+      "category": "Food",
+      "name": "Mango Marley's",
+      "deal": "Wing Wednesday: 10 wings for $10",
+      "details": "Ten wings for $10 on Wednesdays.",
+      "town": "Mexico Beach",
+      "location": "3102 Hwy 98, Mexico Beach",
+      "days": "Wed",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://mangomarleys.com/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": "(850) 648-5000"
+    },
+    {
+      "category": "Food",
+      "name": "The Tap Room at Owl Café",
+      "deal": "Happy hour food: $11 duck fries, $11 crab dip, $15 crab cakes, Mon-Fri 4-6:30 PM",
+      "details": "Happy hour food menu Monday to Friday, 4 to 6:30 PM.",
+      "town": "Apalachicola",
+      "location": "Downtown Apalachicola",
+      "days": "Mon-Fri",
+      "hours": "4-6:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.owlcafeflorida.com/tap-room",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": "(850) 270-6259"
+    }
+  ],
+  "pending": [
+    {
+      "name": "Paddy's Raw Bar",
+      "note": "2026-12-01: paddysrawbar.net home and menu list no happy hour or specials (site says drink specials change; points to Facebook). Confirm current deal + find source."
+    },
+    {
+      "name": "Half Shell Dockside",
+      "note": "2026-12-01: halfshelldockside.com mentions weekly specials but lists none. Confirm current deal + find source."
+    },
+    {
+      "name": "Up the Creek Raw Bar",
+      "note": "2026-12-01: upthecreekrawbar.com/specials page had no specials listed. Confirm current deal + find source."
+    },
+    {
+      "name": "Toucan's",
+      "note": "2026-12-01: toucansmexicobeach.com home and menu list no happy hour or specials. Confirm current deal + find source."
+    },
+    {
+      "name": "Indian Pass Raw Bar",
+      "note": "2026-12-01: home page lists no specials; menu page failed to load. Confirm current deal + find source."
+    },
+    {
+      "name": "Harry's Bar & Grill",
+      "note": "2026-12-01: home page mentions a Friday happy hour and daily drink specials with no times or prices. Confirm current deal + find source."
+    },
+    {
+      "name": "Crooked River Grill (St. James Bay)",
+      "note": "2026-12-01: stjamesbay.com restaurant page mentions happy hour at the bar but no days, hours or prices. Confirm current deal + find source."
+    },
+    {
+      "name": "Apalach Ghost Tour",
+      "note": "2026-12-01: FAQ lists group discounts from 20 people (rate by email) and infants under 2 free; prices only on the booking site. Confirm current deal + find source."
+    },
+    {
+      "name": "Blue Parrot Oceanfront Cafe",
+      "note": "2026-12-01: no own site found with specials. Confirm current deal + find source."
+    },
+    {
+      "name": "Mango Mike's / Sand Bar Kitchen + Tavern / Fathom's Steam & Raw Bar",
+      "note": "2026-12-01: own sites not reached (search budget ran out). Confirm current deal + find source."
+    },
+    {
+      "name": "Apalachicola River Cruises (Oyster Outfitters)",
+      "note": "2026-12-01: oysteroutfitters.com not reached. Confirm current deal + find source."
+    }
+  ]
 }
