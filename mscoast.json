@@ -1,89 +1,44 @@
 {
   "_readme": "What's Good Local weekly show feed for the Mississippi Gulf Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "shows": [
     {
-      "kind": "free",
-      "band": "Gram Rea",
-      "venue": "Capone's Speakeasy Lounge at Gulf Hills Golf Club",
+      "venue": "Ground Zero Blues Club Biloxi",
+      "town": "Biloxi",
+      "address": "814 Howard Ave, Biloxi, MS 39530",
+      "source": "https://groundzerobiloxi.com",
+      "band": "Dueling Pianos with Chris Zeunges & Karin Danger",
+      "when": "Wed Dec 2 · 5 PM",
+      "start": "2026-12-02T17:00",
+      "end": "2026-12-02T20:00",
+      "free": true,
+      "details": "No cover.",
+      "kind": "free"
+    },
+    {
+      "venue": "The Sanctuary",
+      "town": "Biloxi",
+      "address": "156 Camellia St, Biloxi, MS 39531",
+      "band": "In The End",
+      "tag": "Linkin Park tribute",
+      "when": "Sat Dec 5 · 6 PM",
+      "start": "2026-12-05T18:00",
+      "end": "2026-12-05T21:00",
+      "source": "https://allevents.in/biloxi/in-the-end-linkin-park-experience/200030460576807",
+      "kind": "free"
+    },
+    {
+      "band": "Howlin' Grace",
+      "venue": "The Bayou Restaurant & Tiki Bar",
       "town": "Ocean Springs",
-      "when": "Wed Nov 25 · 5 PM",
-      "start": "2026-11-25T17:00",
-      "end": "2026-11-25T20:00",
-      "address": "13700 Paso Road, Ocean Springs, MS 39564",
-      "source": "https://happeningnext.com/event/gram-rea-capones-speakeasy-11-25-eid3a0e9u2ch5"
+      "when": "Sat Dec 5 · 7 PM",
+      "start": "2026-12-05T19:00",
+      "end": "2026-12-05T22:00",
+      "address": "2411 Beachview Dr, Ocean Springs, MS 39564",
+      "source": "https://happeningnext.com/event/howlin-grace-rocks-the-bayou-eid3a0ee37lnw",
+      "kind": "free"
     },
     {
-      "kind": "free",
-      "band": "Stephen Wade Scott",
-      "venue": "Murky Waters BBQ",
-      "town": "Gulfport",
-      "when": "Fri Nov 27 · 6 PM",
-      "start": "2026-11-27T18:00",
-      "end": "2026-11-27T21:00",
-      "address": "1320 27th Ave, Gulfport, MS 39501",
-      "source": "https://www.murkywatersbbq.com/events"
-    },
-    {
-      "kind": "concert",
-      "band": "Change To Eden",
-      "venue": "Ground Zero Blues Club Biloxi",
-      "town": "Biloxi",
-      "when": "Fri Nov 27 · 7 PM",
-      "start": "2026-11-27T19:00",
-      "end": "2026-11-27T22:00",
-      "address": "814 Howard Ave, Biloxi, MS 39530",
-      "source": "https://www.groundzerobiloxi.com/event-details/change-to-eden",
-      "tickets": "https://www.groundzerobiloxi.com/event-details/change-to-eden"
-    },
-    {
-      "kind": "free",
-      "band": "Kerry Thibodaux Band",
-      "venue": "Dan B. Murphy's Restaurant & Bar",
-      "town": "Bay St. Louis",
-      "when": "Fri Nov 27 · 8 PM",
-      "start": "2026-11-27T20:00",
-      "end": "2026-11-28T00:00",
-      "address": "109 S Beach Blvd, Bay St. Louis, MS 39520",
-      "source": "https://happeningnext.com/event/ktb-dan-b’s-on-black-friday-eid3a0ec08661"
-    },
-    {
-      "kind": "concert",
-      "band": "Bonerama",
-      "venue": "Ground Zero Blues Club Biloxi",
-      "town": "Biloxi",
-      "when": "Sat Nov 28 · 7 PM",
-      "start": "2026-11-28T19:00",
-      "end": "2026-11-28T22:00",
-      "address": "814 Howard Ave, Biloxi, MS 39530",
-      "source": "https://www.groundzerobiloxi.com/event-details/bonerama-2",
-      "tickets": "https://www.groundzerobiloxi.com/event-details/bonerama-2"
-    },
-    {
-      "kind": "concert",
-      "band": "Eric Johanson",
-      "venue": "Ground Zero Blues Club Biloxi",
-      "town": "Biloxi",
-      "when": "Fri Dec 4 · 7 PM",
-      "start": "2026-12-04T19:00",
-      "end": "2026-12-04T22:00",
-      "address": "814 Howard Ave, Biloxi, MS 39530",
-      "source": "https://www.groundzerobiloxi.com/event-details/eric-johanson-the-open-bayou-tour",
-      "tickets": "https://www.groundzerobiloxi.com/event-details/eric-johanson-the-open-bayou-tour",
-      "details": "The Open Bayou Tour"
-    },
-    {
-      "kind": "free",
-      "band": "Love Story's End",
-      "venue": "The Juke Joint",
-      "town": "Ocean Springs",
-      "when": "Sat Dec 5 · 2 PM",
-      "start": "2026-12-05T14:00",
-      "end": "2026-12-05T17:00",
-      "source": "https://www.reverbnation.com/lovestorysend/events"
-    },
-    {
-      "kind": "free",
       "band": "Side Piece",
       "venue": "Glory Bound Gyro Co.",
       "town": "Ocean Springs",
@@ -91,36 +46,46 @@
       "start": "2026-12-05T20:00",
       "end": "2026-12-06T00:00",
       "address": "1107 Government St, Ocean Springs, MS 39564",
-      "source": "https://happeningnext.com/event/side-piece-live-at-glory-bound-ocean-springs-saturday-december-5th-8-00pm-eid3a0ebpjl48"
+      "source": "https://happeningnext.com/event/side-piece-live-at-glory-bound-ocean-springs-saturday-december-5th-8-00pm-eid3a0ebpjl48",
+      "kind": "free"
     },
     {
-      "kind": "concert",
-      "band": "Jonathan Ellison Band",
       "venue": "Ground Zero Blues Club Biloxi",
       "town": "Biloxi",
-      "when": "Fri Dec 11 · 7 PM",
-      "start": "2026-12-11T19:00",
-      "end": "2026-12-11T22:00",
       "address": "814 Howard Ave, Biloxi, MS 39530",
-      "source": "https://www.groundzerobiloxi.com/event-details/jonathan-ellison-band-1",
-      "tickets": "https://www.groundzerobiloxi.com/event-details/jonathan-ellison-band-1"
-    },
-    {
-      "kind": "free",
-      "band": "Meryl Zimmerman & The Miracles",
-      "venue": "100 Men Hall",
-      "town": "Bay St. Louis",
-      "when": "Sat Dec 12 · 6 PM",
-      "start": "2026-12-12T18:00",
-      "end": "2026-12-12T20:00",
-      "address": "303 Union St, Bay St. Louis, MS 39520",
-      "source": "https://happeningnext.com/event/the-matzo-ball-with-meryl-zimmerman-andamp-the-miracles-eid3a0e3s3drj",
+      "source": "https://groundzerobiloxi.com",
+      "band": "Michael Vincent & Choo Choo Charlie",
+      "when": "Wed Dec 9 · 5 PM",
+      "start": "2026-12-09T17:00",
+      "end": "2026-12-09T20:00",
       "free": true,
-      "tag": "The Matzo Ball",
-      "details": "Seventh annual Matzo Ball on the eighth night of Hanukkah. Free admission; cash bar."
+      "details": "No cover.",
+      "kind": "free"
     },
     {
-      "kind": "free",
+      "venue": "Ground Zero Blues Club Biloxi",
+      "town": "Biloxi",
+      "address": "814 Howard Ave, Biloxi, MS 39530",
+      "source": "https://groundzerobiloxi.com",
+      "band": "Titus Gillard Blues Power Trio",
+      "kind": "concert",
+      "when": "Thu Dec 10 · 6 PM",
+      "start": "2026-12-10T18:00",
+      "end": "2026-12-10T21:00"
+    },
+    {
+      "venue": "The Sanctuary",
+      "town": "Biloxi",
+      "address": "156 Camellia St, Biloxi, MS 39531",
+      "band": "Nirvani",
+      "tag": "Nirvana tribute",
+      "when": "Fri Dec 11 · 6 PM",
+      "start": "2026-12-11T18:00",
+      "end": "2026-12-11T21:00",
+      "source": "https://allevents.in/biloxi/nirvani-a-nirvana-tribute-experience/200030468635022",
+      "kind": "free"
+    },
+    {
       "band": "Cooper Cross",
       "venue": "The Roost Boutique Hotel",
       "town": "Ocean Springs",
@@ -128,8 +93,35 @@
       "start": "2026-12-16T17:30",
       "end": "2026-12-16T20:30",
       "address": "604 Porter Ave, Ocean Springs, MS 39564",
+      "tag": "After the Clydesdales Parade",
       "source": "https://happeningnext.com/event/cooper-cross-live-at-the-roost-after-the-clydesdales-parade-eid3a0e8l5g69",
-      "details": "Follows the Budweiser Clydesdales parade through downtown Ocean Springs."
+      "kind": "free"
+    },
+    {
+      "venue": "Ground Zero Blues Club Biloxi",
+      "town": "Biloxi",
+      "address": "814 Howard Ave, Biloxi, MS 39530",
+      "source": "https://groundzerobiloxi.com",
+      "band": "Delya Russell",
+      "kind": "concert",
+      "tag": "Joy To The World Christmas show",
+      "when": "Wed Dec 16 · 6 PM",
+      "start": "2026-12-16T18:00",
+      "end": "2026-12-16T21:00"
+    },
+    {
+      "venue": "The Sanctuary",
+      "town": "Biloxi",
+      "address": "156 Camellia St, Biloxi, MS 39531",
+      "band": "Cookiewu",
+      "kind": "concert",
+      "with": "Storage 24, Not My Time, Transient, Scream Out Loud, Them Guys, Love The Hate",
+      "tag": "Rock The Halls for Mississippi Santa",
+      "when": "Sun Dec 20 · 1 PM",
+      "start": "2026-12-20T13:00",
+      "end": "2026-12-20T16:00",
+      "source": "https://allevents.in/biloxi/rock-the-halls-for-mississippi-santa/200030637399808",
+      "details": "Benefit show."
     }
   ]
 }

@@ -1,5 +1,32 @@
 {
   "_readme": "What's Good Local weekly show feed for Port Aransas & Mustang Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-25",
-  "shows": []
+  "updated": "2026-12-02",
+  "shows": [
+    {
+      "band": "Philip Dean",
+      "venue": "The Gaff",
+      "town": "Port Aransas",
+      "when": "Thu Dec 3 · 6 PM",
+      "start": "2026-12-03T18:00",
+      "end": "2026-12-03T21:00",
+      "address": "323 Beach St, Port Aransas, TX 78373",
+      "source": "https://allevents.in/port-aransas/philip-dean-live-in-port-aransas/200031124020333",
+      "free": true,
+      "details": "Free show, all ages.",
+      "kind": "free"
+    },
+    {
+      "band": "Philip Dean Band",
+      "venue": "The Sip Yard",
+      "town": "Port Aransas",
+      "when": "Fri Dec 4 · 7 PM",
+      "start": "2026-12-04T19:00",
+      "end": "2026-12-04T22:00",
+      "address": "123 W Cotter Ave, Port Aransas, TX 78373",
+      "source": "https://allevents.in/port-aransas/philip-dean-band-live-sip-yard/200031124020133",
+      "free": true,
+      "details": "Outdoor show. All ages, no cover.",
+      "kind": "free"
+    }
+  ]
 }
