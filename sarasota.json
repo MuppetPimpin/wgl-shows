@@ -1,89 +1,17 @@
 {
   "_readme": "What's Good Local weekly show feed for Siesta Key & Sarasota. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "shows": [
     {
       "kind": "free",
-      "band": "Always the Villian",
-      "venue": "Gilligan's Island Bar",
-      "town": "Siesta Key",
-      "when": "Fri Nov 27 · 6 PM",
-      "start": "2026-11-27T18:00",
-      "end": "2026-11-27T22:00",
-      "address": "5253 Ocean Blvd, Siesta Key, FL 34242",
-      "source": "https://calendar.google.com/calendar/embed?src=gilligansislandbar%40gmail.com&ctz=America%2FNew_York",
-      "url": "https://www.gilligansislandbar.com/"
-    },
-    {
-      "kind": "free",
-      "band": "Deep Blu",
+      "band": "David J Moore",
       "venue": "Sharky's on the Pier",
       "town": "Venice",
-      "when": "Sat Nov 28 · 7 PM",
-      "start": "2026-11-28T19:00",
-      "end": "2026-11-28T23:00",
+      "when": "Thu Dec 3 · 5 PM",
+      "start": "2026-12-03T17:00",
+      "end": "2026-12-03T21:00",
       "address": "1600 Harbor Dr S, Venice, FL 34285",
-      "source": "https://www.sharkysonthepier.com/live-music"
-    },
-    {
-      "kind": "free",
-      "band": "Soul Purpose IV",
-      "venue": "Freckled Fin Irish Pub",
-      "town": "Holmes Beach",
-      "when": "Sat Nov 28 · 8 PM",
-      "start": "2026-11-28T20:00",
-      "end": "2026-11-28T23:59",
-      "address": "5337 Gulf Dr N, Holmes Beach, FL 34217",
-      "source": "https://annamariaislandchamber.org/event/soul-purpose-iv-5/2026-11-28/",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Head Above Water",
-      "venue": "Gilligan's Island Bar",
-      "town": "Siesta Key",
-      "when": "Sun Nov 29 · 6 PM",
-      "start": "2026-11-29T18:00",
-      "end": "2026-11-29T22:00",
-      "address": "5253 Ocean Blvd, Siesta Key, FL 34242",
-      "source": "https://calendar.google.com/calendar/embed?src=gilligansislandbar%40gmail.com&ctz=America%2FNew_York",
-      "url": "https://www.gilligansislandbar.com/"
-    },
-    {
-      "kind": "free",
-      "band": "Doug Deming & The Jewel Tones",
-      "venue": "Island Time Bar & Grill",
-      "town": "Bradenton Beach",
-      "when": "Sun Nov 29 · 6:30 PM",
-      "start": "2026-11-29T18:30",
-      "end": "2026-11-29T21:30",
-      "address": "111 Gulf Dr S, Bradenton Beach, FL 34217",
-      "source": "https://calendar.google.com/calendar/embed?src=musicandeventsit%40gmail.com&ctz=America%2FNew_York",
-      "url": "https://islandtimebarandgrill.com/music/"
-    },
-    {
-      "kind": "free",
-      "band": "Saint Tone",
-      "venue": "Gilligan's Island Bar",
-      "town": "Siesta Key",
-      "when": "Wed Dec 2 · 6 PM",
-      "start": "2026-12-02T18:00",
-      "end": "2026-12-02T22:00",
-      "address": "5253 Ocean Blvd, Siesta Key, FL 34242",
-      "source": "https://calendar.google.com/calendar/embed?src=gilligansislandbar%40gmail.com&ctz=America%2FNew_York",
-      "url": "https://www.gilligansislandbar.com/"
-    },
-    {
-      "kind": "free",
-      "band": "Cam Stockton",
-      "venue": "Island Time Bar & Grill",
-      "town": "Bradenton Beach",
-      "when": "Thu Dec 3 · 7 PM",
-      "start": "2026-12-03T19:00",
-      "end": "2026-12-03T22:00",
-      "address": "111 Gulf Dr S, Bradenton Beach, FL 34217",
-      "source": "https://calendar.google.com/calendar/embed?src=musicandeventsit%40gmail.com&ctz=America%2FNew_York",
-      "url": "https://islandtimebarandgrill.com/music/"
+      "source": "https://www.sharkysonthepier.com/live-music/event/4581-david-j-moore"
     },
     {
       "kind": "free",
@@ -94,7 +22,7 @@
       "start": "2026-12-04T18:00",
       "end": "2026-12-04T22:00",
       "address": "1600 Harbor Dr S, Venice, FL 34285",
-      "source": "https://www.sharkysonthepier.com/live-music"
+      "source": "https://www.sharkysonthepier.com/live-music/event/4542-vince-berardi-the-chill"
     },
     {
       "kind": "free",
@@ -105,31 +33,29 @@
       "start": "2026-12-05T19:00",
       "end": "2026-12-05T22:00",
       "address": "111 Gulf Dr S, Bradenton Beach, FL 34217",
-      "source": "https://calendar.google.com/calendar/embed?src=musicandeventsit%40gmail.com&ctz=America%2FNew_York",
-      "url": "https://islandtimebarandgrill.com/music/"
+      "source": "https://dev.gotonight.com/venues/venue/?id=2628"
     },
     {
       "kind": "free",
-      "band": "Northstar",
-      "venue": "Freckled Fin Irish Pub",
-      "town": "Holmes Beach",
-      "when": "Sat Dec 5 · 7:30 PM",
-      "start": "2026-12-05T19:30",
-      "end": "2026-12-05T23:30",
-      "address": "5337 Gulf Dr N, Holmes Beach, FL 34217",
-      "source": "https://annamariaislandchamber.org/event/northstar-7/2026-12-05/",
-      "free": true
+      "band": "Dave Turner Project",
+      "venue": "Siesta Key Oyster Bar",
+      "town": "Siesta Key",
+      "when": "Sat Dec 5 · 8 PM",
+      "start": "2026-12-05T20:00",
+      "end": "2026-12-06T00:00",
+      "address": "5238 Ocean Blvd, Siesta Key, FL 34242",
+      "source": "https://www.skob.com/component/rseventspro/event/3760-dave-turner-project-8pm-12am?Itemid=101"
     },
     {
       "kind": "free",
-      "band": "Trinidudes",
-      "venue": "Sharky's on the Pier",
-      "town": "Venice",
-      "when": "Sun Dec 6 · 6 PM",
-      "start": "2026-12-06T18:00",
-      "end": "2026-12-06T22:00",
-      "address": "1600 Harbor Dr S, Venice, FL 34285",
-      "source": "https://www.sharkysonthepier.com/live-music"
+      "band": "Little Giants",
+      "venue": "Siesta Key Oyster Bar",
+      "town": "Siesta Key",
+      "when": "Thu Dec 10 · 7 PM",
+      "start": "2026-12-10T19:00",
+      "end": "2026-12-10T23:00",
+      "address": "5238 Ocean Blvd, Siesta Key, FL 34242",
+      "source": "https://www.skob.com/component/rseventspro/event/3771-little-giants-7-11-pm?Itemid=101"
     },
     {
       "kind": "free",
@@ -152,31 +78,76 @@
       "start": "2026-12-11T18:00",
       "end": "2026-12-11T22:00",
       "address": "1600 Harbor Dr S, Venice, FL 34285",
-      "source": "https://www.sharkysonthepier.com/live-music"
+      "source": "https://www.sharkysonthepier.com/live-music/event/4566-latitude-26"
     },
     {
       "kind": "free",
-      "band": "Jah Movement",
-      "venue": "Island Time Bar & Grill",
-      "town": "Bradenton Beach",
-      "when": "Fri Dec 11 · 7 PM",
-      "start": "2026-12-11T19:00",
-      "end": "2026-12-11T22:00",
-      "address": "111 Gulf Dr S, Bradenton Beach, FL 34217",
-      "source": "https://calendar.google.com/calendar/embed?src=musicandeventsit%40gmail.com&ctz=America%2FNew_York",
-      "url": "https://islandtimebarandgrill.com/music/"
+      "band": "Saint Tone",
+      "venue": "Freckled Fin Irish Pub",
+      "town": "Holmes Beach",
+      "when": "Sun Dec 13 · 7 PM",
+      "start": "2026-12-13T19:00",
+      "end": "2026-12-13T23:00",
+      "address": "5337 Gulf Dr N, Holmes Beach, FL 34217",
+      "source": "https://annamariaislandchamber.org/event/saint-tone-solo-2/2026-12-13/",
+      "free": true
     },
     {
       "kind": "free",
-      "band": "Ted Stevens & Doo-Shots",
+      "band": "Northstar",
+      "venue": "Siesta Key Oyster Bar",
+      "town": "Siesta Key",
+      "when": "Wed Dec 16 · 7 PM",
+      "start": "2026-12-16T19:00",
+      "end": "2026-12-16T23:00",
+      "address": "5238 Ocean Blvd, Siesta Key, FL 34242",
+      "source": "https://www.skob.com/component/rseventspro/event/3784-northstar-7-11-pm?Itemid=101"
+    },
+    {
+      "kind": "free",
+      "band": "FM Station FLA",
       "venue": "Gilligan's Island Bar",
       "town": "Siesta Key",
-      "when": "Sat Dec 12 · 6 PM",
-      "start": "2026-12-12T18:00",
-      "end": "2026-12-12T22:00",
+      "when": "Sat Dec 19 · 6 PM",
+      "start": "2026-12-19T18:00",
+      "end": "2026-12-19T22:00",
       "address": "5253 Ocean Blvd, Siesta Key, FL 34242",
-      "source": "https://calendar.google.com/calendar/embed?src=gilligansislandbar%40gmail.com&ctz=America%2FNew_York",
-      "url": "https://www.gilligansislandbar.com/"
+      "source": "https://gotonight.com/venues/venue/?id=58",
+      "tag": "80s Christmas party"
+    },
+    {
+      "kind": "free",
+      "band": "Virgil Cain",
+      "venue": "Freckled Fin Irish Pub",
+      "town": "Holmes Beach",
+      "when": "Sat Dec 19 · 7:30 PM",
+      "start": "2026-12-19T19:30",
+      "end": "2026-12-19T23:30",
+      "address": "5337 Gulf Dr N, Holmes Beach, FL 34217",
+      "source": "https://annamariaislandchamber.org/event/virgil-cain-4/2026-12-19/",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Al Donadi",
+      "venue": "Siesta Key Oyster Bar",
+      "town": "Siesta Key",
+      "when": "Mon Dec 21 · 7 PM",
+      "start": "2026-12-21T19:00",
+      "end": "2026-12-21T23:00",
+      "address": "5238 Ocean Blvd, Siesta Key, FL 34242",
+      "source": "https://www.skob.com/component/rseventspro/event/3797-al-donadi-7-11-pm?Itemid=101"
+    },
+    {
+      "kind": "free",
+      "band": "Ronn Daniels",
+      "venue": "Sharky's on the Pier",
+      "town": "Venice",
+      "when": "Wed Dec 23 · 5 PM",
+      "start": "2026-12-23T17:00",
+      "end": "2026-12-23T21:00",
+      "address": "1600 Harbor Dr S, Venice, FL 34285",
+      "source": "https://www.sharkysonthepier.com/live-music/event/4603-ronn-daniels"
     }
   ]
 }
