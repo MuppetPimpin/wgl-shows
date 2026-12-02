@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local wine events feed (whatsgoodlocal.com/wine-tasting/). Written by the weekly scheduled task; see wine/CLAUDE.md in github.com/MuppetPimpin/wgl-shows.",
-  "updated": "2026-11-25",
+  "updated": "2026-12-02",
   "events": [
     {
       "kind": "Wine dinner",
@@ -26,7 +26,7 @@
       "event": "Beyond Europe: Exploring the Wines of the New World",
       "venue": "Total Wine & More",
       "town": "Destin",
-      "address": "",
+      "address": "34940 Emerald Coast Pkwy, Destin, FL 32541",
       "start_date": "2026-12-11",
       "end_date": "2026-12-11",
       "time": "6–8 PM",
@@ -115,6 +115,25 @@
       "source": "https://www.sandestin.com/things-to-do/events",
       "drive": "",
       "notes": ""
+    },
+    {
+      "kind": "Festival",
+      "event": "Sandestin Wine Festival",
+      "venue": "Village of Baytowne Wharf",
+      "town": "Miramar Beach",
+      "address": "9100 Baytowne Ave, Miramar Beach, FL 32550",
+      "start_date": "2027-04-08",
+      "end_date": "2027-04-11",
+      "time": "Times vary by event",
+      "start": "",
+      "cost": "See tickets",
+      "ages": "21+",
+      "featured": true,
+      "blurb": "Four days at the Village of Baytowne Wharf with The Prisoner Wine Company Dinner, a farewell brunch and Grand Tastings on Friday and Saturday, April 9–10.",
+      "tickets": "https://www.bigtickets.com/events/sd/winefest27/",
+      "source": "https://sandestinwinefestival.com/",
+      "drive": "",
+      "notes": "Held rain or shine; 40th annual"
     },
     {
       "kind": "Festival",
