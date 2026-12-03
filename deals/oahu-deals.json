@@ -1,7 +1,23 @@
 {
   "_readme": "What's Good Local weekly deals feed for Oʻahu. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-26",
+  "updated": "2026-12-03",
   "deals": [
+    {
+      "category": "Food",
+      "name": "100 Sails Restaurant & Bar",
+      "deal": "Happy hour bites nightly 4-6 PM: $10 pinsa flatbreads, $13 chicken wings, $13 seared ahi, $8 garlic fries",
+      "details": "Happy hour is served at the bar top only, nightly 4 to 6 PM, at the Prince Waikiki.",
+      "town": "Waikīkī",
+      "location": "Waikīkī · Prince Waikiki, 100 Holomoana St",
+      "days": "Daily",
+      "hours": "4-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.princewaikiki.com/content/uploads/2026/11/100-Sails-Happy-Hour_112126_PRICE-INCREASE.pdf",
+      "checked": "2026-12-03",
+      "link": "https://www.princewaikiki.com/dine/100-sails/",
+      "phone": ""
+    },
     {
       "category": "Food",
       "name": "Bali Oceanfront",
@@ -14,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://hiltonhawaiianvillage.com/dine/bali-oceanfront/",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": ""
     },
@@ -30,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.heavenly-waikiki.com/happyhour",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "(808) 923-1100"
     },
@@ -46,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mahinaandsuns.com/our-menu/",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "(808) 924-5810"
     },
@@ -62,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mahinaandsuns.com/our-menu/",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "(808) 924-5810"
     },
@@ -78,9 +94,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://monkeypodkitchen.com/menus/Waikiki-Menu-Dinner.pdf",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "The Capital Grille Waikīkī",
+      "deal": "Early Bird Tomahawk for Two, $189, daily 4-6 PM",
+      "details": "32 oz. tomahawk ribeye with two starters, two accompaniments and a shared dessert. Dining room only, for a limited time while supplies last; excludes beverages, tax, gratuity and holidays.",
+      "town": "Waikīkī",
+      "location": "Waikīkī · Lilia Waikiki, 2380 Kuhio Ave, Space 105",
+      "days": "Daily",
+      "hours": "4-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://thecapitalgrillehawaii.com/wp-content/uploads/2026/11/TCGH_October2026_Tomahawk_Dinnerfor2_Menu_8.5x11_NoCropMarks_FINAL.pdf",
+      "checked": "2026-12-03",
+      "link": "https://thecapitalgrillehawaii.com/",
+      "phone": "(808) 762-0020"
     },
     {
       "category": "Drinks",
@@ -94,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://charthousewaikiki.com/menus/happy-hour-waikiki-menu/",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "808-941-6669"
     },
@@ -110,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mbcrestaurants.com/kailua/",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "(808) 518-2739"
     },
@@ -126,7 +158,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mbcrestaurants.com/waikiki/",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
+      "link": "",
+      "phone": "(808) 843-2739"
+    },
+    {
+      "category": "Drinks",
+      "name": "Maui Brewing Co. Waikīkī",
+      "deal": "Late-night happy hour: $2 off all beers, $3 off select cocktails, $14 pizza, 50% off select apps, Sun-Thu 9-10:30 PM",
+      "details": "Late-night happy hour runs Sunday through Thursday, 9 to 10:30 PM.",
+      "town": "Waikīkī",
+      "location": "Waikīkī · Outrigger Waikiki Beachcomber Hotel, 2300 Kalakaua Ave",
+      "days": "Sun-Thu",
+      "hours": "9-10:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.mbcrestaurants.com/waikiki/",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "(808) 843-2739"
     },
@@ -142,46 +190,46 @@
       "valid_through": "",
       "featured": false,
       "source": "https://monkeypodkitchen.com/menus/Ko-Olina-Menu-Dinner.pdf",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
       "name": "Ruth's Chris Steak House Waikiki",
-      "deal": "Bar happy hour with special cocktails, wine and beer, Mon-Fri 4-6 PM",
-      "details": "Happy hour food is served at the bar only; dine-in only.",
+      "deal": "Bar happy hour with special cocktails, wine, beer and shareables, daily 4-7 PM",
+      "details": "Happy hour runs Sunday through Saturday, 4 to 7 PM. Happy hour food is served at the bar only; dine-in only and available for a limited time.",
       "town": "Waikīkī",
       "location": "Waikīkī · 226 Lewers St",
-      "days": "Mon-Fri",
-      "hours": "4-6 PM",
+      "days": "Daily",
+      "hours": "4-7 PM",
       "valid_through": "",
       "featured": false,
       "source": "https://www.ruthschris.com/happy-hour/hi/waikiki-restaurant/7361",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "(808) 440-7910"
     },
     {
       "category": "Drinks",
-      "name": "SKY Waikiki",
-      "deal": "$4 oysters, $5 Modelo and $10 bubbly, daily 4-6 PM",
-      "details": "Happy hour on the 19th-floor rooftop deck.",
+      "name": "The Capital Grille Waikīkī",
+      "deal": "Capital Hours: happy hour cocktails, wines by the glass and bar bites in the lounge, daily 4-6 PM",
+      "details": "Happy hour is served in the lounge every day, 4 to 6 PM.",
       "town": "Waikīkī",
-      "location": "Waikīkī · 2270 Kalakaua Ave, 19th floor",
+      "location": "Waikīkī · Lilia Waikiki, 2380 Kuhio Ave, Space 105",
       "days": "Daily",
       "hours": "4-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://skywaikiki.com/",
-      "checked": "2026-11-26",
-      "link": "",
-      "phone": "808-900-4240"
+      "source": "https://thecapitalgrillehawaii.com/wp-content/uploads/2026/09/HI_HH_0926-1.pdf",
+      "checked": "2026-12-03",
+      "link": "https://thecapitalgrillehawaii.com/",
+      "phone": "(808) 762-0020"
     },
     {
       "category": "Drinks",
       "name": "Tiki's Grill & Bar",
-      "deal": "Happy hour daily 3-5 PM plus late-night happy hour 10 PM-close on cocktails, beer, wine and pupus",
+      "deal": "Happy hour menu daily 3-5 PM; late-night happy hour 10 PM-close for a limited time",
       "details": "Late-night happy hour is dine-in only and offered for a limited time; items include furikake fries, coconut shrimp, lava flows and lychee martinis.",
       "town": "Waikīkī",
       "location": "Waikīkī · 2570 Kalakaua Ave",
@@ -190,8 +238,8 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.tikis.com/menus/happy-hours",
-      "checked": "2026-11-26",
-      "link": "",
+      "checked": "2026-12-03",
+      "link": "https://www.tikis.com/news/late-night-happy-hour-in-waikiki-tikis-grill-bar",
       "phone": "808-923-8454"
     },
     {
@@ -206,23 +254,39 @@
       "valid_through": "",
       "featured": false,
       "source": "https://trfiregrill.com/fg-menu_happy-hour",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "808-744-3300"
     },
     {
       "category": "Adventures",
+      "name": "CLIMB Works Keana Farms",
+      "deal": "25% off zipline gift certificates through Dec 22",
+      "details": "Gift certificates are delivered by email, never expire, and are good for tours starting January 11, 2027.",
+      "town": "Kahuku",
+      "location": "North Shore · Keana Farms",
+      "days": "",
+      "hours": "",
+      "valid_through": "2026-12-22",
+      "featured": false,
+      "source": "https://climbworks.com/oahu",
+      "checked": "2026-12-03",
+      "link": "",
+      "phone": "(808) 200-7906"
+    },
+    {
+      "category": "Adventures",
       "name": "Hawaii Nautical",
-      "deal": "Save 25% on Ko Olina snorkel and sunset sails with promo code SAVE25",
-      "details": "Limited-time offer listed on the operator's Oahu page; sails depart Ko Olina Marina.",
-      "town": "Ko ʻOlina",
-      "location": "Ko ʻOlina · Ko Olina Marina",
+      "deal": "Save 25% on West Oʻahu snorkel and sunset sails with promo code SAVE25 (adults from $99.95)",
+      "details": "The SAVE25 code is listed on the West Oʻahu Heritage Snorkel Sail and Signature Sunset Sail, which depart Waiʻanae Boat Harbor, Dock C.",
+      "town": "Waiʻanae",
+      "location": "West Oʻahu · Waiʻanae Boat Harbor, Dock C",
       "days": "",
       "hours": "",
       "valid_through": "",
       "featured": false,
       "source": "https://hawaiinautical.com/oahu/",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": ""
     },
@@ -238,25 +302,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://hawaiisharkencounters.com/",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "(808) 351-9373"
-    },
-    {
-      "category": "Adventures",
-      "name": "Holokai Catamaran",
-      "deal": "15% off snorkel sails with code FALL15, through November",
-      "details": "Snorkel sails to Turtle Canyon board from Waikiki Beach; check-in is at the Outrigger Reef Waikiki Beach Resort.",
-      "town": "Waikīkī",
-      "location": "Waikīkī · 2169 Kalia Rd",
-      "days": "",
-      "hours": "",
-      "valid_through": "2026-11-30",
-      "featured": false,
-      "source": "https://www.sailholokai.com/",
-      "checked": "2026-11-26",
-      "link": "",
-      "phone": ""
     },
     {
       "category": "Adventures",
@@ -270,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kailuabeachadventures.com/promotions",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "808-262-2555"
     },
@@ -286,7 +334,7 @@
       "valid_through": "2026-12-20",
       "featured": false,
       "source": "https://www.kailuabeachadventures.com/promotions",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "808-262-2555"
     },
@@ -302,7 +350,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://koolinaoceanadventures.com/specials/",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
+      "link": "",
+      "phone": "(808) 396-2068"
+    },
+    {
+      "category": "Adventures",
+      "name": "Ko Olina Ocean Adventures",
+      "deal": "Buy two adult tickets, get a third free; book and sail Dec 1-17 with code GIFTADVENTURE",
+      "details": "Holiday offer for tours booked and sailed December 1 to 17, 2026. Reserve by phone or online with the code.",
+      "town": "Ko ʻOlina",
+      "location": "Ko ʻOlina · 92-100 Waipahe Pl, Kapolei",
+      "days": "",
+      "hours": "",
+      "valid_through": "2026-12-17",
+      "featured": false,
+      "source": "https://koolinaoceanadventures.com/specials/",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "(808) 396-2068"
     },
@@ -318,10 +382,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://starofhonolulu.com/kamaaina-military-specials",
-      "checked": "2026-11-26",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "808-983-7748"
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "name": "SKY Waikiki",
+      "note": "last-known: $4 oysters, $5 Modelo and $10 bubbly, daily 4-6 PM on the 19th-floor rooftop (2270 Kalakaua Ave, 808-900-4240). skywaikiki.com returned a server error (520/525) on 2026-12-03 and the happy-hour URL only redirects to an image; confirm on the business's own page before moving back."
+    }
+  ]
 }

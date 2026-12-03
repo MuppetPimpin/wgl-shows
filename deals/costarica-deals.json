@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Guanacaste, Costa Rica. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-26",
+  "updated": "2026-12-03",
   "deals": [
     {
       "category": "Drinks",
@@ -13,8 +13,8 @@
       "hours": "4-7 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.witchsrocksurfcamp.com/eat-drink",
-      "checked": "2026-11-26",
+      "source": "https://www.witchsrocksurfcamp.com/el-vaquero-brewpub",
+      "checked": "2026-12-03",
       "link": "",
       "phone": "+506 7250 8754"
     },
