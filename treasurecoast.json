@@ -1,69 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Treasure Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-26",
+  "updated": "2026-12-03",
   "shows": [
-    {
-      "kind": "concert",
-      "band": "Beach Fly",
-      "with": "Brandon Clements, StonyFools",
-      "venue": "Terra Fermata",
-      "town": "Stuart",
-      "when": "Fri Nov 27 · 7 PM",
-      "start": "2026-11-27T19:00",
-      "end": "2026-11-27T22:00",
-      "address": "26 SE 6th Street, Stuart, FL 34994",
-      "source": "https://www.terrafermata.com/event/466792/beach-fly-featuring-brandon-clements-and-special-guest-stonyfools",
-      "details": "Doors 6 PM. All ages. Advance tickets $28.41."
-    },
-    {
-      "kind": "free",
-      "band": "Dottie Kelly & Rock the House Band",
-      "venue": "Conchy Joe's Seafood",
-      "town": "Jensen Beach",
-      "when": "Fri Nov 27 · 8 PM",
-      "start": "2026-11-27T20:00",
-      "end": "2026-11-27T23:00",
-      "address": "3945 NE Indian River Drive, Jensen Beach, FL 34957",
-      "source": "https://conchyjoes.com/monthly-music/",
-      "details": "R&B."
-    },
-    {
-      "kind": "concert",
-      "band": "Petty/Nicks Band",
-      "venue": "Terra Fermata",
-      "town": "Stuart",
-      "when": "Sat Nov 28 · 7 PM",
-      "start": "2026-11-28T19:00",
-      "end": "2026-11-28T22:00",
-      "address": "26 SE 6th Street, Stuart, FL 34994",
-      "source": "https://www.terrafermata.com/event/463723/pettynicks-band-tributes-to-tom-petty-stevie-nicks-and-billy-joel",
-      "details": "Tributes to Tom Petty, Stevie Nicks and Billy Joel. Doors 6 PM. 21+. $15 advance, $25 at the door."
-    },
-    {
-      "kind": "free",
-      "band": "Vintage Radio",
-      "venue": "Conchy Joe's Seafood",
-      "town": "Jensen Beach",
-      "when": "Sat Nov 28 · 8 PM",
-      "start": "2026-11-28T20:00",
-      "end": "2026-11-28T23:00",
-      "address": "3945 NE Indian River Drive, Jensen Beach, FL 34957",
-      "source": "https://conchyjoes.com/monthly-music/",
-      "details": "Classic rock."
-    },
-    {
-      "kind": "free",
-      "band": "Misty Mountain Hop",
-      "venue": "Rock'n Riverwalk (Riverwalk Stage)",
-      "town": "Stuart",
-      "when": "Sun Nov 29 · 1 PM",
-      "start": "2026-11-29T13:00",
-      "end": "2026-11-29T16:00",
-      "address": "49 SW Seminole Street, Stuart, FL 34994",
-      "source": "https://www.rocknriverwalk.com/event-calendar/2026/11/29/misty-mountain-hop",
-      "tag": "Rock'n Riverwalk Sunday series",
-      "details": "Led Zeppelin tribute."
-    },
     {
       "kind": "free",
       "band": "Greg and Brian",
@@ -98,8 +36,7 @@
       "start": "2026-12-04T19:00",
       "end": "2026-12-04T22:00",
       "address": "26 SE 6th Street, Stuart, FL 34994",
-      "source": "https://www.terrafermata.com/event/468450/the-original-wailers-ft-al-anderson-with-opener-part-one-tribe",
-      "tickets": "https://www.eventbrite.com/e/the-original-wailers-feat-al-anderson-stuart-tickets-2003243616583",
+      "source": "https://terrafermata.com/event/468450/the-original-wailers-ft-al-anderson-with-opener-part-one-tribe",
       "details": "Doors 6 PM. All ages. Advance tickets $35.26."
     },
     {
@@ -111,7 +48,7 @@
       "start": "2026-12-06T13:00",
       "end": "2026-12-06T16:00",
       "address": "49 SW Seminole Street, Stuart, FL 34994",
-      "source": "https://www.rocknriverwalk.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt",
+      "source": "https://rocknriverwalk.squarespace.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt",
       "tag": "Rock'n Riverwalk Sunday series",
       "details": "Indie rock."
     },
@@ -137,8 +74,7 @@
       "end": "2026-12-11T20:30",
       "address": "3250 Riverside Park Drive, Vero Beach, FL 32963",
       "source": "https://www.riversidetheatre.com/loop-music-calendar/2026/6/12/chemistry-42m8j",
-      "tag": "Live in the Loop",
-      "details": "1980s cover band."
+      "tag": "Live in the Loop"
     },
     {
       "kind": "concert",
@@ -149,7 +85,7 @@
       "start": "2026-12-12T19:00",
       "end": "2026-12-12T22:00",
       "address": "26 SE 6th Street, Stuart, FL 34994",
-      "source": "https://www.terrafermata.com/event/463930/keller-williams",
+      "source": "https://terrafermata.com/event/463930/keller-williams",
       "details": "Doors 6 PM. All ages. Advance tickets $35.26."
     },
     {
@@ -161,7 +97,7 @@
       "start": "2026-12-13T13:00",
       "end": "2026-12-13T16:00",
       "address": "49 SW Seminole Street, Stuart, FL 34994",
-      "source": "https://www.rocknriverwalk.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt-dzfx3",
+      "source": "https://rocknriverwalk.squarespace.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt-dzfx3",
       "tag": "Rock'n Riverwalk Sunday series",
       "details": "Rockabilly swing."
     },
@@ -189,8 +125,57 @@
       "end": "2026-12-17T20:30",
       "address": "3250 Riverside Park Drive, Vero Beach, FL 32963",
       "source": "https://www.riversidetheatre.com/loop-music-calendar/2026/2/2/hairpeace-5n6p4-bjz78-68xdl",
-      "tag": "Live in the Loop",
-      "details": "Acoustic duo."
+      "tag": "Live in the Loop"
+    },
+    {
+      "kind": "concert",
+      "band": "Vern Daysel & The Burning Breeze",
+      "with": "The Jack Shealy Band",
+      "venue": "Terra Fermata",
+      "town": "Stuart",
+      "when": "Fri Dec 18 · 7 PM",
+      "start": "2026-12-18T19:00",
+      "end": "2026-12-18T22:00",
+      "address": "26 SE 6th Street, Stuart, FL 34994",
+      "source": "https://terrafermata.com/event/469418/vern-daysel-the-burning-breeze-with-opener-the-jack-shealy-band",
+      "details": "Doors 6 PM. 21+. $15 advance, $20 at the door."
+    },
+    {
+      "kind": "free",
+      "band": "Mighty Flea Circus",
+      "venue": "Riverside Theatre (Live in the Loop)",
+      "town": "Vero Beach",
+      "when": "Sat Dec 19 · 5:30 PM",
+      "start": "2026-12-19T17:30",
+      "end": "2026-12-19T20:30",
+      "address": "3250 Riverside Park Drive, Vero Beach, FL 32963",
+      "source": "https://www.riversidetheatre.com/loop-music-calendar/2026/12/19/mighty-flea-circus",
+      "tag": "Live in the Loop"
+    },
+    {
+      "kind": "free",
+      "band": "Stones Clones",
+      "venue": "Rock'n Riverwalk (Riverwalk Stage)",
+      "town": "Stuart",
+      "when": "Sun Dec 20 · 1 PM",
+      "start": "2026-12-20T13:00",
+      "end": "2026-12-20T16:00",
+      "address": "49 SW Seminole Street, Stuart, FL 34994",
+      "source": "https://rocknriverwalk.squarespace.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt-dzfx3-l5k8w",
+      "tag": "Rock'n Riverwalk Sunday series",
+      "details": "Rolling Stones tribute."
+    },
+    {
+      "kind": "concert",
+      "band": "Michael & The Fluid Band Christmas Show",
+      "venue": "Terra Fermata",
+      "town": "Stuart",
+      "when": "Sun Dec 20 · 2 PM",
+      "start": "2026-12-20T14:00",
+      "end": "2026-12-20T17:00",
+      "address": "26 SE 6th Street, Stuart, FL 34994",
+      "source": "https://terrafermata.com/event/468766/michael-the-fluid-band-christmas-show",
+      "details": "Doors 1 PM. All ages. Tickets $8."
     }
   ]
 }
