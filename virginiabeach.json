@@ -1,159 +1,72 @@
 {
   "_readme": "What's Good Local weekly show feed for Virginia Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-27",
+  "updated": "2026-12-04",
   "shows": [
     {
       "kind": "free",
-      "band": "2 Islands Band",
-      "venue": "The Raleigh Room (Cavalier Hotel)",
+      "band": "Rocktane",
+      "venue": "Froggies Smoke & Taphouse",
       "town": "Virginia Beach",
-      "when": "Fri Nov 27 · 6:30 PM",
-      "start": "2026-11-27T18:30",
-      "end": "2026-11-27T22:30",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4182/1795757400000"
+      "when": "Sat Dec 5 · 8 PM",
+      "start": "2026-12-05T20:00",
+      "end": "2026-12-06T00:00",
+      "address": "3656 Shore Dr, Virginia Beach, VA 23455",
+      "source": "https://www.vabeach.com/virginia-beach-restaurants/american/froggies-smoke-taphouse"
     },
     {
       "kind": "free",
-      "band": "Fixity",
-      "venue": "Abbey Road Pub",
+      "band": "Plastic Eddie",
+      "venue": "Froggies Smoke & Taphouse",
       "town": "Virginia Beach",
-      "when": "Fri Nov 27 · 8:30 PM",
-      "start": "2026-11-27T20:30",
-      "end": "2026-11-27T23:30",
-      "address": "203 22nd St, Virginia Beach, VA 23451",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4182/1795757400000"
+      "when": "Fri Dec 11 · 8 PM",
+      "start": "2026-12-11T20:00",
+      "end": "2026-12-12T00:00",
+      "address": "3656 Shore Dr, Virginia Beach, VA 23455",
+      "source": "https://www.vabeach.com/virginia-beach-restaurants/american/froggies-smoke-taphouse"
     },
     {
       "kind": "free",
-      "band": "Snackbar Jones",
-      "venue": "Murphy's Irish Pub",
+      "band": "Mercy Creek",
+      "venue": "Commonwealth Brewing Company",
       "town": "Virginia Beach",
-      "when": "Fri Nov 27 · 9 PM",
-      "start": "2026-11-27T21:00",
-      "end": "2026-11-28T01:00",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4182/1795757400000"
+      "when": "Sat Dec 12 · 3 PM",
+      "start": "2026-12-12T15:00",
+      "end": "2026-12-12T18:00",
+      "address": "2444 Pleasure House Rd, Virginia Beach, VA",
+      "source": "https://www.reverbnation.com/mercycreek/events"
     },
     {
       "kind": "free",
-      "band": "About Love Band",
-      "venue": "South Beach Grill",
+      "band": "Marty Moore",
+      "venue": "HK on the Bay",
       "town": "Virginia Beach",
-      "when": "Fri Nov 27 · 9 PM",
-      "start": "2026-11-27T21:00",
-      "end": "2026-11-28T01:00",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4182/1795757400000"
+      "when": "Sat Dec 12 · 10 PM",
+      "start": "2026-12-12T22:00",
+      "end": "2026-12-13T01:00",
+      "address": "4600 Lookout Rd, Virginia Beach, VA 23455",
+      "source": "https://www.reverbnation.com/martycmoore/events"
     },
     {
       "kind": "free",
-      "band": "James Ford",
-      "venue": "The Hunt Room (Cavalier Hotel)",
+      "band": "The Intangible Cats",
+      "venue": "Froggies Smoke & Taphouse",
       "town": "Virginia Beach",
-      "when": "Fri Nov 27 · 9:30 PM",
-      "start": "2026-11-27T21:30",
-      "end": "2026-11-28T01:00",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4182/1795757400000"
+      "when": "Thu Dec 17 · 7 PM",
+      "start": "2026-12-17T19:00",
+      "end": "2026-12-17T22:00",
+      "address": "3656 Shore Dr, Virginia Beach, VA 23455",
+      "source": "https://www.vabeach.com/virginia-beach-restaurants/american/froggies-smoke-taphouse"
     },
     {
       "kind": "free",
-      "band": "TA Gatling",
-      "venue": "Duck Dive Tavern",
+      "band": "AudioHum",
+      "venue": "Froggies Smoke & Taphouse",
       "town": "Virginia Beach",
-      "when": "Sat Nov 28 · 6:30 PM",
-      "start": "2026-11-28T18:30",
-      "end": "2026-11-28T21:30",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4183/1795843800000"
-    },
-    {
-      "kind": "free",
-      "band": "Borderline Crazy Duo",
-      "venue": "Fishtails by Ocean's 14",
-      "town": "Virginia Beach",
-      "when": "Sat Nov 28 · 7 PM",
-      "start": "2026-11-28T19:00",
-      "end": "2026-11-28T23:00",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4183/1795843800000"
-    },
-    {
-      "kind": "free",
-      "band": "Wonderland",
-      "venue": "Murphy's Irish Pub",
-      "town": "Virginia Beach",
-      "when": "Sat Nov 28 · 9 PM",
-      "start": "2026-11-28T21:00",
-      "end": "2026-11-29T01:00",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4183/1795843800000"
-    },
-    {
-      "kind": "free",
-      "band": "Airliner",
-      "venue": "South Beach Grill",
-      "town": "Virginia Beach",
-      "when": "Sat Nov 28 · 9 PM",
-      "start": "2026-11-28T21:00",
-      "end": "2026-11-29T01:00",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4183/1795843800000"
-    },
-    {
-      "kind": "free",
-      "band": "Disco Dunes",
-      "venue": "The Hunt Room (Cavalier Hotel)",
-      "town": "Virginia Beach",
-      "when": "Sat Nov 28 · 9:30 PM",
-      "start": "2026-11-28T21:30",
-      "end": "2026-11-29T01:00",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4183/1795843800000"
-    },
-    {
-      "kind": "free",
-      "band": "Johnny Smallwood",
-      "venue": "Murphy's Irish Pub",
-      "town": "Virginia Beach",
-      "when": "Sun Nov 29 · 8 PM",
-      "start": "2026-11-29T20:00",
-      "end": "2026-11-30T00:00",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4165/1795930200000"
-    },
-    {
-      "kind": "free",
-      "band": "Mike Gombas & WILBR",
-      "venue": "Chicho's Pizza (29th St)",
-      "town": "Virginia Beach",
-      "when": "Mon Nov 30 · 7 PM",
-      "start": "2026-11-30T19:00",
-      "end": "2026-11-30T21:00",
-      "tag": "Music Mondays",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4178/1796016600000"
-    },
-    {
-      "kind": "free",
-      "band": "Mike Proffitt",
-      "venue": "Abbey Road Pub",
-      "town": "Virginia Beach",
-      "when": "Wed Dec 2 · 7 PM",
-      "start": "2026-12-02T19:00",
-      "end": "2026-12-02T22:00",
-      "address": "203 22nd St, Virginia Beach, VA 23451",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4197/1796189400000"
-    },
-    {
-      "kind": "free",
-      "band": "Borderline Crazy Trio",
-      "venue": "South Beach Grill",
-      "town": "Virginia Beach",
-      "when": "Wed Dec 2 · 8 PM",
-      "start": "2026-12-02T20:00",
-      "end": "2026-12-02T23:00",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4197/1796189400000"
-    },
-    {
-      "kind": "free",
-      "band": "The Band Monarch",
-      "venue": "The Raleigh Room (Cavalier Hotel)",
-      "town": "Virginia Beach",
-      "when": "Thu Dec 3 · 6 PM",
-      "start": "2026-12-03T18:00",
-      "end": "2026-12-03T22:00",
-      "source": "https://events.vbnightlife.com/vbnightlife/detail/4198/1796275800000"
+      "when": "Sat Dec 19 · 8 PM",
+      "start": "2026-12-19T20:00",
+      "end": "2026-12-20T00:00",
+      "address": "3656 Shore Dr, Virginia Beach, VA 23455",
+      "source": "https://www.vabeach.com/virginia-beach-restaurants/american/froggies-smoke-taphouse"
     }
   ]
 }
