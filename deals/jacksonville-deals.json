@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Jacksonville Beach & Amelia Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-05",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beachesmuseum.org/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "904-241-5657"
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.floridastateparks.org/hours-and-fees/Fort-Clinch",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -46,23 +46,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thompsonsurfschool.com/jacksonville-beach-surf-lessons-beginners-intermediate-advanced-levels/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
       "name": "Burlingame",
-      "deal": "25% off all bottles of wine, Tue Dec 1, 5:30-10:30 PM",
-      "details": "Dated special posted on the restaurant's specials page for Tuesday, December 1.",
+      "deal": "25% off all bottles of wine, Tue Dec 8, 5:30-10:30 PM",
+      "details": "Dated special posted on the restaurant's specials page for Tuesday, December 8.",
       "town": "Fernandina Beach",
-      "location": "Fernandina Beach",
+      "location": "20 S 5th St",
       "days": "Tue",
       "hours": "5:30-10:30 PM",
-      "valid_through": "2026-12-01",
+      "valid_through": "2026-12-08",
       "featured": false,
       "source": "https://burlingamerestaurant.com/fernandina-beach-burlingame-happy-hours-specials",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "904-432-7671"
     },
@@ -78,9 +78,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cafekaribo.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "904-277-5269"
+    },
+    {
+      "category": "Drinks",
+      "name": "David's Restaurant & Lounge",
+      "deal": "$10 cocktails, martinis and margaritas, $6 beer, Sun-Thu 5-6:30 PM",
+      "details": "Happy hour Sunday to Thursday, 5 to 6:30 PM. The happy hour menu also lists $11 wines by the glass and small plates.",
+      "town": "Fernandina Beach",
+      "location": "Fernandina Beach",
+      "days": "Sun-Thu",
+      "hours": "5-6:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://ameliaislanddavids.com/happy-hour-menu",
+      "checked": "2026-12-05",
+      "link": "",
+      "phone": "904-310-6049"
     },
     {
       "category": "Drinks",
@@ -94,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://josephspizza.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "904-270-1122"
     },
@@ -110,7 +126,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lemonbarjax.com/menu",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
+      "link": "",
+      "phone": "904-372-0487"
+    },
+    {
+      "category": "Drinks",
+      "name": "Lemon Bar",
+      "deal": "Weekend buckets: 5 Miller Lite, Coors Light or Michelob Ultra for $20",
+      "details": "Saturday and Sunday drink special. High Tide buckets of five Sun Cruiser or Super Lyte are $25.",
+      "town": "Neptune Beach",
+      "location": "2 Lemon St",
+      "days": "Sat-Sun",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.lemonbarjax.com/menu",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "904-372-0487"
     },
@@ -126,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sandbarameliaisland.com/weekly-specials-at-sandbar-amelia-island/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -142,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beechstgrill.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "904-432-8836"
     },
@@ -158,7 +190,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beechstgrill.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
+      "link": "",
+      "phone": "904-432-8836"
+    },
+    {
+      "category": "Drinks",
+      "name": "The Beech Street Grill",
+      "deal": "Wine Down Wednesday: all wine bottles half off",
+      "details": "Weekly Wednesday special, all day.",
+      "town": "Fernandina Beach",
+      "location": "Historic District · 801 Beech St",
+      "days": "Wed",
+      "hours": "All day",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.beechstgrill.com/",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "904-432-8836"
     },
@@ -174,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.theprincipalsofficebar.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "https://irp.cdn-website.com/d83067ee/files/uploaded/menu_2.pdf",
       "phone": "904-310-6264"
     },
@@ -190,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://josephspizza.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "904-270-1122"
     },
@@ -206,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://josephspizza.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "904-270-1122"
     },
@@ -222,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lemonbarjax.com/menu",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "904-372-0487"
     },
@@ -238,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sandbarameliaisland.com/weekly-specials-at-sandbar-amelia-island/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -254,9 +302,41 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sandbarameliaisland.com/weekly-specials-at-sandbar-amelia-island/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Sandbar Amelia Island",
+      "deal": "$6 tiki tacos and $6 margaritas on Thursdays",
+      "details": "Part of Sandbar's weekly Shore Specials.",
+      "town": "Fernandina Beach",
+      "location": "Main Beach",
+      "days": "Thu",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://sandbarameliaisland.com/weekly-specials-at-sandbar-amelia-island/",
+      "checked": "2026-12-05",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "The Beech Street Grill",
+      "deal": "Locals Appreciation Tuesday: 20% off the entire tab",
+      "details": "Requires a Nassau County ID. The restaurant is open for lunch and dinner Tuesday to Saturday.",
+      "town": "Fernandina Beach",
+      "location": "Historic District · 801 Beech St",
+      "days": "Tue",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.beechstgrill.com/",
+      "checked": "2026-12-05",
+      "link": "",
+      "phone": "904-432-8836"
     },
     {
       "category": "Food",
@@ -270,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://wickedbao.com/happy-hour/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     }
@@ -278,55 +358,67 @@
   "pending": [
     {
       "name": "TacoLu (Jacksonville Beach)",
-      "note": "last-known: happy hour Tue-Fri 2-7 PM, Sat-Sun 10 AM-2 PM (Visit Jacksonville listing). Own site blocked to automated reads. Confirm + find source."
+      "note": "last-known: happy hour Tue-Fri 2-7 PM, Sat-Sun 10 AM-2 PM (Visit Jacksonville listing). Own site still returns 403 to automated reads (Dec 5). Confirm + find source."
     },
     {
       "name": "Salty Pelican Bar & Grill (Fernandina Beach)",
-      "note": "last-known: happy hour Mon-Fri 3-6 PM with shot, draft and wine deals (third-party blog). Not stated on its own site. Confirm + find source."
+      "note": "last-known: weekday happy hour Mon-Fri 3-5 PM, $1 off draft, bottled beer, liquor and wine by the glass (Amelia Island Hotels guide). Own site (thesaltypelicanamelia.com) states no happy hour as of Dec 5. Confirm + find source."
     },
     {
       "name": "Ragtime Tavern (Atlantic Beach)",
-      "note": "last-known: own site lists happy hour Mon-Fri 4-6 PM but no prices or offers. Confirm offers + find source."
+      "note": "last-known: happy hour Mon-Fri 4-6 PM, no offers stated. As of Dec 5, ragtimetavern.com shows unrelated content (domain no longer the restaurant's); do not use it. Find the restaurant's current site."
     },
     {
       "name": "Coop 303 (Atlantic Beach)",
-      "note": "last-known: own site lists happy hour Mon-Fri 4-6 PM (also shown as Mon-Thu) and late happy hour Mon-Fri 8:30 PM-close, no offers stated. Confirm + find source."
+      "note": "last-known: own site lists happy hour Mon-Thu 4-6 PM (also shown as Mon-Fri) and late happy hour Mon-Fri 8:30 PM-close; still no offers stated (Dec 5). Confirm + find source."
     },
     {
       "name": "European Street Cafe (Jacksonville Beach)",
-      "note": "last-known: 22 oz pilsner or 2-for-1 draft happy hour (Visit Jacksonville). Own site points to its loyalty app for specials. Confirm + find source."
+      "note": "last-known: 22 oz pilsner or 2-for-1 draft happy hour (Visit Jacksonville). Own site still points to its loyalty app for daily specials (Dec 5). Confirm + find source."
     },
     {
       "name": "Poe's Tavern (Atlantic Beach)",
-      "note": "last-known: none. Own site blocked to automated reads. Confirm current deal + find source."
+      "note": "last-known: none. Own site returns 403 to automated reads (Dec 5). Confirm current deal + find source."
     },
     {
       "name": "Culhane's Irish Pub (Atlantic Beach)",
-      "note": "last-known: none. Own site blocked to automated reads. Confirm current deal + find source."
+      "note": "last-known: none. Own site returns 403 to automated reads (Dec 5). Confirm current deal + find source."
     },
     {
       "name": "Flying Iguana (Neptune Beach)",
-      "note": "last-known: none. Own site blocked to automated reads. Confirm current deal + find source."
+      "note": "last-known: none. Own site returns 403 to automated reads (Dec 5). Confirm current deal + find source."
     },
     {
       "name": "Salt Life Food Shack (Jacksonville Beach)",
-      "note": "last-known: none. Own site blocked to automated reads. Confirm current deal + find source."
+      "note": "last-known: none. Own site returns 403 to automated reads (Dec 5). Confirm current deal + find source."
     },
     {
       "name": "Kelly Seahorse Ranch / Amelia Island Horseback Riding",
-      "note": "last-known: beach trail rides; no discount stated on ameliaislandhorsebackriding.com. Confirm any standing offer + find source."
+      "note": "last-known: beach trail rides; still no discount stated on ameliaislandhorsebackriding.com (Dec 5). Confirm any standing offer + find source."
     },
     {
       "name": "Amelia River Cruises",
-      "note": "last-known: Black Friday-Cyber Monday sale is 20% off T-shirts and caps only, not tours. Check for a tour discount + find source."
+      "note": "last-known: no tour discount stated on the homepage (Dec 5; site offers a newsletter for discounts). Check for a standing tour discount + find source."
     },
     {
       "name": "Fernandina Beach Golf Club",
-      "note": "last-known: site says lowest tee-time rates are online; no twilight or specific rate posted. Confirm + find source."
+      "note": "last-known: site lists no twilight or specific rate (Dec 5). Confirm + find source."
     },
     {
       "name": "Jacksonville Beach Pier",
-      "note": "last-known: $15 bundle pass for 20 walking entries; $0.50 cash discount per person City page dates these fees from 2023 and points to thejaxpier.com for current pricing. Confirm there."
+      "note": "last-known: $15 bundle pass for 20 walking entries; $0.50 cash discount per person. City page dates these fees from 2023; thejaxpier.com renders by script and could not be read (Dec 5). Confirm there."
+    },
+    {
+      "name": "Cantina Louie (Fernandina Beach)",
+      "note": "lead (Amelia Island Hotels guide): happy hour daily 2-6 PM with margarita specials and half-price appetizers. Own page cantinalouie.com/florida-specials returns 403 to automated reads (Dec 5). Confirm + find source."
+    },
+    {
+      "name": "The Patio at 5th and Ash (Fernandina Beach)",
+      "note": "lead (Amelia Island Hotels guide): daily 3-6 PM half-price beer and wine. Own site says 'daily happy hour specials' but states no offers (Dec 5). Confirm + find source."
+    },
+    {
+      "name": "Tides Pool Bar & Grill at Courtyard Amelia Island",
+      "note": "lead (Amelia Island Hotels guide): daily 5-7 PM, $8 Tito's cocktails, $30 buckets, $8 appetizers. Marriott dining page returns 403 to automated reads (Dec 5). Confirm + find source."
     }
   ]
 }

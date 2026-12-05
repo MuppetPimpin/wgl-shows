@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Cocoa Beach & the Space Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-05",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "2026-12-24",
       "featured": false,
       "source": "https://brevardzoo.org/event/senior-discount/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "",
       "price_chip": "$18"
@@ -31,7 +31,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://brevardzoo.org/visit/discounts/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "321-254-9453",
       "price_chip": "$5 OFF"
@@ -48,7 +48,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cocoabeachkayaking.com/our-tours/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "",
       "price_chip": "$5 OFF"
@@ -65,7 +65,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cocoakayaking.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -81,23 +81,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cocoakayaking.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "https://www.cocoakayaking.com/",
       "phone": "321-415-9183"
     },
     {
       "category": "Adventures",
       "name": "Kennedy Space Center Visitor Complex",
-      "deal": "Year-round senior and military family admission discounts",
-      "details": "The visitor complex states senior and military family admission discounts are available year-round; amounts are not listed on the FAQ page.",
+      "deal": "$5 off military admission + $72 senior (55+) one-day admission",
+      "details": "Military one-day and two-day tickets are $5 off for up to 6 guests per transaction, with ID.me verification or proof of service at will call. Senior one-day ($72) and two-day ($86) tickets for ages 55+ must be purchased at the visitor complex.",
       "town": "Merritt Island",
       "location": "Kennedy Space Center",
       "days": "",
       "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.kennedyspacecenter.com/info/while-youre-here/faqs/",
-      "checked": "2026-11-28",
+      "source": "https://www.kennedyspacecenter.com/info/tickets",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -113,7 +113,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thealibicocktailsandbites.com/menu/happy-hour/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "",
       "price_chip": "HALF-OFF WINE"
@@ -130,7 +130,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.branositaliangrill.com/cocoa-beach-brano-s-italian-grill-happy-hours-specials",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "321-613-2886",
       "price_chip": "50% OFF"
@@ -147,7 +147,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://fireandbloomcoastalkitchen.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -163,23 +163,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fishlipswaterfront.com/events",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "(321) 784-4533"
     },
     {
       "category": "Drinks",
       "name": "Florida's Fresh Grill",
-      "deal": "Happy hour daily 4-6 PM at the bar and patio",
-      "details": "Happy hour includes hand-crafted cocktails such as the cucumber Collins, espresso martini and maple old fashioned; the page lists no prices.",
+      "deal": "Happy hour daily 4-6 PM at the bar and patio: call drinks from $7.25, house wine from $6.75, food from $8.90",
+      "details": "Happy hour runs every day from 4 to 6 PM at the bar and on the patio.",
       "town": "Cocoa Beach",
       "location": "2039 N Atlantic Ave",
       "days": "Daily",
       "hours": "4-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://floridasfreshgrill.com/",
-      "checked": "2026-11-28",
+      "source": "https://floridasfreshgrill.com/happy-hour/",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -195,7 +195,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.frigateswaterfront.com/melbourne",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "",
       "price_chip": "$3 BEER"
@@ -212,7 +212,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.longdoggers.com/menu/beverage-menu-cocoa-beach/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -228,7 +228,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.megomalleys.com/event/happiest-o-hours/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "(321) 952-5510",
       "price_chip": "$3 GUINNESS"
@@ -245,7 +245,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.sharkpitgrill.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -261,7 +261,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.squidlipsgrill.com/melbourne-weekly-specials/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "",
       "price_chip": "HALF OFF"
@@ -278,7 +278,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://timeoutplussportsbar.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -294,7 +294,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.branositaliangrill.com/cocoa-beach-brano-s-italian-grill-happy-hours-specials",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "321-613-2886",
       "price_chip": "$19.50"
@@ -311,7 +311,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cajunsoulbistro.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "",
       "price_chip": "$1 WINGS"
@@ -328,7 +328,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.longdoggers.com/news-item/happy-hour-food-specials/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "https://www.longdoggers.com/",
       "phone": ""
     },
@@ -344,10 +344,27 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rustysseafood.com/menu/index",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "321-783-2033",
       "price_chip": "$14"
+    },
+    {
+      "category": "Food",
+      "name": "Sandbar Sports Grill",
+      "deal": "Half-price tacos Tue + half-price 1/2 lb peel-and-eat shrimp Mon, after 4 PM",
+      "details": "Other specials after 4 PM: free 1 lb of wings with any draft pitcher Wednesday, an 18-inch pizza for the price of a 12-inch Thursday, and 1 lb crab legs at half off market price Friday.",
+      "town": "Cocoa Beach",
+      "location": "4301 Ocean Beach Blvd",
+      "days": "Mon-Fri",
+      "hours": "After 4 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.sandbarsportsgrill.net/daily-specials",
+      "checked": "2026-12-05",
+      "link": "",
+      "phone": "",
+      "price_chip": "HALF OFF"
     },
     {
       "category": "Food",
@@ -361,7 +378,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.squidlipsgrill.com/melbourne-weekly-specials/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "",
       "price_chip": "$6.99"
@@ -378,7 +395,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thefatsnook.com/menu",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "",
       "price_chip": "HALF OFF"
@@ -395,7 +412,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://timeoutplussportsbar.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "",
       "price_chip": "$8.95"
@@ -404,11 +421,7 @@
   "pending": [
     {
       "name": "Coconuts on the Beach",
-      "note": "last-known: happy hour Mon-Fri 4-7 PM and 11 PM-close (vibeanddine.com). Own drink menu PDF shows only souvenir-glass refills ($12 beer, $6 refills). Confirm current deal + find source. Homepage checked 2026-11-28: no happy hour listed."
-    },
-    {
-      "name": "Sandbar Sports Grill",
-      "note": "last-known: happy hour 2-5 PM, daily specials on Facebook (vibeanddine.com). Confirm current deal + find source. sandbarcocoabeach.com did not respond on 2026-11-28."
+      "note": "last-known: happy hour Mon-Fri 4-7 PM and 11 PM-close (vibeanddine.com). Own drink menu PDF shows only souvenir-glass refills. Menus & Music page checked 2026-12-05: no happy hour listed. Confirm current deal + find source."
     },
     {
       "name": "Salty Sisters",
@@ -416,11 +429,11 @@
     },
     {
       "name": "Squid Lips (Cocoa Beach)",
-      "note": "last-known: own weekly specials page (squidlipsgrill.com/cocoa-beach-weekly-specials/) still lists daily drink happy hour Mon-Sun 3-6 PM and weekly specials ($15.99 Mon fish and chips, $15.99 Tue shrimp, $20.99 Thu prime rib), but Visit Space Coast said it was temporarily closed with a December reopening target; reopening not confirmed as of 2026-11-28. Confirm reopening + current deal."
+      "note": "Own Cocoa Beach page still shows 'TEMPORARILY CLOSED' (checked 2026-12-05). Weekly specials page lists daily drink happy hour Mon-Sun 3-6 PM, $15.99 Mon double fish and chips, $15.99 Tue Mountain of Shrimp, 25% off burgers Wed, $20.99 Thu prime rib (after 4 PM, beverage purchase required, dine-in). Promote once reopening is confirmed."
     },
     {
       "name": "Boardwalk Bar / Riki Tiki Tavern (Westgate Cocoa Beach Pier)",
-      "note": "last-known: Riki Tiki happy hour Mon-Fri 4-7 PM (vibeanddine.com); pier dining page (2026-11-28) says only 'home of the best happy hour on Cocoa Beach' with no details. Confirm current deal + find source."
+      "note": "last-known: Riki Tiki happy hour Mon-Fri 4-7 PM (vibeanddine.com). Pier dining page and Boardwalk menu page (2026-12-05) say only 'home of the best happy hour on Cocoa Beach' with no days, hours or prices. Confirm current deal + find source."
     },
     {
       "name": "Ryan's Pizza and Pub (Cocoa Village)",
@@ -432,19 +445,23 @@
     },
     {
       "name": "Andretti Thrill Park",
-      "note": "andrettithrillpark.com/special-offers/ returned Cloudflare 522 on 2026-11-24 and again on 2026-11-28."
+      "note": "andrettithrillpark.com returned Cloudflare 522 on 2026-11-24 and 2026-11-28; robots.txt unreachable on 2026-12-05 (unlimited all-day pass page exists but could not be read)."
     },
     {
-      "name": "Cocoa Kayaking (GIVETHANKS code)",
-      "note": "Banner still shows GIVETHANKS for 20% off all guided tours on 2026-11-28, with no end date stated. Keep out until an end date is posted."
+      "name": "Cocoa Kayaking (HOLIDAY code)",
+      "note": "GIVETHANKS banner replaced by promo code HOLIDAY for 20% off all guided tours (2026-12-05), no end date stated. Keep out until an end date is posted."
     },
     {
       "name": "Grills Seafood Deck & Tiki Bar (Port Canaveral)",
-      "note": "grillsseafood.com/happy-hour/ (2026-11-28) says only 'Visit us during Happy Hour at any of our Locations! Prices current as of 6/21/2024', no days, hours or prices; $10 Taco Tuesdays post is dated 2014. Confirm current deal + find source."
+      "note": "grillsseafood.com/happy-hour/ (rechecked 2026-12-05) says only 'Visit us during Happy Hour at any of our Locations! Prices current as of 6/21/2024', no days, hours or prices. Confirm current deal + find source."
     },
     {
       "name": "Island Time Marina / Jonathan's Pub / Sunset Waterfront Cafe",
       "note": "last-known: happy hours listed on vibeanddine.com (Island Time Mon-Fri 11-6; Jonathan's daily 4-7; Sunset daily 4-7). Guessed own-site domains did not respond on 2026-11-28. Confirm current deal + find source. (Brano's confirmed and moved to deals 2026-11-28.)"
+    },
+    {
+      "name": "Florida's Seafood Bar & Grill",
+      "note": "Own homepage (2026-12-05) gives conflicting happy hour times (Mon-Sat 11:30 AM-6 PM and Sun 1-6 PM at the bar vs. 'daily 2-for-1 cocktails at the oyster bar from open to 7 p.m.'). 480 W Cocoa Beach Causeway. Confirm which is current before listing."
     }
   ]
 }
