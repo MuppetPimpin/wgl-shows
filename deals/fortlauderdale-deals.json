@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Fort Lauderdale. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-05",
   "deals": [
     {
       "category": "Adventures",
@@ -14,23 +14,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://bonnethouse.org/hours-admission/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
     {
       "category": "Adventures",
       "name": "Museum of Discovery and Science",
-      "deal": "South Florida resident adult pass $26.50 online (vs $29.50)",
-      "details": "Broward, Miami-Dade and Palm Beach residents with photo ID pay $20 per child and $24.50 per senior online. Open Mon-Sat 10 AM-5 PM, Sun 12-5 PM.",
+      "deal": "Free general admission for Bank of America cardholders, first full weekend of each month",
+      "details": "Show a Bank of America, Merrill or U.S. Trust credit or debit card and photo ID at the box office. Excludes ticketed special exhibitions; next dates Jan 2-3, 2027.",
       "town": "Fort Lauderdale",
       "location": "Fort Lauderdale · 401 SW 2nd St",
-      "days": "Daily",
-      "hours": "Mon-Sat 10 AM-5 PM, Sun 12-5 PM",
+      "days": "First full weekend",
+      "hours": "Sat 10 AM-5 PM, Sun 12-5 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://mods.org/tickets/",
-      "checked": "2026-11-28",
+      "source": "https://mods.org/ways-to-save/",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -38,15 +38,15 @@
       "category": "Adventures",
       "name": "NSU Art Museum Fort Lauderdale",
       "deal": "Free admission on the first Thursday of every month, 11 AM-7 PM",
-      "details": "Regular adult admission is $16. Children 12 and under and students ages 13-17 are always free.",
+      "details": "Part of the museum's Sunny Days/Starry Nights program, with extended hours. Closed Mondays.",
       "town": "Fort Lauderdale",
       "location": "Fort Lauderdale · 1 E Las Olas Blvd",
       "days": "First Thursday",
       "hours": "11 AM-7 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://nsuartmuseum.org/visit/hours-admission/",
-      "checked": "2026-11-28",
+      "source": "https://nsuartmuseum.org/event",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -62,9 +62,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://parks.pompanobeachfl.gov/fisher-family-pier/pier-information",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "954-532-9724"
+    },
+    {
+      "category": "Adventures",
+      "name": "Sea Experience",
+      "deal": "$5 off adult and $3 off child glass-bottom boat and snorkel tickets with a cruise ship boarding pass",
+      "details": "Show a cruise ship boarding pass. Not valid with other discounts; $10 off two-tank scuba and Discover Scuba trips also applies.",
+      "town": "Fort Lauderdale",
+      "location": "Fort Lauderdale",
+      "days": "Daily",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://seaxp.com/?p=2775",
+      "checked": "2026-12-05",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Adventures",
@@ -78,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://watertaxi.com/frequently-asked-questions",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "954-467-6677"
     },
@@ -94,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://americansocialbar.com/las-olas/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -102,7 +118,7 @@
       "category": "Drinks",
       "name": "Aruba Beach Cafe",
       "deal": "$3 domestic and draft beers, $4 house wines, $5 well drinks, weekdays 4-7 PM",
-      "details": "Happy hour is at the bar. Specialty drinks such as the house margarita are $5 and house martinis $8.",
+      "details": "Specialty drinks such as the house margarita are $5 and house martinis $8. The cafe's site lists happy hour as weekdays on one page and seven days a week on another.",
       "town": "Lauderdale-by-the-Sea",
       "location": "Lauderdale-by-the-Sea · 1 Commercial Blvd",
       "days": "Mon-Fri",
@@ -110,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.arubabeachcafe.com/whats-going-on/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -126,23 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://eatbaresco.com/happy-hour-lauderdale-by-the-sea/",
-      "checked": "2026-11-28",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Drinks",
-      "name": "Bo's Beach",
-      "deal": "$5 domestic drafts, $7 well drinks, $8 house wines, Mon-Fri 3-6 PM",
-      "details": "Bar only. Import drafts are $6 and signature cocktails $12.",
-      "town": "Fort Lauderdale",
-      "location": "Fort Lauderdale · 600 Seabreeze Blvd",
-      "days": "Mon-Fri",
-      "hours": "3-6 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://bosbeach.com/menu/happy-hour-and-bar-bites/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://casasensei.com/happenings/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -174,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://elcaminoftlauderdale.com/late-night-happy-hour/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -182,7 +182,7 @@
       "category": "Drinks",
       "name": "Flanigan's Seafood Bar & Grill",
       "deal": "Discounted beer, wine and liquor, daily 11 AM-7 PM and 9 PM-close",
-      "details": "Excludes pitchers and bottles of wine. Dine-in only; hours may vary by location.",
+      "details": "Excludes pitchers and bottles of wine. Dine-in only; deals may vary by location.",
       "town": "Fort Lauderdale",
       "location": "Fort Lauderdale · several Broward locations",
       "days": "Daily",
@@ -190,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.flanigans.net/specials",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -206,23 +206,39 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.galuppis.com/restaurant/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
-      "name": "Golden Lyon Vintage Pub",
-      "deal": "Half-price drinks and select items, daily 3-7 PM",
-      "details": "Daily happy hour includes half-price items such as house-smoked fish dip and Margherita pizza. The pub is inside the Riverside Hotel.",
-      "town": "Fort Lauderdale",
-      "location": "Fort Lauderdale · Riverside Hotel, Las Olas",
+      "name": "Mai-Kai",
+      "deal": "50% off drinks at happy hour, daily until 7 PM",
+      "details": "Happy hour is at the Molokai and Bora Bora bars. The restaurant's site lists it as 4-7 PM in one place and 5-7 PM in another.",
+      "town": "Oakland Park",
+      "location": "Oakland Park",
       "days": "Daily",
-      "hours": "3-7 PM",
+      "hours": "4-7 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.riversidehotel.com/golden-lyon-vintage-pub.html",
-      "checked": "2026-11-28",
+      "source": "https://maikai.com/",
+      "checked": "2026-12-05",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Ocean Prime",
+      "deal": "$5 off signature cocktails and lounge menu, $10 select wines by the glass, weekdays 4-6 PM",
+      "details": "Happy hour is in the lounge. The restaurant is on the Intracoastal by the Las Olas Bridge.",
+      "town": "Fort Lauderdale",
+      "location": "Fort Lauderdale · Las Olas Bridge",
+      "days": "Mon-Fri",
+      "hours": "4-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://ocean-prime.com/locations-menus/fort-lauderdale/frequently-asked-questions/",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -238,7 +254,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.shooterswaterfront.com/events/happy-hour",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Truluck's",
+      "deal": "50% off handcrafted cocktails, spirits and wines by the glass at the bar",
+      "details": "Happy hour is Sun 4-9 PM, Mon-Thu 4-10 PM and Fri-Sat 4-6:30 PM, in the bar only.",
+      "town": "Fort Lauderdale",
+      "location": "Fort Lauderdale Beach · 701 N Fort Lauderdale Beach Blvd",
+      "days": "Daily",
+      "hours": "Sun 4-9 PM, Mon-Thu 4-10 PM, Fri-Sat 4-6:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://trulucks.com/locations/fort-lauderdale-florida/",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -254,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.arubabeachcafe.com/whats-going-on/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -270,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.flanigans.net/specials",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -286,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.galuppis.com/restaurant/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -294,7 +326,7 @@
       "category": "Food",
       "name": "Kaluz Restaurant",
       "deal": "Happy hour small bites $5-$10, Mon-Fri 3-6 PM",
-      "details": "Meatball slider and smoked salmon dip are $5, coco shrimp and crab cake slider $10. Draft beers are $5 and specialty cocktails $3 off, at the bar and lounge.",
+      "details": "Meatball slider and smoked salmon dip are $5, coco shrimp and crab cake slider $10, calamari $9. Served at the inside and outside bar and lounge; draft beers are $5.",
       "town": "Fort Lauderdale",
       "location": "Fort Lauderdale",
       "days": "Mon-Fri",
@@ -302,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kaluzrestaurant.com/kaluz-fort-lauderdale/ftl-happy-hour/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "954-772-2209"
     },
@@ -318,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.oceanicpompano.com/events/happy-hour-on-the-ocean",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -334,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.roccostacos.com/news-item/happy-hour-fort-lauderdale-las-olas/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -342,7 +374,7 @@
       "category": "Food",
       "name": "Shooters Waterfront",
       "deal": "$10 happy hour bar bites, weekdays 4-7 PM",
-      "details": "Calamari, guava-chili wings, coconut shrimp, smoked fish dip and Margherita flatbread are $10; chicken pesto flatbread is $12.",
+      "details": "Calamari, guava-chili wings, coconut shrimp, smoked fish dip, Margherita flatbread and short rib crostini are $10; chicken pesto flatbread is $12.",
       "town": "Fort Lauderdale",
       "location": "Fort Lauderdale · 3033 NE 32nd Ave",
       "days": "Mon-Fri",
@@ -350,7 +382,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.shooterswaterfront.com/events/happy-hour",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Truluck's",
+      "deal": "50% off oysters at happy hour in the bar",
+      "details": "Happy hour is Sun 4-9 PM, Mon-Thu 4-10 PM and Fri-Sat 4-6:30 PM, in the bar only.",
+      "town": "Fort Lauderdale",
+      "location": "Fort Lauderdale Beach · 701 N Fort Lauderdale Beach Blvd",
+      "days": "Daily",
+      "hours": "Sun 4-9 PM, Mon-Thu 4-10 PM, Fri-Sat 4-6:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://trulucks.com/locations/fort-lauderdale-florida/",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     }
@@ -382,11 +430,19 @@
     },
     {
       "name": "Jungle Queen Riverboat",
-      "note": "last-known: 10% military and first-responder discount. Discount page not read."
+      "note": "last-known: 10% military and first-responder discount. Own sightseeing page lists no discount. 2026-12-05"
     },
     {
-      "name": "Mai-Kai",
-      "note": "last-known: 50% off drinks daily 4-7 PM. Not checked."
+      "name": "Bo's Beach",
+      "note": "last-known: $5 domestic drafts, $7 well drinks, $8 house wines, Mon-Fri 3-6 PM, bar only. Happy hour page could not be read (site robots error); beverage menu lists no prices. 2026-12-05"
+    },
+    {
+      "name": "Golden Lyon Vintage Pub",
+      "note": "last-known: half-price drinks and select items, daily 3-7 PM. Riverside Hotel dining page lists no Golden Lyon happy hour; old pub page not reachable. 2026-12-05"
+    },
+    {
+      "name": "Museum of Discovery and Science (resident pass)",
+      "note": "last-known: South Florida resident adult pass $26.50 online (vs $29.50), $20 child, $24.50 senior. Tickets page not reachable; ways-to-save and ticketing pages give no resident prices. 2026-12-05"
     }
   ]
 }

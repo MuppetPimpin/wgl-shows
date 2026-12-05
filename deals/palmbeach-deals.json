@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Palm Beaches. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-28",
+  "updated": "2026-12-05",
   "deals": [
     {
       "category": "Adventures",
@@ -13,8 +13,8 @@
       "hours": "10 AM-4:30 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.buschwildlife.org/plan-your-visit",
-      "checked": "2026-11-28",
+      "source": "https://www.buschwildlife.org/visit-us",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -30,39 +30,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.coxsciencecenter.org/community-engagement-accessibility",
-      "checked": "2026-11-28",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Adventures",
-      "name": "Jupiter Inlet Lighthouse & Museum",
-      "deal": "Free admission for U.S. veterans during November",
-      "details": "Includes lighthouse climbs and exhibits. Open Tuesday-Sunday 10 AM-4 PM; regular adult admission is $15.",
-      "town": "Jupiter",
-      "location": "Jupiter · 500 Captain Armour's Way",
-      "days": "Tue-Sun",
-      "hours": "10 AM-4 PM",
-      "valid_through": "2026-11-30",
-      "featured": false,
-      "source": "https://www.jupiterlighthouse.org/plan/hours-ticket-prices-directions-include-special-notices/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
     {
       "category": "Adventures",
       "name": "Jupiter Outdoor Center",
-      "deal": "Triple Trek Value bundle: $75 per person ($10 savings)",
-      "details": "Includes a 2-hour kayak rental at Riverbend Park, a half-hour Love Street boat cruise and a 2-hour beach cruiser rental at Halpatiokee Park in Stuart.",
+      "deal": "20% off Wild & Scenic Loxahatchee River tours with code WS20",
+      "details": "Code is valid through Dec 31, 2026 for tours booked through May 15, 2027. Gift cards are also 20% off with code GC20.",
       "town": "Jupiter",
-      "location": "Jupiter · 9060 W Indiantown Rd",
+      "location": "Jupiter · Riverbend Park",
       "days": "",
       "hours": "",
-      "valid_through": "",
+      "valid_through": "2026-12-31",
       "featured": false,
-      "source": "https://www.jupiteroutdoorcenter.com/triple-adventure-bundle-three-experiences-one-epic-journey/",
-      "checked": "2026-11-28",
+      "source": "https://www.jupiteroutdoorcenter.com/holiday-aventures/",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -77,8 +61,8 @@
       "hours": "10 AM-5 PM weekdays, 9 AM-5 PM weekends",
       "valid_through": "",
       "featured": false,
-      "source": "https://marinelife.org/plan-your-visit/",
-      "checked": "2026-11-28",
+      "source": "https://marinelife.org/visit/",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -93,8 +77,8 @@
       "hours": "9 AM-4 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://visitmanateelagoon.com/visit/",
-      "checked": "2026-11-28",
+      "source": "https://visitmanateelagoon.com/visit",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -109,8 +93,8 @@
       "hours": "Until 10 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.norton.org/event-series/art-after-dark",
-      "checked": "2026-11-28",
+      "source": "https://norton.org/programs/art-after-dark",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -118,15 +102,15 @@
       "category": "Adventures",
       "name": "Norton Museum of Art",
       "deal": "Free admission for West Palm Beach residents every Saturday",
-      "details": "General admission is otherwise $18. Children 12 and under are always free. Saturday hours are 10 AM-5 PM.",
+      "details": "General admission is otherwise $20. Children 12 and under are always free. Saturday hours are 10 AM-5 PM.",
       "town": "West Palm Beach",
       "location": "West Palm Beach · 1450 S Dixie Hwy",
       "days": "Sat",
       "hours": "10 AM-5 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.norton.org/visit/hours-admission",
-      "checked": "2026-11-28",
+      "source": "https://norton.org/visit/hours-admission",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -142,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.palmbeachzoo.org/military-discount",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -158,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.barcapriwpb.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -174,15 +158,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.barcapriwpb.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
       "name": "Deck 84",
-      "deal": "$6 house spirits, beers and seltzers; half off signature cocktails, Mon-Fri 3-6 PM",
-      "details": "At the bar and high tops, dine-in only, not on holidays. Food includes $5 mojo pork tacos and $9 smoked fish dip.",
+      "deal": "$6 house spirits, beers and seltzers; half off signature cocktails and premium spirits $16 or less, Mon-Fri 3-6 PM",
+      "details": "At the bar and high tops; food is dine-in only; not valid on holidays. Food includes $5 mojo pork tacos and $9 smoked fish dip.",
       "town": "Delray Beach",
       "location": "Delray Beach · 840 E Atlantic Ave",
       "days": "Mon-Fri",
@@ -190,7 +174,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.deck84.com/menu/happy-hour/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "KYMA",
+      "deal": "$10 house wines and $7 beers, Tue-Fri 3:30-6:30 PM",
+      "details": "House wines are rosé, Sauvignon Blanc, Pinot Noir and Prosecco; beers include Mythos, Fix, Heineken and Lagunitas IPA.",
+      "town": "West Palm Beach",
+      "location": "West Palm Beach · 151 N Olive Ave",
+      "days": "Tue-Fri",
+      "hours": "3:30-6:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.kymarestaurants.com/menu/happy-hour-west-palm/",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -206,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lynoras.com/event/happy-hour/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "(561) 899-3117"
     },
@@ -214,7 +214,7 @@
       "category": "Drinks",
       "name": "Meat Market Palm Beach",
       "deal": "$12 Veuve Clicquot Brut and $12 Tito's vodka martini, daily 4-7 PM",
-      "details": "Happy hour also has a menu of specially priced dishes. On Tuesdays happy hour starts at 4 PM at the bar and lounge.",
+      "details": "Happy hour also has a menu of specially priced dishes.",
       "town": "Palm Beach",
       "location": "Palm Beach · 191 Bradley Pl",
       "days": "Daily",
@@ -222,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.meatmarket.net/news-item/happy-hour-palm-beach/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "561-354-9800"
     },
@@ -238,23 +238,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.roccostacos.com/news-item/happy-hour-west-palm-beach/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
       "name": "The Beacon",
-      "deal": "Half-priced drinks plus food specials, daily 4-6 PM",
-      "details": "Located on the waterfront at Jupiter Inlet Village.",
+      "deal": "Half-price beer, wine, spirits and craft cocktails, Mon-Fri 4-6 PM at the bar",
+      "details": "Bar-only happy hour. Food includes $2 shrimp and oysters and a $12 smash burger.",
       "town": "Jupiter",
       "location": "Jupiter · Jupiter Inlet Village (Love Street)",
-      "days": "Daily",
+      "days": "Mon-Fri",
       "hours": "4-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.lovestreetjupiter.com/event/happy-hour-at-the-beacon/",
-      "checked": "2026-11-28",
+      "source": "https://www.thebeaconjupiter.com/menu/happy-hour/",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "561-532-3280"
     },
@@ -270,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.twogeorgesrestaurant.com/boynton/events-specials",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "(561) 736-2717"
     },
@@ -286,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bostonsonthebeach.com/daily-features",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -302,23 +302,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bostonsonthebeach.com/daily-features",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
     {
       "category": "Food",
-      "name": "Hullabaloo",
-      "deal": "Half-off pizza, Mon-Fri 4-7 PM",
-      "details": "Happy hour runs daily 4-7 PM; the half-off pizza deal is weekdays only.",
-      "town": "West Palm Beach",
-      "location": "West Palm Beach · 517 Clematis St",
-      "days": "Mon-Fri",
-      "hours": "4-7 PM",
+      "name": "Boston's on the Beach",
+      "deal": "$2 sliders and $25 High Noon buckets (5), Fridays",
+      "details": "Weekly Friday feature. Restaurant hours are 11 AM to 9 PM daily.",
+      "town": "Delray Beach",
+      "location": "Delray Beach · 40 S Ocean Blvd",
+      "days": "Fri",
+      "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://sub-culture.org/locations/hullabaloo/",
-      "checked": "2026-11-28",
+      "source": "https://www.bostonsonthebeach.com/daily-features",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -334,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.luckyshuckjupiter.com/menu/happy-hour/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "561-532-3331"
     },
@@ -342,15 +342,15 @@
       "category": "Food",
       "name": "Lynora's",
       "deal": "Meatball Monday: $3 meatballs, $12 Margherita pizza and $8 classic martini",
-      "details": "Dine-in only at the West Palm Beach location.",
+      "details": "Monday feature at the West Palm Beach location.",
       "town": "West Palm Beach",
       "location": "West Palm Beach · 207 Clematis St",
       "days": "Mon",
       "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.lynoras.com/location/lynoras-west-palm-beach/",
-      "checked": "2026-11-28",
+      "source": "https://www.lynoras.com/west-palm-beach-weekly-features/",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "(561) 899-3117"
     },
@@ -358,7 +358,7 @@
       "category": "Food",
       "name": "Rocco's Tacos & Tequila Bar",
       "deal": "Taco Tuesday: $27.99 all-you-can-eat tacos, open to close",
-      "details": "Tuesday also brings $7 house margaritas, $5 beers and $27 house margarita pitchers. A DJ plays from 8 PM to close.",
+      "details": "Tuesday also brings $7 house margaritas, $5 beers and $27 house pitchers. Dine-in only; a DJ plays from 8 PM to close.",
       "town": "West Palm Beach",
       "location": "West Palm Beach · 224 Clematis St",
       "days": "Tue",
@@ -366,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.roccostacos.com/news-item/taco-tuesday-west-palm-beach/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": ""
     },
@@ -374,7 +374,7 @@
       "category": "Food",
       "name": "Two Georges Waterfront Grille",
       "deal": "Early bird entrees $17.99-$19.99, Mon-Fri 2-5:30 PM",
-      "details": "Choices include Florida mahi mahi ($18.99), fish and chips ($17.99), coconut shrimp ($17.99) and shrimp scampi ($19.99). Excludes holidays and events.",
+      "details": "Choices include Florida mahi mahi ($18.99), Atlantic salmon ($18.99), fish and chips ($17.99), coconut shrimp ($17.99) and shrimp scampi ($19.99). Excludes holidays and events.",
       "town": "Boynton Beach",
       "location": "Boynton Beach · Boynton Harbor waterfront",
       "days": "Mon-Fri",
@@ -382,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.twogeorgesrestaurant.com/menu-boynton?menu=boynton-early-bird-menu",
-      "checked": "2026-11-28",
+      "checked": "2026-12-05",
       "link": "",
       "phone": "(561) 736-2717"
     }
@@ -390,19 +390,19 @@
   "pending": [
     {
       "name": "E.R. Bradley's",
-      "note": "last-known: $6 wells, $4 beers, $8 wines, $8 bar snacks, Mon-Thu 4-6:30 PM (aggregator; own menu is an image). Confirm + find source."
+      "note": "last-known: $6 wells, $4 beers, $8 wines, $8 bar snacks, Mon-Thu 4-6:30 PM (Downtown WPB happy hour list). Own happy hour page shows the menu only as an image. 2026-12-05"
     },
     {
       "name": "Batch Local Kitchen",
-      "note": "last-known: half-off appetizers, $6 drinks, Mon-Fri 3-7 PM (aggregator). Site not read."
+      "note": "last-known: half-off appetizers at the bar, $6 select beers, wines, cocktails, Mon-Fri 3-7 PM, Sat-Sun 4-6 PM (Downtown WPB happy hour list). Own location and FAQ pages say daily happy hour but give no items or prices. 2026-12-05"
     },
     {
       "name": "Avocado Grill",
-      "note": "last-known: 2-for-1 drinks and 50% off small plates, Mon-Fri 4-6 PM (aggregator). Site not read."
+      "note": "last-known: 2-for-1 drinks and 50% off small plates, Mon-Fri 4-6 PM at the bar (Downtown WPB happy hour list). Own weekly specials page shows flyers as images only. 2026-12-05"
     },
     {
       "name": "Rivales",
-      "note": "last-known: $6 margaritas, $4 Mexican beers, daily 4-7 PM. Own site gives no details."
+      "note": "last-known: $6 classic margaritas, $4 Mexican beers, daily 4-7 PM; $5 house margaritas Mon 4-6 PM (Downtown WPB happy hour list). Own homepage gives no details; specials page not read. 2026-12-05"
     },
     {
       "name": "Roxy's Pub",
@@ -427,6 +427,14 @@
     {
       "name": "Benny's on the Beach",
       "note": "early bird Mon-Fri 7-9 AM on own site, no items or prices."
+    },
+    {
+      "name": "Jupiter Outdoor Center (Triple Trek bundle)",
+      "note": "last-known: Triple Trek Value bundle $75 per person ($10 savings): 2-hour Riverbend Park kayak rental, half-hour Love Street boat cruise, 2-hour beach cruiser rental. Bundle page failed to load and the holiday deals page does not mention it. 2026-12-05"
+    },
+    {
+      "name": "Hullabaloo",
+      "note": "last-known: half-off pizza Mon-Fri 4-7 PM. Own page (sub-culture.org/hullabaloo/) lists hours and brunch but no happy hour. 2026-12-05"
     }
   ]
 }
