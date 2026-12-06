@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for San Diego. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.belmontpark.com/park-promotions",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://aquarium.ucsd.edu/visit/discounts-and-offers",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "2026-12-14",
       "featured": false,
       "source": "https://hoteldel.com/events/skating",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mcasd.org/visit/mcasd",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -78,7 +78,7 @@
       "valid_through": "2026-12-31",
       "featured": false,
       "source": "https://www.sandiego.gov/torrey-pines/course-fees",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://wheelfunrentals.com/ca/coronado/coronado-island/discounts/2nd-hour-free",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -110,7 +110,39 @@
       "valid_through": "",
       "featured": false,
       "source": "https://firehousepb.com/happy-hour/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "George's at the Cove",
+      "deal": "Half off draft beers + $10 cocktails, Mon-Fri 2-5 PM",
+      "details": "Happy hour Monday to Friday, 2 to 5 PM, in the Ocean Terrace and Level2 bar areas: half off all draft beers and $10 featured cocktails.",
+      "town": "La Jolla",
+      "location": "La Jolla · Prospect St",
+      "days": "Mon-Fri",
+      "hours": "2-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.georgesatthecove.com/little-luxuries-menu",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Hennessey's Tavern La Jolla",
+      "deal": "$7 lemonades and margaritas, $9 jumbo drafts, $8 snacks, Mon-Fri 4-7 PM",
+      "details": "Happy hour Monday to Friday, 4 to 7 PM.",
+      "town": "La Jolla",
+      "location": "La Jolla",
+      "days": "Mon-Fri",
+      "hours": "4-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.hennesseystavern.com/happy-hour",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -126,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ilfornaio.com/coronado/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -142,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pillboxtavern.com/solana-beach-north-rios-pillbox-tavern-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -158,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://crackshack.com/cluck-yeah-pb-its-happy-hour-time/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -174,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thegrassskirt.com/happy-hour/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -190,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thelocalpb.com/menus/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -206,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.wonderlandob.com/menus/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -222,7 +254,39 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cannonballsd.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Duke's La Jolla",
+      "deal": "Taco Tuesday: two tacos with chips & salsa $14, $5 Estrella Jalisco, $10 Duke's margarita",
+      "details": "Taco night all night Tuesdays in the upstairs Barefoot Bar, from 3 PM to close.",
+      "town": "La Jolla",
+      "location": "La Jolla · Barefoot Bar",
+      "days": "Tue",
+      "hours": "3 PM-close",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.dukeslajolla.com/wp-content/uploads/2026/01/26_TS_DLJ_Taco-Tuesday_JAN21.pdf",
+      "checked": "2026-12-06",
+      "link": "https://www.dukeslajolla.com/menus/",
+      "phone": "(858) 454-5888"
+    },
+    {
+      "category": "Food",
+      "name": "George's at the Cove",
+      "deal": "Little Luxuries menu: $18 pairings like a cheeseburger + draft beer, daily 2-5 PM",
+      "details": "Served every day from 2 to 5 PM in the Ocean Terrace and Level2 bar areas, with $18 pairings such as a BBQ bacon cheeseburger with any draft beer or a shrimp roll with a glass of Chardonnay.",
+      "town": "La Jolla",
+      "location": "La Jolla · Prospect St",
+      "days": "Daily",
+      "hours": "2-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.georgesatthecove.com/little-luxuries-menu",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -238,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lilpiggyscoronado.com/coronado-san-diego-lil-piggy-s-bar-b-q-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -254,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://maverickssd.com/specials/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -270,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.southbeachob.com/san-diego-ocean-beach-south-beach-bar-and-grill-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -286,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.wheatandwater.com/happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -302,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.worldfamouspb.com/san-diego-pacific-beach-world-famous-pb-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     }

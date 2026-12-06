@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Monterey, Carmel & Santa Cruz. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.carmelcalifornia.com/carmel-by-the-sea-wine-walk/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.montereyart.org/visit",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 372-5477"
     },
@@ -46,9 +46,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pgmuseum.org/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 648-5716"
+    },
+    {
+      "category": "Adventures",
+      "name": "Santa Cruz Museum of Natural History",
+      "deal": "Free admission for everyone on the First Friday of every month",
+      "details": "Free admission on the First Friday of each month (Friday hours 11 AM to 4 PM). Youth under 18 are always free; adults are otherwise $5.",
+      "town": "Santa Cruz",
+      "location": "Seabright · 1305 E Cliff Dr",
+      "days": "First Friday",
+      "hours": "11 AM-4 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.santacruzmuseum.org/visit/",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": "(831) 420-6115"
     },
     {
       "category": "Drinks",
@@ -62,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ilfornaio.com/carmel-menus/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -78,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavillecapitola.com/new-page",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 476-2263"
     },
@@ -94,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.montrio.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 648-8880"
     },
@@ -110,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.peterbsbrewpub.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 649-2699"
     },
@@ -126,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.crowsnest-santacruz.com/santa-cruz-the-crows-nest-menus-breakwater-happy-hour-upstairs",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 476-4560"
     },
@@ -142,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sardinefactory.com/menus/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 373-3775"
     },
@@ -158,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.vesuviocarmel.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 625-1766"
     },
@@ -174,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://zeldasonthebeach.com/capitola-capitola-village-zelda-s-on-the-beach-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 475-4900"
     },
@@ -190,14 +206,14 @@
       "valid_through": "",
       "featured": false,
       "source": "https://beachhousepg.com/menus/sunset",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 375-2345"
     },
     {
       "category": "Food",
       "name": "Johnny's Harborside",
-      "deal": "Happy hour pricing on oysters, burgers, tacos & local drafts, daily 3-5 PM",
+      "deal": "Happy hour pricing on oysters, burgers, tacos & local drafts, Tue-Sun 3-5 PM",
       "details": "Happy hour every day the restaurant is open (closed Mondays), 3 to 5 PM, dine-in only and not on holidays.",
       "town": "Santa Cruz",
       "location": "Santa Cruz Harbor · 493 Lake Ave",
@@ -206,9 +222,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.johnnysharborside.com/menu-blog/xd4ku8dl727opd4eg5svavygzlfnj8",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 479-3430"
+    },
+    {
+      "category": "Food",
+      "name": "Lalla Oceanside Grill",
+      "deal": "Happy hour Sun-Thu 3 PM-close: $3 oysters (2 minimum) and bar bites",
+      "details": "Happy hour Sunday to Thursday, 3 PM to close, in the bar and patio only, with $3 Miyagi oysters (two-order minimum) and bar bites.",
+      "town": "Monterey",
+      "location": "Cannery Row · 654 Cannery Row",
+      "days": "Sun-Thu",
+      "hours": "3 PM-close",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.lallagrill.com/happy-hour/",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": "831-324-0891"
     },
     {
       "category": "Food",
@@ -222,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.crowsnest-santacruz.com/santa-cruz-the-crows-nest-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 476-4560"
     },
@@ -238,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sardinefactory.com/menus/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 373-3775"
     },
@@ -254,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.woodstockspizza.com/locations/santa-cruz/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -270,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://zeldasonthebeach.com/capitola-capitola-village-zelda-s-on-the-beach-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(831) 475-4900"
     }

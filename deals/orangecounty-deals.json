@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Orange County beaches. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://danawharf.com/1-2-price-tuesdays-whale-watching/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://danawharf.com/",
       "phone": ""
     },
@@ -30,9 +30,25 @@
       "valid_through": "2026-12-31",
       "featured": false,
       "source": "https://www.duffyboats.com/rentalpromos/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(949) 645-6812"
+    },
+    {
+      "category": "Adventures",
+      "name": "Laguna Art Museum",
+      "deal": "Free admission on the first Thursday of each month, 6-9 PM",
+      "details": "Free admission on the first Thursday of each month from 6 to 9 PM. General admission is otherwise $15; youth 19 and under are always free.",
+      "town": "Laguna Beach",
+      "location": "Laguna Beach · 307 Cliff Dr",
+      "days": "First Thursday",
+      "hours": "6-9 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://lagunaartmuseum.org/plan-your-visit/",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": "(949) 494-8971"
     },
     {
       "category": "Adventures",
@@ -46,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://newportwhales.com/whalewatchingprices.html",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(949) 675-0551"
     },
@@ -62,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://wheelfunrentals.com/ca/huntington-beach/waterfront-adventures/discounts/2nd-hour-free",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://wheelfunrentals.com/ca/huntington-beach/waterfront-adventures/rentals",
       "phone": ""
     },
@@ -78,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bluewatergrill.com/location/newport/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "949-675-3474"
     },
@@ -94,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chart-house.com/location/chart-house-dana-point-ca/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -110,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hennesseystavern.com/happy-hour",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://www.hennesseystavern.com/locations-laguna-beach",
       "phone": "(949) 494-2743"
     },
@@ -126,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://raresociety.com/happy-hour-san-clemente",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(949) 669-7273"
     },
@@ -142,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cannerynewport.com/menu.html",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(949) 566-0060"
     },
@@ -158,7 +174,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://woodyswharf.com/newport-beach-the-peninsula-woody-s-wharf-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Baja Sharkeez Huntington Beach",
+      "deal": "Happy hour food: $2.99 street tacos, $3.49 sliders, $6.99 wings, Mon-Fri 3-7 PM",
+      "details": "Happy hour Monday to Friday, 3 to 7 PM, with food specials such as $2.99 street tacos, $3.49 burger sliders and $6.99 Buffalo wings, plus drink features.",
+      "town": "Huntington Beach",
+      "location": "Huntington Beach",
+      "days": "Mon-Fri",
+      "hours": "3-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://sharkeez.net/huntington-beach/happy-hour/",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -174,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.dukeshuntington.com/wp-content/uploads/2026/11/26_DHB_Menus_BurgerandBeer_NOV20_Web.pdf",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://www.dukeshuntington.com/menus/",
       "phone": "714.374.6446"
     },
@@ -190,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lasbrisaslagunabeach.com/happy-hour/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "949.497.5434"
     },
@@ -206,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://loreahb.com/wp-content/uploads/2024/12/Pasea_Lorea_HappyHourMenu_11426.pdf",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://loreahb.com/menus/",
       "phone": ""
     },
@@ -222,9 +254,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mozambiqueoc.com/menus/weekly-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "949.715.7777"
+    },
+    {
+      "category": "Food",
+      "name": "Newport Beach Brewing Company",
+      "deal": "$5 appetizers, $3 wells + $1 off pints, Mon-Fri 3-7 PM & 10 PM-close",
+      "details": "Happy hour Monday to Friday, 3 to 7 PM and 10 PM to close: $5 appetizers, $2 off all other appetizers, $3 well drinks and $1 off all pints.",
+      "town": "Newport Beach",
+      "location": "Newport Beach · 2920 Newport Blvd",
+      "days": "Mon-Fri",
+      "hours": "3-7 PM & 10 PM-close",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.newportbeachbrewingcompany.com/",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": ""
     }
   ],
   "pending": []

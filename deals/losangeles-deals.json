@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Los Angeles beaches. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://adamsonhouse.org/visit.html",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pacpark.com/tickets/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "310-260-8744"
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://redondo.whalewatchreservations.com/sales/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://www.redondobeachwhalewatch.com/",
       "phone": "(310) 372-2111"
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://santamonicahistory.org/visit/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.unlimitedbiking.com/santa-monica/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -94,25 +94,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bluewatergrill.com/locations/redondo-beach/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "310-318-3474"
-    },
-    {
-      "category": "Drinks",
-      "name": "Ercole's",
-      "deal": "Happy hour discounts daily, 10 AM-6 PM",
-      "details": "Happy hour pricing every day from 10 AM to 6 PM at the Manhattan Avenue bar. Ages 21 and over only.",
-      "town": "Manhattan Beach",
-      "location": "Downtown Manhattan Beach · 1101 Manhattan Ave",
-      "days": "Daily",
-      "hours": "10 AM-6 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.ercoles1101.com/",
-      "checked": "2026-11-29",
-      "link": "",
-      "phone": ""
     },
     {
       "category": "Drinks",
@@ -126,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hennesseystavern.com/happy-hour",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -142,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hinanocafevenice.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -158,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kalaveras.com/redondo-beach/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -174,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.libraryalehouse.com/happy-hour",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -190,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.patrickmolloys.com/drink?tab=happy-hour",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -206,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://seasideonthepier.com/menu/happy-hour/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -222,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thebrig.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(310) 399-7537"
     },
@@ -238,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.townhousevenice.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -254,7 +238,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lezinque.com/malibu",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Baja Sharkeez Hermosa Beach",
+      "deal": "Happy hour food from $7.25 + buy one, get one for $1 on shots, wine and beer, Mon-Fri 3-7 PM",
+      "details": "Happy hour Monday to Friday, 3 to 7 PM, with food such as $7.25 guacamole, loaded nachos and chicken finger dippers, and buy-one-get-one-for-$1 shots, wine, and bottled and canned beer.",
+      "town": "Hermosa Beach",
+      "location": "Hermosa Beach",
+      "days": "Mon-Fri",
+      "hours": "3-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://sharkeez.net/hermosa-beach/happy-hour/",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -270,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.brewcomb.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -286,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.eatmbpost.com/menu/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(310) 545-5405"
     },
@@ -302,7 +302,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.patrickmolloys.com/eat?tab=weekly-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Rock & Brews Redondo Beach",
+      "deal": "Taco Tuesday: $3 à la carte street tacos",
+      "details": "Every Tuesday, $3 à la carte street tacos with steak, carnitas, chicken or Beyond Meat at the Redondo Beach location.",
+      "town": "Redondo Beach",
+      "location": "Redondo Beach",
+      "days": "Tue",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.rockandbrews.com/events/taco-tuesday",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -318,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rocknfish.com/s/RNF-Happy-Hour-6326.pdf",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://www.rocknfish.com/",
       "phone": ""
     },
@@ -334,10 +350,16 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thesunsetrestaurant.com/winter-lunch-special/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "310-589-1007"
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "name": "Ercole's",
+      "note": "last-known: happy hour discounts daily, 10 AM-6 PM (Manhattan Beach). Website ercoles1101.com did not load on 2026-12-06 ('upstream request failed'); re-confirm on the business page.",
+      "last_source": "https://www.ercoles1101.com/"
+    }
+  ]
 }

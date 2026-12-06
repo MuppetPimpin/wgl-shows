@@ -1,12 +1,12 @@
 {
   "_readme": "What's Good Local weekly deals feed for Santa Barbara. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "deals": [
     {
       "category": "Adventures",
       "name": "Carpinteria Valley Museum of History",
       "deal": "Free admission, Wed-Sat 1-4 PM",
-      "details": "Exhibit galleries and gift shop are free and open to all; closed Sunday through Tuesday and most holidays.",
+      "details": "Exhibit galleries and gift shop are free and open to all; closed Sunday through Tuesday and most holidays. Closed December 21 through January 5 for the holidays.",
       "town": "Carpinteria",
       "location": "Carpinteria · 956 Maple Ave",
       "days": "Wed-Sat",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.carpinteriahistoricalmuseum.org/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "805-684-3112"
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.sbhistorical.org/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "805-966-1601"
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sbmm.org/museum-hours-admission/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.sbma.net/visit/planyourtrip",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sbsail.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,39 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.sbzoo.org/visit",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Baja Sharkeez Santa Barbara",
+      "deal": "Buy any featured drink, get another for 25¢, Mon-Fri 3-7 PM",
+      "details": "Happy hour Monday to Friday, 3 to 7 PM: buy any featured drink and get another for 25 cents (excludes schooners, super-premium liquors, Jell-O shots and Corona-ritas), plus food specials.",
+      "town": "Santa Barbara",
+      "location": "Santa Barbara",
+      "days": "Mon-Fri",
+      "hours": "3-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://sharkeez.net/santa-barbara/happy-hour/",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Dusk at Drift Santa Barbara",
+      "deal": "$6 beers, $10 cocktails + buy-one-get-one oysters, Mon-Thu 4-6 PM",
+      "details": "Happy hour Monday to Thursday, 4 to 6 PM, with $6 beers, $10 cocktails and BOGO oysters.",
+      "town": "Santa Barbara",
+      "location": "Santa Barbara · Drift hotel",
+      "days": "Mon-Thu",
+      "hours": "4-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.drifthotels.co/santabarbara/dusk-bar",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -110,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.localmontecito.com/happy-hour-montecito/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "805-770-2269"
     },
@@ -126,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://milknhoneytapas.com/menu-1",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "805-275-4232"
     },
@@ -142,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.santomezcalsb.com/happy-hour",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "805-883-3593"
     },
@@ -158,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://shorelinebeachcafe.com/happy-hour/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "805-568-0064"
     },
@@ -174,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sbbrewhouse.com/specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "805-884-4664"
     },
@@ -190,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thecruisery.com/menus",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -206,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mobydicksb.com/oyster-happy-hour/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -222,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://raresociety.com/santa-barbara",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "805-335-2088"
     },
@@ -238,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://blacksheepsb.com/happyhour-menu",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -254,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sbbrewhouse.com/specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "805-884-4664"
     },
@@ -270,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.woodstockspizza.com/locations/isla-vista/deals/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "805-968-6969"
     }

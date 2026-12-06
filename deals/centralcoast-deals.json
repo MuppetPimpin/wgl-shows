@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Central Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://golfmorrobay.com/golf/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://golfmorrobay.com/tee-times-groups/",
       "phone": "(805) 772-1923"
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://slobg.org/visit/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(805) 541-1400"
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.slocm.org/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://www.slocm.org/visit",
       "phone": ""
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://morrobaywhalewatching.com/rentals",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(805) 772-9463"
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sycamoresprings.com/offer/hot-tub-happy-hour/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(805) 595-7302"
     },
@@ -94,7 +94,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.firestonegrill.com/menu/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "House of JuJu Morro Bay",
+      "deal": "Happy hour daily, 2-5 PM",
+      "details": "Happy hour every day from 2 to 5 PM at the Morro Bay location.",
+      "town": "Morro Bay",
+      "location": "Morro Bay · 945 Embarcadero",
+      "days": "Daily",
+      "hours": "2-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://houseofjuju.com/",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -110,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thedolphinbay.com/lido",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(805) 773-8900"
     },
@@ -126,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.motherstavern.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -142,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://oldcustomhouse.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://qrco.de/bfuAO5",
       "phone": ""
     },
@@ -158,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://westerlyshellbeach.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://qrco.de/bgxkHV",
       "phone": "(805) 556-9123"
     },
@@ -174,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://eurekarestaurantgroup.com/locations/san-luis-obispo",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(805) 903-1141"
     },
@@ -190,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://libertinebrewing.com/san-luis-obispo-2",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(805) 548-2337"
     },
@@ -206,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://missionpizzaavila.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(805) 595-7429"
     },
@@ -222,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.woodstockspizza.com/locations/san-luis-obispo/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(805) 541-4420"
     },
@@ -238,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://zorroscafe.com/happy-hour/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "(805) 773-9676"
     }
