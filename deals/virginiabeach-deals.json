@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Virginia Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://awhm.org/plan-your-visit/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Back Bay National Wildlife Refuge",
+      "deal": "Free entry for hikers and bikers",
+      "details": "Visitors on foot or bicycle enter free; the vehicle day pass is $5. Military annual and lifetime passes, Access Passes and Every Kid Outdoors passes also give free entry.",
+      "town": "Virginia Beach",
+      "location": "Sandbridge",
+      "days": "Daily",
+      "hours": "Refuge hours",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.fws.gov/refuge/back-bay/entrance-fees",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -22,7 +38,7 @@
       "category": "Adventures",
       "name": "Cape Henry Lighthouse",
       "deal": "$20 admission for seniors 60+, military and AAA members (regularly $22)",
-      "details": "Student admission is $8. The lighthouse is on Joint Expeditionary Base Fort Story: visitors over 16 need a REAL ID, and visitors 18+ without military ID must submit SECNAV Form 5512. Closed Thanksgiving, Dec. 24-25 and Dec. 28-Jan. 1.",
+      "details": "Student admission is $8. The lighthouse is on Joint Expeditionary Base Fort Story: visitors over 16 need a REAL ID or passport, and visitors 18+ without base access must submit SECNAV Form 5512. Closed Thanksgiving, Dec. 24-25 and Dec. 28-Jan. 1.",
       "town": "Virginia Beach",
       "location": "583 Atlantic Ave, Fort Story",
       "days": "Tue-Sun",
@@ -30,7 +46,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://preservationvirginia.org/historic-sites/cape-henry-lighthouse/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Holiday Trail of Lights (Virginia Aquarium)",
+      "deal": "Military Mondays: $16 adults, $10 children",
+      "details": "Walkable holiday lights on the Virginia Aquarium Nature Trail, Nov. 20, 2026-Jan. 3, 2027. Military Monday pricing is for active-duty service members and retired veterans (plus fees); regular Value Night tickets are $19 adults and $12 children 3-12.",
+      "town": "Virginia Beach",
+      "location": "Virginia Aquarium, 717 General Booth Blvd.",
+      "days": "Mon",
+      "hours": "5-9 PM time slots",
+      "valid_through": "2026-12-28",
+      "featured": false,
+      "source": "https://beacheventsvb.com/?p=10755",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -46,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rudeetours.com/whale-watching/whale-watching-cruises/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://www.rudeetours.com/",
       "phone": "757-425-3400"
     },
@@ -62,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://virginiaaquarium.com/admission-information",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -78,9 +110,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://virginiamoca.org/visit/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Catch 31",
+      "deal": "Happy hour: $4 domestic beer and house wine, $5 mixed drinks, $6 Orange Crush",
+      "details": "Daily 3-6 PM in the bar and cocktail areas. Signature margarita, mojito and mule are $6; happy hour food includes $8 coconut shrimp and $9 cheese curds.",
+      "town": "Virginia Beach",
+      "location": "31st Street, Oceanfront",
+      "days": "Daily",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.catch31.com/happy-hour-menu",
+      "checked": "2026-12-06",
+      "link": "https://www.catch31.com/",
+      "phone": "757-213-3474"
     },
     {
       "category": "Drinks",
@@ -94,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://oceanfront.cpshuckers.com/virginia-beach-cp-shuckers-oceanfront-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -110,31 +158,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://shoredrive.cpshuckers.com/virginia-beach-cp-shuckers-shore-drive-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "757-412-2929"
     },
     {
       "category": "Drinks",
-      "name": "Catch 31",
-      "deal": "Happy hour: $4 domestic beer and house wine, $5 mixed drinks, $6 Orange Crush",
-      "details": "Daily 3-6 PM in the bar and cocktail areas. Signature margarita, mojito and mule are $6; happy hour food includes $8 coconut shrimp and $9 cheese curds.",
-      "town": "Virginia Beach",
-      "location": "31st Street, Oceanfront",
-      "days": "Daily",
-      "hours": "3-6 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.catch31.com/happy-hour-menu",
-      "checked": "2026-11-29",
-      "link": "https://www.catch31.com/",
-      "phone": "757-213-3474"
-    },
-    {
-      "category": "Drinks",
       "name": "Driftwood Kitchen",
       "deal": "High Five Happy Hour: $5 wines, well drinks and bottled beer",
-      "details": "Happy hour runs 3-6 PM with discounted appetizers. The restaurant is closed Mondays.",
+      "details": "Happy hour runs daily 3-6 PM with discounted appetizers; the restaurant is closed Mondays.",
       "town": "Virginia Beach",
       "location": "3623 Pacific Avenue",
       "days": "Tue-Sun",
@@ -142,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://driftwoodkitchenvb.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "757-233-8753"
     },
@@ -158,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.huntroomvb.com/events/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://www.huntroomvb.com/menus/",
       "phone": ""
     },
@@ -174,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mermaidwinery.com/virginia-beach-menus/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -190,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://oceanfront.cpshuckers.com/virginia-beach-cp-shuckers-oceanfront-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -206,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://oceanfront.cpshuckers.com/virginia-beach-cp-shuckers-oceanfront-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -222,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://shoredrive.cpshuckers.com/virginia-beach-cp-shuckers-shore-drive-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "757-412-2929"
     },
@@ -238,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://shoredrive.cpshuckers.com/virginia-beach-cp-shuckers-shore-drive-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "757-412-2929"
     },
@@ -254,8 +286,40 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mermaidwinery.com/virginia-beach-menus/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Rudee's Restaurant & Cabana Bar",
+      "deal": "Nightly $15.99 dinner specials",
+      "details": "From 5 PM while supplies last, dine in only: Mon 1 lb steamed shrimp or filet Oscar, Tue 1 lb whole Maine lobster (market price may change), Wed 8 oz prime rib, Thu crab-stuffed flounder, Sun two crab cakes. Runs October 2026-February 2027, except Dec. 21-Jan. 3, Jan. 15-24 and Feb. 13-14.",
+      "town": "Virginia Beach",
+      "location": "227 Mediterranean Ave, Rudee Inlet",
+      "days": "Sun-Thu",
+      "hours": "From 5 PM",
+      "valid_through": "2027-02-28",
+      "featured": false,
+      "source": "https://rudees.com/promos/",
+      "checked": "2026-12-06",
+      "link": "https://rudees.com/",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Rudee's Restaurant & Cabana Bar",
+      "deal": "Daily lunch specials from $9.99",
+      "details": "11 AM-3 PM, dine in only: Mon $9.99 shrimp po' boy, Tue $14.99 lobster or crab roll, Wed $9.99 crab cake sandwich, Thu $12.99 sirloin filet, Fri $9.99 fish and chips, Sat $9.99 blackened tuna Rockefeller sandwich, Sun $9.99 breakfast sliders (10 AM-2 PM). Same October-February run and blackout dates as the dinner specials.",
+      "town": "Virginia Beach",
+      "location": "227 Mediterranean Ave, Rudee Inlet",
+      "days": "Daily",
+      "hours": "11 AM-3 PM",
+      "valid_through": "2027-02-28",
+      "featured": false,
+      "source": "https://rudees.com/promos/",
+      "checked": "2026-12-06",
+      "link": "https://rudees.com/",
       "phone": ""
     },
     {
@@ -270,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://surfclubvabeach.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -286,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://theatlanticvb.com/virginia-beach-the-atlantic-on-pacific-happy-hours-specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "757-422-2122"
     }
@@ -294,11 +358,11 @@
   "pending": [
     {
       "name": "Waterman's Surfside Grille",
-      "note": "watermans.com/specials (read 2026-11-29): happy hour Mon-Thu 2-5 PM, may not be available on holiday weekends; items and prices only in a linked PDF. Last-known (visitor bureau): $5 Orange Crush, $5 drafts, $8 seafood plates. Confirm terms."
+      "note": "watermans.com/specials (read 2026-12-06): happy hour Mon-Thu 2-5 PM, not on holiday weekends; items and prices only in a linked PDF. Happenings page mentions weeknight Locals' Dinner Specials Nov-Feb with no items/prices. Confirm terms."
     },
     {
       "name": "Chix on the Beach (happy hour)",
-      "note": "chixvb.com/specials (read 2026-11-29): happy hour Mon-Thu 3-6 PM; items and prices only in a linked menu. Confirm terms."
+      "note": "chixvb.com/specials (read 2026-12-06): happy hour Mon-Thu 3-6 PM; items and prices only in a linked menu. Chix Local's Specials (Mon smash burgers, Tue 1/2 off select martinis and apps, Wed $15 Just Seafood, Thu $15 crab cake dinner, 4 PM-close) found only on Feb 2026 event pages; confirm current season."
     },
     {
       "name": "Chix on the Beach (Game Day)",
@@ -306,19 +370,19 @@
     },
     {
       "name": "Chick's Oyster Bar",
-      "note": "Happy hour menu re-read 2026-11-29 (chicksoysterbar.com/menus?menu=happy-hour): 1/2 off select apps, $1 house oysters (6 per order), $1 wings (6 per order), $10 smashburger, $7 crushes, $2 off drafts, $4 domestic bottles, $5 house wine, $6 wells, $6 seltzers, but still no happy hour days or hours. Confirm days/hours."
+      "note": "Happy hour menu re-read 2026-12-06: 1/2 off select apps, $1 house oysters (6 per order), $1 wings (6 per order), $10 smashburger, $7 crushes, $2 off drafts, $4 domestic bottles, $5 house wine, $6 wells, $6 seltzers; still no happy hour days or hours on the site. Confirm days/hours."
     },
     {
       "name": "Calypso Bar & Grill",
-      "note": "Homepage and specials page (2026-11-29): happy hour Mon-Fri 3-6 PM, not on holidays or holiday weekends; no items or prices. Confirm terms (calypsovb.com)."
+      "note": "Specials page (2026-12-06): happy hour Mon-Thu 3-6 PM listed by date; no items or prices. Confirm terms (calypsovb.com)."
     },
     {
       "name": "The Atlantic on Pacific (happy hour)",
-      "note": "Specials page (2026-11-29) lists 'Happy Hour, 3-6 PM Daily' with no items or prices. Last-known (visitor bureau): drinks $9 or less, $1 clams and oysters. Confirm terms (theatlanticvb.com)."
+      "note": "Specials page (2026-12-06) lists 'Happy Hour, 3-6 PM Daily' with no items or prices; drink menu has no happy hour section. Confirm terms (theatlanticvb.com)."
     },
     {
       "name": "Dough Boys Pizza (24th St / 33rd St)",
-      "note": "Homepage (2026-11-29): '$9.88 Happy Hour' specials weekdays 11 AM-4 PM and '$6 Party Hour' specials weekdays 4-5:30 PM at both locations; items only in the happy hour menu PDF. Visitor bureau $5/$8.88 figures are outdated. Confirm items (doughboyspizza.com)."
+      "note": "Homepage (2026-12-06): '$9.88 Happy Hour' specials weekdays 11 AM-4 PM and '$6 Party Hour' specials weekdays 4-5:30 PM at both locations; items only in the happy hour menu PDF; /happy-hour/ page is a 2018 article. Confirm items (doughboyspizza.com)."
     },
     {
       "name": "Surf Club Ocean Grille (Wyndham Oceanfront, 5700 Atlantic Ave)",
@@ -326,27 +390,35 @@
     },
     {
       "name": "Esoteric (ViBe District)",
-      "note": "Last-known (visitor bureau): Tue-Fri 4-6 PM, $6 wine and beer, $2 off cocktails and wells, 75-cent wings, $2 fried shrimp, $10 burgers. Official site still not found in search (2026-11-29). Find source."
+      "note": "Official site is esotericvb.com; its Eso-Hours page (2026-12-06) shows the terms only in a 2015 image. Last-known (visitor bureau): Tue-Fri 4-6 PM, $6 wine and beer, $2 off cocktails and wells, 75-cent wings, $2 fried shrimp, $10 burgers. Find a current text source."
     },
     {
       "name": "Bay Local Eatery (Shore Drive)",
-      "note": "Official site not surfaced in search 2026-11-29 (only Toast ordering page). Check baylocalvb.com for happy hour/specials."
+      "note": "Official site still not surfaced in search 2026-12-06 (only Toast ordering page and visitor bureau listing). Find own page for happy hour/specials."
     },
     {
       "name": "Big Sam's Inlet Cafe & Raw Bar",
-      "note": "last-known (visitor bureau): Tiki Time daily 3-7 PM: $0.99 clams, $1.59 oysters, $9.99 half-pound steamed shrimp. Homepage (2026-11-29) says 'Happy Hour Daily' but details are only in menu PDFs; happy hour wings at market price. Find a text source on bigsamsrawbar.com."
+      "note": "Food page (2026-12-06) says 'Happy Hour Daily & Dinner Specials'; details only in the dinner menu PDF, which has no readable text. Last-known (visitor bureau): daily 3-7 PM, $1.59 oysters, 99-cent clams, $9.99 half-pound steamed shrimp. Find a text source on bigsamsrawbar.com."
     },
     {
       "name": "Hot Tuna",
-      "note": "hottunavb.com/menus (read 2026-11-29) states happy hour daily 3-6 PM, but items and prices appear only in an image. Last-known Food ($1 oysters/shrimp cocktail, discounted tacos) and Drinks ($4 domestics, $5 drafts/wells/wine, $6 crushes) unconfirmed. Confirm terms."
-    },
-    {
-      "name": "Holiday Trail of Lights (Virginia Aquarium)",
-      "note": "beacheventsvb.com/event/holiday-lights-at-the-beach-2026/ (read 2026-11-29) runs Nov 20-Dec 31 and says 'Military Monday: Save $5 every Monday with your Military I.D.', but the page also describes the old boardwalk drive-through layout while WHRO reports the 2026 event moved to the Aquarium nature trail (through Jan 3, $19-22 adults, $12-15 children). Confirm location and terms on the organizer page before listing (valid_through needed)."
+      "note": "hottunavb.com/happy-hour-specials (read 2026-12-06): happy hour daily 3-6 PM, dine in only, not some holidays; items and prices appear only in images. Last-known (visitor bureau) prices unconfirmed. Confirm terms."
     },
     {
       "name": "Lager Heads (3315 Atlantic Ave)",
-      "note": "Oceanfront burger and craft beer bar; official site not surfaced in search 2026-11-29. Check lagerheads.com for happy hour/specials."
+      "note": "Oceanfront burger and craft beer bar; official site still not surfaced in search 2026-12-06 (only OpenTable/aggregators). Find own page for happy hour/specials."
+    },
+    {
+      "name": "Rockafeller's (Rudee Inlet)",
+      "note": "rockafellers.com/happy-hour-specials/ could not be read 2026-12-06 (robots.txt unreachable). Check happy hour terms."
+    },
+    {
+      "name": "Lucy's Sky Bar at Abbey Road (Oceanfront)",
+      "note": "abbeyroadpub.com/lucys-sky-bar/ (2026-12-06): 'Bar Happy Hour 3-7 PM with buy one get one free tapas' and 'Happy Hour 3-6 PM'; conflicting times and no days. Sky bar open Wed-Fri from 3 PM, Sat-Sun from 10 AM, year round. Confirm days/hours."
+    },
+    {
+      "name": "Murphy's Irish Pub (2914 Pacific Ave)",
+      "note": "Homepage (2026-12-06) mentions '75-cent oysters at happy hour' only in meta text; no days/hours. Last-known (vabeach.com): Mon-Fri 3-8 PM, Tue $2 fish tacos, Wed wing night. Find a text source on murphyspubvb.com."
     }
   ]
 }

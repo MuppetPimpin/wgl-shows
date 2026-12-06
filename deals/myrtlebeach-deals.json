@@ -1,28 +1,28 @@
 {
   "_readme": "What's Good Local weekly deals feed for Myrtle Beach & the Grand Strand. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "deals": [
     {
       "category": "Adventures",
       "name": "Blue Wave Adventures Dolphin Watch",
-      "deal": "$3 off each ticket with email sign-up code",
-      "details": "Sign up for the newsletter and apply the code at checkout. Tours leave from Crazy Sister Marina; times vary by conditions and season.",
+      "deal": "$3 off each ticket with the email sign-up promo code",
+      "details": "Sign up for the newsletter to get the promo code, then enter it when booking. Tours leave from Crazy Sister Marina; times vary by conditions and season.",
       "town": "Murrells Inlet",
       "location": "4123 Highway 17 Business",
       "days": "By schedule",
       "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://bluewaveadventures.com/",
-      "checked": "2026-11-29",
-      "link": "",
+      "source": "https://bluewaveadventures.com/coupon-code/",
+      "checked": "2026-12-06",
+      "link": "https://bluewaveadventures.com/",
       "phone": "843-340-7713"
     },
     {
       "category": "Adventures",
       "name": "Broadway Grand Prix",
       "deal": "All-you-can-ride wristband $49.99 online (in-park $54.99)",
-      "details": "Rookie bands are $39.99 online versus $44.99 in-park; wristbands cover go-karts, kids rides, bumper cars and two mini golf courses. A $5 processing fee applies per online order; senior and military discounts are in-park only.",
+      "details": "Rookie bands are $39.99 online versus $44.99 in-park; wristbands cover 7 go-kart tracks, 8 kids rides, bumper cars and two mini golf courses (not midway games or the arcade). A $5 processing fee applies per online order; the military discount is in-park only, with ID.",
       "town": "Myrtle Beach",
       "location": "Myrtle Beach",
       "days": "By park schedule",
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://broadwaygrandprix.com/tickets-wristbands-passes/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -46,31 +46,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://myrtlebeachfamilygolf.com/season-pass-packages/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
     {
       "category": "Adventures",
-      "name": "Mt. Atlanticus Minotaur Goff",
-      "deal": "10% off for Horry County residents, first responders, teachers and veterans",
-      "details": "Regular day round is $12.51 adults and $10.51 children; all-day play is $19.02 adults. Open 9 AM-5 PM daily, weather permitting.",
-      "town": "Myrtle Beach",
-      "location": "Myrtle Beach",
-      "days": "Daily",
-      "hours": "9 AM-5 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.mtatlanticusminotaurgoff.com/",
-      "checked": "2026-11-29",
-      "link": "",
-      "phone": "843-585-8863"
-    },
-    {
-      "category": "Adventures",
       "name": "Myrtle Beach Family Golf",
       "deal": "$1 off a round or $2 off all-day play",
-      "details": "Year-round coupon for Captain Hook's, Jungle Safari, Jurassic Golf and Shipwreck Island. Not all courses are open year-round.",
+      "details": "Coupon for Captain Hook's, Jungle Safari, Jurassic Golf and Shipwreck Island; online codes are on the coupon page. Not all courses are open year-round.",
       "town": "Myrtle Beach",
       "location": "Myrtle Beach area (four courses)",
       "days": "Daily",
@@ -78,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://myrtlebeachfamilygolf.com/season-pass-packages/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "843-315-0318"
     },
@@ -94,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://paradiseadventuregolf.com/coupons/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -102,7 +86,7 @@
       "category": "Adventures",
       "name": "Ripley's Believe It or Not! Myrtle Beach",
       "deal": "50% off for Horry County residents; 30% off for military",
-      "details": "Military and first responders get 30% off single-attraction tickets and 15% off U-pick combos. Discounts are at the ticket counter only, with ID.",
+      "details": "Military and first responders get 30% off single-attraction tickets and 15% off U-pick combos; AAA members get $2 off adult and $1 off child tickets. Ticket counter only, with ID.",
       "town": "Myrtle Beach",
       "location": "Myrtle Beach",
       "days": "Daily",
@@ -110,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ripleys.com/attractions/ripleys-believe-it-or-not-myrtle-beach/faq",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -126,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ripleys.com/attractions/ripleys-crazy-golf-myrtle-beach/faq",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -142,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://myrtlebeachwatersports.com/sea-thunder-dolphin-cruise/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "843-280-8400"
     },
@@ -158,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.wonderworksonline.com/myrtle-beach/discounts/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -174,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.angelosteakandpasta.com/happy%20hour%20specials.htm",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "843-626-2800"
     },
@@ -190,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://backyardsportsbarmb.com/myrtle-beach-happy-hour-specials/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://backyardsportsbarmb.com/",
       "phone": ""
     },
@@ -206,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://barnaclebillsusa.com/happy-hour/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "843-652-9000"
     },
@@ -222,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cravemb.com/menu/happy-hour/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "843-213-0500"
     },
@@ -230,7 +214,7 @@
       "category": "Drinks",
       "name": "Grand Strand Brewing Company",
       "deal": "Tue: $6 GSB pints and 10% off one appetizer, 4-8 PM",
-      "details": "Tuesday is locals and industry night, with a loyalty card that earns a free appetizer on the tenth Tuesday visit. Monday and Wednesday 4-6 PM have $6 Golden Ale and Airbrush.",
+      "details": "Tuesday is locals and industry night, with a loyalty card that earns a free appetizer (up to $12) on the tenth visit. Monday and Wednesday 4-6 PM have $6 Golden Ale and Airbrush; Monday adds a smash burger and pint for $22.",
       "town": "Myrtle Beach",
       "location": "819 North Kings Highway",
       "days": "Tue",
@@ -238,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://grandstrandbrewing.com/specials",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "843-839-2801"
     },
@@ -254,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://localonthewater.com/north-myrtle-beach-local-on-the-water-happy-hour",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://localonthewater.com/",
       "phone": "843-281-0643"
     },
@@ -270,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pintandplate.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "843-237-7010"
     },
@@ -286,23 +270,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thegoatbarsc.com/murrells-inlet-restaurant-menu/murrells-inlet-happy-hour/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
       "name": "Tin Roof Myrtle Beach",
-      "deal": "Tue: $5 house margaritas, $4 Coronas, $1 off tacos",
-      "details": "Other nights: Wed $5 Rumple Minze, Jameson and Fireball; Thu $1 off drafts and $4 well liquors; Fri-Sat $3 16 oz PBR and $5 Fireball or Pink Whitney.",
+      "deal": "Happy hour $4 wells and $3 domestic bottles, Mon-Sat 4-7 PM; Tue $5 house margaritas",
+      "details": "Taco Tuesday also has $4 Coronas and $1 off tacos; Wednesday has happy hour pricing all day. Thu $4 wells and $5 Vodka Red Bull; Fri-Sat $4 16 oz PBR and $5 Fireball; Sun industry night with $3 domestic bottles.",
       "town": "Myrtle Beach",
       "location": "1410 North Ocean Blvd",
-      "days": "Tue-Sat",
-      "hours": "During open hours (opens 4 PM Tue-Thu, 11 AM Fri-Sat)",
+      "days": "Mon-Sun (specials vary by day)",
+      "hours": "Happy hour 4-7 PM Mon-Sat",
       "valid_through": "",
       "featured": false,
       "source": "https://tinroofmyrtlebeach.com/food-drink/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "843-945-9867"
     },
@@ -310,7 +294,7 @@
       "category": "Food",
       "name": "Barnacle Bill's Rum & Raw Bar",
       "deal": "$2 tacos on Tuesday; $1 oysters on Friday and Sunday",
-      "details": "Taco Tuesday has $2 chicken, beef, shrimp, steak or fish tacos (1-11 PM). Oysters, raw or steamed, are $1 on Friday and Sunday from 11 AM to 11 PM.",
+      "details": "Taco Tuesday has $2 chicken, beef, shrimp, steak or fish tacos and $4 ahi (1-11 PM). Oysters, raw or steamed, are $1 on Friday and Sunday from 11 AM to 11 PM.",
       "town": "Murrells Inlet",
       "location": "3552 US-17 Business",
       "days": "Tue, Fri, Sun",
@@ -318,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://barnaclebillsusa.com/specials/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "843-652-9000"
     },
@@ -334,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://boardwalkbillysnmb.com/boardwalk-billys-menus/happy-hour-menu/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://boardwalkbillysnmb.com/",
       "phone": ""
     },
@@ -350,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thechesapeakehouse.com/myrtle-beach-restaurant-menus/early-bird-menu/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://thechesapeakehouse.com/",
       "phone": "843-449-3231"
     },
@@ -366,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.dirtydonsmyrtlebeach.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "843-448-4881"
     },
@@ -382,15 +366,31 @@
       "valid_through": "",
       "featured": false,
       "source": "https://filetswaterfront.com/happy-hour-menu/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://filetswaterfront.com/",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Greg Norman's Australian Grille",
+      "deal": "Early bird: 20% off full-priced dinner items, 4-6 PM daily",
+      "details": "Covers food and non-alcoholic drinks only. Excludes holidays; cannot be combined with other offers.",
+      "town": "Myrtle Beach",
+      "location": "",
+      "days": "Daily",
+      "hours": "4-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://gregnormanaustraliangrille.com/early-bird/",
+      "checked": "2026-12-06",
+      "link": "https://gregnormanaustraliangrille.com/",
       "phone": ""
     },
     {
       "category": "Food",
       "name": "Pawleys Island Tavern",
       "deal": "$5.95 Blue Plate Lunch",
-      "details": "The tavern also lists happy hour from 4 to 7 PM; prices are not posted.",
+      "details": "The tavern lists happy hour from 4 to 7 PM; prices are not posted. Posted hours are Tue-Sat from 11 AM.",
       "town": "Pawleys Island",
       "location": "Pawleys Island",
       "days": "",
@@ -398,7 +398,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pawleysislandtavern.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": ""
     },
@@ -414,35 +414,55 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pintandplate.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "843-237-7010"
+    },
+    {
+      "category": "Food",
+      "name": "Wicked Tuna",
+      "deal": "Half-price sushi Tue at the Tuna Shak and Thu at the upstairs bar",
+      "details": "Both half-price sushi days run 11 AM to 10 PM. Daily happy hour at the bar is 4-7 PM; prices are not posted.",
+      "town": "Murrells Inlet",
+      "location": "Murrells Inlet MarshWalk",
+      "days": "Tue, Thu",
+      "hours": "11 AM-10 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://thewickedtuna.com/specials",
+      "checked": "2026-12-06",
+      "link": "https://thewickedtuna.com/",
+      "phone": ""
     }
   ],
   "pending": [
     {
-      "name": "Greg Norman's Australian Grille",
-      "note": "Has happy hour and early bird pages; fetch blocked (robots). Confirm (gregnormanaustraliangrille.com)."
+      "name": "Mt. Atlanticus Minotaur Goff",
+      "note": "Moved from deals 2026-12-06: course closed for seasonal maintenance, reopens Feb 1, 2027. Last-known: 10% off for Horry County residents, first responders, teachers and veterans (mtatlanticusminotaurgoff.com). Re-check after reopening."
+    },
+    {
+      "name": "Greg Norman's Australian Grille (happy hour)",
+      "note": "Early bird moved to deals 2026-12-06. Happy hour page (gregnormanaustraliangrille.com/menus/happyhour/) could not be read (robots.txt unreachable). Confirm terms."
     },
     {
       "name": "Brother Shucker's Fish House",
-      "note": "Early bird specials page; fetch blocked. Confirm (brothershuckersfishhouse.com)."
+      "note": "Early bird specials page; fetch blocked, and no own-site pages found in search 2026-12-06. Confirm (brothershuckersfishhouse.com)."
     },
     {
       "name": "Crooked Hammock Brewery (North Myrtle Beach)",
-      "note": "Leads say Mon-Fri 4-6 PM App-y Hour via its app; own page failed to load. Confirm (crookedhammockbrewery.com)."
+      "note": "Leads say Mon-Fri 4-6 PM App-y Hour via its app; happy hour menu page failed to load again 2026-12-06. Confirm (crookedhammockbrewery.com/menus/happy-hour-menu)."
     },
     {
       "name": "Surfside Charlie's",
-      "note": "Site advertises specials; server error. Confirm (surfsidecharlies.com)."
+      "note": "Food specials page (surfsidecharlies.com/food-specials) could not be read (robots.txt unreachable) 2026-12-06. Confirm."
     },
     {
       "name": "The Claw House",
-      "note": "Page for $1.50 house oysters exists; fetch failed. Confirm days/hours (theclawhouse.com)."
+      "note": "$1.50 house oysters item page and specials page both returned site errors 2026-12-06. Confirm days/hours (theclawhouse.com/food-drink-specials)."
     },
     {
       "name": "Hollywood Wax Museum Myrtle Beach",
-      "note": "Leads: $5 off for Horry/Georgetown/Brunswick/New Hanover residents; own site returned 403 (2026-11-29). Confirm (hollywoodwaxentertainment.com)."
+      "note": "Leads: $5 off for Horry/Georgetown/Brunswick/New Hanover residents; ticket page returned a site error 2026-12-06. Confirm (hollywoodwaxentertainment.com/myrtle-beach-sc-attractions/tickets/)."
     },
     {
       "name": "Bonefish Grill Surfside Beach",
@@ -450,15 +470,15 @@
     },
     {
       "name": "Ripley's Aquarium Myrtle Beach",
-      "note": "Leads report a 50% Horry County locals discount; not confirmed on its own page. Confirm (ripleys.com). WonderWorks and Broadway Grand Prix moved to deals 2026-11-29."
+      "note": "Leads report a 50% Horry County locals discount; the aquarium's own page (checked 2026-12-06) lists no discount terms. Confirm (ripleys.com)."
     },
     {
-      "name": "Wicked Tuna / Tuna Shak, 357 Raw Coastal Bar, Chuck's Steakhouse, Fiesta Mexicana, 8th Ave Tiki Bar",
-      "note": "Happy hour terms from Visit Myrtle Beach article only. Own sites failed to load or show no terms (2026-11-29). Find own pages."
+      "name": "357 Raw Coastal Bar, Chuck's Steakhouse, Fiesta Mexicana, 8th Ave Tiki Bar, Soho Cafe, Black Drum Brewing",
+      "note": "Happy hour terms from Visit Myrtle Beach article only. Chuck's own site shows no terms (2026-12-06); others' own pages not found. Find own pages. Wicked Tuna sushi deal moved to deals 2026-12-06; its 4-7 PM bar happy hour has no posted prices."
     },
     {
       "name": "Tidal Creek Brewhouse",
-      "note": "Own page says happy hour Sun-Thu 4-6 PM with snack and drink specials but lists no prices (tidalcreekbrewhouse.com/craft-kitchen/happy-hour/). Confirm terms."
+      "note": "Own page says happy hour Sun-Thu 4-6 PM (meta text says daily 4-7 PM) with snack and drink specials but lists no prices; menu is an embedded image (checked 2026-12-06). Confirm terms."
     }
   ]
 }

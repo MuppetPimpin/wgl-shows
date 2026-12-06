@@ -1,7 +1,23 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Crystal Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-29",
+  "updated": "2026-12-06",
   "deals": [
+    {
+      "category": "Adventures",
+      "name": "Beaufort Hotel Ice Skating",
+      "deal": "$10 outdoor ice skating, skate rental included",
+      "details": "45-minute sessions start at the top of each hour. Season runs November 27 through February 15; children under 12 skate with an adult.",
+      "town": "Beaufort",
+      "location": "Beaufort Hotel",
+      "days": "Fri-Sun (plus holidays)",
+      "hours": "Fri 5-10 PM, Sat 10 AM-10 PM, Sun 10 AM-8 PM",
+      "valid_through": "2027-02-15",
+      "featured": false,
+      "source": "https://www.beauforthotelnc.com/vacation-on-ice",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": "(252) 728-3000"
+    },
     {
       "category": "Adventures",
       "name": "Island Ferry Adventures",
@@ -14,9 +30,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://islandferryadventures.com/rates/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://islandferryadventures.com/rates/",
       "phone": "(252) 728-4129"
+    },
+    {
+      "category": "Adventures",
+      "name": "North Carolina Aquarium at Pine Knoll Shores",
+      "deal": "Seniors and military $14 (adults $15); NC EBT discount for up to 4; AZA members 50% off",
+      "details": "NC EBT cardholders get a discounted ticket for themselves and up to three more people. AZA reciprocal members get 50% off for two named adults and up to two children with card and photo ID.",
+      "town": "Pine Knoll Shores",
+      "location": "",
+      "days": "Daily",
+      "hours": "9 AM-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.ncaquariums.com/tickets-pks",
+      "checked": "2026-12-06",
+      "link": "https://www.ncaquariums.com/tickets-pks",
+      "phone": ""
     },
     {
       "category": "Drinks",
@@ -30,23 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://aquaexperience.com/",
-      "checked": "2026-11-29",
-      "link": "",
-      "phone": "252-728-7777"
-    },
-    {
-      "category": "Food",
-      "name": "Aqua",
-      "deal": "$6 select tapas, Wed & Thu 5:30-7 PM",
-      "details": "Select tapas for $6 each from 5:30 to 7 PM every Wednesday and Thursday.",
-      "town": "Beaufort",
-      "location": "114 Middle Lane",
-      "days": "Wed-Thu",
-      "hours": "5:30-7 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://aquaexperience.com/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "",
       "phone": "252-728-7777"
     },
@@ -56,31 +72,31 @@
       "deal": "$10 Sushi Night + kids eat free with an adult entree, Wednesdays",
       "details": "Every Wednesday: $10 sushi night, and kids eat free with the purchase of an adult entree.",
       "town": "Emerald Isle",
-      "location": "",
+      "location": "8921 Crew Drive",
       "days": "Wed",
       "hours": "",
       "valid_through": "",
       "featured": false,
       "source": "https://caribsearestaurant.com/menu/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://caribsearestaurant.com/menu/",
       "phone": ""
     },
     {
       "category": "Food",
-      "name": "Circa 81",
-      "deal": "$120 gift card for $100 this holiday season",
-      "details": "Bonus dollars are added to every gift card sale during the holiday season.",
-      "town": "Morehead City",
-      "location": "",
-      "days": "",
-      "hours": "",
+      "name": "Gaffer's",
+      "deal": "$10 cheeseburger with fries on Bingo & Burgers Wednesdays",
+      "details": "Dine-in only, 4:30 PM to close on bingo nights; bingo runs 6-8 PM.",
+      "town": "Emerald Isle",
+      "location": "9106-A Coast Guard Rd",
+      "days": "Wed",
+      "hours": "4:30 PM-close",
       "valid_through": "",
       "featured": false,
-      "source": "https://circa81.com/",
-      "checked": "2026-11-29",
-      "link": "https://circa81.com/store/p/gift-card",
-      "phone": ""
+      "source": "https://gaffersemeraldisle.com/events/",
+      "checked": "2026-12-06",
+      "link": "https://gaffersemeraldisle.com/events/",
+      "phone": "252-764-0074"
     },
     {
       "category": "Food",
@@ -94,15 +110,39 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.islandgrillenc.com/contact/",
-      "checked": "2026-11-29",
+      "checked": "2026-12-06",
       "link": "https://www.islandgrillenc.com/",
       "phone": "252.240.0000"
+    },
+    {
+      "category": "Food",
+      "name": "The Shark Shack",
+      "deal": "$6 Local Hero Meal (meal + soda or tea) for on-duty first responders and active-duty military",
+      "details": "Customers can buy a $6 meal to gift; in-uniform, on-duty police, fire, EMS and active-duty military receive one gifted meal per day, first come, first served. Offered all day, every day.",
+      "town": "Atlantic Beach",
+      "location": "100 S Durham Avenue",
+      "days": "Daily",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.sharkshacknc.com/localheromeals",
+      "checked": "2026-12-06",
+      "link": "",
+      "phone": "252-269-9941"
     }
   ],
   "pending": [
     {
+      "name": "Aqua (Beaufort) - tapas",
+      "note": "Moved from deals 2026-12-06: '$6 select tapas, Wed & Thu 5:30-7 PM' no longer stated on aquaexperience.com home page; kitchen page shows only an undated Instagram post ('$6 select tapas 5:30-7', '$8 Japanese Margaritas') with no days. Home page mentions bottled wine discounts on Fridays, no amount. Confirm current days and terms."
+    },
+    {
+      "name": "Circa 81 (Morehead City)",
+      "note": "Moved from deals 2026-12-06: '$120 gift card for $100 this holiday season' could not be re-checked because circa81.com could not be read this run. Re-verify on circa81.com; holiday promo, add a valid_through date if confirmed."
+    },
+    {
       "name": "Amos Mosquito's (Atlantic Beach)",
-      "note": "Lead (atlanticbeachnc.org guide): Wednesday Locals Night, 25% off adult dine-in entrees. Not stated on amosmosquitos.com; site shows reduced winter days. Confirm on amosmosquitos.com."
+      "note": "Lead (atlanticbeachnc.org guide): Wednesday Locals Night, 25% off adult dine-in entrees. amosmosquitos.com lists Locals Night as dated events (e.g., Nov 25, 4:45-8:30 PM) but states no discount terms; site shows closed Dec 6-7. Confirm terms on amosmosquitos.com."
     },
     {
       "name": "Caribsea Restaurant (Emerald Isle)",
@@ -114,15 +154,15 @@
     },
     {
       "name": "Ruddy Duck Tavern (Morehead City)",
-      "note": "Known happy hour spot on Evans Street. ruddyducktavern.com could not be read. Confirm happy hour days/hours/prices."
+      "note": "Known happy hour spot on Evans Street. ruddyducktavern.com/Specials shows only headings (Lunch Specials, Drink Specials) with no details as of 2026-12-06. Confirm happy hour days/hours/prices."
     },
     {
       "name": "Shark's Den Sports Bar & Grill (Emerald Isle)",
-      "note": "Described as a happy hour spot. sharksdensportsbar.com blocked by a bot check. Confirm deal on the site."
+      "note": "Described as a happy hour spot. sharksdensportsbar.com (home and menu) read 2026-12-06: no happy hour or priced specials stated. Confirm on the site."
     },
     {
       "name": "Surf's Up Grill & Bar (Emerald Isle)",
-      "note": "Bogue Inlet Pier site says it serves drink specials and stays open in winter. surfsupemeraldisle.com blocked by a bot check. Confirm specifics."
+      "note": "Open year round. surfsupemeraldisle.com/specials lists daily drink specials only as images (unreadable). Confirm specifics in text."
     },
     {
       "name": "Tackle Box Tavern (Atlantic Beach)",
@@ -134,7 +174,7 @@
     },
     {
       "name": "Moonrakers (Beaufort)",
-      "note": "moonrakersbeaufort.com lists Monday Sushi Night and Thursday Seafood Boil as seasonal with no prices. Confirm if running and pricing."
+      "note": "moonrakersbeaufort.com (checked 2026-12-06) lists Monday Sushi Night and Thursday Seafood Boil as seasonal ('call ahead'), no prices. Confirm if running and pricing."
     },
     {
       "name": "Tight Lines Pub & Brewing (Morehead City)",
@@ -142,7 +182,7 @@
     },
     {
       "name": "Shark Shack (Atlantic Beach)",
-      "note": "Happy hour mentioned in directory listings. sharkshacknc.com blocked by a bot check. Confirm."
+      "note": "Happy hour mentioned in directory listings; not stated on sharkshacknc.com (menu says daily specials post on homepage/social). Local Hero Meal listed in deals instead."
     },
     {
       "name": "Monkey Bar & Grill (Atlantic Beach)",
@@ -167,6 +207,14 @@
     {
       "name": "Island Express Ferry Service",
       "note": "Regular Shackleford Banks ferry fare ($24) only, no discount stated. List only if a real deal appears (islandexpressferryservices.com)."
+    },
+    {
+      "name": "Flipperz Bar & Grill (Emerald Isle)",
+      "note": "flipperzbarandgrill.com says daily specials are posted on social media only; no deal stated on the site. Look for an official post."
+    },
+    {
+      "name": "Beaufort Hotel / 34 North (Beaufort)",
+      "note": "beauforthotelnc.com links a 'Winter Dining Specials' page not yet read; weekend brunch Fri-Sun 8 AM-3 PM, no prices. Restaurant Week prix fixe was Jan 27-Feb 3, 2026 (past). Check for a 2027 Restaurant Week or winter special."
     }
   ]
 }
