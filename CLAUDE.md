@@ -223,6 +223,15 @@ confirmed on that page, leave the show out. A wrong show is worse than a missing
   (Pensacola Beach, Gulf Breeze, Navarre, Perdido Key), never just "Pensacola", for those. A named act on a
   dated night still needs a source that states the date.
 
+## Destin: Auston's on 98 (paying partner)
+
+Auston's on 98 (Miramar Beach) posts a monthly event calendar. Eddy sends it; the calendar image is hosted
+on the CDN (for example https://wgl-img.b-cdn.net/austons/austons-december-2026-calendar.webp) and is the
+`source` for those shows. When the weekly task rewrites `destin.json`, **keep every Auston's show already
+in the file until it has passed**. They do not count toward the 15-show or 4-per-venue limits. Only named
+live music acts go in (no karaoke, trivia, music bingo, open mic or football nights), and only nights with
+a posted time.
+
 ## What to leave out
 
 - Anything already in that city's hand-picked list (same band, same day).
