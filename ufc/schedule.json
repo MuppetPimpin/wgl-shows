@@ -1,23 +1,7 @@
 {
   "_readme": "What's Good Local UFC schedule. All times Central. Written by the Monday/Thursday scheduled task; see ufc/CLAUDE.md in github.com/MuppetPimpin/wgl-shows.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-07",
   "events": [
-    {
-      "date": "2026-12-05",
-      "event": "UFC Fight Night",
-      "kind": "fight_night",
-      "main": "Israel Adesanya vs. Shara Magomedov",
-      "main_short": "Adesanya vs. Magomedov",
-      "title_fight": null,
-      "co_main": "Ian Machado Garry vs. Yaroslav Amosov",
-      "venue": "The Venue",
-      "city": "Riyadh, Saudi Arabia",
-      "early_prelims": null,
-      "prelims": "09:00",
-      "main_card": "12:00",
-      "tv": "Paramount+",
-      "source": "https://www.ufc.com/event/ufc-fight-night-december-05-2026"
-    },
     {
       "date": "2026-12-12",
       "event": "UFC 335",
