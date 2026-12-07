@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly show feed for the Big Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "shows": [
     {
       "kind": "concert",
@@ -9,35 +9,38 @@
       "town": "Hilo",
       "when": "Tue Dec 8 · 7 PM",
       "start": "2026-12-08T19:00",
-      "end": "2026-12-08T22:00",
+      "end": "2026-12-08T21:00",
       "address": "38 Haili St, Hilo, HI 96720",
-      "details": "Doors 6 PM. Tickets $45–$60.",
-      "tickets": "https://ticketing.uswest.veezi.com/purchase/1550?siteToken=gm8khysj2xp8q7h501dqxk57cg",
-      "source": "https://hilopalace.com/palace-event/the-blind-boys-of-alabama/"
+      "tag": "A Soulful Christmas Celebration",
+      "details": "Tickets $45–$60.",
+      "tickets": "https://hilopalace.com/palace-event/the-blind-boys-of-alabama/",
+      "source": "https://www.hawaiipublicradio.org/community-calendar/event/the-blind-boys-of-alabama-a-soulful-christmas-celebration-hilo-palace-theatre-26-11-2026-19-35-12"
+    },
+    {
+      "kind": "free",
+      "band": "Kona Choral Society & Orchestra",
+      "venue": "Outrigger Kona Resort & Spa Convention Center",
+      "town": "Kailua-Kona",
+      "when": "Sun Dec 20 · 4 PM",
+      "start": "2026-12-20T16:00",
+      "end": "2026-12-20T17:30",
+      "tag": "Handel's Messiah, Part I",
+      "details": "$20 general admission; free for ages 18 and under.",
+      "source": "https://www.hawaiipublicradio.org/community-calendar/event/annual-performance-of-handels-messiah-part-i-16-11-2026-00-28-32"
     },
     {
       "kind": "concert",
-      "band": "Orchid Isle Orchestra String Quartet",
+      "band": "John Denver Christmas Tribute with Rick Schuler",
       "venue": "Palace Theater",
       "town": "Hilo",
-      "when": "Thu Dec 17 · 7 PM",
-      "start": "2026-12-17T19:00",
-      "end": "2026-12-17T22:00",
+      "when": "Sat Dec 26 · 2 PM",
+      "start": "2026-12-26T14:00",
+      "end": "2026-12-26T16:00",
       "address": "38 Haili St, Hilo, HI 96720",
-      "details": "Doors 6 PM. $15 in advance, $20 day of show.",
-      "source": "https://hilopalace.com/palace-event/orchid-isle-orchestra-string-quartet-concert/"
-    },
-    {
-      "kind": "concert",
-      "band": "Jake Shimabukuro",
-      "venue": "Palace Theater",
-      "town": "Hilo",
-      "when": "Sun Dec 20 · 7 PM",
-      "start": "2026-12-20T19:00",
-      "end": "2026-12-20T22:00",
-      "address": "38 Haili St, Hilo, HI 96720",
-      "details": "Also a 3 PM show.",
-      "source": "https://hilopalace.com/palace-event/jake-shimabukuro/"
+      "tag": "Rocky Mountain High Experience",
+      "details": "One show only. Tickets $48.50–$68.50.",
+      "tickets": "https://johndenverchristmas.com/",
+      "source": "https://www.hawaiipublicradio.org/community-calendar/event/john-denver-christmas-palace-theater-26-08-2026-15-26-41"
     }
   ]
 }

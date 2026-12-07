@@ -1,19 +1,86 @@
 {
   "_readme": "What's Good Local weekly show feed for Kauaʻi. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-07",
   "shows": [
     {
       "kind": "free",
-      "band": "Kauaʻi Community College Symphony Orchestra, Wind Symphony & Jazz Ensemble",
+      "band": "Lady Ipo and friends",
+      "venue": "Hale Līhuʻe",
+      "town": "Līhuʻe",
+      "when": "Sat Dec 12 · 5 PM",
+      "start": "2026-12-12T17:00",
+      "end": "2026-12-12T19:00",
+      "address": "4286 Rice St, Lihue, HI 96766",
+      "tag": "Kūpuna Night Out",
+      "details": "Live Hawaiian music and storytelling. $15 entry. Doors 4 PM, music 5 PM.",
+      "source": "https://kauaifestivals.com/festival/lady-ipos-kupuna-night-out-2nd-saturdays-at-hale-lihu%ca%bbe/2026-12-12/"
+    },
+    {
+      "kind": "concert",
+      "band": "Blind Boys of Alabama",
+      "venue": "Royal Sonesta Kauaʻi Resort (Ballroom)",
+      "town": "Līhuʻe",
+      "when": "Sat Dec 12 · 7 PM",
+      "start": "2026-12-12T19:00",
+      "end": "2026-12-12T21:00",
+      "address": "3610 Rice St, Lihue, HI 96766",
+      "tag": "Kauai Concert Association",
+      "details": "Tickets $20–$70.",
+      "tickets": "https://kauai-concert.org/#/events/187625",
+      "source": "https://kauaifestivals.com/festival/blind-boys-of-alabama/"
+    },
+    {
+      "kind": "concert",
+      "band": "Kauaʻi Chorale",
       "venue": "Kauaʻi Community College Performing Arts Center",
       "town": "Līhuʻe",
-      "when": "Sun Dec 6 · 3 PM",
-      "start": "2026-12-06T15:00",
-      "end": "2026-12-06T18:00",
+      "when": "Sat Dec 19 · 7 PM",
+      "start": "2026-12-19T19:00",
+      "end": "2026-12-19T20:30",
       "address": "3-1901 Kaumualii Hwy, Lihue, HI 96766",
-      "tag": "America 250: A Musical Celebration",
-      "free": true,
-      "source": "https://kauaifestivals.com/festival/america-250-a-musical-celebration-2/2026-12-06/"
+      "tag": "Holiday concert",
+      "details": "$25 adults; children and students free.",
+      "tickets": "https://www.kauaichorale.org",
+      "source": "https://www.hawaiipublicradio.org/community-calendar/event/kauai-chorale-holiday-concert-14-11-2026-20-41-33"
+    },
+    {
+      "kind": "concert",
+      "band": "Kauaʻi Chorale",
+      "venue": "Kauaʻi Community College Performing Arts Center",
+      "town": "Līhuʻe",
+      "when": "Sun Dec 20 · 2 PM",
+      "start": "2026-12-20T14:00",
+      "end": "2026-12-20T15:00",
+      "address": "3-1901 Kaumualii Hwy, Lihue, HI 96766",
+      "tag": "Holiday concert",
+      "details": "$25 adults; children and students free.",
+      "tickets": "https://www.kauaichorale.org",
+      "source": "https://www.hawaiipublicradio.org/community-calendar/event/kauai-chorale-holiday-concert-14-11-2026-20-48-11"
+    },
+    {
+      "kind": "concert",
+      "band": "Kamahaʻo",
+      "venue": "OUTRIGGER Kauaʻi Beach Resort & Spa",
+      "town": "Līhuʻe",
+      "when": "Sun Dec 20 · 5:30 PM",
+      "start": "2026-12-20T17:30",
+      "end": "2026-12-20T21:30",
+      "address": "4331 Kauai Beach Dr, Lihue, HI 96766",
+      "tag": "4th Annual Kalikimaka with Kamahaʻo",
+      "details": "Hawaiian music, youth musicians and hālau. General admission $65.87, VIP $97.88. VIP doors 4:15 PM, general admission 4:45 PM.",
+      "source": "https://allevents.in/lihue/the-4th-annual-kalikimaka-with-kamahaʻo/100002003992342041"
+    },
+    {
+      "kind": "free",
+      "band": "Christafari",
+      "venue": "Kauai Christian Fellowship South Shore Campus",
+      "town": "Kōloa",
+      "when": "Sun Dec 20 · 7 PM",
+      "start": "2026-12-20T19:00",
+      "end": "2026-12-20T22:00",
+      "address": "2731 Ala Kinoiki, Koloa, HI 96756",
+      "tag": "Christmas concert",
+      "source": "https://allevents.in/koloa/christafari-live-christmas-concert-at-kauai-christian-fellowship-south-shore/200031099847657"
     }
   ]
 }
