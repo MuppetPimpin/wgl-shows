@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Nature Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "deals": [
     {
       "category": "Adventures",
@@ -14,15 +14,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://birdsunderwater.com/kayak/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://birdsunderwater.com/kayak/",
       "phone": "(352) 563-2763"
     },
     {
       "category": "Adventures",
       "name": "Cedar Key Paddling",
-      "deal": "Single kayak rental $40 per day",
-      "details": "Single kayaks $40 per day; tandems $60, canoes $65. Golf carts from $50 per day.",
+      "deal": "Single kayak rental $25 per day",
+      "details": "Single sit-in or sit-on-top kayaks $25 per day; tandems $35, canoes $50, stand-up paddleboards $25. Fishing tackle setup $25.",
       "town": "Cedar Key",
       "location": "Cedar Key",
       "days": "",
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cedarkeypaddling.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://cedarkeypaddling.com/",
       "phone": "(352) 665-1276"
     },
@@ -46,9 +46,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://floridastateparks.org/parks-and-trails/ellie-schiller-homosassa-springs-wildlife-state-park/hours-and-fees",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Fun 2 Dive",
+      "deal": "90-minute wildlife sightseeing tour $40 per guest",
+      "details": "Crystal River wildlife sightseeing boat tour, about 90 minutes; all ages welcome. Private tours for up to 16 passengers $450.",
+      "town": "Crystal River",
+      "location": "135 NE 3rd St",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.fun2dive.com/crystal-river-wildlife-sightseeing-tour/",
+      "checked": "2026-12-08",
+      "link": "https://www.fun2dive.com/crystal-river-wildlife-sightseeing-tour/",
+      "phone": "(352) 228-2279"
     },
     {
       "category": "Adventures",
@@ -62,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fun2dive.com/tours/manatee-encounters/classic-manatee-swim/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://www.fun2dive.com/tours/manatee-encounters/classic-manatee-swim/",
       "phone": "(352) 228-2279"
     },
@@ -78,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fun2dive.com/shrimp-landing/kayak-rental/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://www.fun2dive.com/shrimp-landing/kayak-rental/",
       "phone": "(352) 228-2279"
     },
@@ -110,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://riversafaris.com/homosassa-airboat-tours/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://riversafaris.com/homosassa-airboat-tours/",
       "phone": "(352) 628-5222"
     },
@@ -126,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.tidewatertours.com/tours-and-services/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://www.tidewatertours.com/tours-and-services/",
       "phone": "352-641-7708"
     },
@@ -142,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.tidewatertours.com/tours-and-services/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://www.tidewatertours.com/tours-and-services/",
       "phone": "352-641-7708"
     },
@@ -158,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chilis.com/locations/us/florida/crystal-river/crystal-river",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(352) 563-2392"
     },
@@ -174,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://homosassadistillery.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -190,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beefobradys.com/crystalriver",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(352) 564-0544"
     },
@@ -206,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beefobradys.com/crystalriver",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(352) 564-0544"
     },
@@ -222,24 +238,59 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beefobradys.com/crystalriver",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(352) 564-0544"
     }
   ],
   "pending": [
-    { "name": "River Ventures", "note": "last-known: OG Swim with Manatee Tour listed at $64 on riverventures.com/store, but page does not say per person (2026-12-01). Confirm current deal + find source." },
-    { "name": "Plantation Adventure Center", "note": "last-known: 20% off Mon-Thu tours with a promo code, expired Dec 31, 2023; no prices posted (2026-12-01). Confirm current deal + find source." },
-    { "name": "Norton's Riverside Sports Bar & Grill", "note": "last-known: Monday $1 wings and $3 domestic drafts, Taco Tuesday 3 for $7, only in undated social posts on nortonsriverside.com (2026-12-01). Confirm current deal + find source." },
-    { "name": "Cracker's Bar & Grill", "note": "crackersbarandgrill.com could not be read (robots.txt unreachable) on 2026-12-01. Confirm current deal + find source." },
-    { "name": "Monkey Bar (Florida Cracker Riverside Resort)", "note": "last-known: happy hour 2-5 PM weekdays per a vacation-rental guide, not the bar's own site (2026-12-01). Confirm current deal + find source." },
-    { "name": "Island Girl Cruises", "note": "last-known: $25 per person 2-hour Homosassa River tour per a vacation-rental guide; no own site found (2026-12-01). Confirm current deal + find source." },
-    { "name": "Captain Doug's Tours", "note": "last-known: island tours $40/person, 2 hours, but site has conflicting leave-of-absence notice (2026-12-01). Confirm current deal + find source." },
-    { "name": "Seagrass Waterfront", "note": "seagrassresort.com menu page failed to load; homepage lists no specials (2026-12-01). Confirm current deal + find source." },
-    { "name": "Crump's Landing", "note": "crumpslanding.com/menu failed to load (2026-12-01). Confirm current deal + find source." },
-    { "name": "Clawdaddy's Raw Bar and Grill", "note": "last-known: happy hour oysters item on its Toast ordering page; page failed to load (2026-12-01). Confirm current deal + find source." },
-    { "name": "Rooting Around Downtown", "note": "last-known: Wednesday 7-10 PM 50% off kava and tea per an aggregator (2026-12-01). Confirm current deal + find source." },
-    { "name": "The Restaurants at 83 West", "note": "83westcedarkey.com redirect loop, could not be read (2026-12-01). Confirm current deal + find source." },
-    { "name": "Three Sisters Springs", "note": "FWS trails page says entrance fee applies; ticket page with prices/discounts not reached (2026-12-01). Confirm current deal + find source." }
+    {
+      "name": "River Ventures",
+      "note": "OG Swim with Manatee Tour still listed at $64.00 on riverventures.com/store, but page still does not say per person or what is included (2026-12-08). Confirm current deal + find source."
+    },
+    {
+      "name": "Plantation Adventure Center",
+      "note": "last-known: 20% off Mon-Thu tours with a promo code, expired Dec 31, 2023; no prices posted (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
+    },
+    {
+      "name": "Norton's Riverside Sports Bar & Grill",
+      "note": "nortonsriverside.com/happenings shows a Monday post ($1 wings, $3 domestic bottles and drafts, dine-in) but it does not say the deal repeats weekly; no happy hour listed (2026-12-08). Confirm current deal + find source."
+    },
+    {
+      "name": "Cracker's Bar & Grill",
+      "note": "own site crackersbarandgrill.com not reached; Discover Crystal River listing shows no specials (2026-12-08). Confirm current deal + find source."
+    },
+    {
+      "name": "Monkey Bar (Florida Cracker Riverside Resort)",
+      "note": "last-known: happy hour 2-5 PM weekdays per a vacation-rental guide, not the bar's own site (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
+    },
+    {
+      "name": "Island Girl Cruises",
+      "note": "last-known: $25 per person 2-hour Homosassa River tour per a vacation-rental guide; no own site found (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
+    },
+    {
+      "name": "Seagrass Waterfront",
+      "note": "seagrassresort.com menu page failed to load; homepage lists no specials (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
+    },
+    {
+      "name": "Crump's Landing",
+      "note": "crumpslanding.com/menu failed to load (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
+    },
+    {
+      "name": "Clawdaddy's Raw Bar and Grill",
+      "note": "last-known: happy hour oysters item on its Toast ordering page; page failed to load (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
+    },
+    {
+      "name": "Rooting Around Downtown",
+      "note": "last-known: Wednesday 7-10 PM 50% off kava and tea per an aggregator (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
+    },
+    {
+      "name": "The Restaurants at 83 West",
+      "note": "83westcedarkey.com redirect loop, could not be read (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
+    },
+    {
+      "name": "Three Sisters Springs",
+      "note": "FWS trails page says entrance fee applies; ticket page with prices/discounts not reached (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
+    }
   ]
 }

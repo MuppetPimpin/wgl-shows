@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Siesta Key & Sarasota. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "deals": [
     {
       "category": "Adventures",
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mymanatee.org/media/docs/default-source/mcat-documents/mcat-route-documents/mcat-route-5_ami-trolley-brochure_10-2-2024.pdf",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cruisintikis.com/sarasota/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(941) 253-5404"
     },
@@ -56,13 +56,13 @@
       "deal": "Kids 2 and under ride free on the dolphin tour",
       "details": "1.5-hour dolphin and sightseeing tour: adults $35, kids 10 and under $25, plus tax.",
       "town": "Bradenton Beach",
-      "location": "119 Bridge St, Suite 140",
+      "location": "119 Bridge St, Suite 140B",
       "days": "",
       "hours": "",
       "valid_through": "",
       "featured": false,
       "source": "https://shorethingtikicruises.com/dolphin-tour/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(941) 347-0773"
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://siestakeyfuntours.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(941) 229-8505"
     },
@@ -94,9 +94,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.oysterbar.net/daily-deals/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Café on St. Armands",
+      "deal": "Happy hour: $6 mixed drinks and select cocktails, 50% off wines by the glass, $4 beer of the week",
+      "details": "Daily 2-5 PM, plus Friday and Saturday 9-10 PM, throughout the restaurant. Also $2 off the signature cocktail menu.",
+      "town": "St. Armands",
+      "location": "431 St. Armands Circle",
+      "days": "Daily",
+      "hours": "2-5 PM; Fri-Sat 9-10 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://cafeonstarmands.com/happy-hour-menu/",
+      "checked": "2026-12-08",
+      "link": "",
+      "phone": "(941) 388-4415"
     },
     {
       "category": "Drinks",
@@ -110,9 +126,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chart-house.com/location/chart-house-longboat-key-fl/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(941) 383-5593"
+    },
+    {
+      "category": "Drinks",
+      "name": "Crab & Fin",
+      "deal": "Happy hour at the bar: 50% off craft cocktails, spirits, beer and wine",
+      "details": "Seven days a week, 4-6 PM, at the bar only.",
+      "town": "St. Armands",
+      "location": "420 St. Armands Circle",
+      "days": "Daily",
+      "hours": "4-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.crabfinrestaurant.com/",
+      "checked": "2026-12-08",
+      "link": "",
+      "phone": "(941) 388-3964"
     },
     {
       "category": "Drinks",
@@ -126,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.daiquirideck.com/menu/drink-menu",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -142,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.skob.com/specials",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(941) 346-5443"
     },
@@ -158,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tjcarneys.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(941) 480-9244"
     },
@@ -174,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thefeastrestaurantami.com/the-feast-menus/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(941) 778-5092"
     },
@@ -190,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lazylobsteroflongboat.com/food-menu",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(941) 383-0440"
     },
@@ -206,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://content.tommybahama.com/content/dam/tommy/restaurants/sarasota/happyhour.pdf",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -222,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.oysterbar.net/daily-deals/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -238,9 +270,41 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.oysterbar.net/daily-deals/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Anna Maria Oyster Bar",
+      "deal": "Lobster Tuesday: $5 off market price on live steamed whole Maine lobster",
+      "details": "Tuesdays, per the Anna Maria Oyster Bar daily deals page.",
+      "town": "Bradenton Beach",
+      "location": "Bridge Street Pier",
+      "days": "Tue",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.oysterbar.net/daily-deals/",
+      "checked": "2026-12-08",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Café on St. Armands",
+      "deal": "$10 flatbreads and bar bites at happy hour",
+      "details": "Daily 2-5 PM, plus Friday and Saturday 9-10 PM. Bar bites include crispy chickpeas ($6), truffle Parmesan fries ($7) and choose-two dips ($10).",
+      "town": "St. Armands",
+      "location": "431 St. Armands Circle",
+      "days": "Daily",
+      "hours": "2-5 PM; Fri-Sat 9-10 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://cafeonstarmands.com/happy-hour-menu/",
+      "checked": "2026-12-08",
+      "link": "",
+      "phone": "(941) 388-4415"
     },
     {
       "category": "Food",
@@ -254,9 +318,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chart-house.com/location/chart-house-longboat-key-fl/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(941) 383-5593"
+    },
+    {
+      "category": "Food",
+      "name": "Crab & Fin",
+      "deal": "Early dining: most entrees 20% off plus a complimentary soup or salad",
+      "details": "Nightly 4:45-5:45 PM, inside dining only. Coffee and tea included.",
+      "town": "St. Armands",
+      "location": "420 St. Armands Circle",
+      "days": "Daily",
+      "hours": "4:45-5:45 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.crabfinrestaurant.com/",
+      "checked": "2026-12-08",
+      "link": "",
+      "phone": "(941) 388-3964"
     },
     {
       "category": "Food",
@@ -270,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.skob.com/specials",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(941) 346-5443"
     },
@@ -286,9 +366,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tjcarneys.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(941) 480-9244"
+    },
+    {
+      "category": "Food",
+      "name": "The Lazy Lobster",
+      "deal": "Early Dining & Happy Hour menu: lighter entrees from $22",
+      "details": "Monday to Saturday 11:30 AM-5:30 PM; excludes major holidays. Lighter servings of classic entrees such as Key West shrimp ($22) and Aloha mahi ($24).",
+      "town": "Longboat Key",
+      "location": "5350 Gulf of Mexico Dr",
+      "days": "Mon-Sat",
+      "hours": "11:30 AM-5:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://lazylobsteroflongboat.com/food-menu",
+      "checked": "2026-12-08",
+      "link": "",
+      "phone": "(941) 383-0440"
     },
     {
       "category": "Food",
@@ -302,7 +398,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://content.tommybahama.com/content/dam/tommy/restaurants/sarasota/happyhour.pdf",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     }
@@ -310,11 +406,11 @@
   "pending": [
     {
       "name": "The Hub Baja Grill (Siesta Key)",
-      "note": "last-known: Fiesta Hour Mon-Fri 11 AM-6 PM, $2 domestic drafts. Own menus page shows happy hour only as an image (2026-12-01). Confirm current deal + find source."
+      "note": "last-known: Fiesta Hour Mon-Fri 11 AM-6 PM, $2 domestic drafts. Own menus page still shows happy hour only as an image (2026-12-08). Confirm current deal + find source."
     },
     {
       "name": "The Cottage (Siesta Key)",
-      "note": "last-known: Siesta Hour Mon-Fri 11 AM-6 PM. Only a 2019 PDF menu found; current food menu page lists no happy hour (2026-12-01). Confirm current deal + find source."
+      "note": "last-known: Siesta Hour Mon-Fri 11 AM-6 PM. Own site could not be read (connection reset, 2026-12-08). Confirm current deal + find source."
     },
     {
       "name": "Gilligan's Island Bar & Grill (Siesta Key)",
@@ -326,19 +422,19 @@
     },
     {
       "name": "Sandbar / Beach House / Mar Vista (Chiseled Chef, AMI & Longboat)",
-      "note": "groupersandwich.com could not be read (robots unreachable, 2026-12-01). Confirm current deal + find source."
+      "note": "groupersandwich.com could not be read (connection reset, 2026-12-01 and 2026-12-08). Confirm current deal + find source."
     },
     {
       "name": "Hurricane Hanks (Holmes Beach)",
-      "note": "last-known: Tiki Time daily 2-4 PM, Retro Hour 10 PM-midnight (third-party page). Confirm current deal + find source."
+      "note": "last-known: Tiki Time daily 2-4 PM, Retro Hour 10 PM-midnight (third-party page). Own site menu pages list no happy hour (2026-12-08). Confirm current deal + find source."
     },
     {
       "name": "Crow's Nest (Venice)",
-      "note": "last-known: tavern happy hour 3-6 PM. Own tavern menu did not load; promos page outdated (2026-12-01). Confirm current deal + find source."
+      "note": "last-known: tavern happy hour 3-6 PM. Own site returned 403 (2026-12-08). Confirm current deal + find source."
     },
     {
       "name": "Sharky's on the Pier (Venice)",
-      "note": "last-known: happy hour 3-6 PM. Own homepage lists no happy hour (2026-12-01). Confirm current deal + find source."
+      "note": "last-known: happy hour 3-6 PM. Own site could not be read (2026-12-08). Confirm current deal + find source."
     },
     {
       "name": "Mote SEA aquarium",
@@ -346,11 +442,7 @@
     },
     {
       "name": "Ventura's Italian Kitchen",
-      "note": "last-known: Longboat Key happy hour 3-5:30 PM; own site now shows Cortez location (2026-12-01). Confirm location + deal."
-    },
-    {
-      "name": "Crab & Fin (St. Armands)",
-      "note": "last-known: early dining 20% off most entrees; 50% off drinks at the bar 4-6 PM. Own news pages state these but are dated 2016 (checked 2026-12-01). Confirm current deal on a current menu/specials page."
+      "note": "last-known: Longboat Key happy hour 3-5:30 PM. Own specials page lists only a Cortez Wednesday wine tasting; homepage mentions kids eat free on Longboat Key next to past-dated events (2026-12-08). Confirm location + deal."
     }
   ]
 }

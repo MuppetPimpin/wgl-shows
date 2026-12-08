@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Naples & Marco Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.naplesgarden.org/gardens/garden-faq/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 643-7275"
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.naplesprincesscruises.com/special-offers/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.napleszoo.org/plan-your-visit",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 315-7626"
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://dolphin-study.com/dolphin-study-eco-tour-cruise/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 642-6899"
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://bartulia.com/fifthavenue-naples/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 228-7606"
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.boathouseonnaplesbay.com/menu",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 643-2235"
     },
@@ -126,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cjsonthebay.com/menu/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 389-4511"
     },
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ocean-prime.com/locations-menus/naples/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 430-0404"
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.samismarcoisland.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 389-7499"
     },
@@ -174,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://snookinn.com/menu/happy-hour/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 394-3313"
     },
@@ -190,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.theclawbar.com/menu",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 231-3912"
     },
@@ -206,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.therealmacaw.com/menu?menu=happy-hour",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 732-1188"
     },
@@ -222,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.speakeasymarco.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 970-2929"
     },
@@ -238,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://content.tommybahama.com/content/dam/tommy/restaurants/naples/happyhour.pdf",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://www.tommybahama.com/restaurants-and-marlin-bars/locations/naples",
       "phone": "(239) 643-6889"
     },
@@ -254,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://trulucks.com/locations/naples-florida/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 530-3131"
     },
@@ -270,9 +270,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.albertosonfifth.com/menus/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 430-1060"
+    },
+    {
+      "category": "Food",
+      "name": "Campiello",
+      "deal": "Early dining menu $44 per person, Sun-Thu 5-5:45 PM",
+      "details": "Fixed-price early dining menu with a choice of starter, salad and entrée; cioppino and ahi tuna carry a supplement.",
+      "town": "Naples",
+      "location": "Third Street South · 1177 3rd St S",
+      "days": "Sun-Thu",
+      "hours": "5-5:45 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://campiellonaples.com/wp-content/uploads/Camp-EarlyDining-1126.pdf",
+      "checked": "2026-12-08",
+      "link": "https://campiellonaples.com/promotions/",
+      "phone": "(239) 435-1166"
     },
     {
       "category": "Food",
@@ -286,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ocean-prime.com/locations-menus/naples/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 430-0404"
     },
@@ -302,7 +318,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pewtermugnorth.com/early-bird-menu-until-6-pm",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
+      "link": "",
+      "phone": "(239) 347-4092"
+    },
+    {
+      "category": "Food",
+      "name": "Pewter Mug",
+      "deal": "Bar happy hour food: $8-$10 bar apps, $14 burgers or French dip with fries, daily 4-5 PM",
+      "details": "Happy hour food menu is served in the bar only from 4 to 5 PM; happy hour drinks run 4 to 6 PM.",
+      "town": "Naples",
+      "location": "North Naples",
+      "days": "Daily",
+      "hours": "4-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.pewtermugnorth.com/early-bird-menu-until-6-pm",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 347-4092"
     },
@@ -318,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.therealmacaw.com/menu?menu=happy-hour",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 732-1188"
     },
@@ -334,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.speakeasymarco.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 970-2929"
     },
@@ -350,39 +382,51 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.speakeasymarco.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 970-2929"
+    },
+    {
+      "category": "Food",
+      "name": "Tommy Bahama Restaurant & Bar",
+      "deal": "$10 shareables, $12 coconut shrimp or mahi mahi tacos, daily 3-5 PM",
+      "details": "Happy hour food menu every day from 3 to 5 PM in the bar, including sliders, guacamole and goat cheese dip.",
+      "town": "Naples",
+      "location": "Third Street South · 1220 3rd St S",
+      "days": "Daily",
+      "hours": "3-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://content.tommybahama.com/content/dam/tommy/restaurants/naples/happyhour.pdf",
+      "checked": "2026-12-08",
+      "link": "https://www.tommybahama.com/restaurants-and-marlin-bars/locations/naples",
+      "phone": "(239) 643-6889"
     }
   ],
   "pending": [
     {
       "name": "Pinchers (Naples downtown and Tin City)",
-      "note": "last-known: happy hour mentioned in reviews only, no days/hours on pinchersusa.com/naples/ (checked 2026-12-01). Confirm current deal + find source."
+      "note": "last-known: happy hour mentioned in reviews only; pinchersusa.com/naples/ states no days/hours, only an old 2020 happy-hour image in site uploads (checked 2026-12-08). Confirm current deal + find source."
     },
     {
       "name": "Hogfish Harry's",
-      "note": "last-known: happy hour page exists (hogfishharrys.com/menus/happy-hour/) but states no days/hours/prices (checked 2026-12-01). Confirm current deal + find source."
-    },
-    {
-      "name": "Campiello",
-      "note": "last-known: early dining Sun-Thu 5-5:45 PM on campiellonaples.com/promotions/, price only in a PDF not read (checked 2026-12-01). Confirm current deal + find source."
+      "note": "last-known: happy hour page exists (hogfishharrys.com/menus/happy-hour/) but now redirects to the homepage; no days/hours/prices stated (checked 2026-12-08). Confirm current deal + find source."
     },
     {
       "name": "Old Marco Pub",
-      "note": "last-known: none; oldmarcopub.com showed an empty directory listing (checked 2026-12-01). Confirm current deal + find source."
+      "note": "last-known: none; oldmarcopub.com still returns an empty page (checked 2026-12-08). Confirm current deal + find source."
     },
     {
       "name": "Shula's Steak House (Hilton Naples)",
-      "note": "last-known: happy hour Mon-Fri 3-6 PM per swflhappyhour.com roundup; own site not reachable (2026-12-01). Confirm current deal + find source."
+      "note": "last-known: happy hour Mon-Fri 3-6 PM per swflhappyhour.com roundup; shulas.com/locations/naples/ returns 404 (checked 2026-12-08). Confirm current deal + find source."
     },
     {
       "name": "Ridgway Bar & Grill",
-      "note": "last-known: early dining 4:30-5:15 PM per swflhappyhour.com roundup; own site not reachable (2026-12-01). Confirm current deal + find source."
+      "note": "last-known: early dining 4:30-5:15 PM per swflhappyhour.com roundup; ridgwaybarandgrill.com returned 502 (checked 2026-12-08). Confirm current deal + find source."
     },
     {
       "name": "Fin Bistro",
-      "note": "last-known: none; finbistro.com failed to load (2026-12-01). Confirm current deal + find source."
+      "note": "last-known: none; finbistro.com/specials says specials are being updated (checked 2026-12-08). Confirm current deal + find source."
     }
   ]
 }

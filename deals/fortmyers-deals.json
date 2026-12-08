@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Fort Myers Beach & Sanibel. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://shellmuseum.org/plan-your-visit/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://shellmuseum.org/",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://crowclinic.org/visit/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "239-472-3644"
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.calusanature.org/naturecenter",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://captivacruises.com/cruises/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://captivacruises.com/",
       "phone": "239-472-5300"
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.edisonfordwinterestates.org/visit/visitor-information/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
       "price_chip": "$2 OFF"
@@ -95,7 +95,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://theimag.org/frequently-asked-questions/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -111,7 +111,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tarponbayexplorers.com/tour/nature-sealife-cruise/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "239-472-8900"
     },
@@ -127,7 +127,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tarponbayexplorers.com/tour/refuge-tram-tour/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "239-472-8900"
     },
@@ -143,7 +143,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cabanasbeachbar.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 765-7654"
     },
@@ -159,7 +159,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://costeislandcuisine.com/wp-content/uploads/2026/06/Coste_HappyHour_Menu.pdf",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://costeislandcuisine.com/",
       "phone": ""
     },
@@ -175,8 +175,24 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lanikaiislandresort.com/wp-content/uploads/2026/10/Graces-Trattoria-Happy-Hour-5-x-7-in.pdf",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://lanikaiislandresort.com/gracestrattoria/",
+      "phone": "(239) 463-3111"
+    },
+    {
+      "category": "Drinks",
+      "name": "Island View Restaurant (Lani Kai)",
+      "deal": "$4 domestic draft beer, daily 3-4 PM",
+      "details": "Happy hour every day from 3 to 4 PM; the happy hour menu also lists burgers, pretzels, calamari and wings.",
+      "town": "Fort Myers Beach",
+      "location": "Lani Kai Island Resort · 1400 Estero Blvd",
+      "days": "Daily",
+      "hours": "3-4 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://lanikaiislandresort.com/wp-content/uploads/2026/10/Happy-Hour-Island-View-Sports-Bar.pdf",
+      "checked": "2026-12-08",
+      "link": "https://lanikaiislandresort.com/island-view-restaurant/",
       "phone": "(239) 463-3111"
     },
     {
@@ -191,7 +207,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/eat-drink/jwb-grill",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -207,7 +223,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/eat-drink/license-to-chill-bar-grill/license-to-chill-bar-grill-happy-hour-menu",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
       "price_chip": "$5 BEER"
@@ -224,7 +240,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://matanzasonthebay.com/menus/happy-hour/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 463-3838",
       "price_chip": "$2.75 BEER"
@@ -241,7 +257,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://matanzasonthebay.com/theme-nights-events/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 463-3838"
     },
@@ -257,7 +273,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thesanibelgrill.com/menus/happy-hour/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 472-4453",
       "price_chip": "$3 DRAFTS"
@@ -274,7 +290,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://wahoowillies.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "239-233-8055"
     },
@@ -290,9 +306,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://yucatanbeachstand.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "239-333-4386"
+    },
+    {
+      "category": "Food",
+      "name": "JWB Grill (Happy Hour)",
+      "deal": "$14 bites + $4 off featured cocktails, Sun-Thu 4 PM-close",
+      "details": "Bar seating only. $14 calamari, ceviche, carpaccio, mussels, tuna wontons with slaw or meatball sliders with fries; $4 off JWB featured cocktails, call drinks and wines by the glass; $5 16 oz Landshark, Ultra and Miller Lite drafts.",
+      "town": "Fort Myers Beach",
+      "location": "Margaritaville Beach Resort · 251 Crescent St",
+      "days": "Sun-Thu",
+      "hours": "4 PM-close",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/eat-drink/jwb-grill/jwb-grill-happy-hour-menu",
+      "checked": "2026-12-08",
+      "link": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/eat-drink/jwb-grill",
+      "phone": ""
     },
     {
       "category": "Food",
@@ -306,7 +338,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/eat-drink/lah-de-dah-beach-bar-grill/lah-de-dah-happy-hour-menu",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "239-899-4001"
     },
@@ -322,7 +354,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lazyflamingo.com/fort-myers/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -338,7 +370,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lazyflamingo.com/sanibel-island/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -354,7 +386,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/eat-drink/license-to-chill-bar-grill/license-to-chill-bar-grill-happy-hour-menu",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -370,7 +402,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lighthousewaterfrontrestaurant.com/dolla-holla/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 489-0770"
     },
@@ -386,7 +418,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://matanzasonthebay.com/menus/happy-hour/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "(239) 463-3838"
     },
@@ -402,7 +434,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pinchersusa.com/menu/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://www.pinchersusa.com/san-carlos/",
       "phone": "239-415-8973"
     }
@@ -410,43 +442,43 @@
   "pending": [
     {
       "name": "Coconut Jack's Waterfront Grille (Bonita Springs)",
-      "note": "Moved from deals 2026-12-01: source coconutjacks.com/happy-hour-bar-bites/ now 404; homepage and drink menu PDF state no happy hour (only a customer review mentions daily 3-6). last-known: happy hour daily 3-6 PM. Confirm current deal + find source."
+      "note": "Moved from deals 2026-12-01: source coconutjacks.com/happy-hour-bar-bites/ now 404; homepage and drink menu PDF state no happy hour (only a customer review mentions daily 3-6). last-known: happy hour daily 3-6 PM. Confirm current deal + find source. Rechecked 2026-12-08: homepage still states no happy hour."
     },
     {
       "name": "Mr. Waves Island Bar",
-      "note": "mrwavesislandbar.com returned 403 again on 2026-12-01. Confirm current deal + find source."
+      "note": "mrwavesislandbar.com returned 403 again on 2026-12-08. last-known: daily 3-6 PM, $1 off domestics, wines and wells (fortmyersbeach.org). Confirm current deal + find source."
     },
     {
       "name": "Smokin' Oyster Brewery",
-      "note": "last-known: Mon-Fri 11 AM-1 PM, $1 off Gulf oysters and $1 domestic beer (fortmyersbeach.org). sob4fun.com home and /menu checked 2026-12-01: no happy hour stated."
+      "note": "last-known: Mon-Fri 11 AM-1 PM, $1 off Gulf oysters and $1 domestic beer (fortmyersbeach.org). sob4fun.com checked 2026-12-08: no happy hour stated."
     },
     {
       "name": "Bayside Sports Bar and Grille",
-      "note": "last-known: Mon-Fri 2-6 PM, specials on domestic drafts, wells and house wines (fortmyersbeach.org). baysidegrillefortmyersbeach.com returned 403 on 2026-12-01."
+      "note": "last-known: Mon-Fri 2-6 PM, $3.75 domestic drafts, $4 wells (fortmyersbeach.org). baysidegrillefortmyersbeach.com returned 403 on 2026-12-08."
     },
     {
       "name": "Valerie's Lounge & Liquors",
-      "note": "last-known: Mon-Fri 3-6 PM, $5 wells/wines/imports, $4 domestics and 16 oz drafts, $7 pitchers (fortmyersbeach.org; business only has Facebook). Confirm current deal + find source."
+      "note": "last-known: Mon-Fri 3-6 PM, $5 wells/wines/imports, $4 domestics and 16 oz drafts, $7 pitchers (fortmyersbeach.org, 2026-12-08; business only has Facebook). Confirm current deal + find source."
     },
     {
       "name": "PopStroke Fort Myers Beach",
-      "note": "popstroke.com/promotions-and-events/happy-hour-at-popstroke/ (2026-12-01) states Mon-Thu 3-5 PM drink specials at participating locations, no prices; Fort Myers Beach participation not confirmed."
+      "note": "popstroke.com states Mon-Thu 3-5 PM drink specials at participating locations, no prices; Fort Myers Beach location page checked 2026-12-08 does not confirm participation."
     },
     {
       "name": "MudBugs Cajun Kitchen (Sanibel)",
-      "note": "mudbugssanibel.com still lists happy hour three ways on 2026-12-01 (Mon-Fri 3-6, daily 3-6, everyday 2-6), no prices. Confirm current deal + find source."
+      "note": "mudbugssanibel.com still lists happy hour three ways on 2026-12-08 (Mon-Fri 3-6, daily 3-6, everyday 2-6), no prices. Confirm current deal + find source."
     },
     {
       "name": "Doc Ford's Rum Bar & Grille (Fort Myers Beach / Sanibel)",
-      "note": "docfords.com home and both location pages checked 2026-12-01: no happy hour or specials stated (only a review mentions a Monday scallops special)."
+      "note": "docfords.com Fort Myers Beach page checked 2026-12-08: no happy hour or specials stated."
     },
     {
       "name": "Cip's Place (Sanibel)",
-      "note": "cipsplace.com/happy-hour-menu/ returned HTTP 500 again on 2026-12-01."
+      "note": "cipsplace.com/happy-hour-menu/ returned HTTP 500 again on 2026-12-08."
     },
     {
       "name": "Sushi Sake (Fort Myers)",
-      "note": "Location is 12901 McGregor Blvd, Fort Myers (sushisakemiami.com/sushi-sake-fort-myers/). last-known: Mon-Fri 3-5 PM half off house drinks, hot appetizers and Thai donuts (fortmyersbeach.org); chain menu page shows no happy hour (2026-12-01)."
+      "note": "Location is 12901 McGregor Blvd, Fort Myers (sushisakemiami.com/sushi-sake-fort-myers/). last-known: Mon-Fri 3-5 PM half off house drinks, hot appetizers and Thai donuts (fortmyersbeach.org); location page shows no happy hour (2026-12-08)."
     }
   ]
 }
