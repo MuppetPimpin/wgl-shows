@@ -1,5 +1,169 @@
 {
   "_readme": "What's Good Local weekly show feed for Gulf Shores & Orange Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-01",
-  "shows": []
+  "updated": "2026-12-08",
+  "shows": [
+    {
+      "kind": "free",
+      "band": "Chitlin Switch Trio",
+      "venue": "OSO at Bear Point Harbor",
+      "town": "Orange Beach",
+      "when": "Wed Dec 9 · 5 PM",
+      "start": "2026-12-09T17:00",
+      "end": "2026-12-09T20:00",
+      "address": "5749 Bay La Launch, Orange Beach, AL 36561",
+      "source": "https://www.gulfshores.com/events-calendar/free/music-and-event-lineup-at-oso-21/",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Brent Burns",
+      "venue": "LuLu's Gulf Shores",
+      "town": "Gulf Shores",
+      "when": "Thu Dec 10 · 4 PM",
+      "start": "2026-12-10T16:00",
+      "end": "2026-12-10T20:00",
+      "address": "200 E 25th Ave, Gulf Shores, AL 36542",
+      "source": "https://lulusfunfoodmusic.com/events/month/2026-12/"
+    },
+    {
+      "kind": "free",
+      "band": "Steve Valdez",
+      "venue": "Alabama Gulf Coast Music Hall",
+      "town": "Foley",
+      "when": "Thu Dec 10 · 6 PM",
+      "start": "2026-12-10T18:00",
+      "end": "2026-12-10T20:00",
+      "address": "12615-A Foley Beach Expy, Foley, AL 36535",
+      "source": "https://www.gulfshores.com/events-calendar/local-music/recording-artist-steve-valdez/",
+      "details": "Free admission with purchase of a meal. Reservations: 251-978-2462."
+    },
+    {
+      "kind": "free",
+      "band": "Brandon Norris Duo",
+      "venue": "Big Beach Brewing Company",
+      "town": "Gulf Shores",
+      "when": "Fri Dec 11 · 6 PM",
+      "start": "2026-12-11T18:00",
+      "end": "2026-12-11T22:00",
+      "address": "300 E 24th Ave, Gulf Shores, AL 36542",
+      "source": "https://www.gulfshores.com/events-calendar/local-music/live-music-brandon-norris-duo/",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Funky Lampshades",
+      "venue": "OSO at Bear Point Harbor",
+      "town": "Orange Beach",
+      "when": "Fri Dec 11 · 6 PM",
+      "start": "2026-12-11T18:00",
+      "end": "2026-12-11T21:00",
+      "address": "5749 Bay La Launch, Orange Beach, AL 36561",
+      "source": "https://www.gulfshores.com/events-calendar/free/music-and-event-lineup-at-oso-21/",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Hollard",
+      "venue": "OSO at Bear Point Harbor",
+      "town": "Orange Beach",
+      "when": "Sat Dec 12 · 7 PM",
+      "start": "2026-12-12T19:00",
+      "end": "2026-12-12T22:00",
+      "address": "5749 Bay La Launch, Orange Beach, AL 36561",
+      "source": "https://www.gulfshores.com/events-calendar/free/music-and-event-lineup-at-oso-21/",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Logan Lassiter",
+      "venue": "Big Beach Brewing Company",
+      "town": "Gulf Shores",
+      "when": "Sun Dec 13 · 2 PM",
+      "start": "2026-12-13T14:00",
+      "end": "2026-12-13T18:00",
+      "address": "300 E 24th Ave, Gulf Shores, AL 36542",
+      "source": "https://www.gulfshores.com/events-calendar/local-music/live-music-logan-lassiter-0/",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Rockstarfish",
+      "venue": "OSO at Bear Point Harbor",
+      "town": "Orange Beach",
+      "when": "Sun Dec 13 · 5 PM",
+      "start": "2026-12-13T17:00",
+      "end": "2026-12-13T21:00",
+      "address": "5749 Bay La Launch, Orange Beach, AL 36561",
+      "source": "https://www.gulfshores.com/events-calendar/free/music-and-event-lineup-at-oso-21/",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Steve Valdez",
+      "venue": "Alabama Gulf Coast Music Hall",
+      "town": "Foley",
+      "when": "Thu Dec 17 · 6 PM",
+      "start": "2026-12-17T18:00",
+      "end": "2026-12-17T20:00",
+      "address": "12615-A Foley Beach Expy, Foley, AL 36535",
+      "source": "https://www.gulfshores.com/events-calendar/local-music/recording-artist-steve-valdez/",
+      "details": "Free admission with purchase of a meal. Reservations: 251-978-2462."
+    },
+    {
+      "kind": "free",
+      "band": "Evie Schaffer",
+      "venue": "Big Beach Brewing Company",
+      "town": "Gulf Shores",
+      "when": "Fri Dec 18 · 6 PM",
+      "start": "2026-12-18T18:00",
+      "end": "2026-12-18T21:00",
+      "address": "300 E 24th Ave, Gulf Shores, AL 36542",
+      "source": "https://www.gulfshores.com/events-calendar/local-music/live-music-dolly-parton-tribute-show-featuring-evie-schaffer/",
+      "tag": "Dolly Parton tribute"
+    },
+    {
+      "kind": "free",
+      "band": "Garrett Howell",
+      "venue": "LuLu's Gulf Shores",
+      "town": "Gulf Shores",
+      "when": "Sat Dec 19 · 4 PM",
+      "start": "2026-12-19T16:00",
+      "end": "2026-12-19T20:00",
+      "address": "200 E 25th Ave, Gulf Shores, AL 36542",
+      "source": "https://lulusfunfoodmusic.com/events/month/2026-12/"
+    },
+    {
+      "kind": "free",
+      "band": "David Jones",
+      "venue": "Tuscany Pizza and Grill",
+      "town": "Gulf Shores",
+      "when": "Tue Dec 22 · 6 PM",
+      "start": "2026-12-22T18:00",
+      "end": "2026-12-22T21:00",
+      "address": "3800 Gulf Shores Pkwy, Ste 104, Gulf Shores, AL 36542",
+      "source": "https://www.gulfshores.com/events-calendar/free/live-music-with-david-jones/"
+    },
+    {
+      "kind": "free",
+      "band": "Tennessee Tim and Doug Drake",
+      "venue": "LuLu's Gulf Shores",
+      "town": "Gulf Shores",
+      "when": "Wed Dec 23 · 4 PM",
+      "start": "2026-12-23T16:00",
+      "end": "2026-12-23T20:00",
+      "address": "200 E 25th Ave, Gulf Shores, AL 36542",
+      "source": "https://lulusfunfoodmusic.com/events/month/2026-12/"
+    },
+    {
+      "kind": "free",
+      "band": "The Jeri Duo",
+      "venue": "LuLu's Gulf Shores",
+      "town": "Gulf Shores",
+      "when": "Sat Dec 26 · 4 PM",
+      "start": "2026-12-26T16:00",
+      "end": "2026-12-26T20:00",
+      "address": "200 E 25th Ave, Gulf Shores, AL 36542",
+      "source": "https://lulusfunfoodmusic.com/events/month/2026-12/"
+    }
+  ]
 }
