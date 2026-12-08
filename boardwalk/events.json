@@ -1,48 +1,36 @@
 {
   "_readme": "What's Good Local Pensacola Beach Boardwalk events feed (whatsgoodlocal.com/pensacola-beach-boardwalk/). Written by the weekly scheduled task; see boardwalk/CLAUDE.md in github.com/MuppetPimpin/wgl-shows.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "events": [
     {
-      "kind": "Holiday",
-      "emoji": "🎅",
-      "event": "Photos with Santa",
-      "venue": "Pensacola Beach Boardwalk",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "time": "11 AM–4 PM",
-      "start": "2026-12-05T11:00",
+      "kind": "Live music",
+      "emoji": "🎸",
+      "event": "Buzzcut at Bamboo Willie's",
+      "venue": "Bamboo Willie's",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "time": "8 PM",
+      "start": "2026-12-11T20:00",
       "cost": "",
       "featured": false,
+      "performer": "Buzzcut",
       "blurb": "",
-      "source": "https://www.pensacolabeachboardwalk.com/happenings/index.html"
+      "source": "https://www.visitpensacola.com/events/buzzcut-performing-live-at-bamboo-willie-s-7/"
     },
     {
-      "kind": "Holiday",
-      "emoji": "🎅",
-      "event": "Photos with Santa",
-      "venue": "Pensacola Beach Boardwalk",
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
-      "time": "11 AM–4 PM",
-      "start": "2026-12-06T11:00",
+      "kind": "Live music",
+      "emoji": "🎸",
+      "event": "East Side Rock at Bamboo Willie's",
+      "venue": "Bamboo Willie's",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "time": "8 PM",
+      "start": "2026-12-12T20:00",
       "cost": "",
       "featured": false,
+      "performer": "East Side Rock",
       "blurb": "",
-      "source": "https://www.pensacolabeachboardwalk.com/happenings/index.html"
-    },
-    {
-      "kind": "Holiday",
-      "emoji": "🎅",
-      "event": "Surfin' Santa Beach Parade",
-      "venue": "Via De Luna, Avenida 10 to Gulfside Pavilion",
-      "start_date": "2026-12-06",
-      "end_date": "2026-12-06",
-      "time": "2 PM",
-      "start": "2026-12-06T14:00",
-      "cost": "",
-      "featured": true,
-      "blurb": "The parade starts at Avenida 10 and runs down Via De Luna toward Casino Beach, ending at the Gulfside Pavilion, with Santa Claus at the end.",
-      "source": "https://visitpensacolabeach.com/whats-happening-calendar/"
+      "source": "https://www.visitpensacola.com/events/east-side-rock-performing-live-at-bamboo-willie-s/"
     },
     {
       "kind": "Holiday",
@@ -73,6 +61,21 @@
       "source": "https://www.pensacolabeachboardwalk.com/happenings/index.html"
     },
     {
+      "kind": "Live music",
+      "emoji": "🎸",
+      "event": "One Tripper at Bamboo Willie's",
+      "venue": "Bamboo Willie's",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "time": "8 PM",
+      "start": "2026-12-18T20:00",
+      "cost": "",
+      "featured": false,
+      "performer": "One Tripper",
+      "blurb": "",
+      "source": "https://www.visitpensacola.com/events/one-tripper-performing-live-at-bamboo-willie-s-5/"
+    },
+    {
       "kind": "Holiday",
       "emoji": "🎅",
       "event": "Photos with Santa",
@@ -99,6 +102,21 @@
       "featured": false,
       "blurb": "",
       "source": "https://www.pensacolabeachboardwalk.com/happenings/index.html"
+    },
+    {
+      "kind": "Holiday",
+      "emoji": "🎉",
+      "event": "New Year's Eve Party with Thin ICE",
+      "venue": "Bamboo Willie's",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "8 PM",
+      "start": "2026-12-31T20:00",
+      "cost": "",
+      "featured": false,
+      "performer": "Thin ICE",
+      "blurb": "Live music from Thin ICE starting at 8 PM, with fireworks and a Champagne toast at midnight.",
+      "source": "https://www.visitpensacola.com/events/bamboo-willies-nye-party-featuring-thin-ice/"
     },
     {
       "kind": "Holiday",
