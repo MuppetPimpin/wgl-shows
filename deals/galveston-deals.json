@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Galveston. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pleasurepier.com/tickets",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
       "price_chip": "$2 OFF"
@@ -48,7 +48,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://galvestonrrmuseum.org/about-us/plan-your-visit/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
       "price_chip": "FREE"
@@ -65,7 +65,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.moodygardens.com/attractions/tickets",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
       "price_chip": "20% OFF"
@@ -81,8 +81,8 @@
       "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://energyeducation.org/oceanstar/",
-      "checked": "2026-12-01",
+      "source": "https://www.energyeducation.org/museum",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "409-766-7827",
       "price_chip": "$12"
@@ -115,7 +115,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://brewchachostacos.com/specials",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
       "price_chip": "$1 OFF"
@@ -132,7 +132,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fishermanswharfgalveston.com/event/happy-hour/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -148,7 +148,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://floatpoolbar.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
       "price_chip": "$3 WELLS"
@@ -165,7 +165,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.grottorestaurants.com/location/grotto-galveston-tx/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "409-740-8605"
     },
@@ -181,7 +181,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://hearsaygastrolounge.com/menu-hearsay-on-the-strand",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "409-539-5914"
     },
@@ -197,7 +197,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.landrysseafoodhouse.com/location/landrys-seafood-galveston/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -213,7 +213,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.saltgrass.com/location/saltgrass-galveston/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
       "price_chip": "$3 BEER"
@@ -230,7 +230,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sharkshackbeachbarandgrill.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
       "price_chip": "$1 OFF"
@@ -247,9 +247,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.williegs.com/location/willie-gs-galveston/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "409-762-3030"
+    },
+    {
+      "category": "Drinks",
+      "name": "Yaga's Cafe",
+      "deal": "Mondays: $10 one-topping pizza + $10 domestic draft beer pitcher, 5-8 PM",
+      "details": "Dine-in only, 12-inch regular crust pizzas only. Weekly specials are subject to change based on availability.",
+      "town": "Galveston",
+      "location": "The Strand · 2314 Strand St",
+      "days": "Mon",
+      "hours": "5-8 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://yagascafe.com/happy-hour-2/",
+      "checked": "2026-12-08",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Food",
@@ -263,7 +279,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://brewchachostacos.com/specials",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
       "price_chip": "$10"
@@ -280,7 +296,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://floatpoolbar.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
       "price_chip": "$20"
@@ -297,7 +313,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.landrysseafoodhouse.com/location/landrys-seafood-galveston/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
       "price_chip": "$32"
@@ -314,7 +330,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://skybargalveston.com/happy-hour-menu",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
       "price_chip": "$2 SUSHI"
@@ -331,7 +347,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.tequilarockkitchen.com/menu/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://www.tequilarockkitchen.com/",
       "phone": "(409) 295-4041"
     },
@@ -347,7 +363,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thespotrestaurants.com/wp-content/uploads/SPOT_InHand_Menu_041725_Digital_GAL_HH.pdf",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "https://www.thespotrestaurants.com/locations-menus/thespot/",
       "phone": "(409) 621-5237"
     },
@@ -363,7 +379,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://yagascafe.com/happy-hour-2/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     }
@@ -419,7 +435,7 @@
     },
     {
       "name": "Yaga's Cafe (happy hour)",
-      "note": "yagascafe.com/happy-hour-2 (checked 2026-12-01) says happy hour Mon-Fri 4-7 PM with no prices. Confirm terms."
+      "note": "yagascafe.com/happy-hour-2 (checked 2026-12-08) still says happy hour Mon-Fri 4-7 PM with no prices; the Monday pizza-and-pitcher special from the same page is now listed. Confirm happy hour terms."
     }
   ]
 }

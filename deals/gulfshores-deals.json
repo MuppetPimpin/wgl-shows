@@ -1,23 +1,7 @@
 {
   "_readme": "What's Good Local weekly deals feed for Gulf Shores & Orange Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "deals": [
-    {
-      "category": "Adventures",
-      "name": "Alabama Gulf Coast Zoo",
-      "deal": "Military and seniors (62+) $20.95 admission (adults $23.95)",
-      "details": "Military with valid ID receive the discounted rate. Children 3-12 are $15.95; children 2 and under are free. Open daily 9 AM-4 PM.",
-      "town": "Gulf Shores",
-      "location": "20499 Oak Road East, Gulf Shores, AL 36542",
-      "days": "Daily",
-      "hours": "9 AM-4 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.alabamagulfcoastzoo.com/tickets/",
-      "checked": "2026-12-01",
-      "link": "",
-      "phone": "251-256-7008"
-    },
     {
       "category": "Adventures",
       "name": "Alabama Gulf Coast Zoo",
@@ -30,7 +14,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.alabamagulfcoastzoo.com/tickets/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
+      "link": "",
+      "phone": "251-256-7008"
+    },
+    {
+      "category": "Adventures",
+      "name": "Alabama Gulf Coast Zoo",
+      "deal": "Military and seniors (62+) $20.95 admission (adults $23.95)",
+      "details": "Military with valid ID receive the discounted rate. Children 3-12 are $15.95; children 2 and under are free. Open daily 9 AM-4 PM.",
+      "town": "Gulf Shores",
+      "location": "20499 Oak Road East, Gulf Shores, AL 36542",
+      "days": "Daily",
+      "hours": "9 AM-4 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.alabamagulfcoastzoo.com/tickets/",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "251-256-7008"
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lulusfunfoodmusic.com/happy-hour-2026/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.moesoriginalbbq.com/lo/foley",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -126,7 +126,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.moesoriginalbbq.com/lo/foley",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Shrimp Basket (Gulf Shores)",
+      "deal": "$3 domestic bottles and drafts, house margaritas and house wines; $6 bites, Mon-Fri 2-5 PM",
+      "details": "Happy hour Monday to Friday, 2 to 5 PM. $6 bites include corn fritters, fried pickle chips, onion rings and smoked mahi dip.",
+      "town": "Gulf Shores",
+      "location": "301 AL-59",
+      "days": "Mon-Fri",
+      "hours": "2-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.shrimpbasket.com/promo",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -158,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.yohorumandtacos.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "251-923-0644"
     },
@@ -174,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://gtsonthebay.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "251-980-8400"
     },
@@ -191,6 +207,22 @@
       "featured": false,
       "source": "https://visitowa.com/special-offers/kids-eat-free-mondays/",
       "checked": "2026-12-01",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Shrimp Basket (Gulf Shores)",
+      "deal": "Beach Bites lunch: cheeseburger or grouper slider with soup or salad for $9.99, daily until 5 PM",
+      "details": "Dine-in or order online.",
+      "town": "Gulf Shores",
+      "location": "301 AL-59",
+      "days": "Daily",
+      "hours": "Until 5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.shrimpbasket.com/promo",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -222,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.wolfbaylodge.com/foleyseasonalmenus",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "251-987-5129"
     },
@@ -238,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.yohorumandtacos.com/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "251-923-0644"
     }

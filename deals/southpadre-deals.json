@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for South Padre Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-08",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://breakawaycruises.com/activities/dolphin-watch/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ospreycruises.com/dolphin-watch-south-padre-island/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "956-943-6283"
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ospreycruises.com/faq/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "956-943-6283"
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thc.texas.gov/state-historic-sites/port-isabel-lighthouse/plan-your-visit-port-isabel-lighthouse",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://seaturtleinc.org/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://southpadreislandadventures.com/bucket-list-package/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.palmsresortcafe.com/cafe",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-south-padre-island/local-guide/events-calendar/its-5-oclock-somewhere-happy-hour",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-south-padre-island/local-guide/events-calendar/landshark-late-night-happy-hour",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": ""
     },
@@ -174,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://senordonkey.com/specials/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "956-761-4843"
     },
@@ -190,25 +190,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://blackbeardsspi.com/menu/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "956-761-2962"
-    },
-    {
-      "category": "Food",
-      "name": "Daddy's Seafood Market & Cajun Kitchen",
-      "deal": "75-cent oysters Monday, snow crab $25.99/lb Wednesday, 75-cent wings Thursday",
-      "details": "Weeknight dinner specials; Tuesday also has shrimp or fish tacos for $11.99.",
-      "town": "South Padre Island",
-      "location": "1808 Padre Blvd., South Padre Island, TX 78597",
-      "days": "Mon-Thu",
-      "hours": "Dinner",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://daddysrestaurant.com/specials/",
-      "checked": "2026-12-01",
-      "link": "",
-      "phone": "956-761-1975"
     },
     {
       "category": "Food",
@@ -219,6 +203,22 @@
       "location": "1808 Padre Blvd., South Padre Island, TX 78597",
       "days": "Mon-Fri",
       "hours": "11 AM-4 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://daddysrestaurant.com/specials/",
+      "checked": "2026-12-01",
+      "link": "",
+      "phone": "956-761-1975"
+    },
+    {
+      "category": "Food",
+      "name": "Daddy's Seafood Market & Cajun Kitchen",
+      "deal": "75-cent oysters Monday, snow crab $25.99/lb Wednesday, 75-cent wings Thursday",
+      "details": "Weeknight dinner specials; Tuesday also has shrimp or fish tacos for $11.99.",
+      "town": "South Padre Island",
+      "location": "1808 Padre Blvd., South Padre Island, TX 78597",
+      "days": "Mon-Thu",
+      "hours": "Dinner",
       "valid_through": "",
       "featured": false,
       "source": "https://daddysrestaurant.com/specials/",
@@ -254,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.gulfseafoodmarket.com/specials/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "956-943-4501"
     },
@@ -270,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://senordonkey.com/specials/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "956-761-4843"
     }
