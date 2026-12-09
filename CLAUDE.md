@@ -6,7 +6,7 @@ edits a hand-picked show.**
 
 | File | Page that reads it | Hand-picked list on the server (read it, never write it) |
 |---|---|---|
-| `destin.json` | https://whatsgoodlocal.com/best-live-music-in-destin-tonight/ | the LOCAL_SHOWS list inside that page |
+| `destin.json` | https://whatsgoodlocal.com/best-live-music-in-destin-tonight/ | https://whatsgoodlocal.com/best-live-music-in-destin-tonight/local-shows.js (the LOCAL_SHOWS list; moved out of the page Dec 8, 2026) |
 | `pensacola.json` | https://whatsgoodlocal.com/pensacola/live-music/ | https://whatsgoodlocal.com/pensacola/live-music/shows.json |
 | `panamacity.json` | https://whatsgoodlocal.com/panama-city-beach/live-music/ | https://whatsgoodlocal.com/panama-city-beach/live-music/shows.json (and tootsies.php for Tootsie's) |
 | `tampa.json` | https://tampa.whatsgoodlocal.com/live-music/ | https://tampa.whatsgoodlocal.com/live-music/shows.json |
