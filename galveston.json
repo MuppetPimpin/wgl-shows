@@ -1,34 +1,22 @@
 {
   "_readme": "What's Good Local weekly show feed for Galveston. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "shows": [
     {
-      "venue": "Old Quarter Acoustic Cafe",
-      "town": "Galveston",
-      "address": "413 20th St, Galveston, TX 77550",
-      "kind": "concert",
-      "band": "Verlon Thompson",
-      "when": "Wed Dec 2 · 8:30 PM",
-      "start": "2026-12-02T20:30",
-      "end": "2026-12-02T23:30",
-      "source": "https://www.prekindle.com/event/48219-an-evening-with-verlon-thompson-galveston",
-      "tickets": "https://www.prekindle.com/event/48219-an-evening-with-verlon-thompson-galveston",
-      "details": "Doors 8 PM. 18 and up."
-    },
-    {
-      "venue": "Old Quarter Acoustic Cafe",
-      "town": "Galveston",
-      "address": "413 20th St, Galveston, TX 77550",
       "kind": "concert",
       "band": "Ian Moore",
-      "tag": "Annual holiday show",
+      "venue": "Old Quarter Acoustic Cafe",
+      "town": "Galveston",
       "when": "Thu Dec 10 · 8:30 PM",
       "start": "2026-12-10T20:30",
       "end": "2026-12-10T23:30",
+      "address": "413 20th St, Galveston, TX 77550",
       "source": "https://www.jambase.com/show/ian-moore-old-quarter-acoustic-cafe-20261210",
-      "tickets": "https://www.prekindle.com/event/44563-ian-moore-annual-holiday-show-galveston"
+      "tickets": "https://www.prekindle.com/promo/id/-2852527949131704944",
+      "details": "Holiday show. Tickets from $50."
     },
     {
+      "kind": "free",
       "band": "APEX",
       "venue": "The Poop Deck Club",
       "town": "Galveston",
@@ -37,34 +25,83 @@
       "end": "2026-12-12T00:00",
       "address": "2928 Seawall Blvd, Galveston, TX 77550",
       "source": "https://happeningnext.com/event/apex-rocks-galveston-eid3a0e7i7wta",
-      "free": true,
-      "details": "Classic rock trio.",
-      "kind": "free"
+      "details": "Classic rock trio. Free.",
+      "free": true
     },
     {
-      "venue": "Old Quarter Acoustic Cafe",
+      "kind": "free",
+      "band": "Zach Tate Band",
+      "venue": "1877 On The Strand",
       "town": "Galveston",
-      "address": "413 20th St, Galveston, TX 77550",
+      "when": "Fri Dec 11 · 9 PM",
+      "start": "2026-12-11T21:00",
+      "end": "2026-12-12T00:00",
+      "address": "2411 Strand St, Galveston, TX 77550",
+      "source": "https://happeningnext.com/event/zach-tate-band-live-at-1877-on-the-strand-eid3a0eednbtv"
+    },
+    {
+      "kind": "free",
+      "band": "The Nailers",
+      "venue": "B. Jigger's Lounge",
+      "town": "Galveston",
+      "when": "Sat Dec 12 · 9 PM",
+      "start": "2026-12-12T21:00",
+      "end": "2026-12-13T01:00",
+      "address": "5002 Seawall Blvd, Galveston, TX 77551",
+      "source": "https://happeningnext.com/event/the-nailers-b-jiggers-eid3a0eff9jsd",
+      "details": "At the Holiday Inn Resort on the Seawall."
+    },
+    {
+      "kind": "free",
+      "band": "The Noise",
+      "venue": "The Poop Deck Club",
+      "town": "Galveston",
+      "when": "Sat Dec 12 · 9 PM",
+      "start": "2026-12-12T21:00",
+      "end": "2026-12-13T00:00",
+      "address": "2928 Seawall Blvd, Galveston, TX 77550",
+      "source": "https://happeningnext.com/event/the-noise-poop-deck-eid3a0ee7q10m"
+    },
+    {
       "kind": "concert",
       "band": "Jason Eady",
       "with": "Abe Partridge",
+      "venue": "Old Quarter Acoustic Cafe",
+      "town": "Galveston",
       "when": "Sun Dec 13 · 3 PM",
       "start": "2026-12-13T15:00",
       "end": "2026-12-13T18:00",
+      "address": "413 20th St, Galveston, TX 77550",
       "source": "https://www.jambase.com/show/jason-eady-old-quarter-acoustic-cafe-20261213",
-      "details": "Afternoon show."
+      "tickets": "https://www.prekindle.com/promo/id/-2852527948955787463",
+      "details": "Matinee. Tickets from $30."
     },
     {
+      "kind": "free",
       "band": "Taylor Lauryn",
       "venue": "Island Pier Club",
       "town": "Galveston",
       "when": "Mon Dec 14 · 6 PM",
       "start": "2026-12-14T18:00",
       "end": "2026-12-14T21:00",
-      "source": "https://happeningnext.com/event/taylor-lauryn-at-ipc-eid3a0eae64vd",
-      "kind": "free"
+      "address": "1702 Avenue O, Galveston, TX 77550",
+      "source": "https://happeningnext.com/event/taylor-lauryn-at-ipc-eid3a0eae64vd"
     },
     {
+      "kind": "concert",
+      "band": "Alejandro Escovedo",
+      "venue": "Old Quarter Acoustic Cafe",
+      "town": "Galveston",
+      "when": "Fri Dec 18 · 8:30 PM",
+      "start": "2026-12-18T20:30",
+      "end": "2026-12-18T23:30",
+      "address": "413 20th St, Galveston, TX 77550",
+      "source": "https://www.jambase.com/show/alejandro-escovedo-old-quarter-acoustic-cafe-20261218",
+      "tickets": "https://www.prekindle.com/promo/id/-2852527949021255399",
+      "details": "Tickets from $40."
+    },
+    {
+      "kind": "free",
       "band": "Sector-A",
       "venue": "B. Jigger's Lounge",
       "town": "Galveston",
@@ -73,44 +110,66 @@
       "end": "2026-12-19T00:00",
       "address": "5002 Seawall Blvd, Galveston, TX 77551",
       "source": "https://happeningnext.com/event/dance-the-night-away-with-sector-a-at-holiday-inn-resort-eid3a0e42j3s5",
-      "details": "At the Holiday Inn Resort on the Seawall.",
-      "kind": "free"
+      "details": "1980s rock covers. At the Holiday Inn Resort on the Seawall."
     },
     {
-      "band": "Ace Mangano and the Hollywood Regency Big Band",
       "kind": "concert",
-      "tag": "A Crooner's Christmas",
+      "band": "Ace Mangano and the Hollywood Regency Big Band",
       "venue": "The Grand 1894 Opera House",
       "town": "Galveston",
       "when": "Sat Dec 19 · 8 PM",
       "start": "2026-12-19T20:00",
       "end": "2026-12-19T23:00",
-      "address": "2020 Postoffice St, Galveston, TX 77550",
+      "address": "2020 Post Office St, Galveston, TX 77550",
       "source": "https://www.thegrand.com/shows/a-crooners-christmas/",
-      "tickets": "https://www.thegrand.com/shows/a-crooners-christmas/"
+      "tickets": "https://www.thegrand.com/shows/a-crooners-christmas/",
+      "tag": "A Crooner's Christmas"
     },
     {
-      "venue": "Old Quarter Acoustic Cafe",
-      "town": "Galveston",
-      "address": "413 20th St, Galveston, TX 77550",
       "kind": "concert",
       "band": "Two Tons of Steel",
+      "venue": "Old Quarter Acoustic Cafe",
+      "town": "Galveston",
       "when": "Sat Dec 19 · 8:30 PM",
       "start": "2026-12-19T20:30",
       "end": "2026-12-19T23:30",
-      "source": "https://www.prekindle.com/event/64261-two-tons-of-steel-galveston",
-      "tickets": "https://www.prekindle.com/event/64261-two-tons-of-steel-galveston",
-      "details": "Doors 8 PM. 18 and up."
+      "address": "413 20th St, Galveston, TX 77550",
+      "source": "https://www.jambase.com/show/two-tons-of-steel-old-quarter-acoustic-cafe-20261219",
+      "tickets": "https://www.prekindle.com/promo/id/-2852527949014696217",
+      "details": "Tickets from $30."
     },
     {
+      "kind": "free",
+      "band": "Mambo Jazz Kings",
+      "venue": "Yaga's Cafe",
+      "town": "Galveston",
+      "when": "Sat Dec 19 · 10 PM",
+      "start": "2026-12-19T22:00",
+      "end": "2026-12-20T01:00",
+      "address": "2314 Strand St, Galveston, TX 77550",
+      "source": "https://happeningnext.com/event/mambo-jazz-kings-live-at-yaga%E2%80%99s-cafe-eid3a0ee7pxhu"
+    },
+    {
+      "kind": "free",
       "band": "Melissa Jones Auld",
       "venue": "Island Pier Club",
       "town": "Galveston",
       "when": "Mon Dec 21 · 6 PM",
       "start": "2026-12-21T18:00",
       "end": "2026-12-21T21:00",
-      "source": "https://happeningnext.com/event/melissa-jones-auld-eid3a0eae64ph",
-      "kind": "free"
+      "address": "1702 Avenue O, Galveston, TX 77550",
+      "source": "https://happeningnext.com/event/melissa-jones-auld-eid3a0eae64ph"
+    },
+    {
+      "kind": "free",
+      "band": "Britney Doyal",
+      "venue": "Island Pier Club",
+      "town": "Galveston",
+      "when": "Mon Dec 28 · 6 PM",
+      "start": "2026-12-28T18:00",
+      "end": "2026-12-28T21:00",
+      "address": "1702 Avenue O, Galveston, TX 77550",
+      "source": "https://happeningnext.com/event/britney-doyal-at-ipc-eid3a0eae63kx"
     }
   ]
 }

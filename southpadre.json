@@ -1,154 +1,66 @@
 {
   "_readme": "What's Good Local weekly show feed for South Padre Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "shows": [
     {
-      "band": "Danica",
-      "venue": "Mariluna Beach Bar",
+      "kind": "free",
+      "band": "Jenni Dale Lord and Jenuine Cello",
+      "venue": "Co•Lab Lounge",
       "town": "South Padre Island",
-      "when": "Wed Dec 2 · 2 PM",
-      "start": "2026-12-02T14:00",
-      "end": "2026-12-02T17:00",
-      "address": "6700 Padre Blvd, South Padre Island, TX 78597",
-      "source": "https://spimusicguide.com/schedule-by-venue/",
-      "kind": "free"
+      "when": "Thu Dec 10 · 7 PM",
+      "start": "2026-12-10T19:00",
+      "end": "2026-12-10T21:00",
+      "source": "https://allevents.in/south-padre-island/fine-arts",
+      "tag": "The Listening Sessions holiday show",
+      "details": "Doors 6 PM, artist chat 6:30 PM. Tickets $3."
     },
     {
-      "venue": "Laguna Bob",
-      "town": "South Padre Island",
-      "address": "2401 Laguna Blvd, South Padre Island, TX 78597",
-      "source": "https://spimusicguide.com/schedule-by-venue/",
       "kind": "free",
       "band": "One Lone Pirate and the Tipsy Mermaid",
-      "when": "Wed Dec 2 · 2 PM",
-      "start": "2026-12-02T14:00",
-      "end": "2026-12-02T17:00"
+      "venue": "Hopper Haus Bar & Grill",
+      "town": "Port Isabel",
+      "when": "Fri Dec 11 · 6 PM",
+      "start": "2026-12-11T18:00",
+      "end": "2026-12-11T21:00",
+      "address": "418 E Queen Isabela Blvd, Port Isabel, TX 78578",
+      "source": "https://allevents.in/port-isabel/one-lone-pirate-and-the-tipsy-mermaid/200031247590947",
+      "details": "Trop rock on the Starbase Brewing stage."
     },
     {
-      "venue": "Louie's Backyard",
-      "town": "South Padre Island",
-      "source": "https://spimusicguide.com/schedule-by-venue/",
       "kind": "free",
-      "band": "Leslie Blasing",
-      "when": "Wed Dec 2 · 2:30 PM",
-      "start": "2026-12-02T14:30",
-      "end": "2026-12-02T17:00"
+      "band": "Jenni Dale Lord and Jenuine Cello",
+      "venue": "Co•Lab Lounge",
+      "town": "South Padre Island",
+      "when": "Fri Dec 11 · 7 PM",
+      "start": "2026-12-11T19:00",
+      "end": "2026-12-11T21:00",
+      "source": "https://allevents.in/south-padre-island/fine-arts",
+      "tag": "The Listening Sessions holiday show",
+      "details": "Doors 6 PM, artist chat 6:30 PM. Tickets $3."
     },
     {
-      "venue": "Laguna Bob",
-      "town": "South Padre Island",
-      "address": "2401 Laguna Blvd, South Padre Island, TX 78597",
-      "source": "https://spimusicguide.com/schedule-by-venue/",
       "kind": "free",
-      "band": "Rock Island",
-      "with": "Chuck Comeaux, Tom Johnson, Chris WooDs",
-      "when": "Wed Dec 2 · 5 PM",
-      "start": "2026-12-02T17:00",
-      "end": "2026-12-02T20:00"
-    },
-    {
-      "band": "Island Grooves",
-      "venue": "SPI Wine Bar",
-      "town": "South Padre Island",
-      "when": "Wed Dec 2 · 5 PM",
-      "start": "2026-12-02T17:00",
-      "end": "2026-12-02T20:00",
-      "source": "https://spimusicguide.com/schedule-by-venue/",
-      "kind": "free"
-    },
-    {
-      "venue": "Louie's Backyard",
-      "town": "South Padre Island",
-      "source": "https://spimusicguide.com/schedule-by-venue/",
-      "kind": "free",
-      "band": "Bruce Boudreau",
-      "when": "Wed Dec 2 · 6 PM",
-      "start": "2026-12-02T18:00",
-      "end": "2026-12-02T22:00"
-    },
-    {
-      "band": "The Sea Wolves",
-      "venue": "Lobo Del Mar Cafe",
-      "town": "South Padre Island",
-      "when": "Wed Dec 2 · 6 PM",
-      "start": "2026-12-02T18:00",
-      "end": "2026-12-02T21:00",
-      "source": "https://spimusicguide.com/schedule-by-venue/",
-      "kind": "free"
-    },
-    {
-      "band": "Nathan Hubble",
-      "venue": "Tequila Sunset",
-      "town": "South Padre Island",
-      "when": "Wed Dec 2 · 6 PM",
-      "start": "2026-12-02T18:00",
-      "end": "2026-12-02T21:00",
-      "source": "https://spimusicguide.com/schedule-by-venue/",
-      "kind": "free"
-    },
-    {
-      "band": "Texas Storm Band",
-      "venue": "LongBoard Bar & Grill",
-      "town": "South Padre Island",
-      "when": "Wed Dec 2 · 6:30 PM",
-      "start": "2026-12-02T18:30",
-      "end": "2026-12-02T22:30",
-      "source": "https://spimusicguide.com/schedule-by-venue/",
-      "kind": "free"
-    },
-    {
-      "band": "Winter Dawn",
-      "venue": "Upper Deck Hotel & Bar",
-      "town": "South Padre Island",
-      "when": "Wed Dec 2 · 7 PM",
-      "start": "2026-12-02T19:00",
-      "end": "2026-12-02T22:00",
-      "source": "https://spimusicguide.com/schedule-by-venue/",
-      "kind": "free"
-    },
-    {
-      "band": "Date Night Duo",
-      "venue": "Bar Louie South Padre Island",
-      "town": "South Padre Island",
-      "when": "Wed Dec 2 · 8 PM",
-      "start": "2026-12-02T20:00",
-      "end": "2026-12-02T23:00",
-      "address": "6700 Padre Blvd, South Padre Island, TX 78597",
-      "source": "https://info.enjoyspi.com/event/date-night-duo-bar-louie-3-2-2/2026-12-02/",
-      "free": true,
-      "details": "Latin music.",
-      "kind": "free"
-    },
-    {
-      "band": "A Sure Thing",
-      "venue": "Quarterdeck Bar & Nightclub at Isla Grand Beach Resort",
-      "town": "South Padre Island",
-      "when": "Wed Dec 2 · 8 PM",
-      "start": "2026-12-02T20:00",
-      "end": "2026-12-03T01:00",
-      "source": "https://spimusicguide.com/schedule-by-venue/",
-      "kind": "free"
-    },
-    {
-      "band": "Loose & Lulu",
-      "venue": "My Place",
-      "town": "South Padre Island",
-      "when": "Wed Dec 2 · 8 PM",
-      "start": "2026-12-02T20:00",
-      "end": "2026-12-02T21:00",
-      "source": "https://spimusicguide.com/schedule-by-venue/",
-      "kind": "free"
-    },
-    {
       "band": "Jenni Dale Lord and Jenuine Cello",
       "venue": "Hopper Haus Bar & Grill",
       "town": "Port Isabel",
       "when": "Sat Dec 12 · 6 PM",
       "start": "2026-12-12T18:00",
-      "end": "2026-12-12T21:00",
+      "end": "2026-12-12T20:00",
       "address": "418 E Queen Isabela Blvd, Port Isabel, TX 78578",
       "source": "https://allevents.in/port-isabel/jenuine-cello-and-jenni-dale-lord/200031145159930",
-      "kind": "free"
+      "details": "On the Starbase Brewing stage."
+    },
+    {
+      "kind": "free",
+      "band": "Jason Ellsworth and Matt Flores",
+      "venue": "Hopper Haus Bar & Grill",
+      "town": "Port Isabel",
+      "when": "Fri Dec 18 · 6 PM",
+      "start": "2026-12-18T18:00",
+      "end": "2026-12-18T21:00",
+      "address": "418 E Queen Isabela Blvd, Port Isabel, TX 78578",
+      "source": "https://allevents.in/port-isabel/jason-ellsworth-and-matt-flores/200031245754814",
+      "details": "On the Starbase Brewing stage."
     }
   ]
 }
