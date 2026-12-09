@@ -1,19 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Forgotten Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Run Katie Run",
-      "venue": "Apalachicola Yacht Club",
-      "town": "Apalachicola",
-      "when": "Fri Dec 4 · 7 PM",
-      "start": "2026-12-04T19:00",
-      "end": "2026-12-04T22:00",
-      "address": "170 Water St, Apalachicola, FL 32320",
-      "tag": "Roots rock and Americana",
-      "source": "https://allevents.in/apalachicola/run-katie-run-debuts-ayc/200031034765618"
-    },
     {
       "kind": "free",
       "band": "The Currys",
@@ -27,18 +15,16 @@
       "source": "https://allevents.in/apalachicola/the-currys-christmas-tour-rolls-into-ayc/200031007636732"
     },
     {
-      "kind": "concert",
-      "band": "Bay Area Choral Society",
-      "venue": "First United Methodist Church",
-      "town": "Port St. Joe",
-      "when": "Fri Dec 11 · 6 PM",
-      "start": "2026-12-11T18:00",
-      "end": "2026-12-11T19:30",
-      "address": "1001 Constitution Dr, Port St. Joe, FL 32456",
-      "tag": "Christmas concert",
-      "details": "\"Jingle All The Way!\" Tickets through Eventbrite.",
-      "tickets": "https://www.eventbrite.com/o/bacs-bay-area-choral-society-56264351673",
-      "source": "https://www.eventbrite.com/o/bacs-bay-area-choral-society-56264351673"
+      "kind": "free",
+      "band": "John Sutton",
+      "venue": "Paddy's Raw Bar",
+      "town": "St. George Island",
+      "when": "Fri Dec 11 · 7 PM",
+      "start": "2026-12-11T19:00",
+      "end": "2026-12-11T22:00",
+      "address": "240 E 3rd St, St. George Island, FL 32328",
+      "tag": "Tacky Christmas Sweater Party",
+      "source": "https://allevents.in/eastpoint/paddys-tacky-christmas-sweater-party/200031213518545"
     },
     {
       "kind": "free",
@@ -49,11 +35,10 @@
       "start": "2026-12-12T19:00",
       "end": "2026-12-12T22:00",
       "address": "170 Water St, Apalachicola, FL 32320",
-      "with": "Tallahassee Horns",
       "source": "https://allevents.in/apalachicola/pharaohs-of-funk-returns-to-ayc/200030997661434"
     },
     {
-      "kind": "concert",
+      "kind": "free",
       "band": "Bay Area Choral Society",
       "venue": "Trinity Episcopal Church",
       "town": "Apalachicola",
@@ -61,11 +46,20 @@
       "start": "2026-12-13T16:00",
       "end": "2026-12-13T18:00",
       "address": "79 6th St, Apalachicola, FL 32320",
-      "with": "PSJ Youth Chorale",
-      "tag": "Christmas concert",
-      "details": "\"Jingle All The Way!\" cantata by Joel Raney. General admission $23.18.",
-      "tickets": "https://www.eventbrite.com/o/bacs-bay-area-choral-society-56264351673",
+      "tag": "Christmas concert: Jingle All the Way",
+      "details": "Admission $23",
       "source": "https://allevents.in/apalachicola/bay-area-choral-society-presents-jingle-all-the-way/100002004169436736"
+    },
+    {
+      "kind": "free",
+      "band": "Corey Hall",
+      "venue": "Belle's Winery and Saloon",
+      "town": "Apalachicola",
+      "when": "Wed Dec 16 · 5 PM",
+      "start": "2026-12-16T17:00",
+      "end": "2026-12-16T20:00",
+      "address": "252 Water St, Suite C, Apalachicola, FL 32320",
+      "source": "https://allevents.in/apalachicola/corey-hall-belles-winery-and-saloon/200031216814643"
     },
     {
       "kind": "free",
@@ -78,20 +72,6 @@
       "address": "170 Water St, Apalachicola, FL 32320",
       "tag": "Songwriters in the round",
       "source": "https://allevents.in/apalachicola/songwriters-in-the-round-brian-bowen-john-sutton-and-bo-spring/200030953430554"
-    },
-    {
-      "kind": "free",
-      "band": "The Waterbirds",
-      "venue": "Crooked River Lighthouse",
-      "town": "Carrabelle",
-      "when": "Sat Dec 19 · 6 PM",
-      "start": "2026-12-19T18:00",
-      "end": "2026-12-19T20:00",
-      "address": "1975 Hwy 98 W, Carrabelle, FL 32322",
-      "tag": "Winter solstice Twilight at the Tower",
-      "details": "Carols and poetry. Free admission; suggested $5 donation. Tower climbs $6.",
-      "source": "https://www.crookedriverlighthouse.com/full-moon-events/",
-      "free": true
     }
   ]
 }

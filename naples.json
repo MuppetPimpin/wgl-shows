@@ -1,17 +1,179 @@
-{"_readme": "What's Good Local weekly show feed for Naples & Marco Island. Written by the weekly scheduled task; see CLAUDE.md.", "updated": "2026-12-02", "shows": [
-{"kind":"free","band":"Matty Jollie","venue":"Celebration Park","town":"Naples","when":"Wed Dec 2 · 6 PM","start":"2026-12-02T18:00","end":"2026-12-02T21:00","address":"2880 Becca Ave, Naples, FL 34112","source":"https://www.visitnaplesfl.com/events/december"},
-{"kind":"free","band":"Jimmy Keys","venue":"Barbatella","town":"Naples","when":"Wed Dec 2 · 8:30 PM","start":"2026-12-02T20:30","end":"2026-12-02T23:30","address":"1290 Third Street South, Naples, FL 34102","source":"https://www.visitnaplesfl.com/events/december","tag":"Third Street South"},
-{"kind":"free","band":"Donnacha Tierney","venue":"The Hampton Social","town":"Naples","when":"Thu Dec 3 · 5 PM","start":"2026-12-03T17:00","end":"2026-12-03T20:00","source":"https://www.visitnaplesfl.com/events/december"},
-{"kind":"free","band":"Parks & Wreck","venue":"Seed to Table","town":"Naples","when":"Thu Dec 3 · 7 PM","start":"2026-12-03T19:00","end":"2026-12-03T22:00","address":"4835 Immokalee Rd, Naples, FL 34110","source":"https://www.gulfsider.com/events/fl/naples/december-2026/"},
-{"kind":"free","band":"Tim Hammond Band","venue":"Zeppe's Tavern","town":"Naples","when":"Fri Dec 4 · 5 PM","start":"2026-12-04T17:00","end":"2026-12-04T20:00","address":"895 Wiggins Pass Rd, Naples, FL 34110","source":"https://zeppestavern.com/naples/"},
-{"kind":"free","band":"Matt Chadwick","venue":"The London Club","town":"Naples","when":"Fri Dec 4 · 7:30 PM","start":"2026-12-04T19:30","end":"2026-12-04T22:30","source":"https://www.gulfsider.com/events/fl/naples/december-2026/"},
-{"kind":"free","band":"Moonstone Riders","venue":"Jack's Seafood Bar & Grill","town":"Naples","when":"Sat Dec 5 · 9 PM","start":"2026-12-05T21:00","end":"2026-12-06T00:00","source":"https://www.gulfsider.com/events/fl/naples/december-2026/"},
-{"kind":"free","band":"Brad Allison","venue":"Celebration Park","town":"Naples","when":"Tue Dec 8 · 6 PM","start":"2026-12-08T18:00","end":"2026-12-08T21:00","address":"2880 Becca Ave, Naples, FL 34112","source":"https://www.gulfsider.com/events/fl/naples/december-2026/"},
-{"kind":"free","band":"Josh Proctor Band","venue":"Zeppe's Tavern","town":"Naples","when":"Fri Dec 11 · 5 PM","start":"2026-12-11T17:00","end":"2026-12-11T20:00","address":"895 Wiggins Pass Rd, Naples, FL 34110","source":"https://zeppestavern.com/naples/"},
-{"kind":"free","band":"Phenomenal Animal Band","venue":"The Cove at Paradise Coast Sports Complex","town":"Naples","when":"Sat Dec 12 · 6 PM","start":"2026-12-12T18:00","end":"2026-12-12T21:00","source":"https://www.gulfsider.com/events/fl/naples/december-2026/"},
-{"kind":"free","band":"Naples Big Band","venue":"Cambier Park","town":"Naples","when":"Mon Dec 14 · 7 PM","start":"2026-12-14T19:00","end":"2026-12-14T22:00","address":"755 8th Ave S, Naples, FL 34102","source":"https://www.gulfsider.com/events/fl/naples/december-2026/"},
-{"kind":"free","band":"Florida Rhythm Kings","venue":"Jack's Seafood Bar & Grill","town":"Naples","when":"Thu Dec 17 · 9 PM","start":"2026-12-17T21:00","end":"2026-12-18T00:00","source":"https://www.gulfsider.com/events/fl/naples/december-2026/"},
-{"kind":"free","band":"Soapy Tuna","venue":"Jack's Seafood Bar & Grill","town":"Naples","when":"Fri Dec 18 · 9 PM","start":"2026-12-18T21:00","end":"2026-12-19T00:00","source":"https://www.gulfsider.com/events/fl/naples/december-2026/"},
-{"kind":"free","band":"Dale Schwegel Band","venue":"Zeppe's Tavern","town":"Naples","when":"Sat Dec 19 · 5 PM","start":"2026-12-19T17:00","end":"2026-12-19T20:00","address":"895 Wiggins Pass Rd, Naples, FL 34110","source":"https://zeppestavern.com/naples/"},
-{"kind":"free","band":"Naples Dixieland Jazz Band","venue":"Cambier Park","town":"Naples","when":"Sun Dec 20 · 2 PM","start":"2026-12-20T14:00","end":"2026-12-20T17:00","address":"755 8th Ave S, Naples, FL 34102","source":"https://www.gulfsider.com/events/fl/naples/december-2026/"}
-]}
+{
+  "_readme": "What's Good Local weekly show feed for Naples & Marco Island. Written by the weekly scheduled task; see CLAUDE.md.",
+  "updated": "2026-12-09",
+  "shows": [
+    {
+      "kind": "free",
+      "band": "Chase Skinner",
+      "venue": "Celebration Park",
+      "town": "Naples",
+      "when": "Wed Dec 9 · 6 PM",
+      "start": "2026-12-09T18:00",
+      "end": "2026-12-09T21:00",
+      "address": "2880 Becca Ave, Naples, FL 34112",
+      "source": "https://www.celebrationparknaples.com/events/chase-skinner-2026-12-09"
+    },
+    {
+      "kind": "free",
+      "band": "Danny Sinoff",
+      "venue": "The London Club",
+      "town": "Naples",
+      "when": "Thu Dec 10 · 5 PM",
+      "start": "2026-12-10T17:00",
+      "end": "2026-12-10T21:00",
+      "address": "221 9th St S, Suite C, Naples, FL 34102",
+      "source": "https://www.gulfsider.com/events/29291/"
+    },
+    {
+      "kind": "free",
+      "band": "Josh Proctor Band",
+      "venue": "Zeppe's Tavern",
+      "town": "Naples",
+      "when": "Fri Dec 11 · 5 PM",
+      "start": "2026-12-11T17:00",
+      "end": "2026-12-11T20:00",
+      "address": "895 Wiggins Pass Rd, Naples, FL 34110",
+      "source": "https://zeppestavern.com/events/josh-proctor-band-zeppes-tavern-naples-7/"
+    },
+    {
+      "kind": "free",
+      "band": "Elliott West Band",
+      "venue": "Paddy Murphy's Irish Pub",
+      "town": "Marco Island",
+      "when": "Fri Dec 11 · 9 PM",
+      "start": "2026-12-11T21:00",
+      "end": "2026-12-12T00:00",
+      "address": "1089 N Collier Blvd #440, Marco Island, FL 34145",
+      "source": "https://www.eventsmarco.com/events/elliott-west-band-09fd8d70"
+    },
+    {
+      "kind": "free",
+      "band": "Phenomenal Animal Band",
+      "venue": "The Cove at Paradise Coast Sports Complex",
+      "town": "Naples",
+      "when": "Sat Dec 12 · 6 PM",
+      "start": "2026-12-12T18:00",
+      "end": "2026-12-12T19:00",
+      "address": "3920 City Gate Blvd N, Naples, FL 34117",
+      "source": "https://www.gulfsider.com/events/41545/",
+      "free": true,
+      "tag": "Live @ The Cove: White Christmas"
+    },
+    {
+      "kind": "free",
+      "band": "Coral Stone Band",
+      "venue": "Snook Inn",
+      "town": "Marco Island",
+      "when": "Sun Dec 13 · 6 PM",
+      "start": "2026-12-13T18:00",
+      "end": "2026-12-13T22:00",
+      "address": "1215 Bald Eagle Dr, Marco Island, FL 34145",
+      "source": "https://www.eventsmarco.com/events/coral-stone-band-c8cbb13b"
+    },
+    {
+      "kind": "free",
+      "band": "Naples Big Band",
+      "venue": "Cambier Park Bandshell",
+      "town": "Naples",
+      "when": "Mon Dec 14 · 7 PM",
+      "start": "2026-12-14T19:00",
+      "end": "2026-12-14T21:00",
+      "address": "755 8th Ave S, Naples, FL 34102",
+      "source": "https://naplesbigband.com/our-schedule",
+      "free": true,
+      "tag": "A Very Merry Big Band Christmas",
+      "details": "Free public event; $10 suggested donation."
+    },
+    {
+      "kind": "free",
+      "band": "Hot Damn",
+      "venue": "Paddy Murphy's Irish Pub",
+      "town": "Marco Island",
+      "when": "Tue Dec 15 · 6 PM",
+      "start": "2026-12-15T18:00",
+      "end": "2026-12-15T21:00",
+      "address": "1089 N Collier Blvd #440, Marco Island, FL 34145",
+      "source": "https://paddymurphys.com/marco-island-paddy-murphys-irish-pub-events"
+    },
+    {
+      "kind": "free",
+      "band": "Nuclear Jazz Sextet",
+      "venue": "Headquarters Regional Library (Sugden Theater)",
+      "town": "Naples",
+      "when": "Wed Dec 16 · 6 PM",
+      "start": "2026-12-16T18:00",
+      "end": "2026-12-16T19:00",
+      "address": "2385 Orange Blossom Dr, Naples, FL 34109",
+      "source": "https://www.gulfsider.com/events/38357/",
+      "tag": "Holiday Jazz Concert"
+    },
+    {
+      "kind": "free",
+      "band": "Florida Rhythm Kings",
+      "venue": "Jack's Seafood Bar & Grill",
+      "town": "Naples",
+      "when": "Thu Dec 17 · 9 PM",
+      "start": "2026-12-17T21:00",
+      "end": "2026-12-18T01:00",
+      "address": "975 Imperial Golf Course Blvd, Naples, FL 34110",
+      "source": "https://jacksseafoodbarandgrill.com/music-and-entertainment/2026-12-17-florida-rhythm-kings-7feeb2",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Soapy Tuna",
+      "venue": "Jack's Seafood Bar & Grill",
+      "town": "Naples",
+      "when": "Fri Dec 18 · 9 PM",
+      "start": "2026-12-18T21:00",
+      "end": "2026-12-19T01:00",
+      "address": "975 Imperial Golf Course Blvd, Naples, FL 34110",
+      "source": "https://jacksseafoodbarandgrill.com/music-and-entertainment/2026-12-18-soapy-tuna-564768",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Dale Schwegel Band",
+      "venue": "Zeppe's Tavern",
+      "town": "Naples",
+      "when": "Sat Dec 19 · 5 PM",
+      "start": "2026-12-19T17:00",
+      "end": "2026-12-19T20:00",
+      "address": "895 Wiggins Pass Rd, Naples, FL 34110",
+      "source": "https://zeppestavern.com/events/dale-schwegel-band-zeppes-tavern-naples-4/"
+    },
+    {
+      "kind": "free",
+      "band": "Naples Dixieland Jazz Band",
+      "venue": "Cambier Park",
+      "town": "Naples",
+      "when": "Sun Dec 20 · 2 PM",
+      "start": "2026-12-20T14:00",
+      "end": "2026-12-20T17:00",
+      "address": "755 8th Ave S, Naples, FL 34102",
+      "source": "https://www.gulfsider.com/events/23797/"
+    },
+    {
+      "kind": "free",
+      "band": "David Ross Band",
+      "venue": "Zeppe's Tavern",
+      "town": "Naples",
+      "when": "Sat Dec 26 · 5 PM",
+      "start": "2026-12-26T17:00",
+      "end": "2026-12-26T20:00",
+      "address": "895 Wiggins Pass Rd, Naples, FL 34110",
+      "source": "https://zeppestavern.com/events/david-ross-band-zeppes-tavern-naples-6/"
+    },
+    {
+      "kind": "free",
+      "band": "Rebecca Richardson Trio",
+      "venue": "The London Club",
+      "town": "Naples",
+      "when": "Wed Dec 30 · 5 PM",
+      "start": "2026-12-30T17:00",
+      "end": "2026-12-30T21:00",
+      "address": "221 9th St S, Suite C, Naples, FL 34102",
+      "source": "https://www.gulfsider.com/events/29309/"
+    }
+  ]
+}

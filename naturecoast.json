@@ -1,19 +1,18 @@
 {
   "_readme": "What's Good Local weekly show feed for the Nature Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-02",
+  "updated": "2026-12-09",
   "shows": [
     {
       "kind": "free",
-      "band": "Jo Jo & Jay",
-      "venue": "KC Wine Bistro",
-      "town": "Crystal River",
-      "when": "Fri Dec 4 · 6 PM",
-      "start": "2026-12-04T18:00",
-      "end": "2026-12-04T21:00",
-      "address": "564 N Citrus Ave, Crystal River, FL 34428",
-      "tag": "Rock and Christmas songs",
-      "source": "https://www.discovercrystalriverfl.com/events/jo-jo-jay-live-kc-wine-bistro/",
-      "free": true
+      "band": "Bad Kitty",
+      "venue": "MacRae's of Homosassa",
+      "town": "Homosassa",
+      "when": "Fri Dec 11 · 5 PM",
+      "start": "2026-12-11T17:00",
+      "end": "2026-12-11T21:00",
+      "address": "5300 S Cherokee Way, Homosassa, FL 34448",
+      "source": "https://www.macraesofhomosassa.com/livemusic.html",
+      "tag": "Tiki bar"
     },
     {
       "kind": "free",
@@ -25,6 +24,55 @@
       "end": "2026-12-11T21:00",
       "address": "564 N Citrus Ave, Crystal River, FL 34428",
       "source": "https://www.discovercrystalriverfl.com/events/shawn-manley-kc-wine-bistro/",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Nature Coast Players Band",
+      "venue": "MacRae's of Homosassa",
+      "town": "Homosassa",
+      "when": "Sat Dec 12 · 4 PM",
+      "start": "2026-12-12T16:00",
+      "end": "2026-12-12T20:00",
+      "address": "5300 S Cherokee Way, Homosassa, FL 34448",
+      "source": "https://www.macraesofhomosassa.com/livemusic.html",
+      "tag": "Tiki bar"
+    },
+    {
+      "kind": "free",
+      "band": "Bo Bice",
+      "venue": "KC Wine Bistro",
+      "town": "Crystal River",
+      "when": "Sat Dec 12 · 6 PM",
+      "start": "2026-12-12T18:00",
+      "end": "2026-12-12T22:00",
+      "address": "564 N Citrus Ave, Crystal River, FL 34428",
+      "source": "https://www.discovercrystalriverfl.com/events/-5/",
+      "tag": "Holiday Showcase",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Cool Change",
+      "venue": "MacRae's of Homosassa",
+      "town": "Homosassa",
+      "when": "Sun Dec 13 · 2 PM",
+      "start": "2026-12-13T14:00",
+      "end": "2026-12-13T18:00",
+      "address": "5300 S Cherokee Way, Homosassa, FL 34448",
+      "source": "https://www.macraesofhomosassa.com/livemusic.html",
+      "tag": "Tiki bar"
+    },
+    {
+      "kind": "free",
+      "band": "Amaya",
+      "venue": "KC Wine Bistro",
+      "town": "Crystal River",
+      "when": "Fri Dec 18 · 6 PM",
+      "start": "2026-12-18T18:00",
+      "end": "2026-12-18T21:00",
+      "address": "564 N Citrus Ave, Crystal River, FL 34428",
+      "source": "https://www.discovercrystalriverfl.com/events/amaya-live-at-kc-wine-bistro/",
       "free": true
     }
   ]
