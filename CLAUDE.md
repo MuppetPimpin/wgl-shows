@@ -9,7 +9,7 @@ edits a hand-picked show.**
 | `destin.json` | https://whatsgoodlocal.com/best-live-music-in-destin-tonight/ | https://whatsgoodlocal.com/best-live-music-in-destin-tonight/local-shows.js (the LOCAL_SHOWS list; moved out of the page Dec 8, 2026) |
 | `pensacola.json` | https://whatsgoodlocal.com/pensacola/live-music/ | https://whatsgoodlocal.com/pensacola/live-music/shows.json |
 | `panamacity.json` | https://whatsgoodlocal.com/panama-city-beach/live-music/ | https://whatsgoodlocal.com/panama-city-beach/live-music/shows.json (and tootsies.php for Tootsie's) |
-| `tampa.json` | https://tampa.whatsgoodlocal.com/live-music/ | https://tampa.whatsgoodlocal.com/live-music/shows.json |
+| `tampa.json` | https://whatsgoodlocal.com/tampa-bay/live-music/ | https://whatsgoodlocal.com/tampa-bay/live-music/shows.json (moved off the tampa. subdomain Dec 8, 2026) |
 | `gulfshores.json` | https://whatsgoodlocal.com/gulf-shores/live-music/ | https://whatsgoodlocal.com/gulf-shores/live-music/shows.json |
 | `daytona.json` | https://whatsgoodlocal.com/daytona-beach/live-music/ | https://whatsgoodlocal.com/daytona-beach/live-music/shows.json |
 | `galveston.json` | https://whatsgoodlocal.com/galveston/live-music/ | https://whatsgoodlocal.com/galveston/live-music/shows.json |
