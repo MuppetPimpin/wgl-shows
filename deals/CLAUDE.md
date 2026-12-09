@@ -6,7 +6,7 @@ deals. It never edits or removes a hand-picked deal.**
 
 | File | Page that reads it | Hand-picked list on the server (read it, never write it) |
 |---|---|---|
-| `destin-deals.json` | https://whatsgoodlocal.com/crazy-good-deals/ | the `LOCAL_DEALS` list inside that page |
+| `destin-deals.json` | https://whatsgoodlocal.com/crazy-good-deals/ | https://whatsgoodlocal.com/crazy-good-deals/local-deals.js (the `LOCAL_DEALS` list; moved out of the page Dec 8, 2026) |
 | `daytona-deals.json` | https://whatsgoodlocal.com/daytona-beach/crazy-good-deals/ | the `LOCAL_DEALS` list inside that page |
 | `galveston-deals.json` | https://whatsgoodlocal.com/galveston/crazy-good-deals/ | the `LOCAL_DEALS` list inside that page |
 | `staugustine-deals.json` | https://whatsgoodlocal.com/st-augustine/crazy-good-deals/ | the `LOCAL_DEALS` list inside that page |
