@@ -1,43 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Daytona Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-10",
   "shows": [
-    {
-      "kind": "free",
-      "band": "The Band Penta",
-      "venue": "Hard Rock Hotel Daytona Beach (Sessions)",
-      "town": "Daytona Beach",
-      "when": "Fri Dec 4 · 8 PM",
-      "start": "2026-12-04T20:00",
-      "end": "2026-12-04T23:00",
-      "address": "918 N Atlantic Ave, Daytona Beach, FL 32118",
-      "source": "https://hotel.hardrock.com/daytona-beach/calendar-of-events.aspx?date=12/4/2026&display=event&eventid=2482657"
-    },
-    {
-      "kind": "free",
-      "band": "Speed Limit 70",
-      "venue": "Hard Rock Hotel Daytona Beach (Sessions)",
-      "town": "Daytona Beach",
-      "when": "Sat Dec 5 · 8 PM",
-      "start": "2026-12-05T20:00",
-      "end": "2026-12-05T23:00",
-      "address": "918 N Atlantic Ave, Daytona Beach, FL 32118",
-      "source": "https://hotel.hardrock.com/daytona-beach/calendar-of-events.aspx?date=12/5/2026&display=event&eventid=1907222"
-    },
-    {
-      "kind": "free",
-      "band": "Brothers Within & TreeHouse!",
-      "venue": "Beachside Tavern",
-      "town": "New Smyrna Beach",
-      "when": "Wed Dec 9 · 8 PM",
-      "start": "2026-12-09T20:00",
-      "end": "2026-12-10T00:00",
-      "address": "690 E 3rd Ave, New Smyrna Beach, FL 32169",
-      "source": "https://www.eventbrite.com/e/1997633809499",
-      "with": "Glass Cities",
-      "details": "No cover. 21+. Doors 7 PM.",
-      "free": true
-    },
     {
       "kind": "free",
       "band": "The Click",
@@ -47,9 +11,21 @@
       "start": "2026-12-10T20:00",
       "end": "2026-12-10T23:00",
       "address": "316 Main St, Daytona Beach, FL 32118",
-      "source": "https://www.eventbrite.com/o/main-street-station-8894370801",
+      "source": "https://www.eventbrite.com/e/the-click-at-main-street-station-tickets-2003683025868",
       "details": "Free admission.",
       "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Green Tree Brothers",
+      "venue": "Hard Rock Hotel Daytona Beach (Sessions)",
+      "town": "Daytona Beach",
+      "when": "Fri Dec 11 · 8 PM",
+      "start": "2026-12-11T20:00",
+      "end": "2026-12-11T23:00",
+      "address": "918 N Atlantic Ave, Daytona Beach, FL 32118",
+      "source": "https://hotel.hardrock.com/daytona-beach/calendar-of-events.aspx?date=12/11/2026&display=event&eventid=2601095",
+      "tag": "Classic rock"
     },
     {
       "kind": "free",
@@ -60,9 +36,20 @@
       "start": "2026-12-11T20:00",
       "end": "2026-12-11T23:00",
       "address": "316 Main St, Daytona Beach, FL 32118",
-      "source": "https://www.eventbrite.com/o/main-street-station-8894370801",
+      "source": "https://www.eventbrite.com/e/crashrocket-live-at-main-street-station-tickets-2003683830274",
       "details": "Free admission.",
       "free": true
+    },
+    {
+      "kind": "free",
+      "band": "September Dogs",
+      "venue": "Hard Rock Hotel Daytona Beach (Sessions)",
+      "town": "Daytona Beach",
+      "when": "Sat Dec 12 · 8 PM",
+      "start": "2026-12-12T20:00",
+      "end": "2026-12-12T23:00",
+      "address": "918 N Atlantic Ave, Daytona Beach, FL 32118",
+      "source": "https://hotel.hardrock.com/daytona-beach/calendar-of-events.aspx?date=12/12/2026&display=event&eventid=2601096"
     },
     {
       "kind": "free",
@@ -73,7 +60,7 @@
       "start": "2026-12-16T20:00",
       "end": "2026-12-16T23:00",
       "address": "316 Main St, Daytona Beach, FL 32118",
-      "source": "https://www.eventbrite.com/o/main-street-station-8894370801",
+      "source": "https://www.eventbrite.com/e/burnside-rocks-at-main-street-station-tickets-2005734892055",
       "details": "Free admission.",
       "free": true
     },
@@ -86,10 +73,23 @@
       "start": "2026-12-17T19:00",
       "end": "2026-12-17T22:00",
       "address": "320 Canal St, New Smyrna Beach, FL 32168",
-      "source": "https://www.eventbrite.com/o/107551530321",
+      "source": "https://www.eventbrite.com/e/christmas-glow-an-evening-with-lucy-spotts-tickets-2004381375651",
       "tag": "Christmas concert",
       "details": "Tickets from $47.41.",
       "tickets": "https://www.eventbrite.com/e/christmas-glow-an-evening-with-lucy-spotts-tickets-2004381375651"
+    },
+    {
+      "kind": "free",
+      "band": "5 Time Shag",
+      "venue": "Main Street Station",
+      "town": "Daytona Beach",
+      "when": "Thu Dec 17 · 8 PM",
+      "start": "2026-12-17T20:00",
+      "end": "2026-12-17T23:00",
+      "address": "316 Main St, Daytona Beach, FL 32118",
+      "source": "https://www.eventbrite.com/e/5-time-shag-live-at-main-street-station-tickets-2003720339474",
+      "details": "Free admission.",
+      "free": true
     },
     {
       "kind": "free",
@@ -104,14 +104,14 @@
     },
     {
       "kind": "free",
-      "band": "Just Peachy Duo",
+      "band": "Maygen Navarro Trio",
       "venue": "Hard Rock Hotel Daytona Beach (Sessions)",
       "town": "Daytona Beach",
-      "when": "Thu Dec 24 · 7 PM",
-      "start": "2026-12-24T19:00",
-      "end": "2026-12-24T22:00",
+      "when": "Fri Dec 25 · 8 PM",
+      "start": "2026-12-25T20:00",
+      "end": "2026-12-25T23:00",
       "address": "918 N Atlantic Ave, Daytona Beach, FL 32118",
-      "source": "https://hotel.hardrock.com/daytona-beach/calendar-of-events.aspx?date=12/24/2026&display=event&eventid=2316476"
+      "source": "https://hotel.hardrock.com/daytona-beach/calendar-of-events.aspx?date=12/25/2026&display=event&eventid=2583105"
     }
   ]
 }

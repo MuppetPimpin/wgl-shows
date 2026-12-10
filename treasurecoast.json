@@ -1,69 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Treasure Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-10",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Greg and Brian",
-      "venue": "Riverside Theatre (Live in the Loop)",
-      "town": "Vero Beach",
-      "when": "Thu Dec 3 · 5:30 PM",
-      "start": "2026-12-03T17:30",
-      "end": "2026-12-03T20:30",
-      "address": "3250 Riverside Park Drive, Vero Beach, FL 32963",
-      "source": "https://www.riversidetheatre.com/loop-music-calendar/2026/7/23/greg-and-brian-pheh5-resln",
-      "tag": "Live in the Loop"
-    },
-    {
-      "kind": "free",
-      "band": "Sunken Treasure",
-      "venue": "Friday Fest at Marina Square",
-      "town": "Fort Pierce",
-      "when": "Fri Dec 4 · 5:30 PM",
-      "start": "2026-12-04T17:30",
-      "end": "2026-12-04T20:30",
-      "address": "1 Avenue A, Fort Pierce, FL 34950",
-      "source": "https://mainstreetfortpierce.org/local-events-calendar/friday-fest-december-4-2026",
-      "tag": "Friday Fest"
-    },
-    {
-      "kind": "concert",
-      "band": "The Original Wailers ft. Al Anderson",
-      "with": "Part One Tribe",
-      "venue": "Terra Fermata",
-      "town": "Stuart",
-      "when": "Fri Dec 4 · 7 PM",
-      "start": "2026-12-04T19:00",
-      "end": "2026-12-04T22:00",
-      "address": "26 SE 6th Street, Stuart, FL 34994",
-      "source": "https://terrafermata.com/event/468450/the-original-wailers-ft-al-anderson-with-opener-part-one-tribe",
-      "details": "Doors 6 PM. All ages. Advance tickets $35.26."
-    },
-    {
-      "kind": "free",
-      "band": "Headspring",
-      "venue": "Rock'n Riverwalk (Riverwalk Stage)",
-      "town": "Stuart",
-      "when": "Sun Dec 6 · 1 PM",
-      "start": "2026-12-06T13:00",
-      "end": "2026-12-06T16:00",
-      "address": "49 SW Seminole Street, Stuart, FL 34994",
-      "source": "https://rocknriverwalk.squarespace.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt",
-      "tag": "Rock'n Riverwalk Sunday series",
-      "details": "Indie rock."
-    },
-    {
-      "kind": "concert",
-      "band": "Mindi Abair – I Can't Wait for Christmas",
-      "venue": "The Lyric Theatre",
-      "town": "Stuart",
-      "when": "Wed Dec 9 · 6 PM",
-      "start": "2026-12-09T18:00",
-      "end": "2026-12-09T21:00",
-      "address": "59 SW Flagler Avenue, Stuart, FL 34994",
-      "source": "https://www.lyrictheatre.com/show/11855-mindi-abairs-i-cant-wait-for-christmas",
-      "details": "Second show at 8:30 PM."
-    },
     {
       "kind": "free",
       "band": "Chemistry",
@@ -73,7 +11,7 @@
       "start": "2026-12-11T17:30",
       "end": "2026-12-11T20:30",
       "address": "3250 Riverside Park Drive, Vero Beach, FL 32963",
-      "source": "https://www.riversidetheatre.com/loop-music-calendar/2026/6/12/chemistry-42m8j",
+      "source": "https://www.riversidetheatre.com/loop-music-calendar",
       "tag": "Live in the Loop"
     },
     {
@@ -97,9 +35,22 @@
       "start": "2026-12-13T13:00",
       "end": "2026-12-13T16:00",
       "address": "49 SW Seminole Street, Stuart, FL 34994",
-      "source": "https://rocknriverwalk.squarespace.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt-dzfx3",
-      "tag": "Rock'n Riverwalk Sunday series",
-      "details": "Rockabilly swing."
+      "source": "https://www.rocknriverwalk.com/event-calendar",
+      "tag": "Rock'n Riverwalk Sunday series"
+    },
+    {
+      "kind": "concert",
+      "band": "Secondhand Serenade",
+      "with": "Every Avenue, The Electric Shoes",
+      "venue": "Guadalajara Night Club",
+      "town": "Fort Pierce",
+      "when": "Sun Dec 13 · 6 PM",
+      "start": "2026-12-13T18:00",
+      "end": "2026-12-13T22:00",
+      "address": "1702 Delaware Avenue, Fort Pierce, FL 34950",
+      "source": "https://events.humanitix.com/121326",
+      "details": "Doors 6 PM. 18+.",
+      "tickets": "https://events.humanitix.com/121326"
     },
     {
       "kind": "free",
@@ -124,11 +75,23 @@
       "start": "2026-12-17T17:30",
       "end": "2026-12-17T20:30",
       "address": "3250 Riverside Park Drive, Vero Beach, FL 32963",
-      "source": "https://www.riversidetheatre.com/loop-music-calendar/2026/2/2/hairpeace-5n6p4-bjz78-68xdl",
+      "source": "https://www.riversidetheatre.com/loop-music-calendar",
       "tag": "Live in the Loop"
     },
     {
-      "kind": "concert",
+      "kind": "free",
+      "band": "Eastern Standard Time",
+      "venue": "Riverside Theatre (Live in the Loop)",
+      "town": "Vero Beach",
+      "when": "Fri Dec 18 · 5:30 PM",
+      "start": "2026-12-18T17:30",
+      "end": "2026-12-18T20:30",
+      "address": "3250 Riverside Park Drive, Vero Beach, FL 32963",
+      "source": "https://www.riversidetheatre.com/loop-music-calendar",
+      "tag": "Live in the Loop"
+    },
+    {
+      "kind": "free",
       "band": "Vern Daysel & The Burning Breeze",
       "with": "The Jack Shealy Band",
       "venue": "Terra Fermata",
@@ -149,8 +112,21 @@
       "start": "2026-12-19T17:30",
       "end": "2026-12-19T20:30",
       "address": "3250 Riverside Park Drive, Vero Beach, FL 32963",
-      "source": "https://www.riversidetheatre.com/loop-music-calendar/2026/12/19/mighty-flea-circus",
+      "source": "https://www.riversidetheatre.com/loop-music-calendar",
       "tag": "Live in the Loop"
+    },
+    {
+      "kind": "free",
+      "band": "More Better Band",
+      "with": "Joey Caldeitro & Future Buds, Kairo Reef",
+      "venue": "Terra Fermata",
+      "town": "Stuart",
+      "when": "Sat Dec 19 · 7 PM",
+      "start": "2026-12-19T19:00",
+      "end": "2026-12-19T22:00",
+      "address": "26 SE 6th Street, Stuart, FL 34994",
+      "source": "https://terrafermata.com/event/469844/more-better-band-with-openers-joey-caldeitro-future-buds-kairo-reef",
+      "details": "Doors 6 PM. 21+. $17.85 advance, $20 at the door."
     },
     {
       "kind": "free",
@@ -161,21 +137,47 @@
       "start": "2026-12-20T13:00",
       "end": "2026-12-20T16:00",
       "address": "49 SW Seminole Street, Stuart, FL 34994",
-      "source": "https://rocknriverwalk.squarespace.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt-dzfx3-l5k8w",
+      "source": "https://www.rocknriverwalk.com/event-calendar",
       "tag": "Rock'n Riverwalk Sunday series",
       "details": "Rolling Stones tribute."
     },
     {
-      "kind": "concert",
-      "band": "Michael & The Fluid Band Christmas Show",
+      "kind": "free",
+      "band": "Sounds of Seattle (grunge tribute)",
+      "with": "Leo Lee Band",
       "venue": "Terra Fermata",
       "town": "Stuart",
-      "when": "Sun Dec 20 · 2 PM",
-      "start": "2026-12-20T14:00",
-      "end": "2026-12-20T17:00",
+      "when": "Sat Dec 26 · 7 PM",
+      "start": "2026-12-26T19:00",
+      "end": "2026-12-26T22:00",
       "address": "26 SE 6th Street, Stuart, FL 34994",
-      "source": "https://terrafermata.com/event/468766/michael-the-fluid-band-christmas-show",
-      "details": "Doors 1 PM. All ages. Tickets $8."
+      "source": "https://terrafermata.com/event/468770/sounds-of-seattle-grunge-tribute-leo-lee-band-opening",
+      "details": "Doors 6 PM. 21+. Tickets $10."
+    },
+    {
+      "kind": "concert",
+      "band": "Pure Zeppelin",
+      "venue": "The Lyric Theatre",
+      "town": "Stuart",
+      "when": "Sat Dec 26 · 7:30 PM",
+      "start": "2026-12-26T19:30",
+      "end": "2026-12-26T22:30",
+      "address": "59 SW Flagler Avenue, Stuart, FL 34994",
+      "source": "https://www.lyrictheatre.com/show/11990-x-radio-fm-presents-pure-zeppelin",
+      "details": "Led Zeppelin tribute. Presented by X Radio FM."
+    },
+    {
+      "kind": "free",
+      "band": "The Rockin' Jake Band",
+      "venue": "Rock'n Riverwalk (Riverwalk Stage)",
+      "town": "Stuart",
+      "when": "Sun Dec 27 · 1 PM",
+      "start": "2026-12-27T13:00",
+      "end": "2026-12-27T16:00",
+      "address": "49 SW Seminole Street, Stuart, FL 34994",
+      "source": "https://www.rocknriverwalk.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt-dzfx3-l5k8w-9wjtw",
+      "tag": "Rock'n Riverwalk Sunday series",
+      "details": "Blues rock."
     }
   ]
 }
