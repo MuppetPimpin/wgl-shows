@@ -1,70 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Palm Beaches. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-10",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Phoenix5",
-      "venue": "Centennial Square & Great Lawn (Clematis by Night)",
-      "town": "West Palm Beach",
-      "when": "Thu Dec 3 · 6 PM",
-      "start": "2026-12-03T18:00",
-      "end": "2026-12-03T21:00",
-      "address": "100 N Clematis St, West Palm Beach, FL 33401",
-      "source": "https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events",
-      "with": "Officers & Gentlemen with the Rhythm Chicks",
-      "tag": "Holiday Tree Lighting",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "ReaXtion Band",
-      "venue": "Heart & Soul Park (Winter in Paradise)",
-      "town": "West Palm Beach",
-      "when": "Fri Dec 4 · 6 PM",
-      "start": "2026-12-04T18:00",
-      "end": "2026-12-04T21:00",
-      "address": "825 N Rosemary Ave, West Palm Beach, FL 33401",
-      "source": "https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events",
-      "tag": "Holiday in Paradise",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "LowDown Brass Band",
-      "venue": "Guanabanas",
-      "town": "Jupiter",
-      "when": "Fri Dec 4 · 8 PM",
-      "start": "2026-12-04T20:00",
-      "end": "2026-12-04T23:00",
-      "address": "960 N A1A, Jupiter, FL 33477",
-      "source": "https://www.guanabanas.com/show/lowdown-brass-band/",
-      "free": true
-    },
-    {
-      "kind": "concert",
-      "band": "CeCe Teneal: Tribute to Aretha",
-      "venue": "Arts Garage",
-      "town": "Delray Beach",
-      "when": "Fri Dec 4 · 8 PM",
-      "start": "2026-12-04T20:00",
-      "end": "2026-12-04T23:00",
-      "address": "94 NE 2nd Ave, Delray Beach, FL 33444",
-      "source": "https://artsgarage.org/events/category/events/concerts/",
-      "tickets": "https://artsgarage.org/event/cece-teneal-tribute-to-aretha-friday/",
-      "tag": "10th anniversary show"
-    },
-    {
-      "kind": "free",
-      "band": "The Goodnicks",
-      "venue": "Square Grouper Tiki Bar",
-      "town": "Jupiter",
-      "when": "Sat Dec 5 · 8 PM",
-      "start": "2026-12-05T20:00",
-      "end": "2026-12-05T23:00",
-      "address": "1111 Love St, Jupiter, FL 33477",
-      "source": "https://squaregrouper.net/event/the-goodnicks/"
-    },
     {
       "kind": "free",
       "band": "Friday At Five",
@@ -76,6 +13,17 @@
       "address": "100 N Clematis St, West Palm Beach, FL 33401",
       "source": "https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events",
       "tag": "Clematis by Night"
+    },
+    {
+      "kind": "free",
+      "band": "Hurricane Breeze",
+      "venue": "Square Grouper Tiki Bar",
+      "town": "Jupiter",
+      "when": "Thu Dec 10 · 8 PM",
+      "start": "2026-12-10T20:00",
+      "end": "2026-12-10T23:00",
+      "address": "1111 Love St, Jupiter, FL 33477",
+      "source": "https://squaregrouper.net/jupiter-inlet/"
     },
     {
       "kind": "free",
@@ -110,10 +58,22 @@
       "town": "Jupiter",
       "when": "Sat Dec 12 · 8 PM",
       "start": "2026-12-12T20:00",
-      "end": "2026-12-12T23:00",
+      "end": "2026-12-12T22:00",
       "address": "960 N A1A, Jupiter, FL 33477",
       "source": "https://www.guanabanas.com/show/funkin-grateful/",
+      "details": "21 and over",
       "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Wonderama Trio",
+      "venue": "Square Grouper Tiki Bar",
+      "town": "Jupiter",
+      "when": "Sun Dec 13 · 2 PM",
+      "start": "2026-12-13T14:00",
+      "end": "2026-12-13T18:00",
+      "address": "1111 Love St, Jupiter, FL 33477",
+      "source": "https://squaregrouper.net/jupiter-inlet/"
     },
     {
       "kind": "free",
@@ -125,7 +85,7 @@
       "end": "2026-12-17T21:00",
       "address": "100 N Clematis St, West Palm Beach, FL 33401",
       "source": "https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events",
-      "tag": "Tropical Holiday Spectacular"
+      "tag": "Holiday Spectacular"
     },
     {
       "kind": "free",
@@ -134,9 +94,10 @@
       "town": "Jupiter",
       "when": "Fri Dec 18 · 8 PM",
       "start": "2026-12-18T20:00",
-      "end": "2026-12-18T23:00",
+      "end": "2026-12-18T22:00",
       "address": "960 N A1A, Jupiter, FL 33477",
       "source": "https://www.guanabanas.com/show/andrew-morris-band/",
+      "details": "21 and over",
       "free": true
     },
     {
@@ -146,12 +107,24 @@
       "town": "Delray Beach",
       "when": "Fri Dec 18 · 8 PM",
       "start": "2026-12-18T20:00",
-      "end": "2026-12-18T23:00",
+      "end": "2026-12-18T22:00",
       "address": "94 NE 2nd Ave, Delray Beach, FL 33444",
       "source": "https://artsgarage.org/event/the-allman-revival-a-tribute-to-the-allman-brothers-band-6/",
       "tickets": "https://artsgarage.org/event/the-allman-revival-a-tribute-to-the-allman-brothers-band-6/",
       "tag": "Allman Brothers Band tribute",
       "details": "Tickets $61.50–$66.50 including fees"
+    },
+    {
+      "kind": "free",
+      "band": "Spred the Dub",
+      "venue": "Guanabanas",
+      "town": "Jupiter",
+      "when": "Sat Dec 19 · 8 PM",
+      "start": "2026-12-19T20:00",
+      "end": "2026-12-19T22:00",
+      "address": "960 N A1A, Jupiter, FL 33477",
+      "source": "https://www.guanabanas.com/show/spred-the-dub/",
+      "free": true
     },
     {
       "kind": "free",
@@ -162,19 +135,47 @@
       "start": "2026-12-20T14:00",
       "end": "2026-12-20T18:00",
       "address": "1111 Love St, Jupiter, FL 33477",
-      "source": "https://squaregrouper.net/event/electric-rubber-band-3/"
+      "source": "https://squaregrouper.net/jupiter-inlet/"
     },
     {
       "kind": "concert",
-      "band": "Double Vision: The Music of Al Jarreau & David Sanborn",
+      "band": "Wayne Baker Brooks",
       "venue": "Arts Garage",
       "town": "Delray Beach",
-      "when": "Sun Dec 20 · 7 PM",
-      "start": "2026-12-20T19:00",
-      "end": "2026-12-20T22:00",
+      "when": "Sat Dec 26 · 8 PM",
+      "start": "2026-12-26T20:00",
+      "end": "2026-12-26T22:00",
       "address": "94 NE 2nd Ave, Delray Beach, FL 33444",
-      "source": "https://artsgarage.org/events/category/events/concerts/",
-      "tickets": "https://artsgarage.org/event/double-vision-the-music-of-al-jarreau-david-sanborn/"
+      "source": "https://artsgarage.org/events/category/events/concerts/blues/",
+      "tickets": "https://artsgarage.org/event/an-evening-of-chicago-blues-with-wayne-baker-brooks-3/",
+      "tag": "An Evening of Chicago Blues",
+      "details": "Tickets $54–$59"
+    },
+    {
+      "kind": "free",
+      "band": "Wonderama",
+      "venue": "The Great Lawn (Sandi's New Year's Eve)",
+      "town": "West Palm Beach",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2026-12-31T23:59",
+      "address": "100 N Clematis St, West Palm Beach, FL 33401",
+      "source": "https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events",
+      "with": "DJ Reflex",
+      "tag": "New Year's Eve with fireworks",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "No Big Deal",
+      "venue": "Square Grouper Tiki Bar",
+      "town": "Jupiter",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2026-12-31T23:30",
+      "address": "1111 Love St, Jupiter, FL 33477",
+      "source": "https://squaregrouper.net/jupiter-inlet/",
+      "tag": "New Year's Eve"
     }
   ]
 }

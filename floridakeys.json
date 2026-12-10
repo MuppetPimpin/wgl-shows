@@ -1,66 +1,51 @@
 {
   "_readme": "What's Good Local weekly show feed for the Florida Keys. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-03",
+  "updated": "2026-12-10",
   "shows": [
     {
       "kind": "free",
-      "band": "The Skank",
+      "band": "Tony Baltimore and The Wilde Awake",
       "venue": "Green Parrot Bar",
       "town": "Key West",
-      "when": "Thu Dec 3 · 5:30 PM",
-      "start": "2026-12-03T17:30",
-      "end": "2026-12-03T20:30",
+      "when": "Thu Dec 10 · 5:30 PM",
+      "start": "2026-12-10T17:30",
+      "end": "2026-12-10T20:30",
       "address": "601 Whitehead St, Key West, FL 33040",
       "source": "https://www.keywesttourist.com/bars-saloons/green-parrot-bar/",
       "details": "Sets at 5:30, 8:30 and 10:30 PM"
     },
     {
       "kind": "free",
-      "band": "Riptide Riot",
-      "venue": "Irish Kevin's",
+      "band": "LaurLea & Tripp Fabulous",
+      "venue": "Sloppy Joe's Bar",
       "town": "Key West",
-      "when": "Thu Dec 3 · 10:30 PM",
-      "start": "2026-12-03T22:30",
-      "end": "2026-12-04T01:30",
-      "address": "211 Duval St, Key West, FL 33040",
-      "source": "https://www.keywesttourist.com/bars-saloons/irish-kevins/"
+      "when": "Thu Dec 10 · 10 PM",
+      "start": "2026-12-10T22:00",
+      "end": "2026-12-11T01:00",
+      "address": "201 Duval St, Key West, FL 33040",
+      "source": "https://www.keywesttourist.com/bars-saloons/sloppy-joes-bar/"
     },
     {
       "kind": "free",
-      "band": "Empire Strikes Brass",
-      "venue": "Green Parrot Bar",
+      "band": "Jerico Rockabilly Quartet",
+      "venue": "Sunset Pier",
       "town": "Key West",
-      "when": "Fri Dec 4 · 5:30 PM",
-      "start": "2026-12-04T17:30",
-      "end": "2026-12-04T20:30",
-      "address": "601 Whitehead St, Key West, FL 33040",
-      "source": "https://www.keywesttourist.com/bars-saloons/green-parrot-bar/",
-      "details": "Sets at 5:30, 9 and 11 PM"
+      "when": "Fri Dec 11 · 5 PM",
+      "start": "2026-12-11T17:00",
+      "end": "2026-12-11T20:00",
+      "address": "0 Duval St, Key West, FL 33040",
+      "source": "https://www.keywesttourist.com/bars-saloons/sunset-pier/"
     },
     {
       "kind": "free",
-      "band": "Claire Finley and Jockey Jord",
-      "venue": "Green Parrot Bar",
-      "town": "Key West",
-      "when": "Sun Dec 6 · 1 PM",
-      "start": "2026-12-06T13:00",
-      "end": "2026-12-06T16:00",
-      "address": "601 Whitehead St, Key West, FL 33040",
-      "source": "https://www.keywesttourist.com/bars-saloons/green-parrot-bar/",
-      "details": "Sets at 1 and 3 PM"
-    },
-    {
-      "kind": "concert",
-      "band": "Shaun Cassidy",
-      "venue": "Key West Theater",
-      "town": "Key West",
-      "when": "Thu Dec 10 · 8 PM",
-      "start": "2026-12-10T20:00",
-      "end": "2026-12-10T23:00",
-      "address": "512 Eaton St, Key West, FL 33040",
-      "source": "https://www.vividseats.com/shaun-cassidy-tickets-key-west-key-west-theater-12-10-2026--concerts-pop/production/7342471",
-      "tickets": "https://www.axs.com/events/1526203",
-      "tag": "Unwrapped: Songs & Stories for the Holidays"
+      "band": "ShinDig",
+      "venue": "Lorelei Restaurant & Cabana Bar",
+      "town": "Islamorada",
+      "when": "Fri Dec 11 · 5 PM",
+      "start": "2026-12-11T17:00",
+      "end": "2026-12-11T21:00",
+      "address": "Mile Marker 82, Bayside, Islamorada, FL 33036",
+      "source": "https://www.loreleicabanabar.com/entertainment/shindig-18/"
     },
     {
       "kind": "free",
@@ -71,35 +56,8 @@
       "start": "2026-12-11T17:30",
       "end": "2026-12-11T20:30",
       "address": "601 Whitehead St, Key West, FL 33040",
-      "source": "https://allevents.in/key-west/tim-palmieri-and-friends-at-the-green-parrot/200030756772119",
-      "details": "Sets at 5:30, 9 and 11 PM Fri and Sat; 5:30 PM set Sun"
-    },
-    {
-      "kind": "free",
-      "band": "Major Moment",
-      "with": "Paralandra, Pulsifier, Ignescent",
-      "venue": "RockHouse Live",
-      "town": "Key West",
-      "when": "Sat Dec 12 · 5 PM",
-      "start": "2026-12-12T17:00",
-      "end": "2026-12-12T23:00",
-      "address": "404 Southard St, Key West, FL 33040",
-      "source": "https://allevents.in/key-west/paralandra-and-major-moment-in-key-west-fl/100002004855821732",
-      "free": true,
-      "details": "Free; reserving a spot is recommended"
-    },
-    {
-      "kind": "concert",
-      "band": "Irie Monte & Crispin Campbell",
-      "venue": "The Studios of Key West",
-      "town": "Key West",
-      "when": "Sat Dec 12 · 6 PM",
-      "start": "2026-12-12T18:00",
-      "end": "2026-12-12T21:00",
-      "address": "533 Eaton St, Key West, FL 33040",
-      "source": "https://allevents.in/key-west/december-duo-holiday-concert-irie-monte-and-crispin-campbell/200030750566546",
-      "tag": "Holiday violin and cello duo",
-      "details": "$45"
+      "source": "https://www.keywesttourist.com/bars-saloons/green-parrot-bar/",
+      "details": "Sets at 5:30, 9 and 11 PM. Also Sat Dec 12 at the same times."
     },
     {
       "kind": "concert",
@@ -108,11 +66,23 @@
       "town": "Key West",
       "when": "Sat Dec 12 · 8 PM",
       "start": "2026-12-12T20:00",
-      "end": "2026-12-12T23:00",
+      "end": "2026-12-12T22:00",
       "address": "512 Eaton St, Key West, FL 33040",
-      "source": "https://allevents.in/key-west/the-broken-hearts-a-tribute-to-tom-petty-and-the-heartbreakers/200030514004910",
+      "source": "https://visitfloridakeys.com/plan-your-trip/plan-book/events/the-broken-hearts-a-tribute-to-tom-petty-the-heartbreakers",
       "tag": "Tom Petty tribute",
       "details": "Doors 7 PM. 21 and over."
+    },
+    {
+      "kind": "free",
+      "band": "Cayman & Company",
+      "venue": "Green Parrot Bar",
+      "town": "Key West",
+      "when": "Sun Dec 13 · 1 PM",
+      "start": "2026-12-13T13:00",
+      "end": "2026-12-13T16:00",
+      "address": "601 Whitehead St, Key West, FL 33040",
+      "source": "https://www.keywesttourist.com/bars-saloons/green-parrot-bar/",
+      "details": "Sets at 1 and 3 PM"
     },
     {
       "kind": "concert",
@@ -123,8 +93,7 @@
       "start": "2026-12-17T19:00",
       "end": "2026-12-17T22:00",
       "address": "729 Fleming St, Key West, FL 33040",
-      "source": "https://allevents.in/key-west/angie-aparo-the-greatest-musician-youve-never-heard-live-in-key-west/200031098274422",
-      "details": "$50 general seating, $65 VIP balcony"
+      "source": "https://allevents.in/key-west/angie-aparo-the-greatest-musician-youve-never-heard-live-in-key-west/200031098274422"
     },
     {
       "kind": "concert",
@@ -135,18 +104,76 @@
       "start": "2026-12-18T20:00",
       "end": "2026-12-18T23:00",
       "address": "512 Eaton St, Key West, FL 33040",
-      "source": "https://allevents.in/key-west/mac-mcanally-at-key-west-theater/2400028248767609"
+      "source": "https://allevents.in/key-west/mac-mcanally-at-key-west-theater/2400028248767609",
+      "details": "Also Sat Dec 19 at 8 PM"
     },
     {
-      "kind": "concert",
-      "band": "Mac McAnally",
-      "venue": "Key West Theater",
+      "kind": "free",
+      "band": "Cliff Cody",
+      "venue": "Hog's Breath Saloon",
       "town": "Key West",
-      "when": "Sat Dec 19 · 8 PM",
-      "start": "2026-12-19T20:00",
-      "end": "2026-12-19T23:00",
-      "address": "512 Eaton St, Key West, FL 33040",
-      "source": "https://allevents.in/key-west/mac-mcanally-at-key-west-theater/2400028248767609"
+      "when": "Sat Dec 19 · 11:30 AM",
+      "start": "2026-12-19T11:30",
+      "end": "2026-12-19T14:30",
+      "address": "400 Front St, Key West, FL 33040",
+      "source": "https://www.keywesttourist.com/bars-saloons/hogs-breath-saloon/"
+    },
+    {
+      "kind": "free",
+      "band": "Brothers Of Others",
+      "venue": "Lorelei Restaurant & Cabana Bar",
+      "town": "Islamorada",
+      "when": "Sat Dec 19 · 5 PM",
+      "start": "2026-12-19T17:00",
+      "end": "2026-12-19T21:00",
+      "address": "Mile Marker 82, Bayside, Islamorada, FL 33036",
+      "source": "https://www.loreleicabanabar.com/entertainment/brothers-of-others-19/"
+    },
+    {
+      "kind": "free",
+      "band": "Elle Haley",
+      "venue": "Tiki House",
+      "town": "Key West",
+      "when": "Sun Dec 20 · 7:30 PM",
+      "start": "2026-12-20T19:30",
+      "end": "2026-12-20T22:30",
+      "address": "203 Duval St, Key West, FL 33040",
+      "source": "https://www.keywesttourist.com/bars-saloons/tiki-house/"
+    },
+    {
+      "kind": "free",
+      "band": "Gary Hempsey",
+      "venue": "Schooner Wharf Bar",
+      "town": "Key West",
+      "when": "Tue Dec 22 · 7 PM",
+      "start": "2026-12-22T19:00",
+      "end": "2026-12-22T22:00",
+      "address": "202 William St, Key West, FL 33040",
+      "source": "https://www.keywesttourist.com/bars-saloons/schooner-wharf-bar-grill/"
+    },
+    {
+      "kind": "free",
+      "band": "Amigos Live",
+      "venue": "Lorelei Restaurant & Cabana Bar",
+      "town": "Islamorada",
+      "when": "Fri Dec 25 · 4 PM",
+      "start": "2026-12-25T16:00",
+      "end": "2026-12-25T20:00",
+      "address": "Mile Marker 82, Bayside, Islamorada, FL 33036",
+      "source": "https://www.loreleicabanabar.com/entertainment/merry-christmas/",
+      "tag": "Christmas Day"
+    },
+    {
+      "kind": "free",
+      "band": "The Carousers",
+      "venue": "Lorelei Restaurant & Cabana Bar",
+      "town": "Islamorada",
+      "when": "Thu Dec 31 · 5 PM",
+      "start": "2026-12-31T17:00",
+      "end": "2026-12-31T21:00",
+      "address": "Mile Marker 82, Bayside, Islamorada, FL 33036",
+      "source": "https://www.loreleicabanabar.com/entertainment/the-carousers-new-years-eve/",
+      "tag": "New Year's Eve"
     }
   ]
 }
