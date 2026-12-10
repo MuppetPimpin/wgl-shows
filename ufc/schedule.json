@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local UFC schedule. All times Central. Written by the Monday/Thursday scheduled task; see ufc/CLAUDE.md in github.com/MuppetPimpin/wgl-shows.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-10",
   "events": [
     {
       "date": "2026-12-12",
@@ -113,6 +113,22 @@
       "main_card": "16:00",
       "tv": "Paramount+",
       "source": "https://www.ufc.com/event/ufc-337"
+    },
+    {
+      "date": "2027-02-27",
+      "event": "UFC Fight Night",
+      "kind": "fight_night",
+      "main": "",
+      "main_short": "",
+      "title_fight": null,
+      "co_main": null,
+      "venue": "Meta APEX",
+      "city": "Las Vegas, NV",
+      "early_prelims": null,
+      "prelims": "16:00",
+      "main_card": "19:00",
+      "tv": "Paramount+",
+      "source": "https://www.ufc.com/event/ufc-fight-night-february-27-2027"
     }
   ]
 }
