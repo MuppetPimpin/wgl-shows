@@ -1,53 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Myrtle Beach & the Grand Strand. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Emory West Band",
-      "venue": "Neal's Creekhouse",
-      "town": "Murrells Inlet",
-      "when": "Fri Dec 4 · 7 PM",
-      "start": "2026-12-04T19:00",
-      "end": "2026-12-04T22:00",
-      "address": "3797 US-17 Business, Murrells Inlet, SC 29576",
-      "source": "https://allevents.in/murrells-inlet/emory-west-band-live-at-neals-creekhouse/200030967264346"
-    },
-    {
-      "kind": "free",
-      "band": "Marcus Cannon",
-      "venue": "The Venue at International Club",
-      "town": "Murrells Inlet",
-      "when": "Wed Dec 9 · 4 PM",
-      "start": "2026-12-09T16:00",
-      "end": "2026-12-09T19:00",
-      "address": "1560 International Club Blvd, Murrells Inlet, SC 29576",
-      "source": "https://allevents.in/murrells-inlet/live-music-wednesday-at-the-venue-marcus-cannon/200031189083136",
-      "tag": "Live Music Wednesday"
-    },
-    {
-      "kind": "free",
-      "band": "David Fair",
-      "venue": "The Venue at International Club",
-      "town": "Murrells Inlet",
-      "when": "Wed Dec 16 · 4 PM",
-      "start": "2026-12-16T16:00",
-      "end": "2026-12-16T19:00",
-      "address": "1560 International Club Blvd, Murrells Inlet, SC 29576",
-      "source": "https://allevents.in/murrells-inlet/live-music-wednesday-at-the-venue-david-fair/200031189082133",
-      "tag": "Live Music Wednesday"
-    },
-    {
-      "kind": "free",
-      "band": "Thomas Road",
-      "venue": "Neal's Creekhouse",
-      "town": "Murrells Inlet",
-      "when": "Fri Dec 18 · 7 PM",
-      "start": "2026-12-18T19:00",
-      "end": "2026-12-18T22:00",
-      "address": "3797 US-17 Business, Murrells Inlet, SC 29576",
-      "source": "https://allevents.in/murrells-inlet/thomas-road-live-at-neals-creekhouse/200030967263442"
-    },
     {
       "kind": "free",
       "band": "The Mercenaries",
@@ -62,15 +16,39 @@
     },
     {
       "kind": "free",
-      "band": "Austin Perry",
-      "venue": "The Venue at International Club",
-      "town": "Murrells Inlet",
-      "when": "Wed Dec 23 · 4 PM",
-      "start": "2026-12-23T16:00",
-      "end": "2026-12-23T19:00",
-      "address": "1560 International Club Blvd, Murrells Inlet, SC 29576",
-      "source": "https://allevents.in/murrells-inlet/live-music-wednesday-at-the-venue-austin-perry/200031184377939",
-      "tag": "Live Music Wednesday"
+      "band": "Tim Elliott",
+      "venue": "Vizionz Lounge and Live Music",
+      "town": "Myrtle Beach",
+      "when": "Fri Dec 18 · 7 PM",
+      "start": "2026-12-18T19:00",
+      "end": "2026-12-18T22:00",
+      "address": "1901 Mr Joe White Ave, Suite V, Myrtle Beach, SC 29577",
+      "source": "https://allevents.in/myrtle-beach/tim-elliott-country-christmas/200031239896436",
+      "tag": "Country Christmas show"
+    },
+    {
+      "kind": "free",
+      "band": "Rick & Lesa",
+      "venue": "Mother Tucker's Pour House",
+      "town": "North Myrtle Beach",
+      "when": "Sat Dec 19 · 6 PM",
+      "start": "2026-12-19T18:00",
+      "end": "2026-12-19T21:00",
+      "address": "1021 2nd Ave N, North Myrtle Beach, SC 29582",
+      "source": "https://allevents.in/north-myrtle-beach/rick-and-lesa-at-mother-tuckers-pour-house-christmas-pajama-ball/200031249659241",
+      "tag": "Christmas Pajama Ball"
+    },
+    {
+      "kind": "concert",
+      "band": "The Embers",
+      "venue": "The Greg Rowles Legacy Theatre",
+      "town": "North Myrtle Beach",
+      "when": "Sun Dec 20 · 7 PM",
+      "start": "2026-12-20T19:00",
+      "end": "2026-12-20T22:00",
+      "address": "701 Main St, North Myrtle Beach, SC 29582",
+      "source": "https://allevents.in/north-myrtle-beach/the-embers-a-very-beachy-christmas/200031011889901",
+      "tag": "A Very Beachy Christmas"
     },
     {
       "kind": "free",
@@ -83,6 +61,55 @@
       "address": "10785 SC-707, Murrells Inlet, SC 29576",
       "source": "https://allevents.in/murrells-inlet/christmas-party-at-the-javelina/200031044959455",
       "tag": "Christmas party"
+    },
+    {
+      "kind": "free",
+      "band": "Rebellium",
+      "venue": "The Javelina Texas Bar & Grill",
+      "town": "Murrells Inlet",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2026-12-31T23:00",
+      "address": "10785 SC-707, Murrells Inlet, SC 29576",
+      "source": "https://allevents.in/murrells-inlet/new-years-eve-with-rebellium-javelina/200030973556318",
+      "tag": "New Year's Eve"
+    },
+    {
+      "kind": "free",
+      "band": "The Formers",
+      "venue": "Neal's Creekhouse",
+      "town": "Murrells Inlet",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2026-12-31T23:00",
+      "address": "3797 US-17 Business, Murrells Inlet, SC 29576",
+      "source": "https://allevents.in/murrells-inlet/new-years-eve-with-the-formers-live-at-neals-creekhouse/200030967268202",
+      "tag": "New Year's Eve"
+    },
+    {
+      "kind": "free",
+      "band": "HWY 17",
+      "venue": "Dead Dog Saloon",
+      "town": "Murrells Inlet",
+      "when": "Thu Dec 31 · 8:30 PM",
+      "start": "2026-12-31T20:30",
+      "end": "2027-01-01T00:00",
+      "address": "4079 US-17 Business, Murrells Inlet, SC 29576",
+      "source": "https://allevents.in/murrells-inlet/new-years-eve-with-hwy-17-at-dead-dog-saloon/200031249777006",
+      "tag": "New Year's Eve on the MarshWalk"
+    },
+    {
+      "kind": "concert",
+      "band": "Chocolate Chip & Company",
+      "venue": "Local on the Water",
+      "town": "North Myrtle Beach",
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T01:00",
+      "address": "1525 13th Ave N, North Myrtle Beach, SC 29582",
+      "source": "https://allevents.in/north-myrtle-beach/nye-2027at-local-on-the-water-north-myrtle-beach-new-years-eve-party/100002004734081604",
+      "tag": "New Year's Eve party",
+      "details": "Advance tickets from $29.57. 21 and up."
     }
   ]
 }

@@ -1,18 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Virginia Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Rocktane",
-      "venue": "Froggies Smoke & Taphouse",
-      "town": "Virginia Beach",
-      "when": "Sat Dec 5 · 8 PM",
-      "start": "2026-12-05T20:00",
-      "end": "2026-12-06T00:00",
-      "address": "3656 Shore Dr, Virginia Beach, VA 23455",
-      "source": "https://www.vabeach.com/virginia-beach-restaurants/american/froggies-smoke-taphouse"
-    },
     {
       "kind": "free",
       "band": "Plastic Eddie",
@@ -32,8 +21,19 @@
       "when": "Sat Dec 12 · 3 PM",
       "start": "2026-12-12T15:00",
       "end": "2026-12-12T18:00",
-      "address": "2444 Pleasure House Rd, Virginia Beach, VA",
+      "address": "2444 Pleasure House Rd, Virginia Beach, VA 23455",
       "source": "https://www.reverbnation.com/mercycreek/events"
+    },
+    {
+      "kind": "free",
+      "band": "AudioHum",
+      "venue": "Voodoo Brewing Co. Virginia Beach",
+      "town": "Virginia Beach",
+      "when": "Sat Dec 12 · 7:30 PM",
+      "start": "2026-12-12T19:30",
+      "end": "2026-12-12T22:30",
+      "address": "300 Constitution Dr, Suite 109, Virginia Beach, VA 23462",
+      "source": "https://virginiabeach.voodoobrewery.com/event"
     },
     {
       "kind": "free",
@@ -48,25 +48,127 @@
     },
     {
       "kind": "free",
-      "band": "The Intangible Cats",
+      "band": "Frank Sings Frank",
+      "venue": "Voodoo Brewing Co. Virginia Beach",
+      "town": "Virginia Beach",
+      "when": "Sun Dec 13 · 5 PM",
+      "start": "2026-12-13T17:00",
+      "end": "2026-12-13T20:00",
+      "address": "300 Constitution Dr, Suite 109, Virginia Beach, VA 23462",
+      "source": "https://virginiabeach.voodoobrewery.com/event",
+      "tag": "Sinatra Christmas show"
+    },
+    {
+      "kind": "free",
+      "band": "Tim Bakner",
       "venue": "Froggies Smoke & Taphouse",
       "town": "Virginia Beach",
-      "when": "Thu Dec 17 · 7 PM",
-      "start": "2026-12-17T19:00",
-      "end": "2026-12-17T22:00",
+      "when": "Wed Dec 16 · 7 PM",
+      "start": "2026-12-16T19:00",
+      "end": "2026-12-16T23:00",
       "address": "3656 Shore Dr, Virginia Beach, VA 23455",
       "source": "https://www.vabeach.com/virginia-beach-restaurants/american/froggies-smoke-taphouse"
     },
     {
       "kind": "free",
-      "band": "AudioHum",
+      "band": "The Steals",
+      "venue": "Duck Dive Tavern",
+      "town": "Virginia Beach",
+      "when": "Thu Dec 17 · 9:30 PM",
+      "start": "2026-12-17T21:30",
+      "end": "2026-12-18T01:30",
+      "address": "404 Laskin Rd, Virginia Beach, VA",
+      "source": "https://happeningnext.com/event/the-steals-at-duck-dive-eid3a0ef7gg80"
+    },
+    {
+      "kind": "free",
+      "band": "Two Shots Down",
+      "venue": "Chicho's Pizza Shore Drive",
+      "town": "Virginia Beach",
+      "when": "Fri Dec 18 · 8 PM",
+      "start": "2026-12-18T20:00",
+      "end": "2026-12-18T23:00",
+      "address": "2957 Shore Dr, Virginia Beach, VA 23451",
+      "source": "https://happeningnext.com/event/chichos-shore-drive-two-shots-down-eid3a0e4px45j"
+    },
+    {
+      "kind": "free",
+      "band": "Vinyl Headlights",
+      "venue": "Keagan's Irish Pub",
+      "town": "Virginia Beach",
+      "when": "Fri Dec 18 · 8 PM",
+      "start": "2026-12-18T20:00",
+      "end": "2026-12-19T00:00",
+      "address": "4560 Bank St, Virginia Beach, VA 23462",
+      "source": "https://allevents.in/virginia-beach/vinyl-headlights-live-at-keagans-8-12/200031253570736"
+    },
+    {
+      "kind": "free",
+      "band": "Anthony Rosano and the Conqueroos",
+      "venue": "Voodoo Brewing Co. Virginia Beach",
+      "town": "Virginia Beach",
+      "when": "Sat Dec 19 · 7:30 PM",
+      "start": "2026-12-19T19:30",
+      "end": "2026-12-19T22:30",
+      "address": "300 Constitution Dr, Suite 109, Virginia Beach, VA 23462",
+      "source": "https://virginiabeach.voodoobrewery.com/event"
+    },
+    {
+      "kind": "free",
+      "band": "The Steals",
+      "venue": "South Beach Grill",
+      "town": "Virginia Beach",
+      "when": "Sat Dec 19 · 9 PM",
+      "start": "2026-12-19T21:00",
+      "end": "2026-12-20T01:00",
+      "address": "1091 Norfolk Ave, Suite 101, Virginia Beach, VA",
+      "source": "https://happeningnext.com/event/the-steals-at-south-beach-grill-eid3a0eff415t"
+    },
+    {
+      "kind": "free",
+      "band": "BluzHammer",
       "venue": "Froggies Smoke & Taphouse",
       "town": "Virginia Beach",
-      "when": "Sat Dec 19 · 8 PM",
-      "start": "2026-12-19T20:00",
-      "end": "2026-12-20T00:00",
+      "when": "Wed Dec 23 · 7 PM",
+      "start": "2026-12-23T19:00",
+      "end": "2026-12-23T22:00",
       "address": "3656 Shore Dr, Virginia Beach, VA 23455",
       "source": "https://www.vabeach.com/virginia-beach-restaurants/american/froggies-smoke-taphouse"
+    },
+    {
+      "kind": "free",
+      "band": "Marty Moore",
+      "venue": "HK on the Bay",
+      "town": "Virginia Beach",
+      "when": "Sat Dec 26 · 10 PM",
+      "start": "2026-12-26T22:00",
+      "end": "2026-12-27T01:00",
+      "address": "4600 Lookout Rd, Virginia Beach, VA 23455",
+      "source": "https://www.reverbnation.com/martycmoore/events"
+    },
+    {
+      "kind": "free",
+      "band": "Almost Famous Band",
+      "venue": "Froggies Smoke & Taphouse",
+      "town": "Virginia Beach",
+      "when": "Thu Dec 31 · 8:30 PM",
+      "start": "2026-12-31T20:30",
+      "end": "2027-01-01T00:30",
+      "address": "3656 Shore Dr, Virginia Beach, VA 23455",
+      "source": "https://www.vabeach.com/virginia-beach-restaurants/american/froggies-smoke-taphouse",
+      "tag": "New Year's Eve"
+    },
+    {
+      "kind": "free",
+      "band": "The Steals",
+      "venue": "The Shack",
+      "town": "Virginia Beach",
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T01:00",
+      "address": "712 Atlantic Ave, Virginia Beach, VA",
+      "source": "https://allevents.in/virginia-beach/the-steals-at-the-shack/200031229380328",
+      "tag": "New Year's Eve"
     }
   ]
 }

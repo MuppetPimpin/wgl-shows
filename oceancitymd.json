@@ -1,60 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Ocean City, MD. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "shows": [
-    {
-      "kind": "free",
-      "band": "John McNutt Duo",
-      "venue": "Seacrets",
-      "town": "Ocean City",
-      "when": "Fri Dec 4 · 5 PM",
-      "start": "2026-12-04T17:00",
-      "end": "2026-12-04T21:00",
-      "address": "117 49th Street, Ocean City, MD 21842",
-      "source": "https://seacrets.com/event/john-mcnutt-duo/2026-12-04/"
-    },
-    {
-      "kind": "free",
-      "band": "The John Frase Project",
-      "venue": "Fager's Island",
-      "town": "Ocean City",
-      "when": "Fri Dec 4 · 5:30 PM",
-      "start": "2026-12-04T17:30",
-      "end": "2026-12-04T21:30",
-      "address": "201 60th Street, Ocean City, MD 21842",
-      "source": "https://www.fagers.com/entertainment/yl8ncw22zs8jjp6"
-    },
-    {
-      "kind": "free",
-      "band": "Risky Business",
-      "venue": "Bourbon Street on the Beach",
-      "town": "Ocean City",
-      "when": "Sat Dec 5 · 8 PM",
-      "start": "2026-12-05T20:00",
-      "end": "2026-12-05T23:00",
-      "source": "https://tockify.com/bourbon.street.on.the.beach/detail/481/1796518800000"
-    },
-    {
-      "kind": "free",
-      "band": "Vertigo Red",
-      "venue": "Seacrets",
-      "town": "Ocean City",
-      "when": "Sat Dec 5 · 9 PM",
-      "start": "2026-12-05T21:00",
-      "end": "2026-12-06T01:30",
-      "address": "117 49th Street, Ocean City, MD 21842",
-      "source": "https://seacrets.com/event/vertigo-red-2/2026-12-05/"
-    },
-    {
-      "kind": "free",
-      "band": "Randy Lee Ashcraft & Saltwater Cowboys",
-      "venue": "Bourbon Street on the Beach",
-      "town": "Ocean City",
-      "when": "Thu Dec 10 · 6 PM",
-      "start": "2026-12-10T18:00",
-      "end": "2026-12-10T21:00",
-      "source": "https://tockify.com/bourbon.street.on.the.beach/detail/512/1796943600000"
-    },
     {
       "kind": "free",
       "band": "HFS",
@@ -81,17 +28,6 @@
     },
     {
       "kind": "free",
-      "band": "Shredded Cheddar",
-      "venue": "Seacrets",
-      "town": "Ocean City",
-      "when": "Sat Dec 12 · 5 PM",
-      "start": "2026-12-12T17:00",
-      "end": "2026-12-12T21:00",
-      "address": "117 49th Street, Ocean City, MD 21842",
-      "source": "https://seacrets.com/event/shredded-cheddar/2026-12-12/"
-    },
-    {
-      "kind": "free",
       "band": "The Betty White Stripes",
       "venue": "Fager's Island",
       "town": "Ocean City",
@@ -99,7 +35,19 @@
       "start": "2026-12-12T17:30",
       "end": "2026-12-12T21:30",
       "address": "201 60th Street, Ocean City, MD 21842",
-      "source": "https://www.fagers.com/entertainment/t8v0p0kq724h1sor4vkah0vrelfhy0-4bkwh-h4n3r-87c68-3l3wm-h3rp2-hsf9k-mnn5z-hm84h-haww6-z73dz-48wxz-67c63-scdek-bzdty-7b3l7-cnsc5-2zccp-639aa-cdlmc-8bc3m-ztcn5-6ds8d"
+      "source": "https://www.fagers.com/entertainment/t8v0p0kq724h1sor4vkah0vrelfhy0-4bkwh-h4n3r-87c68-3l3wm-h3rp2-hsf9k-mnn5z-hm84h-haww6-z73dz-48wxz-67c63-scdek-bzdty-7b3l7-cnsc5-2zccp-639aa-cdlmc-8bc3m-ztcn5-6ds8d",
+      "details": "On the deck"
+    },
+    {
+      "kind": "free",
+      "band": "33 RPM",
+      "venue": "Bourbon Street on the Beach",
+      "town": "Ocean City",
+      "when": "Sun Dec 13 · 4 PM",
+      "start": "2026-12-13T16:00",
+      "end": "2026-12-13T19:00",
+      "source": "https://tockify.com/bourbon.street.on.the.beach/detail/488/1797195600000",
+      "tag": "Santacon final stop"
     },
     {
       "kind": "free",
@@ -121,7 +69,19 @@
       "start": "2026-12-16T17:00",
       "end": "2026-12-16T21:00",
       "address": "201 60th Street, Ocean City, MD 21842",
-      "source": "https://www.fagers.com/entertainment/t8v0p0kq724h1sor4vkah0vrelfhy0-4bkwh-h4n3r-87c68-3l3wm-h3rp2-39p7j-2hdtj-zkgcg-xyxpw-464n4-eblse-wax5e-kswyb-983ar-pm4fh-kyl7j-tc3x8-3n4k4-m38z4-9r7d2-6w7xa-z3ltc-gtrnj-fxntl-3atlf-s4etf"
+      "source": "https://www.fagers.com/entertainment/t8v0p0kq724h1sor4vkah0vrelfhy0-4bkwh-h4n3r-87c68-3l3wm-h3rp2-39p7j-2hdtj-zkgcg-xyxpw-464n4-eblse-wax5e-kswyb-983ar-pm4fh-kyl7j-tc3x8-3n4k4-m38z4-9r7d2-6w7xa-z3ltc-gtrnj-fxntl-3atlf-s4etf",
+      "details": "On the deck"
+    },
+    {
+      "kind": "free",
+      "band": "Full Circle Duo",
+      "venue": "Seacrets",
+      "town": "Ocean City",
+      "when": "Thu Dec 17 · 4 PM",
+      "start": "2026-12-17T16:00",
+      "end": "2026-12-17T20:00",
+      "address": "117 49th Street, Ocean City, MD 21842",
+      "source": "https://seacrets.com/event/full-circle-duo/2026-12-17/"
     },
     {
       "kind": "free",
@@ -142,8 +102,7 @@
       "start": "2026-12-18T22:00",
       "end": "2026-12-19T01:50",
       "address": "117 49th Street, Ocean City, MD 21842",
-      "source": "https://seacrets.com/event/stealing-savanah/2026-12-18/",
-      "details": "Seacrets Nite Club"
+      "source": "https://seacrets.com/event/stealing-savanah/2026-12-18/"
     },
     {
       "kind": "free",
@@ -154,6 +113,64 @@
       "start": "2026-12-20T17:00",
       "end": "2026-12-20T20:00",
       "source": "https://tockify.com/bourbon.street.on.the.beach/detail/492/1797804000000"
+    },
+    {
+      "kind": "free",
+      "band": "Pistol Whipped",
+      "venue": "Seacrets",
+      "town": "Ocean City",
+      "when": "Sat Dec 26 · 5 PM",
+      "start": "2026-12-26T17:00",
+      "end": "2026-12-26T21:00",
+      "address": "117 49th Street, Ocean City, MD 21842",
+      "source": "https://seacrets.com/event/pistol-whipped/2026-12-26/"
+    },
+    {
+      "kind": "free",
+      "band": "Faded Image",
+      "venue": "Fager's Island",
+      "town": "Ocean City",
+      "when": "Sat Dec 26 · 5:30 PM",
+      "start": "2026-12-26T17:30",
+      "end": "2026-12-26T21:30",
+      "address": "201 60th Street, Ocean City, MD 21842",
+      "source": "https://www.fagers.com/entertainment/t8v0p0kq724h1sor4vkah0vrelfhy0-4bkwh-h4n3r-87c68-3l3wm-86wbf-xh6fl-ww8k2-h82cp-hk37j-7blt8-rg32g-stfbf-j9s92",
+      "details": "On the deck"
+    },
+    {
+      "kind": "free",
+      "band": "On the Edge",
+      "venue": "Bourbon Street on the Beach",
+      "town": "Ocean City",
+      "when": "Wed Dec 30 · 6 PM",
+      "start": "2026-12-30T18:00",
+      "end": "2026-12-30T22:00",
+      "source": "https://tockify.com/bourbon.street.on.the.beach/detail/496/1798671600000"
+    },
+    {
+      "kind": "free",
+      "band": "Radio Stranger",
+      "venue": "Seacrets",
+      "town": "Ocean City",
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T01:00",
+      "address": "117 49th Street, Ocean City, MD 21842",
+      "source": "https://seacrets.com/event/radio-stranger-4/2026-12-31/",
+      "tag": "New Year's Eve",
+      "details": "Tiki Stage"
+    },
+    {
+      "kind": "free",
+      "band": "My Chemical Bromance",
+      "venue": "Purple Moose Saloon",
+      "town": "Ocean City",
+      "when": "Thu Dec 31 · 10 PM",
+      "start": "2026-12-31T22:00",
+      "end": "2027-01-01T01:00",
+      "address": "On the Boardwalk between Talbot & Caroline Streets, Ocean City, MD",
+      "source": "https://purplemoosesaloon.com/event/my-chemical-bromance-3/",
+      "tag": "New Year's Eve"
     }
   ]
 }

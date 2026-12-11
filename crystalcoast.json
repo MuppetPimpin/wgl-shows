@@ -1,123 +1,30 @@
 {
   "_readme": "What's Good Local weekly show feed for the Crystal Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "shows": [
     {
       "kind": "free",
-      "band": "Killin' Time",
-      "venue": "Backstreet Pub",
+      "band": "Gary Dudley & The Maxxtones",
+      "venue": "Cru Bar",
       "town": "Beaufort",
-      "when": "Fri Dec 4 · 5 PM",
-      "start": "2026-12-04T17:00",
-      "end": "2026-12-04T21:00",
-      "address": "124 Middle Ln, Beaufort, NC 28516",
-      "source": "https://allevents.in/beaufort/nc-fest-oyster-roast-w-sierra-nevada-brewery-and-killin-time-benefiting-nc-coastal-federation/200031161777518",
-      "tag": "NC Fest oyster roast"
-    },
-    {
-      "kind": "free",
-      "band": "Barefoot Wade",
-      "venue": "Beaufort Spirits Company (The Admiral)",
-      "town": "Beaufort",
-      "when": "Fri Dec 4 · 6 PM",
-      "start": "2026-12-04T18:00",
-      "end": "2026-12-04T21:00",
-      "source": "https://barefootwade.com/shows"
-    },
-    {
-      "kind": "free",
-      "band": "Jimmy Parker",
-      "venue": "Mill Whistle Brewing",
-      "town": "Beaufort",
-      "when": "Sat Dec 5 · 4 PM",
-      "start": "2026-12-05T16:00",
-      "end": "2026-12-05T19:00",
-      "address": "114 MacGregor Dr, Beaufort, NC 28516",
-      "source": "https://baselocal.com/nc/beaufort/events/",
-      "tag": "Acoustic set"
-    },
-    {
-      "kind": "free",
-      "band": "Sean Mills",
-      "venue": "Gaffer's",
-      "town": "Emerald Isle",
-      "when": "Sat Dec 5 · 6 PM",
-      "start": "2026-12-05T18:00",
-      "end": "2026-12-05T21:00",
-      "address": "9106 Coast Guard Rd, Emerald Isle, NC 28594",
-      "source": "https://baselocal.com/nc/beaufort/events/"
-    },
-    {
-      "kind": "free",
-      "band": "Brad Heller & The Fustics",
-      "venue": "Backstreet Pub",
-      "town": "Beaufort",
-      "when": "Sat Dec 5 · 9 PM",
-      "start": "2026-12-05T21:00",
-      "end": "2026-12-06T01:00",
-      "address": "124 Middle Ln, Beaufort, NC 28516",
-      "source": "https://allevents.in/beaufort/flotilla-party-with-brad-heller-and-the-fustics/200031174060434",
-      "tag": "Flotilla night"
-    },
-    {
-      "kind": "free",
-      "band": "Donivan Carter",
-      "venue": "Backstreet Pub",
-      "town": "Beaufort",
-      "when": "Tue Dec 8 · 7 PM",
-      "start": "2026-12-08T19:00",
-      "end": "2026-12-08T22:00",
-      "address": "124 Middle Ln, Beaufort, NC 28516",
-      "source": "https://baselocal.com/nc/beaufort/events/",
-      "tag": "Holiday bash and food drive"
-    },
-    {
-      "kind": "concert",
-      "band": "Highland Holidays: A Scottish Christmas",
-      "with": "Jennifer Licko, Patrick Mangan and the Highland Echoes",
-      "venue": "Carteret Community College",
-      "town": "Morehead City",
-      "when": "Thu Dec 10 · 7 PM",
-      "start": "2026-12-10T19:00",
-      "end": "2026-12-10T21:00",
-      "address": "3505 Arendell St, Morehead City, NC 28557",
-      "source": "https://allevents.in/morehead-city/highland-holidays-a-scottish-christmas-morehead-city/200031032750542",
-      "tickets": "https://www.tickettailor.com/events/thescottishculturaloutreachfoundation/2317618",
-      "tag": "Scottish holiday concert"
-    },
-    {
-      "kind": "free",
-      "band": "Brian Felton",
-      "venue": "Gaffer's",
-      "town": "Emerald Isle",
-      "when": "Fri Dec 11 · 6 PM",
-      "start": "2026-12-11T18:00",
-      "end": "2026-12-11T21:00",
-      "address": "9106 Coast Guard Rd, Emerald Isle, NC 28594",
-      "source": "https://baselocal.com/nc/beaufort/events/",
-      "tag": "Acoustic rock and country"
-    },
-    {
-      "kind": "free",
-      "band": "Barefoot Wade",
-      "venue": "Promise Land",
-      "town": "Morehead City",
       "when": "Fri Dec 11 · 8 PM",
       "start": "2026-12-11T20:00",
       "end": "2026-12-11T23:00",
-      "source": "https://barefootwade.com/shows"
+      "address": "120 Turner St, Beaufort, NC 28516",
+      "source": "https://allevents.in/beaufort/gary-dudley-and-the-maxxtones-live-at-cru/200031072016512",
+      "details": "21+ after 9 PM"
     },
     {
       "kind": "free",
-      "band": "Barefoot Wade",
-      "venue": "Beaufort Hotel",
+      "band": "Michael Paull & His Elves",
+      "venue": "Backstreet Pub",
       "town": "Beaufort",
-      "when": "Sat Dec 12 · 8 PM",
-      "start": "2026-12-12T20:00",
-      "end": "2026-12-12T23:00",
-      "address": "2440 Lennoxville Rd, Beaufort, NC 28516",
-      "source": "https://barefootwade.com/shows",
-      "tag": "Acoustic and steel drum"
+      "when": "Sat Dec 12 · 4 PM",
+      "start": "2026-12-12T16:00",
+      "end": "2026-12-12T19:00",
+      "address": "124 Middle Ln, Beaufort, NC 28516",
+      "source": "https://allevents.in/beaufort/michael-paull-and-his-elves-holiday-extravaganza-for-the-candlelight-tour/200031245741055",
+      "tag": "Candlelight Tour holiday show"
     },
     {
       "kind": "free",
@@ -127,21 +34,10 @@
       "when": "Sun Dec 13 · 4 PM",
       "start": "2026-12-13T16:00",
       "end": "2026-12-13T17:30",
+      "address": "203 College Cir, Morehead City, NC 28557",
       "source": "https://allevents.in/morehead-city/carteret-community-sunshine-band-at-the-gingerbread-festival/200031048296718",
       "tag": "Gingerbread Festival",
       "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Jimmy Parker",
-      "venue": "Beaufort Bar",
-      "town": "Beaufort",
-      "when": "Fri Dec 18 · 9 PM",
-      "start": "2026-12-18T21:00",
-      "end": "2026-12-19T00:00",
-      "address": "408 Live Oak St, Beaufort, NC 28516",
-      "source": "https://baselocal.com/nc/beaufort/events/",
-      "tag": "Unplugged set"
     },
     {
       "kind": "free",
@@ -156,14 +52,15 @@
     },
     {
       "kind": "free",
-      "band": "Thorn",
-      "venue": "Emerald Club",
-      "town": "Emerald Isle",
-      "when": "Sat Dec 19 · 9:30 PM",
-      "start": "2026-12-19T21:30",
-      "end": "2026-12-20T00:30",
-      "address": "8102 Emerald Dr, Emerald Isle, NC 28594",
-      "source": "https://baselocal.com/nc/beaufort/events/"
+      "band": "Corey Stuart",
+      "venue": "Cru Bar",
+      "town": "Beaufort",
+      "when": "Sat Dec 19 · 8 PM",
+      "start": "2026-12-19T20:00",
+      "end": "2026-12-19T23:00",
+      "address": "120 Turner St, Beaufort, NC 28516",
+      "source": "https://allevents.in/beaufort/corey-stuart-live-at-cru/200031268179154",
+      "details": "21+ after 9 PM"
     },
     {
       "kind": "free",
@@ -176,6 +73,43 @@
       "address": "124 Middle Ln, Beaufort, NC 28516",
       "source": "https://allevents.in/beaufort/winter-solstice-market-with-music-by-isaac-clowers/200031167947053",
       "tag": "Winter Solstice Market"
+    },
+    {
+      "kind": "free",
+      "band": "Knok Knok",
+      "venue": "Gaffer's",
+      "town": "Emerald Isle",
+      "when": "Sat Dec 26 · 6 PM",
+      "start": "2026-12-26T18:00",
+      "end": "2026-12-26T21:00",
+      "address": "9106 Coast Guard Rd, Emerald Isle, NC 28594",
+      "source": "https://allevents.in/emerald-isle/knok-knok/200030983497251",
+      "tag": "Rock, country and beach music"
+    },
+    {
+      "kind": "free",
+      "band": "Trainwreck",
+      "venue": "Gaffer's",
+      "town": "Emerald Isle",
+      "when": "Thu Dec 31 · 7:30 PM",
+      "start": "2026-12-31T19:30",
+      "end": "2026-12-31T22:30",
+      "address": "9106 Coast Guard Rd, Emerald Isle, NC 28594",
+      "source": "https://allevents.in/emerald-isle/gaffers-annual-new-years-eve-party-ft-trainwreck/200031185430320",
+      "tag": "New Year's Eve party",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Barefoot Wade",
+      "venue": "Gaffer's",
+      "town": "Emerald Isle",
+      "when": "Fri Jan 1 · 3 PM",
+      "start": "2027-01-01T15:00",
+      "end": "2027-01-01T16:00",
+      "address": "9106 Coast Guard Rd, Emerald Isle, NC 28594",
+      "source": "https://allevents.in/emerald-isle/barefoot-wade/200031178115112",
+      "tag": "New Year's Day set"
     }
   ]
 }
