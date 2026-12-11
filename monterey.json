@@ -1,98 +1,34 @@
 {
-  "_readme": "What's Good Local weekly show feed for Monterey, Carmel & Santa Cruz. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-04",
+  "_readme": "What's Good Local weekly show feed for Monterey & Santa Cruz. Written by the weekly scheduled task; see CLAUDE.md.",
+  "updated": "2026-12-11",
   "shows": [
     {
-      "kind": "concert",
-      "band": "The Suitcase Junket",
+      "kind": "free",
+      "band": "The X-Mas Banditos",
       "venue": "The Crepe Place",
       "town": "Santa Cruz",
-      "when": "Fri Dec 4 · 8 PM",
-      "start": "2026-12-04T20:00",
-      "end": "2026-12-04T23:00",
+      "when": "Fri Dec 11 · 5:30 PM",
+      "start": "2026-12-11T17:30",
+      "end": "2026-12-11T19:30",
       "address": "1134 Soquel Ave, Santa Cruz, CA 95062",
       "source": "https://crepeplace.squarespace.com/shows-list",
-      "tickets": "https://www.ticketweb.com/event/the-suitcase-junket-the-crepe-place-tickets/14316024?pl=thecrepeplace",
-      "details": "$15 advance, $18 at the door"
+      "tag": "Garden Stage",
+      "details": "Free show",
+      "free": true
     },
     {
       "kind": "concert",
-      "band": "Dragon Smoke",
-      "with": "Andre Cruz & Chris Lujan",
-      "venue": "Moe's Alley",
-      "town": "Santa Cruz",
-      "when": "Fri Dec 4 · 9 PM",
-      "start": "2026-12-04T21:00",
-      "end": "2026-12-05T00:00",
-      "address": "1535 Commercial Way, Santa Cruz, CA 95065",
-      "source": "https://moesalley.com/tm-event/moes-alley-presents-dragon-smoke/",
-      "details": "Doors 8 PM. $40 advance, $45 day of show. 21+"
-    },
-    {
-      "kind": "concert",
-      "band": "The Bad Plus",
-      "tag": "Farewell Tour",
+      "band": "Jason Crosby & Friends",
       "venue": "Kuumbwa Jazz Center",
       "town": "Santa Cruz",
-      "when": "Mon Dec 7 · 7 PM",
-      "start": "2026-12-07T19:00",
-      "end": "2026-12-07T22:00",
-      "address": "320-2 Cedar St, Santa Cruz, CA 95060",
-      "source": "https://www.kuumbwajazz.org/calendar",
-      "url": "https://www.kuumbwajazz.org/calendar/the-bad-plus-farewell-tour/"
-    },
-    {
-      "kind": "concert",
-      "band": "The James Hunter Six",
-      "with": "Oscar LaDell",
-      "tag": "Off The Fence Tour",
-      "venue": "Moe's Alley",
-      "town": "Santa Cruz",
-      "when": "Wed Dec 9 · 8 PM",
-      "start": "2026-12-09T20:00",
-      "end": "2026-12-09T23:00",
-      "address": "1535 Commercial Way, Santa Cruz, CA 95065",
-      "source": "https://moesalley.com/tm-event/moes-alley-presents-the-james-hunter-six-off-the-fence-tour/",
-      "details": "Doors 7 PM. $30 advance, $35 day of show"
-    },
-    {
-      "kind": "concert",
-      "band": "Spanish Harlem Orchestra",
-      "tag": "Salsa Navidad",
-      "venue": "Kuumbwa Jazz Center",
-      "town": "Santa Cruz",
-      "when": "Thu Dec 10 · 7 PM",
-      "start": "2026-12-10T19:00",
-      "end": "2026-12-10T22:00",
-      "address": "320-2 Cedar St, Santa Cruz, CA 95060",
-      "source": "https://www.kuumbwajazz.org/calendar",
-      "url": "https://www.kuumbwajazz.org/calendar/spanish-harlem-orchestra-salsa-navidad-7-pm/",
-      "details": "Two shows: 7 PM and 9 PM"
-    },
-    {
-      "kind": "concert",
-      "band": "The Slackers",
-      "with": "The Hot Takes",
-      "venue": "Moe's Alley",
-      "town": "Santa Cruz",
-      "when": "Thu Dec 10 · 8 PM",
-      "start": "2026-12-10T20:00",
-      "end": "2026-12-10T23:00",
-      "address": "1535 Commercial Way, Santa Cruz, CA 95065",
-      "source": "https://moesalley.com/tm-event/moes-alley-presents-dragon-smoke/",
-      "url": "https://moesalley.com/tm-event/moes-alley-presents-the-slackers/"
-    },
-    {
-      "kind": "concert",
-      "band": "The Flamin' Groovies",
-      "venue": "The Crepe Place",
-      "town": "Santa Cruz",
-      "when": "Fri Dec 11 · 8 PM",
-      "start": "2026-12-11T20:00",
-      "end": "2026-12-11T23:00",
-      "address": "1134 Soquel Ave, Santa Cruz, CA 95062",
-      "source": "https://crepeplace.squarespace.com/shows-list",
-      "details": "$25 advance, $30 at the door"
+      "when": "Fri Dec 11 · 7 PM",
+      "start": "2026-12-11T19:00",
+      "end": "2026-12-11T22:00",
+      "address": "320 Cedar St, Santa Cruz, CA 95060",
+      "source": "https://www.kuumbwajazz.org/calendar/a-cosmic-charlie-brown-christmas-featuring-jason-crosby-friends/",
+      "tickets": "https://www.snazzyproductions.com/jasoncrosby/",
+      "tag": "A Cosmic Charlie Brown Christmas",
+      "details": "Music of Vince Guaraldi and the Grateful Dead. Doors 6:45 PM. $57.50 advance, $68 door. All ages."
     },
     {
       "kind": "concert",
@@ -104,7 +40,36 @@
       "end": "2026-12-12T22:30",
       "address": "1205 Soquel Ave, Santa Cruz, CA 95062",
       "source": "https://www.kuumbwajazz.org/calendar/the-wooten-brothers-at-the-rio-theatre/",
-      "details": "Presented by Kuumbwa Jazz. Doors 6:30 PM. $46.62 advance, $55 at the door"
+      "tickets": "https://www.kuumbwajazz.org/event-tickets/the-wooten-brothers-12-12-26/",
+      "details": "Presented by Kuumbwa Jazz. Doors 6:30 PM. General admission $46.62 advance, $55 door."
+    },
+    {
+      "kind": "concert",
+      "band": "ORGONE",
+      "with": "Flat Sun Society",
+      "venue": "Moe's Alley",
+      "town": "Santa Cruz",
+      "when": "Sat Dec 12 · 9 PM",
+      "start": "2026-12-12T21:00",
+      "end": "2026-12-13T00:00",
+      "address": "1535 Commercial Way, Santa Cruz, CA 95065",
+      "source": "https://moesalley.com/tm-event/moes-alley-presents-orgone-2/",
+      "tickets": "https://www.ticketweb.com/event/moes-alley-presents-orgne-w-moes-alley-tickets/14401404?REFID=clientsitewp",
+      "details": "Doors 8 PM. $25 advance, $30 day of show. 21+."
+    },
+    {
+      "kind": "concert",
+      "band": "Eamonn Flynn & Dublinesque",
+      "venue": "Kuumbwa Jazz Center",
+      "town": "Santa Cruz",
+      "when": "Sun Dec 13 · 7:30 PM",
+      "start": "2026-12-13T19:30",
+      "end": "2026-12-13T22:30",
+      "address": "320 Cedar St, Santa Cruz, CA 95060",
+      "source": "https://www.kuumbwajazz.org/calendar/home-for-the-holidays-an-irish-christmas/",
+      "tickets": "https://www.celticsociety.org/#!event/2026/12/13/place-holder-christmas-show",
+      "tag": "Home for the Holidays: An Irish Christmas",
+      "details": "Presented by the Celtic Society of the Monterey Bay. Doors 6:45 PM. $34.25 advance, $17.25 student. All ages."
     },
     {
       "kind": "concert",
@@ -114,22 +79,24 @@
       "when": "Mon Dec 14 · 7 PM",
       "start": "2026-12-14T19:00",
       "end": "2026-12-14T22:00",
-      "address": "320-2 Cedar St, Santa Cruz, CA 95060",
-      "source": "https://www.kuumbwajazz.org/calendar",
-      "url": "https://www.kuumbwajazz.org/calendar/christian-sands-trio/"
+      "address": "320 Cedar St, Santa Cruz, CA 95060",
+      "source": "https://www.kuumbwajazz.org/calendar/christian-sands-trio/",
+      "tickets": "https://www.kuumbwajazz.org/event-tickets/christian-sands-trio-12-14-26/",
+      "details": "Doors and dinner 6 PM. $40.79 advance, $42 door, $21 student."
     },
     {
       "kind": "concert",
-      "band": "Swell City Opry x The Stregs",
-      "tag": "Western Wednesday #97",
+      "band": "El Vez y Los Centuries",
       "venue": "Moe's Alley",
       "town": "Santa Cruz",
-      "when": "Wed Dec 16 · 7:30 PM",
-      "start": "2026-12-16T19:30",
-      "end": "2026-12-16T22:30",
+      "when": "Tue Dec 15 · 8 PM",
+      "start": "2026-12-15T20:00",
+      "end": "2026-12-15T23:00",
       "address": "1535 Commercial Way, Santa Cruz, CA 95065",
-      "source": "https://moesalley.com/tm-event/western-wednesday-97-swell-city-opry-x-the-stregs/",
-      "details": "Doors 7 PM, two-step lesson 7:30 PM. $15 advance, $20 day of show. 21+"
+      "source": "https://moesalley.com/tm-event/el-vez-y-los-centuries-christmas-show/",
+      "tickets": "https://www.ticketweb.com/event/el-vez-y-los-centuries-moes-alley-tickets/14414194?REFID=clientsitewp",
+      "tag": "Christmas show",
+      "details": "Doors 7 PM. $20 advance, $25 day of show. 21+."
     },
     {
       "kind": "concert",
@@ -139,9 +106,22 @@
       "when": "Thu Dec 17 · 7 PM",
       "start": "2026-12-17T19:00",
       "end": "2026-12-17T22:00",
-      "address": "320-2 Cedar St, Santa Cruz, CA 95060",
-      "source": "https://www.kuumbwajazz.org/calendar",
-      "url": "https://www.kuumbwajazz.org/calendar/skylar-tang-quartet/"
+      "address": "320 Cedar St, Santa Cruz, CA 95060",
+      "source": "https://www.kuumbwajazz.org/calendar"
+    },
+    {
+      "kind": "concert",
+      "band": "Dave Holodiloff Band",
+      "venue": "Center for Spiritual Awakening",
+      "town": "Pacific Grove",
+      "when": "Fri Dec 18 · 7 PM",
+      "start": "2026-12-18T19:00",
+      "end": "2026-12-18T21:00",
+      "address": "522 Central Ave, Pacific Grove, CA 93950",
+      "source": "https://www.seemonterey.com/event/annual-enchanted-holiday-concert-with-the-dave-holodiloff-band/",
+      "tickets": "https://www.zeffy.com/en-US/ticketing/annual-enchanted-christmas-holodiloff-concert",
+      "tag": "Annual Enchanted Holiday Concert",
+      "details": "$50."
     },
     {
       "kind": "concert",
@@ -153,12 +133,12 @@
       "end": "2026-12-18T22:00",
       "address": "1134 Soquel Ave, Santa Cruz, CA 95062",
       "source": "https://crepeplace.squarespace.com/shows-list",
-      "details": "$20 advance, $25 at the door"
+      "tag": "Garden Stage",
+      "details": "$20 advance, $25 door."
     },
     {
       "kind": "free",
-      "band": "Poi Rogers",
-      "tag": "A Very Poi Rogers Christmas",
+      "band": "A Very Poi Rogers Christmas",
       "venue": "The Crepe Place",
       "town": "Santa Cruz",
       "when": "Sat Dec 19 · 8 PM",
@@ -166,7 +146,35 @@
       "end": "2026-12-19T23:00",
       "address": "1134 Soquel Ave, Santa Cruz, CA 95062",
       "source": "https://crepeplace.squarespace.com/shows-list",
-      "details": "$15"
+      "details": "$15."
+    },
+    {
+      "kind": "concert",
+      "band": "Man or Astro-Man?",
+      "with": "The Boars",
+      "venue": "Moe's Alley",
+      "town": "Santa Cruz",
+      "when": "Sun Dec 27 · 8 PM",
+      "start": "2026-12-27T20:00",
+      "end": "2026-12-27T23:00",
+      "address": "1535 Commercial Way, Santa Cruz, CA 95065",
+      "source": "https://moesalley.com/tm-event/moes-alley-presents-man-or-astro-man/",
+      "tickets": "https://www.ticketweb.com/event/moes-alley-presents-man-or-moes-alley-tickets/15057393?REFID=clientsitewp",
+      "details": "Doors 7 PM. $25 advance, $30 day of show. 21+."
+    },
+    {
+      "kind": "free",
+      "band": "Death and Saxes",
+      "venue": "The Crepe Place",
+      "town": "Santa Cruz",
+      "when": "Wed Dec 30 · 5:30 PM",
+      "start": "2026-12-30T17:30",
+      "end": "2026-12-30T19:30",
+      "address": "1134 Soquel Ave, Santa Cruz, CA 95062",
+      "source": "https://crepeplace.squarespace.com/shows-list",
+      "tag": "Garden Stage",
+      "details": "Free show",
+      "free": true
     }
   ]
 }

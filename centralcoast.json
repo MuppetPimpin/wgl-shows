@@ -1,104 +1,23 @@
 {
   "_readme": "What's Good Local weekly show feed for the Central Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-04",
+  "updated": "2026-12-11",
   "shows": [
     {
       "kind": "concert",
-      "band": "Legion of Groove",
+      "band": "Damage Inc (Metallica tribute)",
       "venue": "The Siren",
       "town": "Morro Bay",
-      "when": "Fri Dec 4 · 8 PM",
-      "start": "2026-12-04T20:00",
-      "end": "2026-12-04T23:00",
+      "when": "Sat Dec 12 · 8 PM",
+      "start": "2026-12-12T20:00",
+      "end": "2026-12-12T23:00",
       "address": "900 Main St, Morro Bay, CA 93442",
-      "source": "https://www.jambase.com/show/legion-of-groove-the-siren-20261204",
-      "tickets": "https://www.tixr.com/groups/thesiren/events/legion-of-groove-w-the-hummingbirds-209334",
-      "details": "Tickets from $6.99"
-    },
-    {
-      "kind": "concert",
-      "band": "Randall King",
-      "with": "Sean Oliu",
-      "venue": "Fremont Theater",
-      "town": "San Luis Obispo",
-      "when": "Fri Dec 4 · 8 PM",
-      "start": "2026-12-04T20:00",
-      "end": "2026-12-04T23:00",
-      "address": "1035 Monterey St, San Luis Obispo, CA 93401",
-      "source": "https://www.jambase.com/show/randall-king-fremont-theatre-20261204",
-      "tickets": "https://www.prekindle.com/promo/id/-2852852648493994829",
-      "details": "Tickets from $30. Rescheduled from April 3, 2026"
-    },
-    {
-      "kind": "concert",
-      "band": "Squirrel Nut Zippers",
-      "venue": "Fremont Theater",
-      "town": "San Luis Obispo",
-      "when": "Sat Dec 5 · 8 PM",
-      "start": "2026-12-05T20:00",
-      "end": "2026-12-05T23:00",
-      "address": "1035 Monterey St, San Luis Obispo, CA 93401",
-      "source": "https://www.jambase.com/show/squirrel-nut-zippers-fremont-theatre-20261205",
-      "tickets": "https://www.prekindle.com/promo/id/-2852527949117711393"
-    },
-    {
-      "kind": "concert",
-      "band": "Buck Meek",
-      "with": "Kisser",
-      "venue": "SLO Brew Rock",
-      "town": "San Luis Obispo",
-      "when": "Wed Dec 9 · 7 PM",
-      "start": "2026-12-09T19:00",
-      "end": "2026-12-09T22:00",
-      "address": "855 Aerovista Pl, San Luis Obispo, CA 93401",
-      "source": "https://www.jambase.com/show/buck-meek-slo-brew-rock-20261209",
-      "tickets": "https://www.my805tix.com/e/buckmeek-2",
-      "details": "Tickets $25 to $30"
-    },
-    {
-      "kind": "concert",
-      "band": "The Heeters",
-      "venue": "The Siren",
-      "town": "Morro Bay",
-      "when": "Fri Dec 11 · 7:30 PM",
-      "start": "2026-12-11T19:30",
-      "end": "2026-12-11T22:30",
-      "address": "900 Main St, Morro Bay, CA 93442",
-      "source": "https://www.jambase.com/show/the-heeters-the-siren-20261211",
-      "tickets": "https://www.tixr.com/groups/thesiren/events/the-heeters-205774",
-      "details": "Tickets $19.50 to $24.99"
-    },
-    {
-      "kind": "free",
-      "band": "Blues Asylum",
-      "venue": "The Secret Garden at Sycamore Mineral Springs",
-      "town": "Avila Beach",
-      "when": "Sat Dec 12 · 1 PM",
-      "start": "2026-12-12T13:00",
-      "end": "2026-12-12T16:00",
-      "address": "1215 Avila Beach Dr, San Luis Obispo, CA 93405",
-      "source": "https://sycamoresprings.com/san-luis-obispo-event/live-music-blues-asylum-3/",
-      "tag": "Outdoor afternoon music",
-      "details": "Free, dog and family friendly",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "The Friendly Neighborhood Big Band",
-      "with": "The Decomposing Brass Quintet",
-      "venue": "Pismo Beach Veterans Hall",
-      "town": "Pismo Beach",
-      "when": "Sun Dec 13 · 1 PM",
-      "start": "2026-12-13T13:00",
-      "end": "2026-12-13T16:00",
-      "address": "780 Bello St, Pismo Beach, CA 93449",
-      "source": "https://allevents.in/pismo-beach/ho-ho-ho-santas-got-swing-annual-holiday-party/200031036459556",
-      "tag": "Basin Street Regulars holiday party",
-      "details": "Holiday jam session at 11 AM, concert 1 to 4 PM. Concert-only tickets $15 ($10 members) at the door; $25 meal tickets reserved by Dec 8"
+      "source": "https://www.jambase.com/show/damage-inc-the-siren-20261212",
+      "details": "Tickets from $20."
     },
     {
       "kind": "concert",
       "band": "Orgone",
+      "with": "Partita",
       "venue": "SLO Brew Rock",
       "town": "San Luis Obispo",
       "when": "Sun Dec 13 · 8 PM",
@@ -106,8 +25,31 @@
       "end": "2026-12-13T23:00",
       "address": "855 Aerovista Pl, San Luis Obispo, CA 93401",
       "source": "https://www.jambase.com/show/orgone-slo-brew-rock-20261213",
-      "tickets": "https://slobrewrock.com/",
-      "details": "Doors 7 PM. Tickets $25 to $30"
+      "details": "Doors 7 PM. Tickets $25 to $30."
+    },
+    {
+      "kind": "concert",
+      "band": "Andy Grammer",
+      "venue": "Fremont Theater",
+      "town": "San Luis Obispo",
+      "when": "Sun Dec 13 · 8 PM",
+      "start": "2026-12-13T20:00",
+      "end": "2026-12-13T23:00",
+      "address": "1035 Monterey St, San Luis Obispo, CA 93401",
+      "source": "https://www.jambase.com/show/andy-grammer-fremont-theatre-20261213",
+      "details": "Tickets $39.50 to $99.50."
+    },
+    {
+      "kind": "concert",
+      "band": "Lucius",
+      "venue": "Fremont Theater",
+      "town": "San Luis Obispo",
+      "when": "Mon Dec 14 · 7 PM",
+      "start": "2026-12-14T19:00",
+      "end": "2026-12-14T22:00",
+      "address": "1035 Monterey St, San Luis Obispo, CA 93401",
+      "source": "https://www.jambase.com/show/lucius-fremont-theatre-20261214",
+      "details": "Tickets from $29.50."
     },
     {
       "kind": "concert",
@@ -119,20 +61,7 @@
       "end": "2026-12-17T22:00",
       "address": "900 Main St, Morro Bay, CA 93442",
       "source": "https://www.jambase.com/show/the-deltaz-the-siren-20261217",
-      "tickets": "https://www.tixr.com/groups/thesiren/events/the-deltaz-209470",
-      "details": "Tickets $19.99 to $24.99"
-    },
-    {
-      "kind": "free",
-      "band": "PTFS!",
-      "venue": "The Secret Garden at Sycamore Mineral Springs",
-      "town": "Avila Beach",
-      "when": "Sat Dec 19 · 1 PM",
-      "start": "2026-12-19T13:00",
-      "end": "2026-12-19T16:00",
-      "address": "1215 Avila Beach Dr, San Luis Obispo, CA 93405",
-      "source": "https://sycamoresprings.com/san-luis-obispo-events/category/live-music/",
-      "tag": "Outdoor afternoon music"
+      "details": "Tickets $19.99 to $24.99."
     },
     {
       "kind": "concert",
@@ -145,21 +74,43 @@
       "end": "2026-12-19T22:30",
       "address": "900 Main St, Morro Bay, CA 93442",
       "source": "https://www.jambase.com/show/the-mother-corn-shuckers-the-siren-20261219",
-      "tickets": "https://www.tixr.com/groups/thesiren/events/merry-shuckin-xmas-w-the-mother-corn-shuckers-wolf-jett-209620",
-      "tag": "Merry Shuckin' Xmas",
-      "details": "Tickets $9.99 to $14.99"
+      "details": "Tickets $9.99 to $14.99."
     },
     {
-      "kind": "free",
-      "band": "Dulcie Taylor Band",
-      "venue": "The Secret Garden at Sycamore Mineral Springs",
-      "town": "Avila Beach",
-      "when": "Sun Dec 20 · 1 PM",
-      "start": "2026-12-20T13:00",
-      "end": "2026-12-20T16:00",
-      "address": "1215 Avila Beach Dr, San Luis Obispo, CA 93405",
-      "source": "https://sycamoresprings.com/san-luis-obispo-events/category/live-music/",
-      "tag": "Outdoor afternoon music"
+      "kind": "concert",
+      "band": "The English Beat",
+      "venue": "Fremont Theater",
+      "town": "San Luis Obispo",
+      "when": "Sat Dec 19 · 8 PM",
+      "start": "2026-12-19T20:00",
+      "end": "2026-12-19T23:00",
+      "address": "1035 Monterey St, San Luis Obispo, CA 93401",
+      "source": "https://www.jambase.com/show/the-english-beat-fremont-theatre-20261219",
+      "details": "Tickets $25 to $29.50."
+    },
+    {
+      "kind": "concert",
+      "band": "Steely Dead",
+      "venue": "SLO Brew Rock",
+      "town": "San Luis Obispo",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2026-12-31T23:00",
+      "address": "855 Aerovista Pl, San Luis Obispo, CA 93401",
+      "source": "https://www.jambase.com/show/steely-dead-slo-brew-rock-20261231",
+      "details": "New Year's Eve."
+    },
+    {
+      "kind": "concert",
+      "band": "The Molly Ringwald Project",
+      "venue": "The Siren",
+      "town": "Morro Bay",
+      "when": "Thu Dec 31 · 8:30 PM",
+      "start": "2026-12-31T20:30",
+      "end": "2026-12-31T23:30",
+      "address": "900 Main St, Morro Bay, CA 93442",
+      "source": "https://www.jambase.com/show/the-molly-ringwald-project-the-siren-20261231",
+      "details": "New Year's Eve. Tickets from $39.99."
     }
   ]
 }
