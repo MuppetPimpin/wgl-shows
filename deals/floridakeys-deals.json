@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Florida Keys. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.dangercharters.com/pricing-specials/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "(305) 304-7999"
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.dangercharters.com/pricing-specials/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "(305) 304-7999"
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.trolleytours.com/key-west/tickets",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rainbowreef.com/key-largo-diving-package-specials/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "1-800-457-4354"
     },
@@ -78,7 +78,7 @@
       "valid_through": "2026-12-15",
       "featured": false,
       "source": "https://keywestsebago.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,39 @@
       "valid_through": "",
       "featured": false,
       "source": "https://keywestsebago.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Sunset Watersports",
+      "deal": "9 AM parasailing flight $55.95",
+      "details": "Morning parasail special listed on the operator's specials page.",
+      "town": "Key West",
+      "location": "Key West",
+      "days": "",
+      "hours": "9 AM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://sunsetwatersports.info/specials/",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Sunset Watersports",
+      "deal": "Do It All Adventure with Parasailing $149.95 (regular $208)",
+      "details": "Starts at 10 AM; includes watersport activities, parasailing, jet skis, snorkeling and a grilled lunch. Not valid on holiday weekends.",
+      "town": "Key West",
+      "location": "Key West",
+      "days": "",
+      "hours": "10 AM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://sunsetwatersports.info/specials/",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -102,15 +134,31 @@
       "category": "Adventures",
       "name": "Theater of the Sea",
       "deal": "10% off general admission when booked online",
-      "details": "Online special; cannot be combined with any other discount. Park open daily 9:15 AM-5 PM.",
+      "details": "Online special; cannot be combined with any other discount.",
       "town": "Islamorada",
       "location": "Islamorada · 84721 Overseas Hwy (MM 84.5)",
       "days": "",
-      "hours": "9:15 AM-5 PM",
+      "hours": "",
       "valid_through": "",
       "featured": false,
       "source": "https://theaterofthesea.com/attractions/general-admission/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": "305-664-2431"
+    },
+    {
+      "category": "Adventures",
+      "name": "Theater of the Sea",
+      "deal": "50% off general admission for active-duty military; 10% off for seniors over 65 and Monroe County residents",
+      "details": "Discounts are booked in person or by phone only, not online. Military and resident discounts require ID.",
+      "town": "Islamorada",
+      "location": "Islamorada · 84721 Overseas Hwy (MM 84.5)",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://theaterofthesea.com/attractions/discounts-coupons/",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "305-664-2431"
     },
@@ -126,9 +174,41 @@
       "valid_through": "",
       "featured": false,
       "source": "https://conchrepublicseafood.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "305-294-4403"
+    },
+    {
+      "category": "Drinks",
+      "name": "First Flight Island Restaurant & Brewery",
+      "deal": "$4 house-brewed pints, $7 premium well drinks and cocktails, $7 wines by the glass, daily 4-6 PM",
+      "details": "Happy hour at the Crash Bar. Guests must be 21 or older in the bar area.",
+      "town": "Key West",
+      "location": "Key West",
+      "days": "Daily",
+      "hours": "4-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://firstflightkw.com/happy-hour",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Santiago's Bodega",
+      "deal": "Half-price draft beer, wines and sangria by the glass, plus a $5 tapa menu, daily 3-6 PM",
+      "details": "The $5 tapa menu changes daily. The Key West location serves wine and beer only.",
+      "town": "Key West",
+      "location": "Key West",
+      "days": "Daily",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://santiagosbodega.com/faqs",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Drinks",
@@ -142,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.skippersdockside.com/happy-hour",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -158,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.solbythesea.com/menu/happy-hour/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -174,24 +254,40 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sundownerskeylargo.com/key-largo-milemarker104-bayside-sundowners-key-largo-happy-hour",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "(305) 831-9899"
     },
     {
       "category": "Drinks",
-      "name": "ViV Wine Bistro",
-      "deal": "Half off wine by the glass, domestic beers and tapas, daily 5-6 PM",
-      "details": "Dinner is served daily 5-10 PM.",
-      "town": "Key West",
-      "location": "Key West · 300 Petronia St",
+      "name": "Tiki Bar at Amara Cay Resort",
+      "deal": "50% off beers, wines by the glass, signature cocktails and well drinks, daily 4-6 PM",
+      "details": "Applies to participating items; signature cocktails from the Tiki Bar menu only. A small bites menu is offered at special pricing during the same hours.",
+      "town": "Islamorada",
+      "location": "Islamorada · 80001 Overseas Hwy",
       "days": "Daily",
-      "hours": "5-6 PM",
+      "hours": "4-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.vivwinebistro.com/",
-      "checked": "2026-12-05",
+      "source": "https://www.islamoradaresortcollection.com/amara-cay-resort/restaurants/tiki-bar",
+      "checked": "2026-12-12",
       "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Dante's Key West",
+      "deal": "$6 happy hour bites including bang bang shrimp, wings, beef sliders and chicken tacos, Mon-Fri 4:30-7:30 PM",
+      "details": "The happy hour menu also lists a $14 raw bar sampler and $8 oyster shooters.",
+      "town": "Key West",
+      "location": "Key West · 951 Caroline St",
+      "days": "Mon-Fri",
+      "hours": "4:30-7:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://danteskeywest.com/wp-content/uploads/2024/04/Happy-Hour.pdf",
+      "checked": "2026-12-12",
+      "link": "https://danteskeywest.com/",
       "phone": ""
     },
     {
@@ -206,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.halfshellrawbar.com/menu/happy-hour/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "(305) 294-7496"
     },
@@ -222,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://islandfishco.com/mexican-sunday/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -238,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mangoeskeywest.com/images/mangoes_happyhourmenu_v1.pdf",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -254,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.islamoradaresortcollection.com/amara-cay-resort/restaurants/reelcatch",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "305-664-0073"
     },
@@ -270,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sswreck.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "305-517-6484"
     },
@@ -286,27 +382,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.turtlekraals.com/key-west-happy-hour",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     }
   ],
   "pending": [
     {
-      "name": "Sunset Watersports (Key West)",
-      "note": "last-known: 9 AM parasail flight $55.95 (regular $89.95). Specials page could not be fetched this run; top-trips page lists regular prices only (parasail from $55.95, Do It All from $159.95). 2026-12-05"
-    },
-    {
-      "name": "Sunset Watersports (Key West)",
-      "note": "last-known: Do It All Adventure with parasailing $149.95 (regular $208). Specials page could not be fetched this run; top-trips page lists regular prices only (parasail from $55.95, Do It All from $159.95). 2026-12-05"
-    },
-    {
-      "name": "Theater of the Sea (Islamorada)",
-      "note": "last-known: 10% off general admission for seniors over 65; 50% off for active-duty military. Discounts page could not be fetched this run; general admission page lists only the online 10% offer. 2026-12-05"
-    },
-    {
-      "name": "First Flight Island Restaurant & Brewery (Key West)",
-      "note": "last-known: $4 pints, $7 premium well drinks and margaritas, $7 wines by the glass, daily 4-6 PM. Happy hour page could not be fetched this run; homepage states happy hour 4-6 PM but no prices. 2026-12-05"
+      "name": "ViV Wine Bistro (Key West)",
+      "note": "last-known: half off wine by the glass, domestic beers and tapas, daily 5-6 PM. Own happy hour page gives conflicting times (Tue-Sun 5-7 PM vs. until 6 PM daily) on 2026-12-12; confirm hours."
     },
     {
       "name": "Lazy Days Restaurant (Islamorada)",
@@ -317,24 +401,16 @@
       "note": "last-known: 50% off signature martinis, well drinks and tapas, daily 4-5 PM. Homepage could not be fetched this run; martinis page lists no happy hour. 2026-12-05"
     },
     {
-      "name": "Santiago's Bodega (Key West)",
-      "note": "last-known: Half-price draft beer, wine and sangria by the glass, plus a $5 tapa menu, daily 3-6 PM. FAQ page could not be fetched this run; Key West location page lists no happy hour. 2026-12-05"
-    },
-    {
-      "name": "Tiki Bar at Amara Cay Resort (Islamorada)",
-      "note": "last-known: 50% off beers, wines by the glass, signature cocktails and well drinks, daily 4-6 PM. Tiki bar page could not be fetched this run; resort restaurants page confirms happy hour daily 4-6 PM but not what is discounted. 2026-12-05"
-    },
-    {
       "name": "Lorelei (Islamorada)",
       "note": "happy hour 4-6 PM daily on own site, no prices."
     },
     {
       "name": "Pilot House (Key Largo)",
-      "note": "last-known: $3 drafts, $4 wells, 4:30-6:30 PM daily; own page has hours only."
+      "note": "last-known: $3 drafts, $4 wells, 4:30-6:30 PM daily. Own bar menu PDF (2026-12-12) shows happy hour drinks 4:30-6:30 but the price layout is ambiguous and no days are given."
     },
     {
       "name": "Sparky's Landing (Marathon)",
-      "note": "last-known: 45-cent wings and shrimp, daily 4-6 PM. Site not read."
+      "note": "last-known: 45-cent wings and shrimp, daily 4-6 PM. Own site (2026-12-12) lists wings and peel-and-eat shrimp at $0.55 each but does not state a happy hour or hours."
     },
     {
       "name": "Keys Fisheries (Marathon)",
@@ -358,11 +434,11 @@
     },
     {
       "name": "Alonzo's Oyster Bar (Key West)",
-      "note": "last-known: half-off wells, beer and wine, daily 4-6:30 PM. Site loads empty."
+      "note": "last-known: half-off wells, beer and wine, daily 4-6:30 PM. Own happy hour page (2026-12-12) confirms daily 4-6 PM but prices are only in an image; not confirmable."
     },
     {
       "name": "Bagatelle (Key West)",
-      "note": "last-known: $5 tasting plates, half-off cocktails, 9-11:30 AM and 4-6 PM; own site has hours only."
+      "note": "last-known: $5 tasting plates, half-off cocktails, 9-11:30 AM and 4-6 PM. bagatellekw.com no longer belongs to the restaurant (2026-12-12); find the current official site."
     },
     {
       "name": "The Boat House (Key West)",

@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Palm Beaches. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.buschwildlife.org/visit-us",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.coxsciencecenter.org/community-engagement-accessibility",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "2026-12-31",
       "featured": false,
       "source": "https://www.jupiteroutdoorcenter.com/holiday-aventures/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://marinelife.org/visit/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://visitmanateelagoon.com/visit",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://norton.org/programs/art-after-dark",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://norton.org/visit/hours-admission",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -126,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.palmbeachzoo.org/military-discount",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.barcapriwpb.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.barcapriwpb.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -174,7 +174,39 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.deck84.com/menu/happy-hour/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Duffy's Sports Grill",
+      "deal": "2-for-1 drinks all day, every day",
+      "details": "Locations in the area include Clematis Street, Delray Beach, Boynton Beach and Jupiter.",
+      "town": "Delray Beach",
+      "location": "Several Palm Beach County locations",
+      "days": "Daily",
+      "hours": "All day",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.duffysmvp.com/floridas-favorite-sports-bar",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Elisabetta's Ristorante",
+      "deal": "Aperitivo Hour: $2 off all drinks, $7 martinis, $9 wine, $5 beers, daily 4-7 PM at the bar",
+      "details": "Small plates and half-off pizzas are also offered during Aperitivo Hour. Bar only.",
+      "town": "West Palm Beach",
+      "location": "West Palm Beach · 185 Banyan Blvd",
+      "days": "Daily",
+      "hours": "4-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.elisabettas.com/wpb",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -182,7 +214,7 @@
       "category": "Drinks",
       "name": "KYMA",
       "deal": "$10 house wines and $7 beers, Tue-Fri 3:30-6:30 PM",
-      "details": "House wines are rosé, Sauvignon Blanc, Pinot Noir and Prosecco; beers include Mythos, Fix, Heineken and Lagunitas IPA.",
+      "details": "House wines are rosé, Sauvignon Blanc, Pinot Noir and Prosecco; beers include Mythos, Fix, Heineken and Lagunitas IPA. Bites are $15.",
       "town": "West Palm Beach",
       "location": "West Palm Beach · 151 N Olive Ave",
       "days": "Tue-Fri",
@@ -190,23 +222,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kymarestaurants.com/menu/happy-hour-west-palm/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
       "name": "Lynora's",
-      "deal": "Half off all drinks and a $10-$18 dining menu, daily 3-6 PM (until 7 PM at the bar)",
-      "details": "Happy hour runs every day. The bar extends it to 7 PM.",
+      "deal": "Half off all single drinks, daily 3-6 PM (until 7 PM at the bar)",
+      "details": "Daily happy hour at the Clematis Street location. The bar extends it to 7 PM.",
       "town": "West Palm Beach",
       "location": "West Palm Beach · 207 Clematis St",
       "days": "Daily",
       "hours": "3-6 PM (bar until 7 PM)",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.lynoras.com/event/happy-hour/",
-      "checked": "2026-12-05",
+      "source": "https://www.lynoras.com/west-palm-beach-weekly-features/",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "(561) 899-3117"
     },
@@ -222,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.meatmarket.net/news-item/happy-hour-palm-beach/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "561-354-9800"
     },
@@ -238,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.roccostacos.com/news-item/happy-hour-west-palm-beach/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -254,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thebeaconjupiter.com/menu/happy-hour/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "561-532-3280"
     },
@@ -270,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.twogeorgesrestaurant.com/boynton/events-specials",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "(561) 736-2717"
     },
@@ -286,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bostonsonthebeach.com/daily-features",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -302,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bostonsonthebeach.com/daily-features",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -318,7 +350,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bostonsonthebeach.com/daily-features",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Elisabetta's Ristorante",
+      "deal": "Martini Monday: $4.95 meatball sliders and 50% off all martinis, all day",
+      "details": "Wednesdays bring half-priced bottles of wine under $99 with the purchase of an entrée.",
+      "town": "West Palm Beach",
+      "location": "West Palm Beach · 185 Banyan Blvd",
+      "days": "Mon",
+      "hours": "All day",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.elisabettas.com/wpb",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -333,8 +381,8 @@
       "hours": "3-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.luckyshuckjupiter.com/menu/happy-hour/",
-      "checked": "2026-12-05",
+      "source": "https://www.luckyshuckjupiter.com/food-and-drinks/",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "561-532-3331"
     },
@@ -350,23 +398,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lynoras.com/west-palm-beach-weekly-features/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "(561) 899-3117"
     },
     {
       "category": "Food",
       "name": "Rocco's Tacos & Tequila Bar",
-      "deal": "Taco Tuesday: $27.99 all-you-can-eat tacos, open to close",
-      "details": "Tuesday also brings $7 house margaritas, $5 beers and $27 house pitchers. Dine-in only; a DJ plays from 8 PM to close.",
+      "deal": "Taco Tuesday: $27.99 all-you-can-eat tacos, open to midnight",
+      "details": "Tuesday also brings $7 house margaritas, $5 beers and $27 house pitchers. Dine-in only, per person; carne asada is $2 extra per taco. A DJ plays from 8 PM to close.",
       "town": "West Palm Beach",
       "location": "West Palm Beach · 224 Clematis St",
       "days": "Tue",
-      "hours": "Open to close",
+      "hours": "Open to midnight",
       "valid_through": "",
       "featured": false,
       "source": "https://www.roccostacos.com/news-item/taco-tuesday-west-palm-beach/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -382,7 +430,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.twogeorgesrestaurant.com/menu-boynton?menu=boynton-early-bird-menu",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "(561) 736-2717"
     }
@@ -406,11 +454,11 @@
     },
     {
       "name": "Roxy's Pub",
-      "note": "happy hour Mon-Fri 3-6 PM on own site, no items or prices."
+      "note": "last-known: $5 appetizers, $1 off drinks, $5 wine, $7 craft cocktails, Mon-Fri 3-6 PM (Downtown WPB happy hour list). Own menu page has no happy hour section. 2026-12-12"
     },
     {
       "name": "Guanabanas",
-      "note": "happy hour Mon-Fri 3-6 PM on own site, no items."
+      "note": "happy hour Mon-Fri 3-6 PM on own site (events-catering and menu pages), no items or prices; weekly deals shown as images only. 2026-12-12"
     },
     {
       "name": "Tommy Bahama Jupiter",
@@ -434,7 +482,7 @@
     },
     {
       "name": "Hullabaloo",
-      "note": "last-known: half-off pizza Mon-Fri 4-7 PM. Own page (sub-culture.org/hullabaloo/) lists hours and brunch but no happy hour. 2026-12-05"
+      "note": "last-known: half-off pizza Mon-Fri, 50% off spritzes, wine and draft beer daily 4-7 PM (Downtown WPB happy hour list). Own page (sub-culture.org/Hullabaloo/) lists hours only; drink menus are images. 2026-12-12"
     }
   ]
 }

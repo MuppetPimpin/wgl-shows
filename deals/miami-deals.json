@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Miami & Miami Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ballandchainmiami.com/sabor-wednesday/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://icamiami.org/visit/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://jmof.fiu.edu/visit/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "305-672-5044"
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mbgarden.org/visit",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -70,7 +70,7 @@
       "category": "Adventures",
       "name": "Pérez Art Museum Miami (PAMM)",
       "deal": "Free admission all day on the second Saturday of each month",
-      "details": "Free Second Saturdays include art-making from 11 AM to 3 PM. The next one is Saturday, Dec 12.",
+      "details": "Free Second Saturdays include art-making from 11 AM to 3 PM.",
       "town": "Miami",
       "location": "Downtown · 1103 Biscayne Blvd, Miami, FL 33132",
       "days": "Second Saturday",
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pamm.org/en/learn/pamm-free-second-saturdays/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -86,7 +86,7 @@
       "category": "Adventures",
       "name": "The Bass",
       "deal": "Free admission Third Thursdays 6-9 PM and on the last Sunday of each month",
-      "details": "General admission is otherwise $15. The last Sunday of the month is Family Day with free admission and kids' art activities.",
+      "details": "General admission is otherwise $15. The last Sunday of the month is Family Day with free admission and kids' art activities. Regular hours are Wed-Sun 12-5 PM.",
       "town": "Miami Beach",
       "location": "Collins Park · 2100 Collins Ave, Miami Beach, FL 33139",
       "days": "Third Thursday; last Sunday",
@@ -94,23 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thebass.org/visit/",
-      "checked": "2026-12-05",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Adventures",
-      "name": "The Bass",
-      "deal": "Free museum admission Sun Dec 6, 10 AM-5 PM",
-      "details": "Free Community Day during Miami Art Week.",
-      "town": "Miami Beach",
-      "location": "Collins Park · 2100 Collins Ave, Miami Beach, FL 33139",
-      "days": "Sun Dec 6",
-      "hours": "10 AM-5 PM",
-      "valid_through": "2026-12-06",
-      "featured": false,
-      "source": "https://thebass.org/?p=141749",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -126,23 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://wolfsonian.org/visit/",
-      "checked": "2026-12-05",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Adventures",
-      "name": "The Wolfsonian-FIU",
-      "deal": "Free admission daily during Miami Art Week, Nov 30-Dec 6, 10 AM-5 PM",
-      "details": "The museum is free to all visitors each day of Miami Art Week 2026.",
-      "town": "Miami Beach",
-      "location": "South Beach · 1001 Washington Ave, Miami Beach, FL 33139",
-      "days": "Daily",
-      "hours": "10 AM-5 PM",
-      "valid_through": "2026-12-06",
-      "featured": false,
-      "source": "https://wolfsonian.org/visit/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -158,9 +126,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bodegataqueria.com/event/happy-hour-sobe/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://www.bodegataqueria.com/location/southbeach/",
       "phone": "305-704-2145"
+    },
+    {
+      "category": "Drinks",
+      "name": "Kush Wynwood",
+      "deal": "Half off all local drafts under $10, Mondays 6-10 PM",
+      "details": "Local Pint Night on Mondays.",
+      "town": "Miami",
+      "location": "Wynwood · 2003 N Miami Ave, Miami, FL 33127",
+      "days": "Mon",
+      "hours": "6-10 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://kushhospitality.com/kush-wynwood-menu",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Drinks",
@@ -174,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.macsclubdeuce.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "305-532-6200"
     },
@@ -184,13 +168,13 @@
       "deal": "$6 beer, $8 wine, $10 rotating cocktails, daily 4-8 PM",
       "details": "Daily happy hour at the South of Fifth cocktail bar. Specials can change during special events or holidays.",
       "town": "Miami Beach",
-      "location": "South of Fifth · Miami Beach",
+      "location": "South of Fifth · 418 Meridian Ave, Miami Beach, FL 33139",
       "days": "Daily",
       "hours": "4-8 PM",
       "valid_through": "",
       "featured": false,
       "source": "https://minibarmiami.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://minibarmiami.com/",
       "phone": ""
     },
@@ -206,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://montyssobe.com/miami-beach-monty-s-sunset-happy-hour",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://montyssobe.com/",
       "phone": "305-672-1148"
     },
@@ -222,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rhousewynwood.com/happy-hour-wynwood",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://www.rhousewynwood.com/",
       "phone": "305-576-0201"
     },
@@ -238,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.therustypelican.com/posts/sunset-hour",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://www.therustypelican.com/",
       "phone": ""
     },
@@ -254,9 +238,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mysweetliberty.com/menu/happy-hour",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://www.mysweetliberty.com/",
       "phone": "305-763-8217"
+    },
+    {
+      "category": "Drinks",
+      "name": "The Roof at Esmé Miami Beach",
+      "deal": "$10 mojitos Mon, $10 tequila cocktails Tue, half-off wine Wed 6-10 PM, $10 martinis Thu, $10 spritzes Sun",
+      "details": "Weekly drink specials at the hotel's rooftop bar. Golden Hour with a specially priced menu runs Sun-Thu 4-6 PM.",
+      "town": "Miami Beach",
+      "location": "South Beach · Esmé Miami Beach",
+      "days": "Sun-Thu",
+      "hours": "All day (Wed 6-10 PM)",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.esmehotel.com/dining-entertainment/happenings",
+      "checked": "2026-12-12",
+      "link": "https://www.esmehotel.com/dining-entertainment/the-roof",
+      "phone": "786-605-9655"
     },
     {
       "category": "Drinks",
@@ -270,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.socialclubatsurfcomber.com/menus/happy-hour",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -286,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bodegataqueria.com/event/happy-hour-sobe/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://www.bodegataqueria.com/location/southbeach/",
       "phone": "305-704-2145"
     },
@@ -301,8 +301,8 @@
       "hours": "4-8 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://montyssobe.com/miami-beach-monty-s-sunset-specials",
-      "checked": "2026-12-05",
+      "source": "https://montyssobe.com/miami-beach-monty-s-sunset-happy-hours-specials",
+      "checked": "2026-12-12",
       "link": "https://montyssobe.com/",
       "phone": "305-672-1148"
     },
@@ -318,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rhousewynwood.com/happy-hour-wynwood",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://www.rhousewynwood.com/",
       "phone": "305-576-0201"
     },
@@ -334,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.therustypelican.com/posts/sunset-hour",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://www.therustypelican.com/",
       "phone": ""
     },
@@ -350,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mysweetliberty.com/menu/happy-hour",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://www.mysweetliberty.com/",
       "phone": "305-763-8217"
     },
@@ -366,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://uchi.uchirestaurants.com/location/sushi-miami/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://uchi.uchirestaurants.com/location/sushi-miami/menu/",
       "phone": "305-995-0915"
     },
@@ -382,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://uchiko.uchirestaurants.com/location/sushi-miami-beach/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://uchiko.uchirestaurants.com/location/sushi-miami-beach/menu/",
       "phone": "305-995-0915"
     }
@@ -390,11 +390,11 @@
   "pending": [
     {
       "name": "Santorini by Georgios",
-      "note": "last-known: $7 menu items and $7 drinks, Mon-Thu 3-7 PM, Fri-Sun 3-5 PM. Site not read."
+      "note": "own specials page (santorinibygeorgios.com) lists happy hour Mon-Thu 4-7 PM, Fri-Sun 3-6 PM but no prices; drink menu has no happy hour section. last-known: $7 menu items and $7 drinks. 2026-12-12"
     },
     {
       "name": "Havana 1957",
-      "note": "last-known: $8 mojitos/cocktails, $7 Cuban bites. Own site banner says happy hour 4-6 PM Mon-Fri but gives no prices or location. 2026-12-05"
+      "note": "last-known: $8 mojitos/cocktails, $7 Cuban bites. Own site banner says happy hour 4-6 PM Mon-Fri; events/happy-hour page shows no prices or hours. 2026-12-12"
     },
     {
       "name": "Strawberry Moon (The Goodtime Hotel)",
@@ -414,7 +414,7 @@
     },
     {
       "name": "Taquerias El Mexicano (Little Havana)",
-      "note": "last-known: $3 Coronas, $4 margaritas, Mon-Fri 3-7 PM."
+      "note": "last-known: $3 Coronas, $4 margaritas, Mon-Fri 3-7 PM (Time Out lead). No own site found. 2026-12-12"
     },
     {
       "name": "Miami Mojito Company (Wynwood)",
@@ -422,7 +422,7 @@
     },
     {
       "name": "Motek Miami Beach",
-      "note": "own site article (2025) says South Beach happy hour daily 3-6 PM, half-price drinks and $5 mezze; no current menu page found. 2026-12-05"
+      "note": "own Miami Beach page (2701 Collins Ave) says happy hour Mon-Fri 2-5 PM with no prices; happy-hour PDF now redirects. last-known: half-price drinks and $5 mezze. 2026-12-12"
     },
     {
       "name": "Ted's Hideaway",
@@ -430,7 +430,15 @@
     },
     {
       "name": "Brother's Keeper (Alton Rd)",
-      "note": "lead: miamiandbeaches.com lists half-off drinks daily 5-7 PM; not yet confirmed on own site. 2026-12-05"
+      "note": "lead: miamiandbeaches.com lists half-off drinks daily 5-7 PM; no own site found. 2026-12-12"
+    },
+    {
+      "name": "Ball & Chain (happy hour)",
+      "note": "own page ballandchainmiami.com/little-havana-nightlife says happy hour 4 to 7, two cocktails for one, but gives no days. Confirm days. 2026-12-12"
+    },
+    {
+      "name": "Tropezón",
+      "note": "lead: miamiandbeaches.com lists happy hour Mon-Fri 5-6:30 PM, no prices; own site not found. 2026-12-12"
     }
   ]
 }
