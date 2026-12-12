@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Daytona Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "deals": [
     {
       "category": "Adventures",
@@ -14,40 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://daytonabeach.gov/529/Daytona-Beach-Pier",
-      "checked": "2026-12-05",
-      "link": "",
-      "phone": "",
-      "price_chip": "FREE"
-    },
-    {
-      "category": "Adventures",
-      "name": "Daytona Lagoon",
-      "deal": "$30 Fun Card for $20; $200 Arcade Card for $100, through Dec 31",
-      "details": "The $30 card can be used across the Family Entertainment Center, including attraction bands and arcade games. The $200-for-$100 arcade card is listed at 50% off.",
-      "town": "Daytona Beach",
-      "location": "Daytona Beach",
-      "days": "",
-      "hours": "",
-      "valid_through": "2026-12-31",
-      "featured": false,
-      "source": "https://daytonalagoon.com/promotions/30-for-20/",
-      "checked": "2026-11-28",
-      "link": "https://daytonalagoon.com/promotions/",
-      "phone": ""
-    },
-    {
-      "category": "Adventures",
-      "name": "Halifax Historical Museum",
-      "deal": "Free admission for children 12 and under",
-      "details": "Adult admission is $10. Open Tuesday through Saturday, 10 AM to 4 PM.",
-      "town": "Daytona Beach",
-      "location": "Downtown Daytona Beach",
-      "days": "Tue-Sat",
-      "hours": "10 AM-4 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.halifaxhistorical.org/Information",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "",
       "price_chip": "FREE"
@@ -64,7 +31,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://marinediscoverycenter.org/about/marine-discovery-center-location/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "",
       "price_chip": "FREE"
@@ -81,7 +48,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.marinesciencecenter.com/visit/hours-admission.stml",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "386-304-5545",
       "price_chip": "FREE"
@@ -98,7 +65,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ormondartmuseum.org/who-we-are/plan-your-visit.html",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "",
       "price_chip": "FREE"
@@ -115,7 +82,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ponceinlet.org/visit/admission-rates",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "",
       "price_chip": "20% OFF"
@@ -132,10 +99,27 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ponceinlet.org/visit/admission-rates",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "",
       "price_chip": "FREE"
+    },
+    {
+      "category": "Drinks",
+      "name": "BJ's Restaurant & Brewhouse",
+      "deal": "Happy hour: $4 domestic bottles and $5 BJ's handcrafted signature beers",
+      "details": "The location page lists happy hour with more food and drink specials and says to check the location for times.",
+      "town": "Daytona Beach",
+      "location": "Daytona Beach · 2514 W International Speedway Blvd",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://bjsrestaurants.com/locations/fl/daytona",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": "",
+      "price_chip": "$4"
     },
     {
       "category": "Drinks",
@@ -149,7 +133,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://locations.bonefishgrill.com/florida/daytona-beach/1702-w.-international-speedway-blvd.",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "386-233-3335",
       "price_chip": "$7"
@@ -166,7 +150,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://chart-house.com/location/chart-house-daytona-beach-fl",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -182,7 +166,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.clancyscantina.com/blog/happy-hour",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "386-428-4500",
       "price_chip": "$5 RITAS"
@@ -199,7 +183,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.clancyscantina.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "386-428-4500",
       "price_chip": "HALF OFF"
@@ -216,7 +200,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.daveandbusters.com/us/en/about/locations/daytona-beach",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "386-888-3650",
       "price_chip": "$5"
@@ -233,7 +217,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://hydeparkrestaurants.com/location/daytona-beach/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "386-226-9844"
     },
@@ -241,7 +225,7 @@
       "category": "Drinks",
       "name": "Norwood's Restaurant & Treehouse Bar",
       "deal": "$5 house wine, domestic beer and wells, Mon-Fri 4-6 PM",
-      "details": "Also $6 craft beer, call drinks and premium wines, and $9 specialty cocktails and select premium wines. Late-night happy hour Sun-Thu from 8 PM in the Treehouse only; not offered on holidays.",
+      "details": "Also $6 craft beer, $7 select wines and call drinks, and $10 specialty cocktails and premium wines. Late-night happy hour Sun-Thu from 8 PM in the Treehouse only; not offered on holidays.",
       "town": "New Smyrna Beach",
       "location": "New Smyrna Beach · 400 E 2nd Ave",
       "days": "Mon-Fri",
@@ -249,7 +233,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.norwoods.com/menu/happy-hour",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "",
       "price_chip": "$5 WINE"
@@ -282,7 +266,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://hotel.hardrock.com/daytona-beach/dining/sessions",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -298,26 +282,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.shoresresort.com/dining",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "386-767-7350"
-    },
-    {
-      "category": "Food",
-      "name": "BJ's Restaurant & Brewhouse",
-      "deal": "Half-off mini deep dish pizzas during happy hour, Mon-Fri 3-7 PM",
-      "details": "The location page also lists a late-night happy hour Sunday through Thursday and discounted beer, wine and cocktails; call to confirm current drink prices.",
-      "town": "Daytona Beach",
-      "location": "Daytona Beach · 2514 W International Speedway Blvd",
-      "days": "Mon-Fri",
-      "hours": "3-7 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://bjsrestaurants.com/locations/fl/daytona",
-      "checked": "2026-11-28",
-      "link": "",
-      "phone": "",
-      "price_chip": "HALF OFF"
     },
     {
       "category": "Food",
@@ -331,7 +298,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://chart-house.com/location/chart-house-daytona-beach-fl",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -347,7 +314,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.clancyscantina.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "386-428-4500",
       "price_chip": "$2 OFF"
@@ -364,7 +331,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.daveandbusters.com/us/en/about/locations/daytona-beach",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "386-888-3650",
       "price_chip": "$10 WINGS"
@@ -381,7 +348,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://millersalehouse.com/wing-wednesdays/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://millersalehouse.com/locations/daytona/fresh-chicken-wings-in-daytona-beach/",
       "phone": "",
       "price_chip": "$11.99"
@@ -415,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.shoresresort.com/dining",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "386-767-7350",
       "price_chip": "25% OFF"
@@ -432,15 +399,15 @@
     },
     {
       "name": "Ocean Deck Restaurant & Beach Club (Daytona Beach)",
-      "note": "last-known: happy hour 3-6 PM (discoverhappyhours.com). Official site oceandeck.com could not be fetched. Confirm current deal + find source."
+      "note": "last-known: happy hour 3-6 PM (discoverhappyhours.com). Official site oceandeck.com could not be fetched; 2026-12-12 search found only directories. Confirm current deal + find source."
     },
     {
       "name": "Caribbean Jack's (Daytona Beach)",
-      "note": "caribbeanjacks.com returned 403 on 2026-11-24. Confirm current deal + find source."
+      "note": "caribbeanjacks.com returned 403 on 2026-11-24; 2026-12-12 search found only directories/OpenTable. Confirm current deal + find source."
     },
     {
       "name": "Flagler Tavern (New Smyrna Beach)",
-      "note": "last-known: 'Mega Monday' special referenced on OpenTable. flaglertavern.com could not be fetched. Confirm current deal + find source."
+      "note": "last-known: 'Mega Monday' special referenced on OpenTable (still listed there 2026-12-12). flaglertavern.com not found/fetched. Confirm current deal + find source."
     },
     {
       "name": "Jimmy Hula's (Ormond Beach, New Smyrna Beach)",
@@ -456,7 +423,15 @@
     },
     {
       "name": "Doc Bales' Grill (Hilton Daytona Beach Oceanfront)",
-      "note": "last-known: Tue-Thu 5-9 PM $3 domestic drafts, $4 wine, half-off bottles (discoverhappyhours.com). Hilton dining page (checked 2026-11-28) lists no happy hour or specials for Doc Bales'. Confirm current deal + find source."
+      "note": "last-known: Tue-Thu 5-9 PM $3 domestic drafts, $4 wine, half-off bottles (discoverhappyhours.com). Hilton dining page (checked 2026-12-12) lists only breakfast hours for Doc Bales' and no specials. Confirm current deal + find source."
+    },
+    {
+      "name": "Daytona Lagoon",
+      "note": "Removed 2026-12-12: the $30-for-$20 Fun Card promo page now 404s and https://daytonalagoon.com/promotions/ lists only season pass payment plans. Re-add if a new discount is posted."
+    },
+    {
+      "name": "Halifax Historical Museum",
+      "note": "Removed 2026-12-12: old /Information page 404s; the new admission page (https://www.halifaxhistorical.org/book-a-guided-tour/) lists $10/$8/$7 per-person rates by group size and no free admission for children 12 and under. Confirm before re-adding."
     }
   ]
 }

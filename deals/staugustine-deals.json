@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for St. Augustine. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.nps.gov/foma/planyourvisit/fees.htm",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "https://www.nps.gov/thingstodo/ferry-to-fort-matanzas.htm",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lightnermuseum.org/hours-admission/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.trolleytours.com/st-augustine/hometown-pass",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ripleys.com/attractions/ripleys-believe-it-or-not-st-augustine/faq",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ripleys.com/attractions/ripleys-red-train-tours-st-augustine/faq",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ripleys.com/attractions/ripleys-red-train-tours-st-augustine/faq",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://alligatorfarm.com/tickets-info/ticket-pricing",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -126,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://staugustinedistillery.com/self-guided-tours",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.staugustinelighthouse.org/visit/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://villazorayda.com/admission/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -174,8 +174,24 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.aquagrill.net/menu/happy-hour/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Beaches at Vilano",
+      "deal": "$5 well drinks, $6 house wines and house margaritas, Mon-Fri 3-7 PM",
+      "details": "Happy hour Monday to Friday, 3 to 7 PM. Also $1 off all drafts and domestic bottles and an $8 Beaches Goombay.",
+      "town": "Vilano Beach",
+      "location": "254 Vilano Rd",
+      "days": "Mon-Fri",
+      "hours": "3-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://beachesatvilano.com/optimamedia/products/P_28229/91b1bc33-ab2d-4000-9c43-12131fed9999.pdf",
+      "checked": "2026-12-12",
+      "link": "https://beachesatvilano.com/specials",
       "phone": ""
     },
     {
@@ -212,22 +228,6 @@
     },
     {
       "category": "Drinks",
-      "name": "Mellow Mushroom",
-      "deal": "$3 mimosas Sat-Sun 11 AM-2 PM; $5 well liquor Fri 8 PM-close",
-      "details": "Daily happy hour 3-6 PM with wine, liquor, draft beer and munchie specials. Wednesday has $4 glasses of house wine.",
-      "town": "St. Augustine",
-      "location": "410 Anastasia Blvd",
-      "days": "Daily",
-      "hours": "Happy hour 3-6 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://mellowmushroom.com/locations/fl/saint-augustine/410-anastasia-blvd",
-      "checked": "2026-12-05",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Drinks",
       "name": "Mojo BBQ Old City",
       "deal": "$1 off beer and wine, $2 off signature cocktails and house liquor, Mon-Fri 3-6 PM",
       "details": "Happy hour Monday to Friday, 3 to 6 PM.",
@@ -238,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mojobbq.com/mojo-bbq-old-city/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -254,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pizzalleyschiantiroom.com/wp-content/uploads/2025/02/Drink-Selection.pdf",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -270,23 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tacolibrestaugustine.com/optimamedia/products/P_24856/5c99eb92-0b7b-4efa-b57d-24ef30b25d6d.pdf",
-      "checked": "2026-12-05",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Drinks",
-      "name": "The BoatHouse",
-      "deal": "Half off drafts, wine and single liquor drinks, Mon-Fri 4-7 PM",
-      "details": "At the bar top only. Select appetizers, including some sushi, are also half off.",
-      "town": "St. Augustine",
-      "location": "160 Nix Boat Yard Rd",
-      "days": "Mon-Fri",
-      "hours": "4-7 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://theboathousesta.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -302,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://originalcafe11.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -318,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thereefstaugustine.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -334,9 +318,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.aquagrill.net/menu/happy-hour/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Harry's Seafood Bar & Grille",
+      "deal": "Free $30 bonus gift card with every $100 in gift cards bought, through Dec 24",
+      "details": "Holiday gift card offer runs November 1 to December 24. Gift cards are not valid on the day of purchase.",
+      "town": "St. Augustine",
+      "location": "46 Avenida Menendez",
+      "days": "",
+      "hours": "",
+      "valid_through": "2026-12-24",
+      "featured": false,
+      "source": "https://hookedonharrys.com/location/st-augustine/",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": "(904) 824-7765"
     },
     {
       "category": "Food",
@@ -356,22 +356,6 @@
     },
     {
       "category": "Food",
-      "name": "Mellow Mushroom",
-      "deal": "$3.50 kids meals on Wednesday",
-      "details": "Wednesday special at the Anastasia Island location.",
-      "town": "St. Augustine",
-      "location": "410 Anastasia Blvd",
-      "days": "Wed",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://mellowmushroom.com/locations/fl/saint-augustine/410-anastasia-blvd",
-      "checked": "2026-12-05",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Food",
       "name": "Mulligan's Pub",
       "deal": "$13 lunch special: half sandwich or salad with soup or house salad",
       "details": "Choose two from turkey club, BLT, two sliders, grilled cheese, Caesar salad, house salad or soup of the day.",
@@ -382,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mulliganspvbpub.com/menu",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -398,39 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tacolibrestaugustine.com/optimamedia/products/P_24856/5c99eb92-0b7b-4efa-b57d-24ef30b25d6d.pdf",
-      "checked": "2026-12-05",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Food",
-      "name": "The BoatHouse",
-      "deal": "$15 whole Maine lobster dinner on Thursday with purchase of an appetizer",
-      "details": "Thursday lobster dinner special.",
-      "town": "St. Augustine",
-      "location": "160 Nix Boat Yard Rd",
-      "days": "Thu",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://theboathousesta.com/",
-      "checked": "2026-12-05",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Food",
-      "name": "The BoatHouse",
-      "deal": "50¢ oysters on Wednesday with purchase of an appetizer",
-      "details": "Raw or steamed. Other weekly specials with an appetizer purchase: $12 per pound crab legs Monday and a $15 one-pound shrimp dinner Tuesday.",
-      "town": "St. Augustine",
-      "location": "160 Nix Boat Yard Rd",
-      "days": "Wed",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://theboathousesta.com/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     }
@@ -442,15 +394,15 @@
     },
     {
       "name": "Salt Life Food Shack",
-      "note": "saltlifefoodshack.com St. Augustine Beach menu and happenings pages failed to load 2026-12-05. Confirm a current deal."
+      "note": "saltlifefoodshack.com blocked (403) 2026-12-12 (also failed 12-05). Confirm a current deal."
     },
     {
       "name": "Milltop Tavern",
-      "note": "milltoptavern.com/daily-specials (rechecked 2026-12-05) lists specials items only, no prices/days/happy hour."
+      "note": "milltoptavern.com/daily-specials (rechecked 2026-12-12) lists specials items only, no prices/days/happy hour."
     },
     {
       "name": "Boat Drinks",
-      "note": "boatdrinksbar.com drink menu page failed to load again 2026-12-05 (also 11-24, 11-28). Confirm happy hour terms."
+      "note": "boatdrinksbar.com blocked (403) 2026-12-12 (also failed 12-05, 11-28, 11-24). Confirm happy hour terms."
     },
     {
       "name": "Shaughnessy's Sports Grill",
@@ -462,7 +414,7 @@
     },
     {
       "name": "1912 Ocean Bar & Rooftop",
-      "note": "1912oceanbarandrooftop.com/menu/happy-hour/ (rechecked 2026-12-05): happy hour Mon-Fri 4-7 PM in the 2nd-floor restaurant bar; prices only in a linked PDF not read. Confirm terms."
+      "note": "1912oceanbarandrooftop.com/menu/happy-hour/ (rechecked 2026-12-12): happy hour Mon-Fri 4-7 PM, 2nd-floor restaurant bar only; the linked Winter 2025 PDF has no readable prices. Confirm terms."
     },
     {
       "name": "The Tides Oyster Co. & Grill",
@@ -470,23 +422,19 @@
     },
     {
       "name": "Valley Smoke BBQ",
-      "note": "valleysmoke.com/happy-hour/ (rechecked 2026-12-05) lists $5 house single mix drink, $4 Yuengling draft, $4 Bud Light/Miller Lite, $5 Windstorm wines but still no happy hour days or times (a 2020 post said Mon-Thu 4-6:30 PM). Confirm hours before listing."
-    },
-    {
-      "name": "Beaches at Vilano",
-      "note": "beachesatvilano.com/specials (rechecked 2026-12-05) states happy hour Mon-Fri 3-7 PM (254 Vilano Rd) but no prices. Confirm terms."
+      "note": "valleysmoke.com/happy-hour/ (rechecked 2026-12-05) lists $5 house single mix drink, $4 Yuengling draft, $4 Bud Light/Miller Lite, $5 Windstorm wines but still no happy hour days or times (a 2020 post said Mon-Thu 4-6:30 PM). Confirm hours before listing. valleysmoke.com did not load 2026-12-12."
     },
     {
       "name": "Crabby's Beachside",
-      "note": "crabbysbeachside.com (rechecked 2026-11-28) says only 'daily Happy Hour drink specials' with no days, hours or prices (361 A1A Beach Blvd). Confirm terms."
+      "note": "crabbysbeachside.com (rechecked 2026-12-12) says only 'daily Happy Hour drink specials' with no days, hours or prices (361 A1A Beach Blvd). Confirm terms."
     },
     {
       "name": "St. Augustine Pirate & Treasure Museum",
-      "note": "thepiratemuseum.com/visit (rechecked 2026-12-05) still says 'Purchase tickets online and save!' with adult online admission $18.99, but no walk-up price or savings amount. Confirm the saving."
+      "note": "thepiratemuseum.com/visit (rechecked 2026-12-12) still says 'Purchase tickets online and save!' but states no walk-up price or savings amount. Confirm the saving."
     },
     {
       "name": "Fountain of Youth Archaeological Park",
-      "note": "fountainofyouthflorida.com/visit/ (rechecked 2026-12-05) offers discounts to adult active-duty military with ID and AAA cardholders but states no amounts. Adults $22.95, seniors 60+ $20.95. Confirm discount amount."
+      "note": "fountainofyouthflorida.com/visit/ (rechecked 2026-12-12) offers discounts to adult active-duty military with ID and AAA cardholders but states no amounts; St. Johns County resident rates are hidden in the page code, not shown. Adults $22.95, seniors 60+ $20.95. Confirm discount amount."
     },
     {
       "name": "St. Augustine City Walks",
@@ -499,6 +447,18 @@
     {
       "name": "San Sebastian Winery",
       "note": "sansebastianwinery.com meta description says 'complimentary tours and wine tasting seven days a week' (Mon-Sat 10 AM-6 PM, Sun 11 AM-6 PM per maphours.php), but visible page text doesn't say free. Confirm before listing."
+    },
+    {
+      "name": "Mellow Mushroom",
+      "note": "Location page mellowmushroom.com/locations/fl/saint-augustine/410-anastasia-blvd returned 404 on 2026-12-12. Last listed: $3 mimosas Sat-Sun 11 AM-2 PM, $5 well liquor Fri 8 PM-close, daily happy hour 3-6 PM, $3.50 kids meals Wed. Find the current location page.",
+      "pending_reason": "source link broken (404)",
+      "pulled": "2026-12-12"
+    },
+    {
+      "name": "The BoatHouse",
+      "note": "theboathousesta.com is now a parked domain (2026-12-12). Last listed: half off drafts, wine and single liquor Mon-Fri 4-7 PM at the bar; 50¢ oysters Wed, $15 lobster Thu with appetizer purchase (160 Nix Boat Yard Rd). Find the restaurant's current site.",
+      "pending_reason": "source link broken (domain parked)",
+      "pulled": "2026-12-12"
     }
   ]
 }

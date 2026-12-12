@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Treasure Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://hsmc-fl.com/ticketing/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-225-1961"
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.floridaocean.org/coastal-center",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://heathcotebotanicalgardens.org/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-464-4672"
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.navysealmuseum.org/visit",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://vbmuseum.org/visit",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://2ndstreetbistro.com/wp-content/uploads/2025/08/HAPPY-HOUR.pdf",
-      "checked": "2026-11-28",
+      "checked": "2026-12-12",
       "link": "https://2ndstreetbistro.com/",
       "phone": "772-293-9191"
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chiveverobeach.com/specials2",
-      "checked": "2026-11-28",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-999-5452"
     },
@@ -126,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://conchyjoes.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-334-1131"
     },
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.costadeste.com/verobeach_restaurants/happy-hour/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-562-9919"
     },
@@ -158,9 +158,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.opalcollection.com/hutchinson-shores/restaurants/drift/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-405-9215"
+    },
+    {
+      "category": "Drinks",
+      "name": "Fresh Catch Seafood Grill",
+      "deal": "$5 house wines and well drinks, $4 select domestic beers, $6 select premium beers, daily 3-6 PM",
+      "details": "Happy hour every day 3-6 PM, starting at 4 PM on Mondays. $7 cosmo, apple martini and key lime martini.",
+      "town": "Stuart",
+      "location": "1411 SE Indian St",
+      "days": "Daily",
+      "hours": "3-6 PM (Mon 4-6 PM)",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://freshcatchstuart.com/happy-hour",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": "772-286-6711"
     },
     {
       "category": "Drinks",
@@ -174,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mulligansbeachhouse.com/vero-beach/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -190,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://oceanrepublicbrewing.com/happy-hour-menu/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-600-5596"
     },
@@ -206,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://piercedciderworks.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-12",
       "link": "",
       "phone": ""
     },
@@ -222,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.riversidecafe.com/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-234-5550"
     },
@@ -238,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://stringerstavern.com/menu/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-210-2876"
     },
@@ -254,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.opalcollection.com/lucie/?p=89",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-229-1000"
     },
@@ -270,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chiveverobeach.com/specials2",
-      "checked": "2026-11-28",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-999-5452"
     },
@@ -286,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chiveverobeach.com/specials2",
-      "checked": "2026-11-28",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-999-5452"
     },
@@ -302,9 +318,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.costadeste.com/verobeach_restaurants/happy-hour/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-562-9919"
+    },
+    {
+      "category": "Food",
+      "name": "Fresh Catch Seafood Grill",
+      "deal": "$9.95 happy hour appetizers, daily 3-6 PM",
+      "details": "Choices are firecracker shrimp, fried fish bites, fried calamari, two fried fish tacos or chicken wings. Mondays start at 4 PM.",
+      "town": "Stuart",
+      "location": "1411 SE Indian St",
+      "days": "Daily",
+      "hours": "3-6 PM (Mon 4-6 PM)",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://freshcatchstuart.com/happy-hour",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": "772-286-6711"
     },
     {
       "category": "Food",
@@ -318,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://oceanrepublicbrewing.com/happy-hour-menu/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-600-5596"
     },
@@ -334,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://stringerstavern.com/menu/",
-      "checked": "2026-12-05",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-210-2876"
     },
@@ -350,9 +382,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://dolphinbar.com/happy-hour/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-781-5136"
+    },
+    {
+      "category": "Food",
+      "name": "The Funky Cuda Bar & Grill",
+      "deal": "Taco Tuesday: $3.99 tacos all day",
+      "details": "Tacos are $3.99 each all day Tuesday.",
+      "town": "Fort Pierce",
+      "location": "",
+      "days": "Tue",
+      "hours": "All day",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://thefunkycuda.com/",
+      "checked": "2026-12-12",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Food",
@@ -366,23 +414,19 @@
       "valid_through": "",
       "featured": false,
       "source": "https://themagicoyster.com/menus/happy-hour/",
-      "checked": "2026-11-28",
+      "checked": "2026-12-12",
       "link": "",
       "phone": "772-877-3139"
     }
   ],
   "pending": [
     {
-      "name": "Fresh Catch Seafood Grill (Stuart)",
-      "note": "last-known: happy hour daily 3-6 PM, $5 house wine and well drinks, $4 domestic beer (treasurecoast.com guide). Own page freshcatchstuart.com/happy-hour shows no details in text. Confirm + find source."
-    },
-    {
       "name": "Stuart Boathouse (Stuart)",
-      "note": "last-known: happy hour Mon-Fri 2-6 PM at the bar, $3 beer, $5 house wine and cocktails (treasurecoast.com guide). stuartboathouse.com returned 403. Confirm + find source."
+      "note": "last-known: happy hour Mon-Fri 2-6 PM at the bar, $3 beer, $5 house wine and cocktails (treasurecoast.com guide). stuartboathouse.com returned 403. Confirm + find source. Site still blocked 2026-12-12."
     },
     {
       "name": "Sailor's Return (Stuart)",
-      "note": "last-known: happy hour 3:30-6 PM bar only, $4 domestic beer, $7 house wine (treasurecoast.com guide). sailorsreturn.com blocked by bot check. Confirm + find source."
+      "note": "last-known: happy hour 3:30-6 PM bar only, $4 domestic beer, $7 house wine (treasurecoast.com guide). sailorsreturn.com blocked by bot check. Confirm + find source. Site still blocked 2026-12-12."
     },
     {
       "name": "Hudson's on the River (Stuart)",
@@ -394,11 +438,7 @@
     },
     {
       "name": "Manatee Island Bar & Grill (Fort Pierce)",
-      "note": "last-known: happy hour Mon-Fri 3-6 PM, $3.50 domestic bottles, $9 appetizers (treasurecoast.com guide). manateeislandbarandgrill.com returned 403. Confirm + find source."
-    },
-    {
-      "name": "The Funky Cuda Bar & Grill (Fort Pierce)",
-      "note": "last-known: $1 wings and peel-and-eat shrimp, Mon all day and Tue-Fri 3-6 PM (treasurecoast.com guide). thefunkycuda.com loads no readable text. Confirm + find source."
+      "note": "last-known: happy hour Mon-Fri 3-6 PM, $3.50 domestic bottles, $9 appetizers (treasurecoast.com guide). manateeislandbarandgrill.com returned 403. Confirm + find source. Site still blocked 2026-12-12."
     },
     {
       "name": "Thirsty Turtle Seagrill (Fort Pierce)",
@@ -426,7 +466,7 @@
     },
     {
       "name": "Waldo's Restaurant (Vero Beach)",
-      "note": "last-known: happy hour daily 4-7 PM with drink specials (treasurecoast.com guide). Site blocked by bot check. Confirm + find source."
+      "note": "last-known: happy hour daily 4-7 PM with drink specials (treasurecoast.com guide). Site blocked by bot check. Confirm + find source. Site still blocked 2026-12-12."
     },
     {
       "name": "Fishack (Vero Beach)",
@@ -434,7 +474,7 @@
     },
     {
       "name": "McKee Botanical Garden",
-      "note": "last-known: $5 admission for Indian River County residents with photo ID on Community Days (Oct 17-18, Feb 20-21, Apr 17-18). mckeegarden.org still lists the dates without a year (checked 2026-12-05). Confirm the 2027 dates."
+      "note": "last-known: $5 admission for Indian River County residents with photo ID on Community Days. mckeegarden.org/visit/ still lists October 17 & 18, February 20 & 21, April 17 & 18 with no year (checked 2026-12-12). Confirm the 2027 dates."
     }
   ]
 }
