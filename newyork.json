@@ -1,101 +1,10 @@
 {
   "_readme": "What's Good Local weekly show feed for New York City & Long Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-05",
+  "updated": "2026-12-12",
   "shows": [
     {
       "kind": "free",
-      "band": "Cosmo",
-      "with": "Jesse Harris, Kenny Wollesen, Jeremy Gustin, Asher Kurtz, James Buckley",
-      "venue": "Bar LunÀtico",
-      "town": "Brooklyn",
-      "when": "Sat Dec 5 · 9 PM",
-      "start": "2026-12-05T21:00",
-      "end": "2026-12-05T23:30",
-      "address": "486 Halsey St, Brooklyn, NY 11233",
-      "source": "https://www.barlunatico.com/music",
-      "details": "Sets at 9 and 10:15 PM. $10 cash suggested donation."
-    },
-    {
-      "kind": "free",
-      "band": "Long Gone West",
-      "venue": "Freddy's Bar",
-      "town": "Brooklyn",
-      "when": "Sat Dec 5 · 9 PM",
-      "start": "2026-12-05T21:00",
-      "end": "2026-12-05T21:45",
-      "address": "627 5th Ave, Brooklyn, NY 11215",
-      "source": "https://www.freddysbar.com/events"
-    },
-    {
-      "kind": "free",
-      "band": "Nira Day",
-      "venue": "Pete's Candy Store",
-      "town": "Brooklyn",
-      "when": "Sun Dec 6 · 8:30 PM",
-      "start": "2026-12-06T20:30",
-      "end": "2026-12-06T23:30",
-      "address": "709 Lorimer St, Brooklyn, NY 11211",
-      "source": "https://www.petescandystore.com/calendar",
-      "details": "Free ($10 suggested donation). 21+.",
-      "free": true
-    },
-    {
-      "kind": "concert",
-      "band": "Josh Johnson",
-      "with": "Anna Butterss, Ben Lumsdaine",
-      "venue": "Public Records",
-      "town": "Brooklyn",
-      "when": "Thu Dec 10 · 7 PM",
-      "start": "2026-12-10T19:00",
-      "end": "2026-12-10T22:00",
-      "address": "233 Butler St, Brooklyn, NY 11217",
-      "source": "https://publicrecords.nyc/sound-room/",
-      "tag": "ANIMATIVE",
-      "details": "Sound Room."
-    },
-    {
-      "kind": "free",
-      "band": "Mike Dillon & Punkadelick",
-      "venue": "Bar LunÀtico",
-      "town": "Brooklyn",
-      "when": "Thu Dec 10 · 9 PM",
-      "start": "2026-12-10T21:00",
-      "end": "2026-12-10T23:30",
-      "address": "486 Halsey St, Brooklyn, NY 11233",
-      "source": "https://www.barlunatico.com/music",
-      "details": "Sets at 9 and 10:15 PM. $10 cash suggested donation."
-    },
-    {
-      "kind": "free",
-      "band": "Taghkanic",
-      "with": "Browsing, Caterina J",
-      "venue": "Pete's Candy Store",
-      "town": "Brooklyn",
-      "when": "Fri Dec 11 · 9 PM",
-      "start": "2026-12-11T21:00",
-      "end": "2026-12-12T00:00",
-      "address": "709 Lorimer St, Brooklyn, NY 11211",
-      "source": "https://www.petescandystore.com/calendar",
-      "details": "Free ($10 suggested donation). 21+.",
-      "free": true
-    },
-    {
-      "kind": "concert",
-      "band": "Stagefright",
-      "venue": "Union Pool",
-      "town": "Brooklyn",
-      "when": "Sat Dec 12 · 7 PM",
-      "start": "2026-12-12T19:00",
-      "end": "2026-12-12T22:00",
-      "address": "484 Union Ave, Brooklyn, NY 11211",
-      "source": "https://www.union-pool.com/calendar",
-      "tag": "The Last Waltz",
-      "details": "$24.42."
-    },
-    {
-      "kind": "free",
       "band": "Jak Lizard",
-      "with": "Leadpetal",
       "venue": "Pete's Candy Store",
       "town": "Brooklyn",
       "when": "Sat Dec 12 · 9 PM",
@@ -103,20 +12,17 @@
       "end": "2026-12-13T00:00",
       "address": "709 Lorimer St, Brooklyn, NY 11211",
       "source": "https://www.petescandystore.com/calendar",
-      "details": "Free ($10 suggested donation). 21+.",
-      "free": true
+      "details": "21+. Tickets via the venue calendar."
     },
     {
       "kind": "free",
-      "band": "Allison Miller Boom Tic Boom",
-      "venue": "Bar LunÀtico",
+      "band": "Grant Stewart Quartet",
+      "venue": "Ornithology Jazz Club",
       "town": "Brooklyn",
       "when": "Sun Dec 13 · 9 PM",
       "start": "2026-12-13T21:00",
-      "end": "2026-12-13T23:30",
-      "address": "486 Halsey St, Brooklyn, NY 11233",
-      "source": "https://www.barlunatico.com/music",
-      "details": "Sets at 9 and 10:15 PM. $10 cash suggested donation."
+      "end": "2026-12-14T00:00",
+      "source": "https://ornithologyjazzclub.com/brooklyn-ornithology-jazz-club-events"
     },
     {
       "kind": "free",
@@ -132,18 +38,40 @@
       "details": "Sets at 9 and 10:15 PM. $10 cash suggested donation."
     },
     {
-      "kind": "concert",
-      "band": "Wendy Eisenberg",
-      "with": "Frances Chang, Stefani Bondari",
-      "venue": "Union Pool",
+      "kind": "free",
+      "band": "Sylvia Cuenca Quartet",
+      "venue": "Ornithology Jazz Club",
       "town": "Brooklyn",
-      "when": "Fri Dec 18 · 7 PM",
-      "start": "2026-12-18T19:00",
-      "end": "2026-12-18T22:00",
-      "address": "484 Union Ave, Brooklyn, NY 11211",
-      "source": "https://www.union-pool.com/calendar",
-      "tag": "EP release",
-      "details": "$24.42."
+      "when": "Tue Dec 15 · 9 PM",
+      "start": "2026-12-15T21:00",
+      "end": "2026-12-16T00:00",
+      "source": "https://ornithologyjazzclub.com/brooklyn-ornithology-jazz-club-events"
+    },
+    {
+      "kind": "concert",
+      "band": "Trace Mountains",
+      "with": "Mallory Hawk, The Big Net",
+      "venue": "Public Records",
+      "town": "Brooklyn",
+      "when": "Thu Dec 17 · 7 PM",
+      "start": "2026-12-17T19:00",
+      "end": "2026-12-17T22:00",
+      "address": "233 Butler St, Brooklyn, NY 11217",
+      "source": "https://publicrecords.nyc/event-location/sound-room/",
+      "details": "Sound Room.",
+      "tickets": "https://link.dice.fm/f1f8667a17f4"
+    },
+    {
+      "kind": "free",
+      "band": "JMMR (Jordan McLean's Musical Resistance)",
+      "venue": "Bar LunÀtico",
+      "town": "Brooklyn",
+      "when": "Thu Dec 17 · 9 PM",
+      "start": "2026-12-17T21:00",
+      "end": "2026-12-17T23:30",
+      "address": "486 Halsey St, Brooklyn, NY 11233",
+      "source": "https://www.barlunatico.com/music",
+      "details": "Sets at 9 and 10:15 PM. $10 cash suggested donation."
     },
     {
       "kind": "concert",
@@ -154,9 +82,10 @@
       "start": "2026-12-18T20:30",
       "end": "2026-12-18T23:30",
       "address": "233 Butler St, Brooklyn, NY 11217",
-      "source": "https://publicrecords.nyc/sound-room/",
+      "source": "https://publicrecords.nyc/event-location/sound-room/",
       "tag": "A Charlie Brown Christmas",
-      "details": "Sound Room. Late show; early show at 6:30 PM."
+      "details": "Sound Room. Early show at 6:30 PM, late show at 8:30 PM.",
+      "tickets": "https://link.dice.fm/D38822662faa"
     },
     {
       "kind": "free",
@@ -165,23 +94,62 @@
       "town": "Brooklyn",
       "when": "Sat Dec 19 · 8 PM",
       "start": "2026-12-19T20:00",
-      "end": "2026-12-19T22:45",
+      "end": "2026-12-19T23:00",
       "address": "627 5th Ave, Brooklyn, NY 11215",
-      "source": "https://www.freddysbar.com/events",
+      "source": "https://www.freddysbar.com/events/a-very-freddys-christmas-show-with-matt-brady-friends-4th-annual",
       "tag": "A Very Freddy's Christmas Show"
     },
     {
       "kind": "free",
-      "band": "Rev. Vince Anderson & The Love Choir",
-      "venue": "Union Pool",
+      "band": "Melvis Santa Presents La Rumba De Santa",
+      "venue": "Bar LunÀtico",
       "town": "Brooklyn",
-      "when": "Mon Dec 21 · 8:30 PM",
-      "start": "2026-12-21T20:30",
-      "end": "2026-12-21T23:30",
-      "address": "484 Union Ave, Brooklyn, NY 11211",
-      "source": "https://www.union-pool.com/calendar",
-      "tag": "Xmas Supertacular",
+      "when": "Sun Dec 20 · 9 PM",
+      "start": "2026-12-20T21:00",
+      "end": "2026-12-20T23:30",
+      "address": "486 Halsey St, Brooklyn, NY 11233",
+      "source": "https://www.barlunatico.com/music",
+      "details": "Sets at 9 and 10:15 PM. $10 cash suggested donation."
+    },
+    {
+      "kind": "free",
+      "band": "Rabbit Ambush",
+      "with": "Earthquake Lights, Catherine Berdie",
+      "venue": "Pete's Candy Store",
+      "town": "Brooklyn",
+      "when": "Tue Dec 22 · 8:30 PM",
+      "start": "2026-12-22T20:30",
+      "end": "2026-12-22T23:30",
+      "address": "709 Lorimer St, Brooklyn, NY 11211",
+      "source": "https://www.petescandystore.com/calendar",
+      "details": "Free ($10 suggested donation). 21+.",
       "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Tomek Miernowski & Friends",
+      "with": "Eric Finland, Kenny Wollesen, Moses Patrou",
+      "venue": "Bar LunÀtico",
+      "town": "Brooklyn",
+      "when": "Wed Dec 23 · 9 PM",
+      "start": "2026-12-23T21:00",
+      "end": "2026-12-23T23:30",
+      "address": "486 Halsey St, Brooklyn, NY 11233",
+      "source": "https://www.barlunatico.com/music",
+      "tag": "Christmas Bash",
+      "details": "Sets at 9 and 10:15 PM. $10 cash suggested donation."
+    },
+    {
+      "kind": "free",
+      "band": "Fred Thomas",
+      "venue": "Freddy's Bar",
+      "town": "Brooklyn",
+      "when": "Fri Dec 25 · 8 PM",
+      "start": "2026-12-25T20:00",
+      "end": "2026-12-25T23:00",
+      "address": "627 5th Ave, Brooklyn, NY 11215",
+      "source": "https://www.freddysbar.com/events/a-celebration-of-james-browns-legacy-featuring-fred-thomas-a-freddys-christmas-special",
+      "tag": "A Celebration of James Brown's Legacy"
     },
     {
       "kind": "free",
@@ -190,9 +158,32 @@
       "town": "Brooklyn",
       "when": "Sat Dec 26 · 8 PM",
       "start": "2026-12-26T20:00",
-      "end": "2026-12-26T23:59",
+      "end": "2026-12-26T23:00",
       "address": "627 5th Ave, Brooklyn, NY 11215",
-      "source": "https://www.freddysbar.com/events"
+      "source": "https://www.freddysbar.com/events/penny-inoculated-city"
+    },
+    {
+      "kind": "free",
+      "band": "AMBALEMA",
+      "venue": "Pete's Candy Store",
+      "town": "Brooklyn",
+      "when": "Sun Dec 27 · 9:30 PM",
+      "start": "2026-12-27T21:30",
+      "end": "2026-12-28T00:30",
+      "address": "709 Lorimer St, Brooklyn, NY 11211",
+      "source": "https://www.petescandystore.com/calendar",
+      "details": "Free ($10 suggested donation). 21+.",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Theo Hill Trio",
+      "venue": "Ornithology Jazz Club",
+      "town": "Brooklyn",
+      "when": "Wed Dec 30 · 6:30 PM",
+      "start": "2026-12-30T18:30",
+      "end": "2026-12-30T20:30",
+      "source": "https://ornithologyjazzclub.com/brooklyn-ornithology-jazz-club-events"
     }
   ]
 }
