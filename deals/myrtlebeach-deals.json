@@ -1,12 +1,12 @@
 {
   "_readme": "What's Good Local weekly deals feed for Myrtle Beach & the Grand Strand. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "deals": [
     {
       "category": "Adventures",
       "name": "Blue Wave Adventures Dolphin Watch",
-      "deal": "$3 off each ticket with the email sign-up promo code",
-      "details": "Sign up for the newsletter to get the promo code, then enter it when booking. Tours leave from Crazy Sister Marina; times vary by conditions and season.",
+      "deal": "$3 off each ticket with promo code Blue25",
+      "details": "Enter the code when booking. Tours leave from Crazy Sister Marina; tour times vary by conditions and season.",
       "town": "Murrells Inlet",
       "location": "4123 Highway 17 Business",
       "days": "By schedule",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://bluewaveadventures.com/coupon-code/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "https://bluewaveadventures.com/",
       "phone": "843-340-7713"
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://broadwaygrandprix.com/tickets-wristbands-passes/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://myrtlebeachfamilygolf.com/season-pass-packages/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://myrtlebeachfamilygolf.com/season-pass-packages/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "843-315-0318"
     },
@@ -70,15 +70,15 @@
       "category": "Adventures",
       "name": "Paradise Adventure Golf",
       "deal": "$1 off a single round before 6 PM or $4.50 off an all-day pass",
-      "details": "Coupon on the website covers Cancun Lagoon, Molten Mountain and Mutiny Bay. Off-season hours vary by location.",
+      "details": "Coupon on the website. From September to May, call the specific course for seasonal hours.",
       "town": "Myrtle Beach",
-      "location": "Myrtle Beach area (three courses)",
+      "location": "Myrtle Beach area (Cancun Lagoon, Molten Mountain, Mutiny Bay)",
       "days": "Daily",
       "hours": "Single-round discount until 6 PM",
       "valid_through": "",
       "featured": false,
       "source": "https://paradiseadventuregolf.com/coupons/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ripleys.com/attractions/ripleys-believe-it-or-not-myrtle-beach/faq",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ripleys.com/attractions/ripleys-crazy-golf-myrtle-beach/faq",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -126,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://myrtlebeachwatersports.com/sea-thunder-dolphin-cruise/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "843-280-8400"
     },
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.wonderworksonline.com/myrtle-beach/discounts/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.angelosteakandpasta.com/happy%20hour%20specials.htm",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "843-626-2800"
     },
@@ -166,16 +166,16 @@
       "category": "Drinks",
       "name": "Backyard Sports Bar & Grill",
       "deal": "$4 house liquor, $4.50 house wine, $1 off domestic and import beers",
-      "details": "Weekday happy hour also includes 25% off select appetizers, $6 Jameson and Absolut, and $5 Fireball, Jagermeister, Altos and Skrewball.",
+      "details": "Weekday happy hour also includes 25% off select appetizers.",
       "town": "Myrtle Beach",
       "location": "Myrtle Beach",
       "days": "Mon-Fri",
       "hours": "4-8 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://backyardsportsbarmb.com/myrtle-beach-happy-hour-specials/",
-      "checked": "2026-12-06",
-      "link": "https://backyardsportsbarmb.com/",
+      "source": "https://backyardsportsbarmb.com/",
+      "checked": "2026-12-13",
+      "link": "",
       "phone": ""
     },
     {
@@ -190,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://barnaclebillsusa.com/happy-hour/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "843-652-9000"
     },
@@ -206,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cravemb.com/menu/happy-hour/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "843-213-0500"
     },
@@ -222,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://grandstrandbrewing.com/specials",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "843-839-2801"
     },
@@ -238,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://localonthewater.com/north-myrtle-beach-local-on-the-water-happy-hour",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "https://localonthewater.com/",
       "phone": "843-281-0643"
     },
@@ -254,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pintandplate.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "843-237-7010"
     },
@@ -270,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thegoatbarsc.com/murrells-inlet-restaurant-menu/murrells-inlet-happy-hour/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -278,7 +278,7 @@
       "category": "Drinks",
       "name": "Tin Roof Myrtle Beach",
       "deal": "Happy hour $4 wells and $3 domestic bottles, Mon-Sat 4-7 PM; Tue $5 house margaritas",
-      "details": "Taco Tuesday also has $4 Coronas and $1 off tacos; Wednesday has happy hour pricing all day. Thu $4 wells and $5 Vodka Red Bull; Fri-Sat $4 16 oz PBR and $5 Fireball; Sun industry night with $3 domestic bottles.",
+      "details": "Taco Tuesday also has $4 Coronas and $1 off tacos; Wednesday has happy hour pricing all day. Thu $4 wells and $5 Vodka Red Bull; Fri-Sat $4 16 oz PBR and $5 Fireball; Sun industry night with $3 domestic bottles and $4 Tito's, Jameson, Rumple and Espolon.",
       "town": "Myrtle Beach",
       "location": "1410 North Ocean Blvd",
       "days": "Mon-Sun (specials vary by day)",
@@ -286,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tinroofmyrtlebeach.com/food-drink/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "843-945-9867"
     },
@@ -302,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://barnaclebillsusa.com/specials/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "843-652-9000"
     },
@@ -318,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://boardwalkbillysnmb.com/boardwalk-billys-menus/happy-hour-menu/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "https://boardwalkbillysnmb.com/",
       "phone": ""
     },
@@ -334,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thechesapeakehouse.com/myrtle-beach-restaurant-menus/early-bird-menu/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "https://thechesapeakehouse.com/",
       "phone": "843-449-3231"
     },
@@ -350,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.dirtydonsmyrtlebeach.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "843-448-4881"
     },
@@ -366,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://filetswaterfront.com/happy-hour-menu/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "https://filetswaterfront.com/",
       "phone": ""
     },
@@ -382,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://gregnormanaustraliangrille.com/early-bird/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "https://gregnormanaustraliangrille.com/",
       "phone": ""
     },
@@ -390,15 +390,15 @@
       "category": "Food",
       "name": "Pawleys Island Tavern",
       "deal": "$5.95 Blue Plate Lunch",
-      "details": "The tavern lists happy hour from 4 to 7 PM; prices are not posted. Posted hours are Tue-Sat from 11 AM.",
+      "details": "The tavern lists happy hour from 4 to 7 PM; prices are not posted. Open Tue-Sat from 11 AM; closed Sun-Mon.",
       "town": "Pawleys Island",
       "location": "Pawleys Island",
-      "days": "",
+      "days": "Tue-Sat",
       "hours": "Lunch",
       "valid_through": "",
       "featured": false,
       "source": "https://www.pawleysislandtavern.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -414,7 +414,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pintandplate.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "843-237-7010"
     },
@@ -430,7 +430,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thewickedtuna.com/specials",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "https://thewickedtuna.com/",
       "phone": ""
     }
@@ -442,43 +442,43 @@
     },
     {
       "name": "Greg Norman's Australian Grille (happy hour)",
-      "note": "Early bird moved to deals 2026-12-06. Happy hour page (gregnormanaustraliangrille.com/menus/happyhour/) could not be read (robots.txt unreachable). Confirm terms."
+      "note": "Early bird confirmed in deals 2026-12-13. Happy hour page (gregnormanaustraliangrille.com/menus/happyhour/) and home page could not be read 2026-12-13 (robots.txt unreachable). Confirm terms."
     },
     {
       "name": "Brother Shucker's Fish House",
-      "note": "Early bird specials page; fetch blocked, and no own-site pages found in search 2026-12-06. Confirm (brothershuckersfishhouse.com)."
+      "note": "Early bird specials page; fetch blocked, and no own-site pages found in search 2026-12-06. Confirm (brothershuckersfishhouse.com). Not re-checked 2026-12-13 (search budget ran out)."
     },
     {
       "name": "Crooked Hammock Brewery (North Myrtle Beach)",
-      "note": "Leads say Mon-Fri 4-6 PM App-y Hour via its app; happy hour menu page failed to load again 2026-12-06. Confirm (crookedhammockbrewery.com/menus/happy-hour-menu)."
+      "note": "Leads say Mon-Fri 4-6 PM App-y Hour via its app; happy hour menu page failed to load again 2026-12-06. Confirm (crookedhammockbrewery.com/menus/happy-hour-menu). Not re-checked 2026-12-13 (search budget ran out)."
     },
     {
       "name": "Surfside Charlie's",
-      "note": "Food specials page (surfsidecharlies.com/food-specials) could not be read (robots.txt unreachable) 2026-12-06. Confirm."
+      "note": "Food specials page (surfsidecharlies.com/food-specials) could not be read (robots.txt unreachable) 2026-12-06. Confirm. Not re-checked 2026-12-13 (search budget ran out)."
     },
     {
       "name": "The Claw House",
-      "note": "$1.50 house oysters item page and specials page both returned site errors 2026-12-06. Confirm days/hours (theclawhouse.com/food-drink-specials)."
+      "note": "$1.50 house oysters item page and specials page both returned site errors 2026-12-06. Confirm days/hours (theclawhouse.com/food-drink-specials). Not re-checked 2026-12-13 (search budget ran out)."
     },
     {
       "name": "Hollywood Wax Museum Myrtle Beach",
-      "note": "Leads: $5 off for Horry/Georgetown/Brunswick/New Hanover residents; ticket page returned a site error 2026-12-06. Confirm (hollywoodwaxentertainment.com/myrtle-beach-sc-attractions/tickets/)."
+      "note": "Leads: $5 off for Horry/Georgetown/Brunswick/New Hanover residents; ticket page returned a site error 2026-12-06. Confirm (hollywoodwaxentertainment.com/myrtle-beach-sc-attractions/tickets/). Not re-checked 2026-12-13 (search budget ran out)."
     },
     {
       "name": "Bonefish Grill Surfside Beach",
-      "note": "Page says happy hour from 4 PM daily and cocktails from $7, but no location prices; closed Thursdays. Confirm (bonefishgrill.com)."
+      "note": "Page says happy hour from 4 PM daily and cocktails from $7, but no location prices; closed Thursdays. Confirm (bonefishgrill.com). Not re-checked 2026-12-13 (search budget ran out)."
     },
     {
       "name": "Ripley's Aquarium Myrtle Beach",
-      "note": "Leads report a 50% Horry County locals discount; the aquarium's own page (checked 2026-12-06) lists no discount terms. Confirm (ripleys.com)."
+      "note": "Leads report a 50% Horry County locals discount; the aquarium's own page (checked 2026-12-06) lists no discount terms. Confirm (ripleys.com). Not re-checked 2026-12-13 (search budget ran out)."
     },
     {
       "name": "357 Raw Coastal Bar, Chuck's Steakhouse, Fiesta Mexicana, 8th Ave Tiki Bar, Soho Cafe, Black Drum Brewing",
-      "note": "Happy hour terms from Visit Myrtle Beach article only. Chuck's own site shows no terms (2026-12-06); others' own pages not found. Find own pages. Wicked Tuna sushi deal moved to deals 2026-12-06; its 4-7 PM bar happy hour has no posted prices."
+      "note": "Happy hour terms from Visit Myrtle Beach article only. Chuck's own site shows no terms (2026-12-06); others' own pages not found. Find own pages. Wicked Tuna sushi deal moved to deals 2026-12-06; its 4-7 PM bar happy hour has no posted prices. Not re-checked 2026-12-13 (search budget ran out)."
     },
     {
       "name": "Tidal Creek Brewhouse",
-      "note": "Own page says happy hour Sun-Thu 4-6 PM (meta text says daily 4-7 PM) with snack and drink specials but lists no prices; menu is an embedded image (checked 2026-12-06). Confirm terms."
+      "note": "Own page says happy hour Sun-Thu 4-6 PM (meta text says daily 4-7 PM) with snack and drink specials but lists no prices; menu is an embedded image (checked 2026-12-06). Confirm terms. Not re-checked 2026-12-13 (search budget ran out)."
     }
   ]
 }

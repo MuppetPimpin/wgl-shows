@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Ocean City, MD. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://midtown.alleyoopsoc.com/specials/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "2026-12-24",
       "featured": false,
       "source": "https://midtown.alleyoopsoc.com/specials/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://uptown.alleyoopsoc.com/specials/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ocmuseum.org/visit-1",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -70,15 +70,15 @@
       "category": "Adventures",
       "name": "Winterfest of Lights",
       "deal": "Free admission for kids 11 and under",
-      "details": "Holiday light show at Northside Park, November 19, 2026 to January 2, 2027. Admission is a $6 ticket; children 11 and younger are free.",
+      "details": "Holiday light show at Northside Park, Wednesday through Sunday, November 19, 2026 to January 2, 2027. Admission is $6 plus fees for guests 12 and older; children 11 and younger are free.",
       "town": "Ocean City",
       "location": "Northside Park, 200 125th Street",
-      "days": "Nightly",
+      "days": "Wed-Sun",
       "hours": "",
       "valid_through": "2027-01-02",
       "featured": false,
-      "source": "https://www.ococean.com/blog/post/its-the-most-wonderful-time-of-the-year-your-guide-to-winterfest-of-lights-2026/",
-      "checked": "2026-12-06",
+      "source": "https://www.ococean.com/winterfest/",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "410-289-2800"
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://midtown.alleyoopsoc.com/specials/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -110,7 +110,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://uptown.alleyoopsoc.com/specials/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Coins Pub & Restaurant",
+      "deal": "$4.75 rail drinks, $2.75 Miller High Life, $4.50 domestic pints, $3.75 domestic bottles, $6 house wines, $6.50 house margaritas",
+      "details": "Happy hour 2-5:30 PM. The pub is closed Mondays and closed December 15, 24 and 25, 2026.",
+      "town": "Ocean City",
+      "location": "",
+      "days": "",
+      "hours": "2-5:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.coinspuboc.com/menus/happy-hour",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -118,7 +134,7 @@
       "category": "Drinks",
       "name": "Hooked",
       "deal": "Half-price select bottles of wine",
-      "details": "Off-season Friday special on select bottles of wine.",
+      "details": "Friday special on select bottles of wine.",
       "town": "Ocean City",
       "location": "8003 Coastal Highway",
       "days": "Fri",
@@ -126,7 +142,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hookedoc.com/home",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Longboard Cafe",
+      "deal": "Two drinks for the price of one",
+      "details": "Happy hour every day, 5-6 PM.",
+      "town": "Ocean City",
+      "location": "6701 Coastal Highway",
+      "days": "Daily",
+      "hours": "5-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.longboardcafe.net/menus/specials",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -142,15 +174,47 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.nantucketsrestaurant.com/specials/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
+      "name": "Ropewalk",
+      "deal": "$2 off drafts, $2.50 Coors Light or Miller Lite drafts, $4 house wines, rails and adult slushies, $6 Crushes",
+      "details": "Happy hour at the tables and bar, Thursday and Friday 2-6 PM. $10 wings or Bada Bing shrimp with a drink purchase; not available on event days.",
+      "town": "Ocean City",
+      "location": "8203 Coastal Highway",
+      "days": "Thu, Fri",
+      "hours": "2-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://oceancity.ropewalk.com/specials/",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": "410-524-1009"
+    },
+    {
+      "category": "Drinks",
+      "name": "Ropewalk",
+      "deal": "NFL game specials: $2 Natural Light cans, half-price wings or Bada Bing shrimp",
+      "details": "During every NFL game, tables and bar. Sundays: Buck-a-Shuck oysters 1-5 PM, in sixes. Dine-in only.",
+      "town": "Ocean City",
+      "location": "8203 Coastal Highway",
+      "days": "During NFL games",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://oceancity.ropewalk.com/specials/",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": "410-524-1009"
+    },
+    {
+      "category": "Drinks",
       "name": "Seacrets",
-      "deal": "$4 Naturals, $6 domestics, $7 drafts and imports, $8 Beachin' Cocktails",
-      "details": "Happy hour 4-7 PM. Seacrets is currently open Thursday through Sunday.",
+      "deal": "$4 Naturals, $6 domestics, $7 drafts, craft beers and imports, $8 Beachin' Cocktails",
+      "details": "Happy hour 4-7 PM. The specials page lists it Thursday through Sunday.",
       "town": "Ocean City",
       "location": "117 49th Street",
       "days": "Thu-Sun",
@@ -158,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://seacrets.com/special/4-7pm-happy-hour-beer-seacrets-beachin-cocktails-specials/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "https://seacrets.com/hours/",
       "phone": "410-524-4900"
     },
@@ -174,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://midtown.alleyoopsoc.com/specials/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -190,7 +254,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://uptown.alleyoopsoc.com/specials/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Coins Pub & Restaurant",
+      "deal": "Happy hour food: $10 steamed shrimp, steamed clams and potato skins, $19 entrees including broiled rockfish",
+      "details": "Happy hour 2-5:30 PM, dine-in only. The pub is closed Mondays.",
+      "town": "Ocean City",
+      "location": "",
+      "days": "",
+      "hours": "2-5:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.coinspuboc.com/specials",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -206,15 +286,31 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fagers.com/menu4",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "410-524-5500"
     },
     {
       "category": "Food",
+      "name": "Harborside Bar & Grill",
+      "deal": "Happy hour food: $10.99 half-pound shrimp, $12.99 steamed mussels, $10.99 jerk chicken, $12.99 pound of wings, $22.99 two dozen steamed clams",
+      "details": "Monday-Friday 3-6 PM. Happy hour also covers Orange and Grapefruit Crushes, domestic drafts and rail drinks.",
+      "town": "West Ocean City",
+      "location": "West Ocean City",
+      "days": "Mon-Fri",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.weocharborside.com/happy-hour",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
       "name": "Hooked",
       "deal": "$20 chef-inspired entree menu",
-      "details": "Off-season special Monday through Thursday. Sundays bring a $25 three-course meal, in house only. Open daily 4:30-9 PM.",
+      "details": "Off-season Chef's Weekly Entrees, Monday through Thursday. Sundays bring a $25 three-course meal, in house only. Open daily 4:30-9 PM.",
       "town": "Ocean City",
       "location": "8003 Coastal Highway",
       "days": "Mon-Thu",
@@ -222,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hookedoc.com/home",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -238,9 +334,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.nantucketsrestaurant.com/specials/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Ropewalk",
+      "deal": "Off-season specials: half-price steamers Thu, crab cake night Fri, BOGO desserts Sat, half-price entrees Sun",
+      "details": "Friday crab cake night: $17 crab cake sandwich, $20 single and $35 double crab cake entree. Dine-in only; may not apply on event dates and holidays.",
+      "town": "Ocean City",
+      "location": "8203 Coastal Highway",
+      "days": "Thu-Sun",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://oceancity.ropewalk.com/specials/",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": "410-524-1009"
     },
     {
       "category": "Food",
@@ -254,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.seacrets.com/specials/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "410-524-4900"
     },
@@ -270,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.seacrets.com/specials/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "410-524-4900"
     }
@@ -282,23 +394,19 @@
     },
     {
       "name": "Fager's Island",
-      "note": "Happy hour page (fagers.com/menu9) is image-only; text says only 'open every day at 11AM'. Confirm happy hour terms. Lead (Ocean City Vibes newsletter, Dec 2025): happy hour 3-5 PM Tue-Fri and Sun, $6 rails, wines, crushes, martinis, craft drafts; half-off wine bottles Thu; half-price apps Fri."
+      "note": "Happy hour page (fagers.com/menu9) is image-only; text says only 'open every day at 11AM'. Confirm happy hour terms. Lead (Ocean City Vibes newsletter, Dec 2025): happy hour 3-5 PM Tue-Fri and Sun, $6 rails, wines, crushes, martinis, craft drafts; half-off wine bottles Thu; half-price apps Fri. Re-read 2026-12-13: still no terms."
     },
     {
       "name": "Bad Monkey (58th St and West OC)",
-      "note": "Own site (badmonkeyoc.com, re-read 2026-12-06) lists '2-for-1 happy hour' at both locations with no days or times ('Not valid some holiday weekends and special events'). Visitor bureau listing said 3-5 PM, September 1 to November 30, 2026, so it may have ended. Confirm."
+      "note": "Own site (badmonkeyoc.com, re-read 2026-12-13) still lists '2-for-1 happy hour' at both locations with no days or times ('Not valid some holiday weekends and special events'). Visitor bureau listing said 3-5 PM, September 1 to November 30, 2026. Confirm."
     },
     {
       "name": "Hooked",
-      "note": "Homepage (hookedoc.com/home, 2026-12-06) says happy hour Mon-Fri 4:30-6 PM; the happy hour menu page (hookedoc.com/happyhourmenu) says 'Happy hour daily 3-6 PM' with food prices (oysters $2 each, half-dozen minimum; fish or shrimp tacos $12) but no drink prices. Hours conflict; confirm before listing."
+      "note": "Homepage (hookedoc.com/home, 2026-12-13) now says happy hour daily 4:30-6 PM; the happy hour menu page earlier said 'daily 3-6 PM' with food prices (oysters $2 each, half-dozen minimum; fish or shrimp tacos $12) but no drink prices. Confirm before listing."
     },
     {
       "name": "OC Wasabi",
-      "note": "ocwasabi.com/specials/ (2026-11-29) has no specials text; says open Tue-Sun 3-10 PM, closed Monday. ocwasabi.com/special/happy-hour/ returned a client error 2026-12-06. Lead list shows Tue wine, Wed $26 three rolls, Thu 20% off food, Sun 30% off entrees. Confirm."
-    },
-    {
-      "name": "Harborside Bar & Grill (West OC)",
-      "note": "Own site pages (weocharborside.com/menus/happy-hour, /menus/specials) return errors to fetch (re-tried 2026-12-06). Visitor bureau listing (lead): happy hour 3-6 PM Nov 1, 2026-Apr 30, 2027 ($3.75 domestic drafts and rails, $5.50 wine, $8 Orange Crush, $10.99 half-pound steamed shrimp); Sun 40% off entrees (through Mar 31, 2027); Mon 40% off entrees 4-9 PM; Tue $22.99 all-you-can-eat wings; Thu $24.99 all-you-can-eat ribs and shrimp (through Dec 30, 2026). Confirm on own site."
+      "note": "ocwasabi.com/special/happy-hour/ returned a client error again 2026-12-13; /coupons/ has only a coupon image. Lead list shows Tue wine, Wed $26 three rolls, Thu 20% off food, Sun 30% off entrees. Confirm."
     },
     {
       "name": "Waterman's Seafood Company (West OC)",
@@ -306,11 +414,7 @@
     },
     {
       "name": "The Original Greene Turtle",
-      "note": "last-known (newsletter): Mon half-off burgers, Tue tacos, Wed soups/salads, Thu cheesesteaks; happy hour 3-6 PM. Specials page (originalgreeneturtle.com/new-page, 2026-12-06) is three images with no readable text; homepage shows a '20% Off Everything' graphic with no terms. Confirm."
-    },
-    {
-      "name": "Longboard Cafe",
-      "note": "Own site (longboardcafe.net/menus/specials, /items/happy-hour-every-day) returns errors to fetch (2026-12-06). Visitor bureau listing (lead): Mon half-price burgers and tacos 11 AM-9 PM; Wed 35% off wings 5-9 PM; Sun buy 2 entrees get an appetizer free plus 35% off wine bottles; daily 2-for-1 drinks 5-6 PM; Nov 12-Dec 30, 2026, dine-in only. Confirm on own site."
+      "note": "last-known (newsletter): Mon half-off burgers, Tue tacos, Wed soups/salads, Thu cheesesteaks; happy hour 3-6 PM. Specials page (originalgreeneturtle.com/new-page, 2026-12-06) is three images with no readable text; homepage shows a '20% Off Everything' graphic with no terms. Confirm. Homepage re-read 2026-12-13: still no specials text."
     },
     {
       "name": "Nick's House of Ribs",
@@ -318,11 +422,11 @@
     },
     {
       "name": "Harpoon Hanna's",
-      "note": "Own specials page (harpoonhannasrestaurant.com/specials/, stored copy 2026-11-30): happy hour Mon-Fri 3-6 PM on the tiki deck and main bar (excludes holidays and some surrounding dates), Chicken Parm Night Mon and Tue, Prime Rib Night Wed and Thu, with no items or prices. A happy hour PDF on the site dates from May 2025. List once current prices are posted."
+      "note": "Fenwick Island, DE. Own specials page (re-read 2026-12-13): happy hour Mon-Fri 3-6 PM on the tiki deck and main bar (excludes holidays), Chicken Parm Night Mon and Tue, Prime Rib Night Wed and Thu, with no items or prices (images). List once prices are readable."
     },
     {
       "name": "Shotti's Point",
-      "note": "Visitor bureau blog (lead) lists Wednesday $10 two-topping wood-fired pizza. Own specials page (shottispoint.com/specials, re-read 2026-12-06) lists drinks only, with no prices or days. Confirm."
+      "note": "West OC (12702 Old Bridge Rd), open year-round. Visitor bureau blog (lead) lists Wednesday $10 two-topping wood-fired pizza. Own homepage (2026-12-13) lists no specials. Confirm."
     },
     {
       "name": "BJ's on the Water",
@@ -330,11 +434,11 @@
     },
     {
       "name": "Mother's Cantina",
-      "note": "Added 2026-12-06. Leads (visitor bureau deals page, Dec 2025 newsletter): happy hour 4-6 PM with $8 quesadillas, $2.50 Natty draft, $3 house wine, $5 rails and margaritas. Own site (motherscantina.getbento.com) returns a 'site not here' page. Find own source."
+      "note": "Leads (visitor bureau, newsletter): happy hour 4-6 PM with $8 quesadillas, $2.50 Natty draft, $3 house wine, $5 rails and margaritas; visitor bureau Winterfest coupon book lists 'Happy Hour specials' with no details. Own site (motherscantina.getbento.com) still shows a 'site not available' page 2026-12-13. Find own source."
     },
     {
       "name": "Buxy's Salty Dog Saloon",
-      "note": "Added 2026-12-06. Lead (ococean.com deals page): '7 for 7 Happy Hour' with $7 Smirnoff Crushes and $7 food items. Own site not found this run (search budget used up). Confirm."
+      "note": "Lead (ococean.com deals page): '7 for 7 Happy Hour' with $7 Smirnoff Crushes and $7 food items. Own site not found (2026-12-13 search showed only listing sites). Confirm."
     },
     {
       "name": "Fins Ale House, Mio Fratello, Ropewalk, Saltwater 75, J.R.'s Seafood Shack, The Station Coastal Kitchen, Papi's Taco Joint, Surfin' Betty's, Crabcake Factory, Dough Roller, Tailchasers, Fenwick Pub, Touch of Italy, Grotto Pizza",
@@ -354,7 +458,23 @@
     },
     {
       "name": "Alley Oops (Midtown) happy hour",
-      "note": "2026-12-06: Midtown specials page says happy hour Mon-Fri 2-6 PM; the Midtown homepage was read as 4-6 PM. Uptown (4-6 PM) is listed. Confirm Midtown hours, then list."
+      "note": "2026-12-13: Midtown specials page says happy hour Mon-Fri 2-6 PM, but Midtown opens at 4 PM Mon and Wed-Fri and is closed Tuesday; earlier homepage read said 4-6 PM. Uptown (4-6 PM) is listed. Confirm Midtown hours, then list."
+    },
+    {
+      "name": "Bull on the Beach (2nd St and 94th St)",
+      "note": "Added 2026-12-13. Own specials page (bullonthebeachoc.com/specials/) returned a client error. Old visitor bureau lead: happy hour 3-6 PM at the bar with drink discounts and 40% off clams and oysters. Confirm."
+    },
+    {
+      "name": "Coastal Wilds (Berlin)",
+      "note": "Added 2026-12-13. Lead (ococean.com Winterfest coupon book): $5 off an Encounter Tour ticket, plus a free Kangaroo Walkabout Encounter with a Wild Walkthrough ticket. Own site not checked (search budget used up). Confirm on own site."
+    },
+    {
+      "name": "Bourbon Street on the Beach",
+      "note": "Added 2026-12-13. Lead (ococean.com Winterfest coupon book): $5 off any regularly priced entree. Own site not checked (search budget used up). Confirm."
+    },
+    {
+      "name": "Tequila Mockingbird (North OC and West OC)",
+      "note": "Added 2026-12-13. Lead (2021 visitor bureau article): happy hour Sun-Fri 3-6 PM, $6 house margaritas, $3 domestic bottles, $4 rails. Own site not found. Confirm."
     }
   ]
 }
