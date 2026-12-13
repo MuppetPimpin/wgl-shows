@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Los Angeles beaches. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "deals": [
     {
       "category": "Adventures",
@@ -14,9 +14,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://adamsonhouse.org/visit.html",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Getty Villa Museum",
+      "deal": "Free admission with a timed-entry reservation",
+      "details": "Admission is free with a timed-entry reservation; open daily 10 AM to 5 PM except Tuesday. Parking is $25 per car, $15 after 3 PM.",
+      "town": "Pacific Palisades",
+      "location": "Pacific Coast Hwy east of Malibu · 17985 Pacific Coast Hwy",
+      "days": "Daily except Tue",
+      "hours": "10 AM-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.getty.edu/visit/villa/",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": "(310) 440-7300"
     },
     {
       "category": "Adventures",
@@ -30,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pacpark.com/tickets/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "310-260-8744"
     },
@@ -38,7 +54,7 @@
       "category": "Adventures",
       "name": "Redondo Beach Whale Watch",
       "deal": "Book online and skip the $10.35 counter surcharge",
-      "details": "Online rates for the 2.5-hour whale watch are $46.58 adults and $41.40 juniors, seniors and military; tickets bought at the counter on the day cost $10.35 more each. A 45-minute cruise is also offered from $20.70.",
+      "details": "Online rates for the 2.5-hour whale watch are $46.58 adults and $41.40 juniors, seniors and military; tickets bought at the counter on the day cost $10.35 more each. A 45-minute cruise is also offered online at $25.88 adults and $20.70 juniors, seniors and military.",
       "town": "Redondo Beach",
       "location": "Redondo Beach Pier · 140 International Boardwalk",
       "days": "Daily",
@@ -46,9 +62,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://redondo.whalewatchreservations.com/sales/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "https://www.redondobeachwhalewatch.com/",
       "phone": "(310) 372-2111"
+    },
+    {
+      "category": "Adventures",
+      "name": "Roundhouse Aquarium",
+      "deal": "Free admission (suggested donation $5 per person)",
+      "details": "Admission to the aquarium at the end of the Manhattan Beach Pier is free; suggested donations are $5 per person, $10 per family and $20 per group.",
+      "town": "Manhattan Beach",
+      "location": "Manhattan Beach Pier · 2 Manhattan Beach Blvd",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://roundhouseaquarium.org/about-us/",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Adventures",
@@ -62,23 +94,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://santamonicahistory.org/visit/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
     {
       "category": "Adventures",
       "name": "Unlimited Biking",
-      "deal": "10% off your next rental with newsletter sign-up",
-      "details": "Bike rentals in Santa Monica start at $10 and e-bikes at $20; signing up for the newsletter on the site gives 10% off the next ride.",
+      "deal": "20% off all gift cards with code holiday, through Dec 31",
+      "details": "The Santa Monica page lists 20% off all gift cards with the code holiday until December 31. E-bike rentals start at $20, and guided bike tours start at $65.",
       "town": "Santa Monica",
       "location": "Santa Monica",
       "days": "",
       "hours": "",
-      "valid_through": "",
+      "valid_through": "2026-12-31",
       "featured": false,
       "source": "https://www.unlimitedbiking.com/santa-monica/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -94,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bluewatergrill.com/locations/redondo-beach/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "310-318-3474"
     },
@@ -110,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hennesseystavern.com/happy-hour",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -118,7 +150,7 @@
       "category": "Drinks",
       "name": "Hinano Cafe",
       "deal": "Happy hour Mon-Fri 4-8 PM + daily drink specials",
-      "details": "Happy hour Monday to Friday, 4 to 8 PM, at the bar near the Venice Pier. The page does not list prices.",
+      "details": "Happy hour Monday to Friday, 4 to 8 PM, plus daily drink specials, at the beer-and-wine bar near the Venice Pier. The page does not list prices.",
       "town": "Venice",
       "location": "Venice Beach",
       "days": "Mon-Fri",
@@ -126,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hinanocafevenice.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -142,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kalaveras.com/redondo-beach/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -158,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.libraryalehouse.com/happy-hour",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -174,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.patrickmolloys.com/drink?tab=happy-hour",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -190,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://seasideonthepier.com/menu/happy-hour/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -206,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thebrig.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(310) 399-7537"
     },
@@ -222,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.townhousevenice.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -238,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lezinque.com/malibu",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -254,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sharkeez.net/hermosa-beach/happy-hour/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -270,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.brewcomb.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -286,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.eatmbpost.com/menu/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(310) 545-5405"
     },
@@ -302,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.patrickmolloys.com/eat?tab=weekly-specials",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -318,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rockandbrews.com/events/taco-tuesday",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -334,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rocknfish.com/s/RNF-Happy-Hour-6326.pdf",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "https://www.rocknfish.com/",
       "phone": ""
     },
@@ -350,15 +382,47 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thesunsetrestaurant.com/winter-lunch-special/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "310-589-1007"
+    },
+    {
+      "category": "Food",
+      "name": "Tower 12",
+      "deal": "Happy hour bites from $7.75 + half off shots and bottled and canned beer, Mon-Fri 3-6:30 PM",
+      "details": "Happy hour food includes $7.75 truffle fries and cauliflower tempura and $9.25 wings; happy hour wines start at $6.75. The page notes prices are subject to change.",
+      "town": "Hermosa Beach",
+      "location": "Pier Plaza · 53 Pier Ave",
+      "days": "Mon-Fri",
+      "hours": "3-6:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://tower12hb.com/happy-hour/",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": "(310) 379-6400"
+    },
+    {
+      "category": "Food",
+      "name": "West Side Oyster Club",
+      "deal": "Two Buck Shuck: $2 oysters, Mon-Thu 12-5 PM",
+      "details": "Happy hour Monday to Thursday, noon to 5 PM, with $2 oysters, $12 mussels and clams, $13 Peruvian ceviche, $8 margaritas and $5 house lager.",
+      "town": "Santa Monica",
+      "location": "Ocean Avenue",
+      "days": "Mon-Thu",
+      "hours": "12-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.westsideoysterclub.com/happy-hour",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": ""
     }
   ],
   "pending": [
     {
       "name": "Ercole's",
-      "note": "last-known: happy hour discounts daily, 10 AM-6 PM (Manhattan Beach). Website ercoles1101.com did not load on 2026-12-06 ('upstream request failed'); re-confirm on the business page.",
+      "note": "last-known: happy hour discounts daily, 10 AM-6 PM (Manhattan Beach). Website ercoles1101.com did not load on 2026-12-06 or 2026-12-13 (curl and Chromium: 502/upstream request failed); no other official page found. Re-confirm on the business page.",
       "last_source": "https://www.ercoles1101.com/"
     }
   ]

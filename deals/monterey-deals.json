@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Monterey, Carmel & Santa Cruz. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-13",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.carmelcalifornia.com/carmel-by-the-sea-wine-walk/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Monterey Bay Whale Watch",
+      "deal": "$5 off per person for active and veteran military",
+      "details": "Military discount of $5 off each person on whale watching trips from Fisherman's Wharf.",
+      "town": "Monterey",
+      "location": "Fisherman's Wharf · 84 Fisherman's Wharf",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://montereybaywhalewatch.com/faq/",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -22,7 +38,7 @@
       "category": "Adventures",
       "name": "Monterey Museum of Art",
       "deal": "50% off admission for bicyclists on Thursdays",
-      "details": "Show your bike helmet on Thursday for half off admission ($15 adults); excludes special programs and events. Free for ages 18 and under and students with ID.",
+      "details": "Show your bike helmet on Thursday for half off admission ($15 adults); excludes special programs and events. Free for ages 18 and under and students with ID. The museum is closed Dec 21, 2026 through Jan 6, 2027.",
       "town": "Monterey",
       "location": "Old Monterey · 559 Pacific St",
       "days": "Thu",
@@ -30,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.montereyart.org/visit",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 372-5477"
     },
@@ -46,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pgmuseum.org/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 648-5716"
     },
@@ -62,9 +78,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.santacruzmuseum.org/visit/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 420-6115"
+    },
+    {
+      "category": "Adventures",
+      "name": "The Mystery Spot",
+      "deal": "Free admission for active duty military",
+      "details": "Free admission for active duty military personnel with current military ID; does not apply to family members or retired personnel. Regular tickets are $12; parking is $5 per vehicle.",
+      "town": "Santa Cruz",
+      "location": "465 Mystery Spot Rd",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.mysteryspot.com/buy-tickets-online",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": "(831) 423-8897"
     },
     {
       "category": "Drinks",
@@ -78,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ilfornaio.com/carmel-menus/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -94,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavillecapitola.com/new-page",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 476-2263"
     },
@@ -110,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.montrio.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 648-8880"
     },
@@ -126,9 +158,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.peterbsbrewpub.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 649-2699"
+    },
+    {
+      "category": "Drinks",
+      "name": "Rio Grill",
+      "deal": "Happy hour cocktails, wine, beer & bar bites, daily 3:30-6 PM",
+      "details": "Happy hour every day, 3:30 to 6 PM, in the bar and lounge only; first come, first served.",
+      "town": "Carmel",
+      "location": "The Crossroads · 101 Crossroads Blvd",
+      "days": "Daily",
+      "hours": "3:30-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.riogrill.com/happy-hour",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": "(831) 625-5436"
     },
     {
       "category": "Drinks",
@@ -142,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.crowsnest-santacruz.com/santa-cruz-the-crows-nest-menus-breakwater-happy-hour-upstairs",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 476-4560"
     },
@@ -158,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sardinefactory.com/menus/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 373-3775"
     },
@@ -166,7 +214,7 @@
       "category": "Drinks",
       "name": "Vesuvio",
       "deal": "$11 classic cocktails & wine, $7 drafts, Sun-Fri 4-6 PM",
-      "details": "Happy hour at the Downstairs Bar and the rooftop Starlight Lounge only, not in the dining room; no happy hour on Saturday. Bites from $10 and pizzas $19.",
+      "details": "Happy hour at the Downstairs Bar and the rooftop Starlight Lounge only, not in the dining room; no happy hour on Saturday. Bites from $10 and pizzas $18.50-$19.",
       "town": "Carmel",
       "location": "Carmel-by-the-Sea · 543 6th Ave",
       "days": "Sun-Fri",
@@ -174,9 +222,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.vesuviocarmel.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 625-1766"
+    },
+    {
+      "category": "Drinks",
+      "name": "Woodstock's Pizza Santa Cruz",
+      "deal": "Pint Night: keep the glass, then 50% off pints, Wednesdays from 6 PM",
+      "details": "Every Wednesday starting at 6 PM: buy the first pint and keep the glass; all following pints are 50% off.",
+      "town": "Santa Cruz",
+      "location": "Downtown · 710 Front St",
+      "days": "Wed",
+      "hours": "6-11 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.woodstockspizza.com/locations/santa-cruz/",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Drinks",
@@ -190,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://zeldasonthebeach.com/capitola-capitola-village-zelda-s-on-the-beach-happy-hours-specials",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 475-4900"
     },
@@ -206,9 +270,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://beachhousepg.com/menus/sunset",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 375-2345"
+    },
+    {
+      "category": "Food",
+      "name": "Hula's Island Grill",
+      "deal": "$8 pupus, tiki drinks, house wines & select drafts at happy hour",
+      "details": "Happy hour every day: Monday from opening to 6 PM, all night on Tiki Tuesday, and Wednesday to Sunday 3 to 6 PM. Closed Thanksgiving, Christmas Eve and Christmas Day.",
+      "town": "Santa Cruz",
+      "location": "Downtown · 221 Cathcart St",
+      "days": "Daily",
+      "hours": "Mon open-6 PM; Tue all night; Wed-Sun 3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.hulastiki.com/menus-1",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Food",
@@ -222,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.johnnysharborside.com/menu-blog/xd4ku8dl727opd4eg5svavygzlfnj8",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 479-3430"
     },
@@ -238,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lallagrill.com/happy-hour/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "831-324-0891"
     },
@@ -254,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.crowsnest-santacruz.com/santa-cruz-the-crows-nest-happy-hours-specials",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 476-4560"
     },
@@ -270,7 +350,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sardinefactory.com/menus/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
+      "link": "",
+      "phone": "(831) 373-3775"
+    },
+    {
+      "category": "Food",
+      "name": "The Sardine Factory",
+      "deal": "Early three-course menu $59 per person, daily 4:30-6 PM",
+      "details": "Choice of soup or salad, entree and dessert for $59 per person, served 4:30 to 6 PM daily; not available on holidays or special event weekends.",
+      "town": "Monterey",
+      "location": "Cannery Row · 701 Wave St",
+      "days": "Daily",
+      "hours": "4:30-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://sardinefactory.com/menus/",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 373-3775"
     },
@@ -286,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.woodstockspizza.com/locations/santa-cruz/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": ""
     },
@@ -302,7 +398,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://zeldasonthebeach.com/capitola-capitola-village-zelda-s-on-the-beach-happy-hours-specials",
-      "checked": "2026-12-06",
+      "checked": "2026-12-13",
       "link": "",
       "phone": "(831) 475-4900"
     }
