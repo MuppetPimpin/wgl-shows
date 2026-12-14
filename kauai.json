@@ -1,34 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Kauaʻi. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Lady Ipo and friends",
-      "venue": "Hale Līhuʻe",
-      "town": "Līhuʻe",
-      "when": "Sat Dec 12 · 5 PM",
-      "start": "2026-12-12T17:00",
-      "end": "2026-12-12T19:00",
-      "address": "4286 Rice St, Lihue, HI 96766",
-      "tag": "Kūpuna Night Out",
-      "details": "Live Hawaiian music and storytelling. $15 entry. Doors 4 PM, music 5 PM.",
-      "source": "https://kauaifestivals.com/festival/lady-ipos-kupuna-night-out-2nd-saturdays-at-hale-lihu%ca%bbe/2026-12-12/"
-    },
-    {
-      "kind": "concert",
-      "band": "Blind Boys of Alabama",
-      "venue": "Royal Sonesta Kauaʻi Resort (Ballroom)",
-      "town": "Līhuʻe",
-      "when": "Sat Dec 12 · 7 PM",
-      "start": "2026-12-12T19:00",
-      "end": "2026-12-12T21:00",
-      "address": "3610 Rice St, Lihue, HI 96766",
-      "tag": "Kauai Concert Association",
-      "details": "Tickets $20–$70.",
-      "tickets": "https://kauai-concert.org/#/events/187625",
-      "source": "https://kauaifestivals.com/festival/blind-boys-of-alabama/"
-    },
     {
       "kind": "concert",
       "band": "Kauaʻi Chorale",
@@ -38,10 +11,10 @@
       "start": "2026-12-19T19:00",
       "end": "2026-12-19T20:30",
       "address": "3-1901 Kaumualii Hwy, Lihue, HI 96766",
-      "tag": "Holiday concert",
-      "details": "$25 adults; children and students free.",
+      "source": "https://www.hawaiipublicradio.org/community-calendar/event/kauai-chorale-holiday-concert-14-11-2026-20-41-33",
       "tickets": "https://www.kauaichorale.org",
-      "source": "https://www.hawaiipublicradio.org/community-calendar/event/kauai-chorale-holiday-concert-14-11-2026-20-41-33"
+      "tag": "Holiday concert",
+      "details": "$25 adults; students and children free."
     },
     {
       "kind": "concert",
@@ -52,23 +25,23 @@
       "start": "2026-12-20T14:00",
       "end": "2026-12-20T15:00",
       "address": "3-1901 Kaumualii Hwy, Lihue, HI 96766",
-      "tag": "Holiday concert",
-      "details": "$25 adults; children and students free.",
+      "source": "https://www.hawaiipublicradio.org/community-calendar/event/kauai-chorale-holiday-concert-14-11-2026-20-48-11",
       "tickets": "https://www.kauaichorale.org",
-      "source": "https://www.hawaiipublicradio.org/community-calendar/event/kauai-chorale-holiday-concert-14-11-2026-20-48-11"
+      "tag": "Holiday concert",
+      "details": "$25 adults; students and children free."
     },
     {
       "kind": "concert",
       "band": "Kamahaʻo",
-      "venue": "OUTRIGGER Kauaʻi Beach Resort & Spa",
+      "venue": "OUTRIGGER Kauaʻi Beach Resort & Spa (Jasmine Ballroom)",
       "town": "Līhuʻe",
       "when": "Sun Dec 20 · 5:30 PM",
       "start": "2026-12-20T17:30",
       "end": "2026-12-20T21:30",
       "address": "4331 Kauai Beach Dr, Lihue, HI 96766",
+      "source": "https://allevents.in/lihue/the-4th-annual-kalikimaka-with-kamahaʻo/100002003992342041",
       "tag": "4th Annual Kalikimaka with Kamahaʻo",
-      "details": "Hawaiian music, youth musicians and hālau. General admission $65.87, VIP $97.88. VIP doors 4:15 PM, general admission 4:45 PM.",
-      "source": "https://allevents.in/lihue/the-4th-annual-kalikimaka-with-kamahaʻo/100002003992342041"
+      "details": "Hawaiian music with youth musicians and hālau. GA $65.87, VIP $97.88. GA doors 4:45 PM."
     },
     {
       "kind": "free",
@@ -79,8 +52,22 @@
       "start": "2026-12-20T19:00",
       "end": "2026-12-20T22:00",
       "address": "2731 Ala Kinoiki, Koloa, HI 96756",
-      "tag": "Christmas concert",
-      "source": "https://allevents.in/koloa/christafari-live-christmas-concert-at-kauai-christian-fellowship-south-shore/200031099847657"
+      "source": "https://allevents.in/koloa/christafari-live-christmas-concert-at-kauai-christian-fellowship-south-shore/200031099847657",
+      "tag": "Christmas concert"
+    },
+    {
+      "kind": "concert",
+      "band": "Rick Schuler (John Denver Christmas)",
+      "venue": "Kauaʻi Community College Performing Arts Center",
+      "town": "Līhuʻe",
+      "when": "Tue Dec 29 · 7:30 PM",
+      "start": "2026-12-29T19:30",
+      "end": "2026-12-29T21:30",
+      "address": "3-1901 Kaumualii Hwy, Lihue, HI 96766",
+      "source": "https://www.hawaiipublicradio.org/community-calendar/event/john-denver-christmas-kauai-community-college-performing-arts-center-26-08-2026-16-00-25",
+      "tickets": "https://JohnDenverChristmas.com/",
+      "tag": "John Denver tribute",
+      "details": "$45 to $65."
     }
   ]
 }

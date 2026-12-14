@@ -1,101 +1,12 @@
-{
-  "_readme": "What's Good Local weekly show feed for Oʻahu. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-07",
-  "shows": [
-    {
-      "kind": "concert",
-      "band": "Kaia Soul",
-      "venue": "Blue Note Hawaii",
-      "town": "Waikīkī",
-      "when": "Tue Dec 8 · 7 PM",
-      "start": "2026-12-08T19:00",
-      "end": "2026-12-08T22:00",
-      "address": "2335 Kalakaua Ave, Honolulu, HI 96815",
-      "tag": "A Very Soulful Christmas",
-      "details": "Doors 5 PM.",
-      "tickets": "https://www.bluenotejazz.com/hawaii/tm-event/kaia-soul/",
-      "source": "https://www.bluenotejazz.com/hawaii/tm-event/kaia-soul/"
-    },
-    {
-      "kind": "concert",
-      "band": "Brother Noland",
-      "venue": "Blue Note Hawaii",
-      "town": "Waikīkī",
-      "when": "Wed Dec 9 · 7 PM",
-      "start": "2026-12-09T19:00",
-      "end": "2026-12-09T22:00",
-      "address": "2335 Kalakaua Ave, Honolulu, HI 96815",
-      "details": "Also a 7 PM show Dec 10.",
-      "tickets": "https://www.bluenotejazz.com/hawaii/shows/",
-      "source": "https://www.bluenotejazz.com/hawaii/shows/?calendar_view&month=12&yr=2026"
-    },
-    {
-      "kind": "concert",
-      "band": "Tank and The Bangas",
-      "venue": "Blue Note Hawaii",
-      "town": "Waikīkī",
-      "when": "Tue Dec 15 · 6:30 PM",
-      "start": "2026-12-15T18:30",
-      "end": "2026-12-15T21:30",
-      "address": "2335 Kalakaua Ave, Honolulu, HI 96815",
-      "details": "Also a 9 PM show.",
-      "tickets": "https://www.bluenotejazz.com/hawaii/tm-event/tank-and-the-bangas/",
-      "source": "https://www.bluenotejazz.com/hawaii/shows/?calendar_view&month=12&yr=2026"
-    },
-    {
-      "kind": "concert",
-      "band": "Jake Shimabukuro",
-      "venue": "Blue Note Hawaii",
-      "town": "Waikīkī",
-      "when": "Wed Dec 16 · 6 PM",
-      "start": "2026-12-16T18:00",
-      "end": "2026-12-16T21:00",
-      "address": "2335 Kalakaua Ave, Honolulu, HI 96815",
-      "tag": "Holidays in Hawaiʻi",
-      "details": "Also 8:30 PM shows, and shows Dec 17 and 18.",
-      "tickets": "https://www.bluenotejazz.com/hawaii/tm-event/jake-shimabukuro-9/",
-      "source": "https://www.bluenotejazz.com/hawaii/tm-event/jake-shimabukuro-9/"
-    },
-    {
-      "kind": "concert",
-      "band": "Kalani Peʻa",
-      "venue": "Hawaii Theatre",
-      "town": "Honolulu",
-      "when": "Sat Dec 19 · 7 PM",
-      "start": "2026-12-19T19:00",
-      "end": "2026-12-19T22:00",
-      "address": "1130 Bethel St, Honolulu, HI 96813",
-      "tag": "5th Annual Hawaiian Christmas Show",
-      "with": "Mele Apana, The Lim Family, Keilana, ʻEkolu Mea Nui, Hālau Lilia Makanoe",
-      "details": "Doors 6 PM.",
-      "tickets": "https://www.hawaiitheatre.com/events/kalanipea/",
-      "source": "https://www.hawaiitheatre.com/events/kalanipea/"
-    },
-    {
-      "kind": "free",
-      "band": "Henry Kapono",
-      "venue": "Duke's Waikīkī",
-      "town": "Waikīkī",
-      "when": "Sun Dec 20 · 4 PM",
-      "start": "2026-12-20T16:00",
-      "end": "2026-12-20T18:00",
-      "address": "2335 Kalakaua Ave, Honolulu, HI 96815",
-      "tag": "Duke's on Sunday",
-      "source": "https://event.outrigger.com/outrigger-waikiki-beach-resort/events/honolulu/dukes-on-sunday-with-henry-kapono"
-    },
-    {
-      "kind": "concert",
-      "band": "Paul Shimomoto",
-      "venue": "Kapono's at The Lounge",
-      "town": "Honolulu",
-      "when": "Sat Dec 26 · 8 PM",
-      "start": "2026-12-26T20:00",
-      "end": "2026-12-26T22:00",
-      "tag": "Sings Sinatra's Songbook, Part II",
-      "with": "DeShannon Higa, Dan Del Negro, Mark Tanouye, Noel Okimoto, Reggie Padilla",
-      "details": "Second show; the 5 PM show is sold out. Limited seating.",
-      "tickets": "https://www.tickettailor.com/events/henrykaponofoundation/2329365",
-      "source": "https://www.tickettailor.com/events/henrykaponofoundation/2329365"
-    }
-  ]
-}
+{"_readme": "What's Good Local weekly show feed for Oʻahu. Written by the weekly scheduled task; see CLAUDE.md.", "updated": "2026-12-14", "shows": [
+{"kind":"free","band":"Kawika Trask Trio","venue":"The Royal Grove at Royal Hawaiian Center","town":"Honolulu","when":"Tue Dec 15 · 5:30 PM","start":"2026-12-15T17:30","end":"2026-12-15T18:30","address":"2201 Kalakaua Ave, Honolulu, HI 96815","source":"https://royalhawaiiancenter.com/events","tag":"Weekly Tuesday performance","free":true},
+{"kind":"concert","band":"Tank and the Bangas","venue":"Blue Note Hawaii","town":"Honolulu","when":"Tue Dec 15 · 6:30 PM","start":"2026-12-15T18:30","end":"2026-12-15T21:30","address":"2335 Kalakaua Ave, Honolulu, HI 96815","source":"https://www.bluenotejazz.com/hawaii/?p=15178","tickets":"https://www.ticketweb.com/event/tank-and-the-bangas-blue-note-hawaii-tickets/15026943?pl=bluenotehawaii","details":"Doors 5 PM. Second show at 9 PM. Tickets $30-$40 plus $20 minimum per person."},
+{"kind":"free","band":"Puʻuhonua Trio","venue":"The Royal Grove at Royal Hawaiian Center","town":"Honolulu","when":"Wed Dec 16 · 5:30 PM","start":"2026-12-16T17:30","end":"2026-12-16T18:30","address":"2201 Kalakaua Ave, Honolulu, HI 96815","source":"https://royalhawaiiancenter.com/events","tag":"Weekly Wednesday performance","free":true},
+{"kind":"concert","band":"Jake Shimabukuro","with":"Justin Kawika Young","venue":"Blue Note Hawaii","town":"Honolulu","when":"Wed Dec 16 · 6 PM","start":"2026-12-16T18:00","end":"2026-12-16T21:00","address":"2335 Kalakaua Ave, Honolulu, HI 96815","source":"https://www.livenation.com/event/rZ7HnEZ1AfZv4f/jake-shimabukuro-s-holidays-in-hawai-i","tag":"Holidays in Hawaiʻi"},
+{"kind":"free","band":"Henry Kapono","venue":"Duke's Waikīkī","town":"Honolulu","when":"Sun Dec 20 · 4 PM","start":"2026-12-20T16:00","end":"2026-12-20T18:00","address":"2335 Kalakaua Ave, Honolulu, HI 96815","source":"https://event.outrigger.com/outrigger-waikiki-beach-resort/events/honolulu/dukes-on-sunday-with-henry-kapono","tag":"Duke's on Sunday"},
+{"kind":"concert","band":"Mike Lewis Big Band","venue":"Blue Note Hawaii","town":"Honolulu","when":"Thu Dec 24 · 7 PM","start":"2026-12-24T19:00","end":"2026-12-24T21:30","address":"2335 Kalakaua Ave, Honolulu, HI 96815","source":"https://www.hawaiipublicradio.org/community-calendar/event/charlie-brown-christmas-at-blue-note-hawaii-december-24-25-28-10-2026-21-39-02","tag":"A Charlie Brown Christmas","details":"17-piece big band. Tickets $25-$35."},
+{"kind":"concert","band":"Paul Shimomoto","with":"DeShannon Higa","venue":"Kapono's at The Lounge","town":"Honolulu","when":"Sat Dec 26 · 8 PM","start":"2026-12-26T20:00","end":"2026-12-26T22:00","source":"https://www.tickettailor.com/events/henrykaponofoundation/2329365","tag":"Sinatra's Songbook, Part II","details":"Second show. The 5 PM show is sold out.","drive":"Hawaiʻi Kai"},
+{"kind":"concert","band":"Rick Schuler","venue":"Hawaii Theatre","town":"Honolulu","when":"Sun Dec 27 · 2 PM","start":"2026-12-27T14:00","end":"2026-12-27T16:00","address":"1130 Bethel St, Honolulu, HI 96813","source":"https://www.hawaiipublicradio.org/community-calendar/event/john-denver-christmas-26-08-2026-15-16-57","tag":"John Denver Christmas tribute","details":"Tickets $60.50-$90.50."},
+{"kind":"concert","band":"War","venue":"Blue Note Hawaii","town":"Honolulu","when":"Wed Dec 30 · 9 PM","start":"2026-12-30T21:00","end":"2026-12-31T00:00","address":"2335 Kalakaua Ave, Honolulu, HI 96815","source":"https://www.jambase.com/show/war-blue-note-20261230-2","tickets":"https://www.ticketweb.com/event/war-blue-note-hawaii-tickets/14958353"},
+{"kind":"concert","band":"Dark Side of the Beach","venue":"Hawaii Theatre","town":"Honolulu","when":"Thu Dec 31 · 7 PM","start":"2026-12-31T19:00","end":"2026-12-31T21:30","address":"1130 Bethel St, Honolulu, HI 96813","source":"https://www.hawaiipublicradio.org/community-calendar/event/dark-side-of-the-beach-nye-03-12-2026-20-30-33","tag":"Pink Floyd tribute, New Year's Eve","tickets":"https://hawaiitheatre.my.salesforce-sites.com/ticket/#/events/a0SUl00000DoNQ9MAN"}
+]}
