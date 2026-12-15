@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Forgotten Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "deals": [
     {
       "category": "Adventures",
@@ -14,9 +14,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://aquabearadventures.com/trips-rates/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "https://aquabearadventures.com/",
       "phone": "(850) 227-8200"
+    },
+    {
+      "category": "Adventures",
+      "name": "Capt. Jack's Guide Service",
+      "deal": "$25 off per trip for U.S. military (active, reserve or veteran)",
+      "details": "Shelling and sunset boat tours around Apalachicola and St. George Island are $275 for 2 hours and $375 for 3 hours; the military discount is $25 per trip with valid U.S. military ID.",
+      "town": "Apalachicola",
+      "location": "Apalachicola & St. George Island",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.captjacksguideservice.com/tours/",
+      "checked": "2026-12-15",
+      "link": "https://www.captjacksguideservice.com/tours/",
+      "phone": "(850) 247-8134"
     },
     {
       "category": "Adventures",
@@ -30,7 +46,7 @@
       "valid_through": "2027-02-28",
       "featured": false,
       "source": "https://www.sgislandjourneys.com/rentals/kayak-sup/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "https://www.sgislandjourneys.com/rentals/kayak-sup/",
       "phone": "(850) 927-3259"
     },
@@ -46,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://stgeorgelight.org/visit-us/admission/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -62,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mangomarleys.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(850) 648-5000"
     },
@@ -78,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.owlcafeflorida.com/tap-room",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(850) 270-6259"
     },
@@ -94,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mangomarleys.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(850) 648-5000"
     },
@@ -110,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mangomarleys.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(850) 648-5000"
     },
@@ -126,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.owlcafeflorida.com/tap-room",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(850) 270-6259"
     }
@@ -134,47 +150,59 @@
   "pending": [
     {
       "name": "Paddy's Raw Bar",
-      "note": "2026-12-08: paddysrawbar.net home lists no happy hour or specials (says drink specials change; points to Facebook). Confirm current deal + find source."
+      "note": "2026-12-15: paddysrawbar.net home and menu list no happy hour or specials (says drink specials change; points to Facebook). Confirm current deal + find source."
     },
     {
       "name": "Half Shell Dockside",
-      "note": "2026-12-08: halfshelldockside.com home mentions weekly specials but lists none; menu page has no specials. Confirm current deal + find source."
+      "note": "2026-12-15: halfshelldockside.com home mentions weekly specials but lists none; menu page lists regular prices only. Confirm current deal + find source."
     },
     {
       "name": "Up the Creek Raw Bar",
-      "note": "2026-12-08: upthecreekrawbar.com/specials shows specials only as images (no readable text). Confirm current deal + find source."
+      "note": "2026-12-15: upthecreekrawbar.com/specials still shows specials only as images (no readable text). Confirm current deal + find source."
     },
     {
       "name": "Toucan's",
-      "note": "2026-12-08: own site not found in search; no specials confirmed. Confirm current deal + find source."
+      "note": "2026-12-15: own site found (toucansmexicobeach.com, reopened at 719 Hwy 98); home and menu pages list no happy hour or specials. Confirm current deal + find source."
     },
     {
       "name": "Indian Pass Raw Bar",
-      "note": "2026-12-08: own site not found in search. Confirm current deal + find source."
+      "note": "2026-12-15: own site found (indianpassrawbar.com); home and menu pages list no specials. Confirm current deal + find source."
     },
     {
       "name": "Harry's Bar & Grill",
-      "note": "2026-12-08: only chamber/directory listings found; no own page with times or prices. Confirm current deal + find source."
+      "note": "2026-12-15: still only chamber/directory listings found; no own page with times or prices. Confirm current deal + find source."
     },
     {
       "name": "Crooked River Grill (St. James Bay)",
-      "note": "2026-12-08: Apalachicola Bay Chamber listing says happy hour daily 2-7 PM plus weekly specials (Thu endless pasta $15, Fri Bloody Mary + BLT $10 7-11 AM, Sun brunch $12/$8), but stjamesbay.com restaurant page only says 'happy hour' with no days, times or prices. Confirm on own page before listing."
+      "note": "2026-12-15: Apalachicola Bay Chamber listing says happy hour daily 2-7 PM plus weekly specials (Thu endless pasta $15, Fri Bloody Mary + BLT $10 7-11 AM, Sun brunch $12/$8), but stjamesbay.com/restaurants-in-carrabelle-fl only mentions 'happy hour' and 'chef-inspired specials' with no days, times or prices. Confirm on own page before listing."
     },
     {
       "name": "Apalach Ghost Tour",
-      "note": "2026-12-08: own booking/price page not found in search. Confirm current deal + find source."
+      "note": "2026-12-15: own booking/price page not found (guessed domain unreachable). Confirm current deal + find source."
     },
     {
       "name": "Blue Parrot Oceanfront Cafe",
-      "note": "2026-12-08: no own site found with specials. Confirm current deal + find source."
+      "note": "2026-12-15: blueparrotsgi.com home and menu pages list no specials. Confirm current deal + find source."
     },
     {
       "name": "Mango Mike's / Sand Bar Kitchen + Tavern / Fathom's Steam & Raw Bar",
-      "note": "2026-12-08: own sites not found in search. Confirm current deal + find source."
+      "note": "2026-12-15: own sites still not found. Confirm current deal + find source."
     },
     {
       "name": "Apalachicola River Cruises (Oyster Outfitters)",
-      "note": "2026-12-08: only chamber and booking-site listings found; own site not reached. Confirm current deal + find source."
+      "note": "2026-12-15: only chamber and booking-site listings found; own site not reached. Confirm current deal + find source."
+    },
+    {
+      "name": "The Gibson Inn Parlor Bar",
+      "note": "2026-12-15: gibsoninn.com home mentions Happy Hour at the Parlor Bar but gives no days, times or prices; bar page blocked by bot check. Confirm current deal + find source."
+    },
+    {
+      "name": "Island Dog Outdoors",
+      "note": "2026-12-15: islanddogoutdoors.com (St. George Island bike/kayak/golf cart rentals) says deals are posted on Facebook only; no deal on own site. Confirm current deal + find source."
+    },
+    {
+      "name": "Uptown Raw Bar / The Brick Wall / Shipwreck Raw Bar (Port St. Joe area)",
+      "note": "2026-12-15: uptownrawbarandgrill.com, thebrickwallpsj.com and shipwreckrawbar.com list no happy hour or specials. Recheck for posted specials."
     }
   ]
 }

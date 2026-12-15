@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Fort Myers Beach & Sanibel. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "deals": [
     {
       "category": "Adventures",
@@ -13,26 +13,10 @@
       "hours": "10 AM-5 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://shellmuseum.org/plan-your-visit/",
-      "checked": "2026-12-08",
+      "source": "https://www.shellmuseum.org/visit",
+      "checked": "2026-12-15",
       "link": "https://shellmuseum.org/",
       "phone": ""
-    },
-    {
-      "category": "Adventures",
-      "name": "CROW Visitor Education Center",
-      "deal": "Children 3 and under free; ages 4-12 $7, ages 13+ $12",
-      "details": "Open Monday to Friday, 10 AM to 4 PM; presentations Monday to Friday at 11 AM.",
-      "town": "Sanibel",
-      "location": "3883 Sanibel Captiva Rd",
-      "days": "Mon-Fri",
-      "hours": "10 AM-4 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://crowclinic.org/visit/",
-      "checked": "2026-12-08",
-      "link": "",
-      "phone": "239-472-3644"
     },
     {
       "category": "Adventures",
@@ -46,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.calusanature.org/naturecenter",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -54,7 +38,7 @@
       "category": "Adventures",
       "name": "Captiva Cruises (Dolphin & Wildlife Cruise)",
       "deal": "Dolphin and wildlife cruise $40 adults and seniors, $30 children 12 and under",
-      "details": "Prices are plus sales tax. Children under 2 ride free but still need a ticket.",
+      "details": "Prices are plus sales tax.",
       "town": "Captiva",
       "location": "",
       "days": "",
@@ -62,9 +46,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://captivacruises.com/cruises/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "https://captivacruises.com/",
       "phone": "239-472-5300"
+    },
+    {
+      "category": "Adventures",
+      "name": "CROW Visitor Education Center",
+      "deal": "Children 3 and under free; ages 4-12 $7, ages 13+ $12",
+      "details": "Open Monday to Friday, 10 AM to 4 PM; presentations Monday to Friday at 11 AM.",
+      "town": "Sanibel",
+      "location": "3883 Sanibel Captiva Rd",
+      "days": "Mon-Fri",
+      "hours": "10 AM-4 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://crowclinic.org/about-crow/visit/",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": "239-472-3644"
     },
     {
       "category": "Adventures",
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.edisonfordwinterestates.org/visit/visitor-information/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "",
       "price_chip": "$2 OFF"
@@ -95,7 +95,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://theimag.org/frequently-asked-questions/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -111,7 +111,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tarponbayexplorers.com/tour/nature-sealife-cruise/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "239-472-8900"
     },
@@ -127,7 +127,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tarponbayexplorers.com/tour/refuge-tram-tour/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "239-472-8900"
     },
@@ -143,7 +143,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cabanasbeachbar.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(239) 765-7654"
     },
@@ -159,7 +159,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://costeislandcuisine.com/wp-content/uploads/2026/06/Coste_HappyHour_Menu.pdf",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "https://costeislandcuisine.com/",
       "phone": ""
     },
@@ -175,15 +175,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lanikaiislandresort.com/wp-content/uploads/2026/10/Graces-Trattoria-Happy-Hour-5-x-7-in.pdf",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "https://lanikaiislandresort.com/gracestrattoria/",
       "phone": "(239) 463-3111"
     },
     {
       "category": "Drinks",
-      "name": "Island View Restaurant (Lani Kai)",
+      "name": "Island View Sports Bar (Lani Kai)",
       "deal": "$4 domestic draft beer, daily 3-4 PM",
-      "details": "Happy hour every day from 3 to 4 PM; the happy hour menu also lists burgers, pretzels, calamari and wings.",
+      "details": "Happy hour every day from 3 to 4 PM at the sixth-floor rooftop sports bar; the happy hour menu also lists burgers, pretzels, calamari and wings.",
       "town": "Fort Myers Beach",
       "location": "Lani Kai Island Resort · 1400 Estero Blvd",
       "days": "Daily",
@@ -191,8 +191,8 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lanikaiislandresort.com/wp-content/uploads/2026/10/Happy-Hour-Island-View-Sports-Bar.pdf",
-      "checked": "2026-12-08",
-      "link": "https://lanikaiislandresort.com/island-view-restaurant/",
+      "checked": "2026-12-15",
+      "link": "https://lanikaiislandresort.com/island-view-sports-bar/",
       "phone": "(239) 463-3111"
     },
     {
@@ -207,7 +207,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/eat-drink/jwb-grill",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -223,7 +223,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/eat-drink/license-to-chill-bar-grill/license-to-chill-bar-grill-happy-hour-menu",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "",
       "price_chip": "$5 BEER"
@@ -232,15 +232,15 @@
       "category": "Drinks",
       "name": "Matanzas on the Bay",
       "deal": "$2.75 domestic bottles, $3.50 wells and house wine, daily 3-6 PM",
-      "details": "Happy hour bar menu also includes $5 spritzers and lemonades and a $6 Fire-Chata shot. The menu lists 3-6 PM daily; the site footer lists happy hour as 11 AM-6 PM Mon-Fri.",
+      "details": "Happy hour bar menu also includes $5 grapefruit or lemon spritzers and a $6 Fire-Chata shot. The menu lists 3-6 PM daily; the site footer lists happy hour as 11 AM-6 PM Mon-Fri.",
       "town": "Fort Myers Beach",
       "location": "416 Crescent St",
       "days": "Daily",
       "hours": "3-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://matanzasonthebay.com/menus/happy-hour/",
-      "checked": "2026-12-08",
+      "source": "https://matanzasonthebay.com/happy-hour/",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(239) 463-3838",
       "price_chip": "$2.75 BEER"
@@ -257,7 +257,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://matanzasonthebay.com/theme-nights-events/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(239) 463-3838"
     },
@@ -273,7 +273,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thesanibelgrill.com/menus/happy-hour/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(239) 472-4453",
       "price_chip": "$3 DRAFTS"
@@ -282,7 +282,7 @@
       "category": "Drinks",
       "name": "Wahoo Willie's",
       "deal": "All-day happy hour: 3 for $10 Busch Light, $4.50 domestics, $6 wells and house wines",
-      "details": "The happy hour also lists $5 Lucky One blueberry lemonade seltzers.",
+      "details": "The menu also lists $8 Dobel margaritas (12 oz) and a separate Mon-Fri 2-5 PM happy hour with $5 premium wells.",
       "town": "Fort Myers Beach",
       "location": "645 Old San Carlos Blvd",
       "days": "",
@@ -290,7 +290,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://wahoowillies.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "239-233-8055"
     },
@@ -306,7 +306,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://yucatanbeachstand.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "239-333-4386"
     },
@@ -322,7 +322,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/eat-drink/jwb-grill/jwb-grill-happy-hour-menu",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/eat-drink/jwb-grill",
       "phone": ""
     },
@@ -330,7 +330,7 @@
       "category": "Food",
       "name": "Lah De Dah Beach Bar & Grill",
       "deal": "$9.95 tapas + $5 drafts, $6 wine, $7 wells, daily 5-8 PM",
-      "details": "Happy hour tapas include taco nachos, peel-and-eat shrimp, shrimp beach bread, patty melt, BBQ bacon burger, tuna poke and boneless wings; $5 Landshark, Ultra and Miller Lite drafts, $6 wine, $7 well drinks and Fins Up margaritas.",
+      "details": "The happy hour menu lists a $9.95 tapas menu with items such as taco nachos, peel-and-eat shrimp, shrimp beach bread, tuna poke and boneless wings; drinks are $5 Landshark, Ultra and Miller Lite drafts, $6 wine and $7 well drinks.",
       "town": "Fort Myers Beach",
       "location": "Margaritaville Beach Resort · 251 Crescent St",
       "days": "Daily",
@@ -338,7 +338,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/eat-drink/lah-de-dah-beach-bar-grill/lah-de-dah-happy-hour-menu",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "239-899-4001"
     },
@@ -354,7 +354,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lazyflamingo.com/fort-myers/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -370,7 +370,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lazyflamingo.com/sanibel-island/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -386,25 +386,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/eat-drink/license-to-chill-bar-grill/license-to-chill-bar-grill-happy-hour-menu",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
-    },
-    {
-      "category": "Food",
-      "name": "Lighthouse Waterfront Restaurant",
-      "deal": "\"Dolla Holla\" $7 bites in the lounge, daily 11 AM-5 PM",
-      "details": "Served in the Lighthouse Lounge only, with the purchase of a beverage; items include ahi tuna tacos, popcorn shrimp, fried calamari, chicken wings, stuffed clams and oysters Rockefeller at $7 each.",
-      "town": "Fort Myers",
-      "location": "Next to Port Sanibel Marina, before the Sanibel Causeway",
-      "days": "Daily",
-      "hours": "11 AM-5 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://lighthousewaterfrontrestaurant.com/dolla-holla/",
-      "checked": "2026-12-08",
-      "link": "",
-      "phone": "(239) 489-0770"
     },
     {
       "category": "Food",
@@ -417,8 +401,8 @@
       "hours": "3-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://matanzasonthebay.com/menus/happy-hour/",
-      "checked": "2026-12-08",
+      "source": "https://matanzasonthebay.com/happy-hour/",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(239) 463-3838"
     },
@@ -434,7 +418,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pinchersusa.com/menu/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "https://www.pinchersusa.com/san-carlos/",
       "phone": "239-415-8973"
     }
@@ -479,6 +463,10 @@
     {
       "name": "Sushi Sake (Fort Myers)",
       "note": "Location is 12901 McGregor Blvd, Fort Myers (sushisakemiami.com/sushi-sake-fort-myers/). last-known: Mon-Fri 3-5 PM half off house drinks, hot appetizers and Thai donuts (fortmyersbeach.org); location page shows no happy hour (2026-12-08)."
+    },
+    {
+      "name": "Lighthouse Waterfront Restaurant",
+      "note": "Moved from deals 2026-12-15: lighthousewaterfrontrestaurant.com/dolla-holla/ now shows the Dolla Holla menu only as an image (no readable prices, hours or terms); homepage lists happy hour 11 AM-5 PM with no prices. last-known: $7 bites in the Lighthouse Lounge with a beverage purchase, daily 11 AM-5 PM. Confirm current deal + find source."
     }
   ]
 }

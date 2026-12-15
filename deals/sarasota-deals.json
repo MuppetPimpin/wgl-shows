@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Siesta Key & Sarasota. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.scgov.net/government/breeze-transit/specialty-routes",
-      "checked": "2026-12-01",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mymanatee.org/media/docs/default-source/mcat-documents/mcat-route-documents/mcat-route-5_ami-trolley-brochure_10-2-2024.pdf",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cruisintikis.com/sarasota/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 253-5404"
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://shorethingtikicruises.com/dolphin-tour/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 347-0773"
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://siestakeyfuntours.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 229-8505"
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.oysterbar.net/daily-deals/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cafeonstarmands.com/happy-hour-menu/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 388-4415"
     },
@@ -126,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chart-house.com/location/chart-house-longboat-key-fl/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 383-5593"
     },
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.crabfinrestaurant.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 388-3964"
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.daiquirideck.com/menu/drink-menu",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -174,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.skob.com/specials",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 346-5443"
     },
@@ -190,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tjcarneys.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 480-9244"
     },
@@ -206,9 +206,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thefeastrestaurantami.com/the-feast-menus/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 778-5092"
+    },
+    {
+      "category": "Drinks",
+      "name": "The Hub Baja Grill",
+      "deal": "Happy hour: $8.50 Hub margaritas, $4 domestic drafts, $5 house wines, $6 well drinks",
+      "details": "Monday to Friday 3-6 PM, per the happy hour card on the Hub's menus page.",
+      "town": "Siesta Key",
+      "location": "5148 Ocean Blvd",
+      "days": "Mon-Fri",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://thehubsiestakey.com/menus/",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Drinks",
@@ -222,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lazylobsteroflongboat.com/food-menu",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 383-0440"
     },
@@ -238,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://content.tommybahama.com/content/dam/tommy/restaurants/sarasota/happyhour.pdf",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -254,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.oysterbar.net/daily-deals/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -270,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.oysterbar.net/daily-deals/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -286,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.oysterbar.net/daily-deals/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -302,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cafeonstarmands.com/happy-hour-menu/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 388-4415"
     },
@@ -318,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chart-house.com/location/chart-house-longboat-key-fl/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 383-5593"
     },
@@ -334,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.crabfinrestaurant.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 388-3964"
     },
@@ -350,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.skob.com/specials",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 346-5443"
     },
@@ -366,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tjcarneys.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 480-9244"
     },
@@ -382,7 +398,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lazylobsteroflongboat.com/food-menu",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(941) 383-0440"
     },
@@ -398,19 +414,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://content.tommybahama.com/content/dam/tommy/restaurants/sarasota/happyhour.pdf",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     }
   ],
   "pending": [
     {
-      "name": "The Hub Baja Grill (Siesta Key)",
-      "note": "last-known: Fiesta Hour Mon-Fri 11 AM-6 PM, $2 domestic drafts. Own menus page still shows happy hour only as an image (2026-12-08). Confirm current deal + find source."
-    },
-    {
       "name": "The Cottage (Siesta Key)",
-      "note": "last-known: Siesta Hour Mon-Fri 11 AM-6 PM. Own site could not be read (connection reset, 2026-12-08). Confirm current deal + find source."
+      "note": "last-known: Siesta Hour Mon-Fri 11 AM-6 PM. Own menu page loads no happy hour text (2026-12-15). Confirm current deal + find source."
     },
     {
       "name": "Gilligan's Island Bar & Grill (Siesta Key)",
@@ -422,19 +434,19 @@
     },
     {
       "name": "Sandbar / Beach House / Mar Vista (Chiseled Chef, AMI & Longboat)",
-      "note": "groupersandwich.com could not be read (connection reset, 2026-12-01 and 2026-12-08). Confirm current deal + find source."
+      "note": "groupersandwich.com could not be read (connection reset, 2026-12-01, 2026-12-08, 2026-12-15). Confirm current deal + find source."
     },
     {
       "name": "Hurricane Hanks (Holmes Beach)",
-      "note": "last-known: Tiki Time daily 2-4 PM, Retro Hour 10 PM-midnight (third-party page). Own site menu pages list no happy hour (2026-12-08). Confirm current deal + find source."
+      "note": "last-known: Tiki Time daily 2-4 PM, Retro Hour 10 PM-midnight (third-party page). Own site now redirects to a parked lander page (2026-12-15). Confirm current deal + find source."
     },
     {
       "name": "Crow's Nest (Venice)",
-      "note": "last-known: tavern happy hour 3-6 PM. Own site returned 403 (2026-12-08). Confirm current deal + find source."
+      "note": "last-known: tavern happy hour 3-6 PM. Own homepage readable but lists no happy hour (2026-12-15). Confirm current deal + find source."
     },
     {
       "name": "Sharky's on the Pier (Venice)",
-      "note": "last-known: happy hour 3-6 PM. Own site could not be read (2026-12-08). Confirm current deal + find source."
+      "note": "last-known: happy hour 3-6 PM. Own site could not be read (2026-12-08, 2026-12-15). Confirm current deal + find source."
     },
     {
       "name": "Mote SEA aquarium",
@@ -442,7 +454,7 @@
     },
     {
       "name": "Ventura's Italian Kitchen",
-      "note": "last-known: Longboat Key happy hour 3-5:30 PM. Own specials page lists only a Cortez Wednesday wine tasting; homepage mentions kids eat free on Longboat Key next to past-dated events (2026-12-08). Confirm location + deal."
+      "note": "last-known: Longboat Key happy hour 3-5:30 PM. Own specials page says specials are being updated (2026-12-15). Confirm location + deal."
     }
   ]
 }
