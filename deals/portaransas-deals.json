@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Port Aransas & Mustang Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "deals": [
     {
       "category": "Adventures",
@@ -14,14 +14,14 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fishermanswharfporta.com/boats/jetty-boat/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
     {
       "category": "Adventures",
       "name": "Mustang Island State Park",
-      "deal": "Kids 12 and under get in free; adults $7 daily entry",
+      "deal": "Kids 12 and under get in free; $7 daily entry ages 13 and up",
       "details": "The state park on Mustang Island has beach access, camping and paddling trails. Open daily 8 AM-5 PM per the park page.",
       "town": "Port Aransas",
       "location": "Mustang Island (SH 361)",
@@ -29,10 +29,58 @@
       "hours": "8 AM-5 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://tpwd.texas.gov/state-parks/mustang-island",
-      "checked": "2026-12-08",
+      "source": "https://tpwd.texas.gov/state-parks/mustang-island/fees-facilities/entrance-fees",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Patton Center for Marine Science Education",
+      "deal": "Free admission to the UT Marine Science Institute's visitor center, Tue-Sat 10 AM-4 PM",
+      "details": "The center at the University of Texas Marine Science Institute has marine science exhibits. It may close on university holidays.",
+      "town": "Port Aransas",
+      "location": "855 E Cotter Ave",
+      "days": "Tue-Sat",
+      "hours": "10 AM-4 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://utmsi.utexas.edu/visit/port-aransas/patton-center/",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Port Aransas Ferry",
+      "deal": "Free ferry ride for vehicles and pedestrians, 24 hours a day",
+      "details": "The ferry crossing typically takes less than 10 minutes and runs 24/7, weather permitting. Waits can run an hour or more at peak times.",
+      "town": "Port Aransas",
+      "location": "Port Aransas ferry landing",
+      "days": "Daily",
+      "hours": "24 hours",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.portaransas.org/plan/transportation/ferry/",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Port Aransas Museum",
+      "deal": "Free admission, Tue-Sat 11 AM-3 PM",
+      "details": "The museum covers Port Aransas history. Admission is free and donations are accepted.",
+      "town": "Port Aransas",
+      "location": "400 N Alister St at Brundrett",
+      "days": "Tue-Sat",
+      "hours": "11 AM-3 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://portaransasmuseum.org/visit-the-museum/",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": "(361) 749-3800"
     },
     {
       "category": "Adventures",
@@ -46,7 +94,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cityofportaransas.org/departments/parks-and-recreation/nature-preserve/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "UTMSI Wetlands Education Center",
+      "deal": "Free admission dawn to dusk; free guided wetland tours Tue and Thu at 9 AM",
+      "details": "Guided tours last about 45 minutes to an hour and meet at the tarpon statue in front of the Patton Center. Self-guided walks are open to the public.",
+      "town": "Port Aransas",
+      "location": "855 E Cotter Ave",
+      "days": "Daily (tours Tue & Thu)",
+      "hours": "Dawn-dusk; tours 9 AM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://utmsi.utexas.edu/visit/port-aransas/wetlands-education-center/",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -62,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.berniesporta.com/bernies-bar",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(361) 749-4440"
     },
@@ -78,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://castawaysporta.com/menu-drinks/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -86,15 +150,15 @@
       "category": "Drinks",
       "name": "Grumbles Seafood Co.",
       "deal": "$1 off draft beer and $3.50 well liquors, Mon-Fri 2-6 PM",
-      "details": "Weekday happy hour also lists appetizers such as bacon-wrapped shrimp ($12.99) and calamari ($13.99). The restaurant is closed Wednesdays.",
+      "details": "Weekday happy hour also lists appetizers such as bacon-wrapped shrimp ($12.99), Buffalo Blitz ($12.99) and calamari ($13.99).",
       "town": "Port Aransas",
       "location": "Port Aransas",
-      "days": "Mon-Fri (closed Wed)",
+      "days": "Mon-Fri",
       "hours": "2-6 PM",
       "valid_through": "",
       "featured": false,
       "source": "https://grumblesseafoodco.com/specials-menu/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -110,7 +174,39 @@
       "valid_through": "",
       "featured": false,
       "source": "https://castawaysporta.com/menu-drinks/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "HT Seafood Company (Padre Island)",
+      "deal": "$1 Gulf Coast oysters on Mondays",
+      "details": "Monday oyster special at the Padre Island location. The restaurant also lists happy hour specials Monday to Friday, 3 to 7 PM.",
+      "town": "North Padre Island",
+      "location": "14254 S Padre Island Dr, Corpus Christi",
+      "days": "Mon",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://htseafoodcompany.com/padre-location",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "HT Seafood Company (Padre Island)",
+      "deal": "Crab legs for $12 on Wednesdays",
+      "details": "Wednesday crab leg special at the Padre Island location.",
+      "town": "North Padre Island",
+      "location": "14254 S Padre Island Dr, Corpus Christi",
+      "days": "Wed",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://htseafoodcompany.com/padre-location",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -126,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kodysrestaurant.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "(361) 749-8226"
     },
@@ -142,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.portapizzeria.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "361-749-5226"
     }
@@ -150,35 +246,47 @@
   "pending": [
     {
       "name": "Bierhaus PortA",
-      "note": "Site links a 'Daily Specials & Happy Hour' page (bierhausporta.com/custom/page/specials) but it returns a not-found page; no terms on the homepage (checked 2026-12-01). Confirm terms."
+      "note": "Site links a 'Daily Specials & Happy Hour' page (bierhausporta.com/custom/page/specials) but it still fails to load; no terms on the homepage (checked 2026-12-15). Confirm terms."
     },
     {
       "name": "Bernie's Beach House (weeknight specials)",
-      "note": "Homepage says 'Drink Specials Monday, Tuesday, Wednesday Nights' and 'Free Pool All Day and Night Tuesdays' with no prices (checked 2026-12-01). Confirm terms."
+      "note": "Homepage says 'Drink Specials Monday, Tuesday, Wednesday Nights' and 'Free Pool All Day and Night Tuesdays' with no prices for the weeknight specials (checked 2026-12-15). Confirm terms."
     },
     {
       "name": "Kody's Restaurant (Prime Rib Thursdays)",
-      "note": "Homepage lists 'Prime Rib Thursdays 5 p.m.' and 'Fried Catfish Fridays' with no price or discount (checked 2026-12-01). Confirm terms."
+      "note": "Homepage lists 'Prime Rib Thursdays 5 p.m.' and 'Fried Catfish Fridays' with no price or discount (checked 2026-12-15). Confirm terms."
     },
     {
       "name": "Doc's Seafood & Steaks (North Padre Island)",
-      "note": "Visit Corpus Christi blog mentions rotating happy hour specials (margarita nights, wine-down Wednesdays); docsseafoodandsteaks.com menu shows no happy hour terms (checked 2026-12-01). Confirm terms."
+      "note": "Visit Corpus Christi lists rotating 'Daily Specials'; docsseafoodandsteaks.com homepage shows no specials or happy hour terms (checked 2026-12-15). Confirm terms."
     },
     {
-      "name": "Hometown Seafood Company (North Padre Island)",
-      "note": "Visit Corpus Christi blog lists happy hour Mon-Fri 3-7 PM; hometownseafoodcompany.com renders no readable text (checked 2026-12-01). Confirm terms."
+      "name": "HT Seafood Company (Padre Island) happy hour drinks",
+      "note": "htseafoodcompany.com/padre-location states 'Happy Hour Specials Mon-Fri 3p-7p'; drink prices are in a drink-menu PDF that could not be read (checked 2026-12-15). Confirm prices."
     },
     {
       "name": "Beach Bums Sports Bar",
-      "note": "A local blog mentions $2 Margarita Monday promos, sourced to Facebook; no business website found (checked 2026-12-01). Confirm terms."
+      "note": "A local blog mentions $2 Margarita Monday promos, sourced to Facebook; no business website found (checked 2026-12-01; not re-checked 2026-12-15). Confirm terms."
+    },
+    {
+      "name": "Ridley's (North Padre Island)",
+      "note": "The Bend Magazine says daily happy hour 2-5 PM; ridleysontheisland.com lists hours 7 AM-3 PM and no happy hour terms (checked 2026-12-15). Confirm terms."
+    },
+    {
+      "name": "Padre Island Burger Company (North Padre Island)",
+      "note": "padreislandburgercompany.com/dailyspecials says specials change regularly with no posted days or prices (checked 2026-12-15). Confirm terms."
+    },
+    {
+      "name": "Moby Dick's",
+      "note": "mobydicksporta.com mentions a happy hour and lunch specials with no terms; menu page failed to load (checked 2026-12-15). Confirm terms."
     },
     {
       "name": "Fins Grill & Icehouse / Tortuga's Saltwater Grill / Lelo's Island Bar",
-      "note": "Official sites return 403 to automated fetch (checked 2026-12-01). Check for happy hour pages."
+      "note": "No official site found for Fins or Tortuga's; lelosbar.com home and menu pages list no specials (checked 2026-12-15). Check for happy hour pages."
     },
     {
-      "name": "Shorty's Place / The Gaff / Stingrays / Woody's / Port A Brewing",
-      "note": "Sites are JavaScript-only, parked, or unreachable; no readable specials (checked 2026-12-01)."
+      "name": "Shorty's Place / Stingrays / Salty Dog / Treasure Island / Sip Yard / Roosevelt's / The Gaff / Woody's / Port A Brewing",
+      "note": "Sites read where available; none list happy hour or drink specials (checked 2026-12-15)."
     }
   ]
 }

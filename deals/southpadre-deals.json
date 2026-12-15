@@ -1,23 +1,7 @@
 {
   "_readme": "What's Good Local weekly deals feed for South Padre Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-15",
   "deals": [
-    {
-      "category": "Adventures",
-      "name": "Breakaway Cruises",
-      "deal": "Veterans and first responders $16.20 on the dolphin watch (adults $18); ages 0-2 free",
-      "details": "Military or first-responder ID required on site. Children 3-12 are $16.",
-      "town": "South Padre Island",
-      "location": "33384 State Park Rd. 100, South Padre Island, TX 78597",
-      "days": "",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://breakawaycruises.com/activities/dolphin-watch/",
-      "checked": "2026-12-08",
-      "link": "",
-      "phone": ""
-    },
     {
       "category": "Adventures",
       "name": "Osprey Cruises",
@@ -30,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ospreycruises.com/dolphin-watch-south-padre-island/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "956-943-6283"
     },
@@ -46,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ospreycruises.com/faq/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "956-943-6283"
     },
@@ -62,23 +46,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thc.texas.gov/state-historic-sites/port-isabel-lighthouse/plan-your-visit-port-isabel-lighthouse",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
     {
       "category": "Adventures",
       "name": "Sea Turtle, Inc.",
-      "deal": "$10 admission for seniors and military (adults $15), $5 children",
-      "details": "Sea turtle rescue and education center, open Tuesday through Sunday. Card payment only.",
+      "deal": "$10 admission for seniors (65+) and military (adults $15), $5 children 5-11",
+      "details": "Sea turtle rescue and education center, open Tuesday through Sunday; students 12-17 are $8. Card payment only.",
       "town": "South Padre Island",
       "location": "6617 Padre Blvd., South Padre Island, TX 78597",
       "days": "Tue-Sun",
       "hours": "10 AM-4 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://seaturtleinc.org/",
-      "checked": "2026-12-08",
+      "source": "https://seaturtleinc.org/visit/",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -94,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://southpadreislandadventures.com/bucket-list-package/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -110,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.palmsresortcafe.com/cafe",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": ""
     },
@@ -126,41 +110,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pelicanstation.co/specials/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "956-943-3344"
     },
     {
       "category": "Drinks",
-      "name": "LandShark Bar & Grill (Margaritaville Beach Resort)",
-      "deal": "$3 LandShark Lagers and $2 off signature cocktails and wine, Mon-Fri 4-6 PM",
-      "details": "Beach bar happy hour open to resort guests and the public.",
-      "town": "South Padre Island",
-      "location": "Margaritaville Beach Resort, South Padre Island",
-      "days": "Mon-Fri",
-      "hours": "4-6 PM",
+      "name": "Dirty Al's Pelican Station",
+      "deal": "Daily drink specials: $5 Bloody Marys and mimosas Sun, $4 margaritas Mon, $7 martinis Tue, half-price wine bottles Wed, $4 wells Thu",
+      "details": "Day-of-the-week drink specials at the Port Isabel waterfront restaurant; none are listed for Friday or Saturday.",
+      "town": "Port Isabel",
+      "location": "201 S. Garcia St., Port Isabel, TX 78578",
+      "days": "Sun-Thu",
+      "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-south-padre-island/local-guide/events-calendar/its-5-oclock-somewhere-happy-hour",
-      "checked": "2026-12-08",
+      "source": "https://pelicanstation.co/specials/",
+      "checked": "2026-12-15",
       "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Drinks",
-      "name": "LandShark Bar & Grill (Margaritaville Beach Resort)",
-      "deal": "Late-night $3 LandShark Lagers, $3 off martinis, $2 off drafts, cocktails and wine, Fri-Sat 10 PM-midnight",
-      "details": "Weekend late-night drink specials at the resort's beach bar.",
-      "town": "South Padre Island",
-      "location": "Margaritaville Beach Resort, South Padre Island",
-      "days": "Fri-Sat",
-      "hours": "10 PM-12 AM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-south-padre-island/local-guide/events-calendar/landshark-late-night-happy-hour",
-      "checked": "2026-12-08",
-      "link": "",
-      "phone": ""
+      "phone": "956-943-3344"
     },
     {
       "category": "Drinks",
@@ -174,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://senordonkey.com/specials/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "956-761-4843"
     },
@@ -190,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://blackbeardsspi.com/menu/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "956-761-2962"
     },
@@ -206,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://daddysrestaurant.com/specials/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "956-761-1975"
     },
@@ -222,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://daddysrestaurant.com/specials/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "956-761-1975"
     },
@@ -238,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pelicanstation.co/specials/",
-      "checked": "2026-12-01",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "956-943-3344"
     },
@@ -254,23 +222,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.gulfseafoodmarket.com/specials/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "956-943-4501"
     },
     {
       "category": "Food",
       "name": "Señor Donkey",
-      "deal": "$9.99 weekday lunch specials, 11 AM-4 PM",
-      "details": "Daily plates include enchiladas on Monday, crunchy tacos on Tuesday and chalupas on Wednesday.",
+      "deal": "$9.99 daily lunch specials, 11 AM-4 PM",
+      "details": "The specials page lists the lunch special Monday to Sunday, with plates such as enchiladas on Monday, crunchy tacos on Tuesday and chalupas on Wednesday.",
       "town": "South Padre Island",
       "location": "4215 Padre Blvd., South Padre Island, TX 78597",
-      "days": "Mon-Fri",
+      "days": "Daily",
       "hours": "11 AM-4 PM",
       "valid_through": "",
       "featured": false,
       "source": "https://senordonkey.com/specials/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "link": "",
       "phone": "956-761-4843"
     }
@@ -278,31 +246,43 @@
   "pending": [
     {
       "name": "Daddy's Seafood Market & Cajun Kitchen",
-      "note": "Specials page lists a Mon-Fri 3-6 PM happy hour (house margaritas, wells, house wine, domestic beers, etc.) but no prices (checked 2026-12-01). Confirm terms."
+      "note": "Specials page lists a Mon-Fri 3-6 PM happy hour (house margaritas, wells, house wine, domestic beers, etc.) but still no prices (checked 2026-12-15). Confirm terms."
     },
     {
-      "name": "Dirty Al's Pelican Station",
-      "note": "Also posts daily drink specials ($5 Bloody Marys/mimosas Sun, $4 margaritas Mon, $7 martinis Tue, half-price wine bottles Wed, $4 wells Thu) at https://pelicanstation.co/specials/; not listed because of the 2-per-business cap (checked 2026-12-01)."
+      "name": "LandShark Bar & Grill (Margaritaville Beach Resort)",
+      "note": "Mon-Fri 4-6 PM happy hour ($3 LandShark Lagers, $2 off signature cocktails and wine) and Fri-Sat 10 PM-midnight late-night happy hour were sourced to resort events-calendar pages that list them as running June 3 to Oct 30/31, 2024; the restaurant page lists no current happy hour. Pulled from deals (checked 2026-12-15). Confirm a current posting."
     },
     {
       "name": "White Sands Bar & Grill (Port Isabel)",
-      "note": "wsbargrill.com/happy-hour mentions daily happy hour specials but gives no terms; /specials has an undated 'monthly special' seafood boil with two pints for $17.99 (checked 2026-12-01). Confirm current month and terms."
+      "note": "wsbargrill.com/happy-hour mentions daily happy hour specials but gives no terms; /specials has an undated 'monthly special' seafood boil with two pints for $17.99. Site could not be fetched this week (checked 2026-12-15). Confirm current month and terms."
     },
     {
       "name": "Josephine's Kitchen",
-      "note": "Daily lunch specials listed by day at https://josephineskitchenspi.com/specials/ but no prices (checked 2026-12-01). Confirm terms."
+      "note": "Daily lunch specials listed by day at https://josephineskitchenspi.com/specials/ but no prices (checked 2026-12-15). Confirm terms."
     },
     {
       "name": "Dirty Al's (South Padre Island)",
-      "note": "https://dirtyalspi.com/specials shows large margaritas $8 and shrimp pachanga $8.99 with no days or hours (checked 2026-12-01). Confirm terms."
+      "note": "https://dirtyalspi.com/specials shows large margaritas $8 and shrimp pachanga $8.99 with no days or hours (checked 2026-12-15). Confirm terms."
     },
     {
       "name": "Salty Rim Bar & Grill (Margaritaville)",
-      "note": "Happy hour Mon-Fri 4-6 PM and mid-day specials are limited to resort and day-pass guests; left out (checked 2026-12-01)."
+      "note": "Happy hour and mid-day specials are limited to resort and day-pass guests, and the event pages are dated 2024; left out (checked 2026-12-15)."
     },
     {
       "name": "Padre Island Brewing Co.",
-      "note": "Reviews mention happy hour specials, but pibrewingcompany.com pages had no readable deal text (checked 2026-12-01). Confirm terms."
+      "note": "Reviews mention happy hour specials, but pibrewingcompany.com redirects in a loop and had no readable deal text (checked 2026-12-15). Confirm terms."
+    },
+    {
+      "name": "Bar Louie (South Padre Island)",
+      "note": "Location page (https://locations.barlouie.com/tx/south-padre-island/365) says happy hour times vary by location and gives no terms (checked 2026-12-15). Confirm with the location."
+    },
+    {
+      "name": "Laguna BOB",
+      "note": "Visitor bureau blog mentions half-price wings on Mondays; no business page found to confirm (checked 2026-12-15)."
+    },
+    {
+      "name": "Breakaway Cruises (veteran/first-responder dolphin watch price)",
+      "note": "Last week listed $16.20; a cached copy of the dolphin-watch page (dated 2026-11-19) shows $14.40 with ID. Live page not confirmed 2026-12-15. Confirm the current price on https://breakawaycruises.com/activities/dolphin-watch/ before listing."
     }
   ]
 }
