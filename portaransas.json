@@ -1,19 +1,18 @@
 {
   "_readme": "What's Good Local weekly show feed for Port Aransas & Mustang Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "shows": [
     {
       "kind": "free",
-      "band": "Coastal Winds and Harmonie CCTX",
-      "venue": "Port Aransas High School Auditorium",
+      "band": "Austin Forrest",
+      "venue": "Cinnamon Shore",
       "town": "Port Aransas",
-      "when": "Sun Dec 13 · 4:30 PM",
-      "start": "2026-12-13T16:30",
-      "end": "2026-12-13T19:30",
-      "source": "https://allevents.in/port-aransas/concert-home-alone-for-the-holidays/200031245384201",
-      "tag": "Home Alone for the Holidays",
-      "details": "Holiday concert. Free admission.",
-      "free": true
+      "when": "Thu Dec 31 · 7 PM",
+      "start": "2026-12-31T19:00",
+      "end": "2026-12-31T22:00",
+      "source": "https://www.cinnamonshore.com/events/new-year-s-eve/114",
+      "tag": "New Year's Eve",
+      "details": "Beach bonfire and glow party at the water's edge on Cinnamon Shore beach."
     }
   ]
 }

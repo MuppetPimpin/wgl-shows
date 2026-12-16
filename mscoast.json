@@ -1,33 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Mississippi Gulf Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Shades of Wisteria",
-      "venue": "Mary C. O'Keefe Cultural Arts Center",
-      "town": "Ocean Springs",
-      "when": "Fri Dec 11 · 5 PM",
-      "start": "2026-12-11T17:00",
-      "end": "2026-12-11T20:00",
-      "address": "1600 Government St, Ocean Springs, MS 39564",
-      "source": "https://happeningnext.com/event/krampus-night-market-eid3a0dlpgg9p",
-      "tag": "Krampus Night Market",
-      "details": "Free, family-friendly event.",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Nirvani",
-      "venue": "The Sanctuary",
-      "town": "Biloxi",
-      "when": "Fri Dec 11 · 6 PM",
-      "start": "2026-12-11T18:00",
-      "end": "2026-12-11T21:00",
-      "address": "156 Camellia St, Biloxi, MS 39531",
-      "source": "https://allevents.in/biloxi/nirvani-a-nirvana-tribute-experience/200030468635022",
-      "tag": "Nirvana tribute"
-    },
     {
       "kind": "free",
       "band": "Cooper Cross",
@@ -42,16 +16,27 @@
     },
     {
       "kind": "concert",
-      "band": "MTA JayWhite",
-      "with": "Young Shundo, Lil Bo Da Menace, Wally Bang",
-      "venue": "Club Thirty IV (Club 34)",
-      "town": "Gulfport",
-      "when": "Thu Dec 17 · 10 PM",
-      "start": "2026-12-17T22:00",
-      "end": "2026-12-18T01:00",
-      "address": "1925 34th St, Gulfport, MS",
-      "source": "https://allevents.in/gulfport/mta-jaywhite-overdue-concert-live-at-club-34-thursday-december-17/100002005669478401",
-      "details": "Presale $20 GA, $30 VIP; $25 and $35 at the door."
+      "band": "Billy Miller & The Soul Savants",
+      "venue": "Ground Zero Blues Club",
+      "town": "Biloxi",
+      "when": "Thu Dec 17 · 7 PM",
+      "start": "2026-12-17T19:00",
+      "end": "2026-12-17T21:00",
+      "address": "814 Howard Ave, Biloxi, MS 39530",
+      "source": "https://happeningnext.com/event/billy-miller-andamp-the-soul-savants-eid3fk96snnae",
+      "details": "Tickets from about $12. Under 18 must be with a parent."
+    },
+    {
+      "kind": "concert",
+      "band": "John Hart Project",
+      "venue": "Ground Zero Blues Club",
+      "town": "Biloxi",
+      "when": "Fri Dec 18 · 7 PM",
+      "start": "2026-12-18T19:00",
+      "end": "2026-12-18T21:00",
+      "address": "814 Howard Ave, Biloxi, MS 39530",
+      "source": "https://happeningnext.com/event/john-hart-project-eid3fka89fnwh",
+      "details": "Tickets from about $17. Under 18 must be with a parent."
     },
     {
       "kind": "free",
@@ -80,28 +65,16 @@
       "details": "Doors 6 PM, show 7 PM."
     },
     {
-      "kind": "free",
-      "band": "Southbound 55",
-      "venue": "Hinge Cocktail Lounge (Pearl Hotel)",
-      "town": "Bay St. Louis",
-      "when": "Sat Dec 19 · 8 PM",
-      "start": "2026-12-19T20:00",
-      "end": "2026-12-19T23:00",
-      "address": "104 N Beach Blvd, Bay St. Louis, MS 39520",
-      "source": "https://happeningnext.com/event/annual-ugly-sweater-party-at-hinge-cocktail-lounge-eid3a0eenmxms",
-      "tag": "Ugly Sweater Party"
-    },
-    {
       "kind": "concert",
-      "band": "Cookiewu",
-      "with": "Storage 24, Not My Time, Transient, Scream Out Loud, Them Guys, Love The Hate",
+      "band": "Storage 24",
+      "with": "Rise The Phoenix, Not My Time, Transient, Scream Out Loud, Them Guys, Love The Hate, NVSN",
       "venue": "The Sanctuary",
       "town": "Biloxi",
       "when": "Sun Dec 20 · 1 PM",
       "start": "2026-12-20T13:00",
       "end": "2026-12-20T16:00",
       "address": "156 Camellia St, Biloxi, MS 39531",
-      "source": "https://allevents.in/biloxi/rock-the-halls-for-mississippi-santa/200030637399808",
+      "source": "https://happeningnext.com/event/rock-the-halls-for-mississippi-santa-eid3a0e21erss",
       "tag": "Rock the Halls for Mississippi Santa",
       "details": "Benefit for Mississippi Santa."
     },
@@ -116,6 +89,66 @@
       "end": "2026-12-26T23:00",
       "address": "1210 Government St, Ocean Springs, MS 39564",
       "source": "https://happeningnext.com/event/the-tengu-warriors-invade-the-grocery-eid3a0ecc4whw"
+    },
+    {
+      "kind": "free",
+      "band": "Patrick Bowen",
+      "venue": "Hinge Cocktail Lounge (Pearl Hotel)",
+      "town": "Bay St. Louis",
+      "when": "Sat Dec 26 · 8 PM",
+      "start": "2026-12-26T20:00",
+      "end": "2026-12-26T23:00",
+      "address": "104 N Beach Blvd, Bay St. Louis, MS 39520",
+      "source": "https://happeningnext.com/event/live-music-featuring-patrick-bowen-eid3a0e98wbl3"
+    },
+    {
+      "kind": "concert",
+      "band": "The Chitlins & The Shaelyn Band",
+      "venue": "Ground Zero Blues Club",
+      "town": "Biloxi",
+      "when": "Thu Dec 31 · 8:30 PM",
+      "start": "2026-12-31T20:30",
+      "end": "2026-12-31T23:30",
+      "address": "814 Howard Ave, Biloxi, MS 39530",
+      "source": "https://happeningnext.com/event/2027-nye-party-featuring-the-chitlins-andamp-the-shaelyn-band-eid3a0e9icq2c",
+      "tag": "New Year's Eve"
+    },
+    {
+      "kind": "concert",
+      "band": "Titus Gillard Band",
+      "venue": "The Markham Hotel",
+      "town": "Gulfport",
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T01:00",
+      "address": "2301 14th St, Gulfport, MS 39501",
+      "source": "https://allevents.in/gulfport/new-years-eve-2027-at-the-markham-hotel/100002001940041555",
+      "tag": "New Year's Eve",
+      "details": "General admission $75, reserved seating $125."
+    },
+    {
+      "kind": "free",
+      "band": "Rollin' in the Hay",
+      "venue": "The Government Street Grocery",
+      "town": "Ocean Springs",
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T00:00",
+      "address": "1210 Government St, Ocean Springs, MS 39564",
+      "source": "https://happeningnext.com/event/new-year%E2%80%99s-eve-w-rollin-in-the-hay-eid3a0effoatb",
+      "tag": "New Year's Eve"
+    },
+    {
+      "kind": "concert",
+      "band": "Jonathon \"Boogie\" Long",
+      "venue": "Ground Zero Blues Club",
+      "town": "Biloxi",
+      "when": "Sat Jan 2 · 7 PM",
+      "start": "2027-01-02T19:00",
+      "end": "2027-01-02T21:00",
+      "address": "814 Howard Ave, Biloxi, MS 39530",
+      "source": "https://happeningnext.com/event/jonathon-andquotboogieandquot-long-eid3fk98hcklf",
+      "details": "Tickets from about $22. Under 18 must be with a parent."
     }
   ]
 }
