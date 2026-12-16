@@ -1,31 +1,31 @@
 {
   "_readme": "What's Good Local casino events feed. Written by the weekly scheduled task; see casinos/CLAUDE.md in github.com/MuppetPimpin/wgl-shows.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "events": [
     {
-      "casino": "beau-rivage",
+      "casino": "boomtown",
       "kind": "Concert",
-      "event": "An Acoustic Christmas with Chris Young",
-      "venue": "Beau Rivage Theatre",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "time": "8 PM",
-      "start": "2026-12-11T20:00",
+      "event": "1 Accord",
+      "venue": "Main Stage",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-19",
+      "time": "7 PM",
+      "start": "2026-12-18T19:00",
       "cost": "",
-      "featured": true,
-      "blurb": "",
-      "tickets": "https://www.ticketmaster.com/an-acoustic-christmas-with-chris-young-biloxi-mississippi-12-11-2026/event/1B0064E9C482D2ED",
-      "source": "https://www.livenation.com/venue/KovZpZAdI16A/beau-rivage-theatre-events"
+      "featured": false,
+      "blurb": "Live music on the casino floor main stage, Dec. 18 and 19, 7 PM to 11 PM.",
+      "tickets": "",
+      "source": "https://www.boomtownbiloxi.com/entertainment"
     },
     {
       "casino": "hard-rock",
       "kind": "Promotion",
       "event": "$500K Rockin Sweepstakes Drawing",
       "venue": "Gifts & Promotions Lobby Booth",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
       "time": "4 PM",
-      "start": "2026-12-12T16:00",
+      "start": "2026-12-19T16:00",
       "cost": "",
       "featured": false,
       "blurb": "Drawings run 4 PM to 11 PM, with 100 winners per draw of up to $1,000 in Xtra Credit.",
@@ -33,34 +33,49 @@
       "source": "https://www.hrhcbiloxi.com/promotions.aspx"
     },
     {
-      "casino": "wind-creek-atmore",
-      "kind": "Promotion",
-      "event": "Merry Mayhem",
-      "venue": "Wind Creek Atmore",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
+      "casino": "boomtown",
+      "kind": "Concert",
+      "event": "New Direction",
+      "venue": "Main Stage",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-26",
       "time": "7 PM",
-      "start": "2026-12-12T19:00",
+      "start": "2026-12-25T19:00",
       "cost": "",
       "featured": false,
-      "blurb": "Electronic drawings from 7 PM to 9 PM for a share of $20,000 in free play and cash; the first entry is free with a Wind Creek Rewards account.",
+      "blurb": "Live music on the casino floor main stage, Dec. 25 and 26, 7 PM to 11 PM.",
       "tickets": "",
-      "source": "https://windcreek.com/atmore/promotions/2026/december/merry-mayhem"
+      "source": "https://www.boomtownbiloxi.com/entertainment"
     },
     {
-      "casino": "ip",
-      "kind": "Show",
-      "event": "Brandon Bennett: Elvis My Way Christmas",
-      "venue": "Studio A",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "time": "8 PM",
-      "start": "2026-12-12T20:00",
+      "casino": "boomtown",
+      "kind": "Promotion",
+      "event": "Sit & Win Finale",
+      "venue": "Boomtown Biloxi",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "time": "",
+      "start": "",
       "cost": "",
       "featured": false,
-      "blurb": "",
-      "tickets": "https://www.ticketmaster.com/brandon-bennett-elvis-my-way-christmas-biloxi-mississippi-12-12-2026/event/1B0064F5AAE196C5",
-      "source": "https://www.livenation.com/venue/KovZpaK6Ge/ip-casino-resort-and-spa-events"
+      "blurb": "The top 50 share $10,000 in PENN Slot Play; earn 100 points on promotion day to play one round.",
+      "tickets": "",
+      "source": "https://www.boomtownbiloxi.com/casino/promotions"
+    },
+    {
+      "casino": "golden-nugget",
+      "kind": "Promotion",
+      "event": "Moonlit Magic Drawing",
+      "venue": "Golden Nugget Biloxi",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "time": "7 PM",
+      "start": "2026-12-26T19:00",
+      "cost": "",
+      "featured": false,
+      "blurb": "Drawings run 7 PM to 10 PM for up to $5,000 in free play and a $10,000 cash grand prize; entries are earned with tier credits from Dec. 1.",
+      "tickets": "",
+      "source": "https://www.goldennugget.com/biloxi/casino/promotions-events/moonlitmagicdrawingseries/"
     },
     {
       "casino": "hard-rock",
@@ -73,8 +88,8 @@
       "start": "2026-12-31T21:00",
       "cost": "$50",
       "featured": true,
-      "blurb": "Doors open at 9 PM, with DJ San-D at Roadhouse 777; 21 and older.",
-      "tickets": "https://www.ticketmaster.com/event/1B00656E92E565D4",
+      "blurb": "Doors open at 9 PM; 21 and older.",
+      "tickets": "https://www.ticketmaster.com/new-years-eve-party-2027-biloxi-mississippi-12-31-2026/event/1B00656E92E565D4",
       "source": "https://www.hrhcbiloxi.com/calendar-of-events.aspx?date=12/31/2026&display=event&eventid=2465660"
     },
     {
@@ -106,6 +121,21 @@
       "blurb": "",
       "tickets": "https://www.ticketmaster.com/the-molly-ringwalds-biloxi-mississippi-12-31-2026/event/1B006522E3CC0A17",
       "source": "https://www.livenation.com/venue/KovZpZAdI16A/beau-rivage-theatre-events"
+    },
+    {
+      "casino": "boomtown",
+      "kind": "Promotion",
+      "event": "Countdown Drawings Finale",
+      "venue": "Boomtown Biloxi",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "11 PM",
+      "start": "2026-12-31T23:00",
+      "cost": "",
+      "featured": false,
+      "blurb": "Drawings every 15 minutes for up to $1,000 in PENN Slot Play per winner.",
+      "tickets": "",
+      "source": "https://www.boomtownbiloxi.com/casino/promotions"
     },
     {
       "casino": "hard-rock",
@@ -153,6 +183,21 @@
       "source": "https://windcreek.com/atmore/promotions/2026/december/spinnin-7s-in-2027"
     },
     {
+      "casino": "golden-nugget",
+      "kind": "Promotion",
+      "event": "Moonlit Magic Drawing",
+      "venue": "Golden Nugget Biloxi",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "time": "7 PM",
+      "start": "2027-01-02T19:00",
+      "cost": "",
+      "featured": false,
+      "blurb": "Drawings run 7 PM to 10 PM for up to $5,000 in free play and a $10,000 cash grand prize.",
+      "tickets": "",
+      "source": "https://www.goldennugget.com/biloxi/casino/promotions-events/moonlitmagicdrawingseries/"
+    },
+    {
       "casino": "hard-rock",
       "kind": "Concert",
       "event": "Pam Tillis & Lorrie Morgan: The Grits and Glamour Tour",
@@ -163,7 +208,7 @@
       "start": "2027-01-15T20:00",
       "cost": "",
       "featured": false,
-      "blurb": "",
+      "blurb": "Doors open at 6:30 PM.",
       "tickets": "https://www.ticketmaster.com/lorrie-morgan-pam-tillis-biloxi-mississippi-01-15-2027/event/1B00652A91D38109",
       "source": "https://www.hrhcbiloxi.com/calendar-of-events.aspx?date=1/15/2027&display=event&eventid=2445885"
     },
@@ -198,6 +243,21 @@
       "source": "https://www.livenation.com/venue/KovZpaK6Ge/ip-casino-resort-and-spa-events"
     },
     {
+      "casino": "golden-nugget",
+      "kind": "Promotion",
+      "event": "Bright Beginnings Drawing",
+      "venue": "Golden Nugget Biloxi",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "time": "7 PM",
+      "start": "2027-01-16T19:00",
+      "cost": "",
+      "featured": false,
+      "blurb": "Drawings run 7 PM to 10 PM, with 30 winners of up to $2,000 in free play and a $5,000 free play grand prize; entries are earned with tier credits from Jan. 1.",
+      "tickets": "",
+      "source": "https://www.goldennugget.com/biloxi/casino/promotions-events/bright_beginnings_drawing/"
+    },
+    {
       "casino": "ip",
       "kind": "Comedy",
       "event": "Donnell Rawlings",
@@ -219,11 +279,11 @@
       "venue": "Center Bar",
       "start_date": "2027-01-16",
       "end_date": "2027-01-16",
-      "time": "8 PM",
-      "start": "2027-01-16T20:00",
+      "time": "9 PM",
+      "start": "2027-01-16T21:00",
       "cost": "",
       "featured": false,
-      "blurb": "Live music at the Center Bar on the casino floor, 8 PM to midnight.",
+      "blurb": "Live music at the Center Bar on the casino floor, 9 PM to 1 AM.",
       "tickets": "",
       "source": "https://windcreek.com/atmore/entertainment/live-entertainment"
     },
@@ -300,7 +360,7 @@
       "featured": false,
       "blurb": "",
       "tickets": "https://www.ticketmaster.com/vicki-lawrence-mama-biloxi-mississippi-02-05-2027/event/1B00654FDFC47839",
-      "source": "https://www.hrhcbiloxi.com/calendar-of-events.aspx?date=2/5/2027&display=event&eventid=2601154"
+      "source": "https://www.ticketmaster.com/hard-rock-live-billets-biloxi/venue/222146"
     },
     {
       "casino": "beau-rivage",
@@ -318,6 +378,21 @@
       "source": "https://www.livenation.com/venue/KovZpZAdI16A/beau-rivage-theatre-events"
     },
     {
+      "casino": "golden-nugget",
+      "kind": "Promotion",
+      "event": "Jester Jubilee Wheel Drawings",
+      "venue": "Golden Nugget Biloxi",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "time": "7 PM",
+      "start": "2027-02-06T19:00",
+      "cost": "",
+      "featured": false,
+      "blurb": "Wheel spins run 7 PM to 10 PM for up to $3,000 in free play; entries are earned with tier credits from Feb. 1.",
+      "tickets": "",
+      "source": "https://www.goldennugget.com/biloxi/casino/promotions-events/jester_jubilee_wheel_drawings/"
+    },
+    {
       "casino": "hard-rock",
       "kind": "Show",
       "event": "World Turning: A Tribute to Fleetwood Mac",
@@ -330,7 +405,7 @@
       "featured": false,
       "blurb": "",
       "tickets": "https://www.ticketmaster.com/world-turning-a-tribute-to-fleetwood-biloxi-mississippi-02-19-2027/event/1B006578E1701DD1",
-      "source": "https://www.livenation.com/venue/KovZpZA6taaA/hard-rock-live-biloxi-events"
+      "source": "https://www.ticketmaster.com/hard-rock-live-billets-biloxi/venue/222146"
     },
     {
       "casino": "ip",
@@ -405,6 +480,36 @@
       "featured": false,
       "blurb": "",
       "tickets": "https://www.ticketmaster.com/hairball-biloxi-mississippi-03-06-2027/event/1B006555A9DE10B1",
+      "source": "https://www.livenation.com/venue/KovZpaK6Ge/ip-casino-resort-and-spa-events"
+    },
+    {
+      "casino": "beau-rivage",
+      "kind": "Concert",
+      "event": "Kem",
+      "venue": "Beau Rivage Theatre",
+      "start_date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "time": "8 PM",
+      "start": "2027-03-12T20:00",
+      "cost": "",
+      "featured": true,
+      "blurb": "",
+      "tickets": "https://www.ticketmaster.com/kem-biloxi-mississippi-03-12-2027/event/1B00654FF29FBA10",
+      "source": "https://www.livenation.com/venue/KovZpZAdI16A/beau-rivage-theatre-events"
+    },
+    {
+      "casino": "ip",
+      "kind": "Concert",
+      "event": "Little River Band",
+      "venue": "Studio A",
+      "start_date": "2027-03-13",
+      "end_date": "2027-03-13",
+      "time": "8 PM",
+      "start": "2027-03-13T20:00",
+      "cost": "",
+      "featured": false,
+      "blurb": "",
+      "tickets": "https://www.ticketmaster.com/little-river-band-biloxi-mississippi-03-13-2027/event/1B006573CEFF9B74",
       "source": "https://www.livenation.com/venue/KovZpaK6Ge/ip-casino-resort-and-spa-events"
     }
   ]
