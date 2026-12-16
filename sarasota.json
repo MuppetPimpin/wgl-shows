@@ -1,77 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Siesta Key & Sarasota. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Little Giants",
-      "venue": "Siesta Key Oyster Bar",
-      "town": "Siesta Key",
-      "when": "Thu Dec 10 · 7 PM",
-      "start": "2026-12-10T19:00",
-      "end": "2026-12-10T23:00",
-      "address": "5238 Ocean Blvd, Siesta Key, FL 34242",
-      "source": "https://www.skob.com/component/rseventspro/event/3771-little-giants-7-11-pm?Itemid=101"
-    },
-    {
-      "kind": "free",
-      "band": "Eric Von",
-      "venue": "Freckled Fin Irish Pub",
-      "town": "Holmes Beach",
-      "when": "Thu Dec 10 · 7:30 PM",
-      "start": "2026-12-10T19:30",
-      "end": "2026-12-10T23:30",
-      "address": "5337 Gulf Dr, Holmes Beach, FL 34217",
-      "source": "https://annamariaislandchamber.org/event/eric-von-7/2026-12-10/",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Latitude 26",
-      "venue": "Sharky's on the Pier",
-      "town": "Venice",
-      "when": "Fri Dec 11 · 6 PM",
-      "start": "2026-12-11T18:00",
-      "end": "2026-12-11T22:00",
-      "address": "1600 Harbor Dr S, Venice, FL 34285",
-      "source": "https://www.sharkysonthepier.com/live-music/event/4566-latitude-26"
-    },
-    {
-      "kind": "free",
-      "band": "Dave Turner Project",
-      "venue": "Siesta Key Oyster Bar",
-      "town": "Siesta Key",
-      "when": "Sat Dec 12 · 8 PM",
-      "start": "2026-12-12T20:00",
-      "end": "2026-12-13T00:00",
-      "address": "5238 Ocean Blvd, Siesta Key, FL 34242",
-      "source": "https://www.skob.com/component/rseventspro/event/3777-dave-turner-project-8pm-12am?Itemid=101"
-    },
-    {
-      "kind": "free",
-      "band": "Saint Tone",
-      "venue": "Freckled Fin Irish Pub",
-      "town": "Holmes Beach",
-      "when": "Sun Dec 13 · 7 PM",
-      "start": "2026-12-13T19:00",
-      "end": "2026-12-13T23:00",
-      "address": "5337 Gulf Dr, Holmes Beach, FL 34217",
-      "source": "https://annamariaislandchamber.org/event/saint-tone-solo-2/2026-12-13/",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Bill Dundas",
-      "venue": "Harry's Grill",
-      "town": "Anna Maria",
-      "when": "Tue Dec 15 · 3 PM",
-      "start": "2026-12-15T15:00",
-      "end": "2026-12-15T17:00",
-      "address": "9903 Gulf Dr, Anna Maria, FL 34216",
-      "source": "https://annamariaislandchamber.org/event/acoustic-favorites-bill-dundas/2026-12-15/",
-      "tag": "Tuesday happy hour acoustic set",
-      "free": true
-    },
     {
       "kind": "free",
       "band": "Northstar",
@@ -81,18 +11,40 @@
       "start": "2026-12-16T19:00",
       "end": "2026-12-16T23:00",
       "address": "5238 Ocean Blvd, Siesta Key, FL 34242",
-      "source": "https://www.skob.com/component/rseventspro/event/3784-northstar-7-11-pm?Itemid=101"
+      "source": "https://srqweekly.com/live-music/"
     },
     {
       "kind": "free",
-      "band": "Dead Set Florida",
-      "venue": "Gilligan's Island Bar & Grill",
+      "band": "Nathaniel Lee White",
+      "venue": "Daiquiri Deck St. Armands",
+      "town": "St. Armands",
+      "when": "Thu Dec 17 · 4 PM",
+      "start": "2026-12-17T16:00",
+      "end": "2026-12-17T19:00",
+      "address": "325 John Ringling Blvd, Sarasota, FL 34236",
+      "source": "https://daiquirideckannamaria.com/locations/st-armands"
+    },
+    {
+      "kind": "free",
+      "band": "UNDR8ED Band",
+      "venue": "Sniki Tiki at Captain Curt's",
       "town": "Siesta Key",
       "when": "Fri Dec 18 · 6 PM",
       "start": "2026-12-18T18:00",
       "end": "2026-12-18T21:00",
-      "address": "5253 Ocean Blvd, Siesta Key, FL 34242",
-      "source": "https://gotonight.com/venues/venue/?id=58"
+      "address": "1200 Old Stickney Point Rd, Sarasota, FL 34242",
+      "source": "https://www.captaincurts.com/events-entertainment/events-calendar/"
+    },
+    {
+      "kind": "free",
+      "band": "Chris Connolly Band",
+      "venue": "Siesta Key Oyster Bar",
+      "town": "Siesta Key",
+      "when": "Fri Dec 18 · 8 PM",
+      "start": "2026-12-18T20:00",
+      "end": "2026-12-18T23:00",
+      "address": "5238 Ocean Blvd, Siesta Key, FL 34242",
+      "source": "https://srqweekly.com/live-music/"
     },
     {
       "kind": "free",
@@ -108,6 +60,17 @@
     },
     {
       "kind": "free",
+      "band": "Scrub Jays",
+      "venue": "Daiquiri Deck Siesta Key Village",
+      "town": "Siesta Key",
+      "when": "Sun Dec 20 · 3 PM",
+      "start": "2026-12-20T15:00",
+      "end": "2026-12-20T18:00",
+      "address": "5250 Ocean Blvd, Sarasota, FL 34242",
+      "source": "https://daiquirideckannamaria.com/locations/siesta-key-village"
+    },
+    {
+      "kind": "free",
       "band": "Trinidudes",
       "venue": "Sharky's on the Pier",
       "town": "Venice",
@@ -116,17 +79,6 @@
       "end": "2026-12-20T21:00",
       "address": "1600 Harbor Dr S, Venice, FL 34285",
       "source": "https://www.sharkysonthepier.com/live-music/event/4589-trinidudes"
-    },
-    {
-      "kind": "free",
-      "band": "Al Donadi",
-      "venue": "Siesta Key Oyster Bar",
-      "town": "Siesta Key",
-      "when": "Mon Dec 21 · 7 PM",
-      "start": "2026-12-21T19:00",
-      "end": "2026-12-21T23:00",
-      "address": "5238 Ocean Blvd, Siesta Key, FL 34242",
-      "source": "https://www.skob.com/component/rseventspro/event/3797-al-donadi-7-11-pm?Itemid=101"
     },
     {
       "kind": "free",
@@ -141,6 +93,17 @@
     },
     {
       "kind": "free",
+      "band": "TJ Hitt Band",
+      "venue": "Sniki Tiki at Captain Curt's",
+      "town": "Siesta Key",
+      "when": "Sat Dec 26 · 6 PM",
+      "start": "2026-12-26T18:00",
+      "end": "2026-12-26T21:00",
+      "address": "1200 Old Stickney Point Rd, Sarasota, FL 34242",
+      "source": "https://www.captaincurts.com/events-entertainment/events-calendar/"
+    },
+    {
+      "kind": "free",
       "band": "Deep Blu",
       "venue": "Sharky's on the Pier",
       "town": "Venice",
@@ -149,6 +112,29 @@
       "end": "2026-12-26T22:00",
       "address": "1600 Harbor Dr S, Venice, FL 34285",
       "source": "https://www.sharkysonthepier.com/live-music/event/4602-deep-blu"
+    },
+    {
+      "kind": "free",
+      "band": "Zach Regan Band",
+      "venue": "Freckled Fin Irish Pub",
+      "town": "Holmes Beach",
+      "when": "Sat Dec 26 · 7:30 PM",
+      "start": "2026-12-26T19:30",
+      "end": "2026-12-26T23:30",
+      "address": "5337 Gulf Dr, Holmes Beach, FL 34217",
+      "source": "https://annamariaislandchamber.org/event/zach-regan-band-5/2026-12-26/",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "JJ & The Bad Habits",
+      "venue": "Sharky's on the Pier",
+      "town": "Venice",
+      "when": "Mon Dec 28 · 5 PM",
+      "start": "2026-12-28T17:00",
+      "end": "2026-12-28T21:00",
+      "address": "1600 Harbor Dr S, Venice, FL 34285",
+      "source": "https://www.sharkysonthepier.com/live-music/event/4585-jj-the-bad-habits"
     },
     {
       "kind": "free",
@@ -161,6 +147,17 @@
       "address": "5337 Gulf Dr, Holmes Beach, FL 34217",
       "source": "https://annamariaislandchamber.org/event/northstar-7/2026-12-29/",
       "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Fleming",
+      "venue": "Sniki Tiki at Captain Curt's",
+      "town": "Siesta Key",
+      "when": "Thu Dec 31 · 6 PM",
+      "start": "2026-12-31T18:00",
+      "end": "2026-12-31T21:00",
+      "address": "1200 Old Stickney Point Rd, Sarasota, FL 34242",
+      "source": "https://www.captaincurts.com/events-entertainment/events-calendar/"
     }
   ]
 }

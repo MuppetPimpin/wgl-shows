@@ -1,66 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Forgotten Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-09",
+  "updated": "2026-12-16",
   "shows": [
-    {
-      "kind": "free",
-      "band": "The Currys",
-      "venue": "Apalachicola Yacht Club",
-      "town": "Apalachicola",
-      "when": "Thu Dec 10 · 6 PM",
-      "start": "2026-12-10T18:00",
-      "end": "2026-12-10T21:00",
-      "address": "170 Water St, Apalachicola, FL 32320",
-      "tag": "Christmas tour",
-      "source": "https://allevents.in/apalachicola/the-currys-christmas-tour-rolls-into-ayc/200031007636732"
-    },
-    {
-      "kind": "free",
-      "band": "John Sutton",
-      "venue": "Paddy's Raw Bar",
-      "town": "St. George Island",
-      "when": "Fri Dec 11 · 7 PM",
-      "start": "2026-12-11T19:00",
-      "end": "2026-12-11T22:00",
-      "address": "240 E 3rd St, St. George Island, FL 32328",
-      "tag": "Tacky Christmas Sweater Party",
-      "source": "https://allevents.in/eastpoint/paddys-tacky-christmas-sweater-party/200031213518545"
-    },
-    {
-      "kind": "free",
-      "band": "Pharaohs of Funk",
-      "venue": "Apalachicola Yacht Club",
-      "town": "Apalachicola",
-      "when": "Sat Dec 12 · 7 PM",
-      "start": "2026-12-12T19:00",
-      "end": "2026-12-12T22:00",
-      "address": "170 Water St, Apalachicola, FL 32320",
-      "source": "https://allevents.in/apalachicola/pharaohs-of-funk-returns-to-ayc/200030997661434"
-    },
-    {
-      "kind": "free",
-      "band": "Bay Area Choral Society",
-      "venue": "Trinity Episcopal Church",
-      "town": "Apalachicola",
-      "when": "Sun Dec 13 · 4 PM",
-      "start": "2026-12-13T16:00",
-      "end": "2026-12-13T18:00",
-      "address": "79 6th St, Apalachicola, FL 32320",
-      "tag": "Christmas concert: Jingle All the Way",
-      "details": "Admission $23",
-      "source": "https://allevents.in/apalachicola/bay-area-choral-society-presents-jingle-all-the-way/100002004169436736"
-    },
-    {
-      "kind": "free",
-      "band": "Corey Hall",
-      "venue": "Belle's Winery and Saloon",
-      "town": "Apalachicola",
-      "when": "Wed Dec 16 · 5 PM",
-      "start": "2026-12-16T17:00",
-      "end": "2026-12-16T20:00",
-      "address": "252 Water St, Suite C, Apalachicola, FL 32320",
-      "source": "https://allevents.in/apalachicola/corey-hall-belles-winery-and-saloon/200031216814643"
-    },
     {
       "kind": "free",
       "band": "Brian Bowen, John Sutton & Bo Spring",
@@ -72,6 +13,30 @@
       "address": "170 Water St, Apalachicola, FL 32320",
       "tag": "Songwriters in the round",
       "source": "https://allevents.in/apalachicola/songwriters-in-the-round-brian-bowen-john-sutton-and-bo-spring/200030953430554"
+    },
+    {
+      "kind": "free",
+      "band": "Jason Byrd Trio",
+      "venue": "High Five Dive Bar",
+      "town": "Apalachicola",
+      "when": "Sat Dec 19 · 7 PM",
+      "start": "2026-12-19T19:00",
+      "end": "2026-12-19T22:00",
+      "address": "15 Avenue F, Apalachicola, FL 32320",
+      "source": "https://allevents.in/apalachicola/jason-byrd/200030884092253"
+    },
+    {
+      "kind": "free",
+      "band": "Billy Rigsby Band",
+      "venue": "Apalachicola Yacht Club",
+      "town": "Apalachicola",
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T00:15",
+      "address": "170 Water St, Apalachicola, FL 32320",
+      "tag": "New Year's Eve party",
+      "details": "Doors 4 PM; happy hour 4–6 PM.",
+      "source": "https://allevents.in/apalachicola/nye-party-ft-billy-rigsby-band-ayc/200031186851008"
     }
   ]
 }
