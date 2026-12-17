@@ -1,73 +1,20 @@
 {
   "_readme": "What's Good Local weekly show feed for Miami & Miami Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "shows": [
     {
       "kind": "free",
-      "band": "Florida Grand Opera Holiday Carols",
-      "venue": "Drexel Plaza, Lincoln Road",
-      "town": "Miami Beach",
-      "when": "Thu Dec 10 · 6 PM",
-      "start": "2026-12-10T18:00",
-      "end": "2026-12-10T20:00",
-      "address": "Lincoln Road & Drexel Ave, Miami Beach, FL 33139",
-      "source": "https://www.miamiandbeaches.com/event/holiday-carols-on-lincoln-road-with-florida-grand-opera/44294",
-      "free": true,
-      "details": "Carolers move along Lincoln Road from Drexel Plaza to the Euclid Oval."
-    },
-    {
-      "kind": "free",
-      "band": "Miami Beach Classical Music Festival",
-      "venue": "Lummus Park",
-      "town": "Miami Beach",
-      "when": "Sat Dec 12 · 6:15 PM",
-      "start": "2026-12-12T18:15",
-      "end": "2026-12-12T20:00",
-      "address": "Ocean Drive between 13th and 14th Streets, Miami Beach, FL 33139",
-      "source": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/",
-      "tag": "Miami Beach Holiday Extravaganza",
-      "details": "Concerts at 6:15 PM and 7:15 PM."
-    },
-    {
-      "kind": "concert",
-      "band": "Ax and the Hatchetmen",
-      "with": "The 4411",
-      "venue": "ZeyZey (Zaku Stage)",
+      "band": "Rubixx",
+      "venue": "InterContinental Miami, Picante Terrace",
       "town": "Miami",
-      "when": "Sun Dec 13 · 8 PM",
-      "start": "2026-12-13T20:00",
-      "end": "2026-12-13T23:00",
-      "address": "353 NE 61st St, Miami, FL 33137",
-      "source": "https://app.opendate.io/e/ax-and-the-hatchetmen-the-late-checkout-tour-2026-december-13-2026-708393",
-      "tickets": "https://app.opendate.io/e/ax-and-the-hatchetmen-the-late-checkout-tour-2026-december-13-2026-708393",
-      "tag": "The Late Checkout Tour",
-      "details": "Doors 7 PM."
-    },
-    {
-      "kind": "free",
-      "band": "Florida Grand Opera Caroling",
-      "venue": "Ocean Drive (5th Street to 14th Place)",
-      "town": "Miami Beach",
-      "when": "Wed Dec 16 · 6 PM",
-      "start": "2026-12-16T18:00",
-      "end": "2026-12-16T19:15",
-      "address": "Ocean Drive, Miami Beach, FL 33139",
-      "source": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/",
-      "tag": "Presented by the Ocean Drive Association",
-      "details": "Starts at 5th Street and Ocean Drive."
-    },
-    {
-      "kind": "concert",
-      "band": "Nicole Henry",
-      "venue": "Miami Beach Bandshell",
-      "town": "Miami Beach",
-      "when": "Wed Dec 16 · 7:30 PM",
-      "start": "2026-12-16T19:30",
-      "end": "2026-12-16T21:30",
-      "address": "7275 Collins Ave, Miami Beach, FL 33141",
-      "source": "https://www.miamiandbeaches.com/event/nicole-henry/42570",
-      "tag": "13th annual winter concert",
-      "details": "Doors 6 PM. Tickets from $53.96."
+      "when": "Thu Dec 17 · 7 PM",
+      "start": "2026-12-17T19:00",
+      "end": "2026-12-17T21:00",
+      "address": "100 Chopin Plaza, Miami, FL 33131",
+      "source": "https://www.miamiandbeaches.com/event/icon-live-rock-the-holidays-with-rubixx/43267",
+      "free": true,
+      "tag": "Icon Live: Rock the Holidays",
+      "details": "Free with advance RSVP. '80s new wave, pop and holiday songs."
     },
     {
       "kind": "free",
@@ -105,6 +52,7 @@
       "end": "2026-12-19T22:30",
       "address": "7275 Collins Ave, Miami Beach, FL 33141",
       "source": "https://www.miamiandbeaches.com/event/matisyahu/43284",
+      "tag": "Festival of Light tour",
       "details": "Tickets from $61.12."
     },
     {
@@ -115,9 +63,10 @@
       "when": "Sat Dec 19 · 7:30 PM",
       "start": "2026-12-19T19:30",
       "end": "2026-12-19T22:30",
-      "address": "500 17th St, Miami Beach, FL 33139",
-      "source": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/",
-      "details": "Free outdoor projection of the live concert outside the New World Center."
+      "address": "400 17th St, Miami Beach, FL 33139",
+      "source": "https://www.miamiandbeaches.com/event/wallcast-concert-sounds-of-the-season/41847",
+      "free": true,
+      "details": "Free outdoor projection of the live concert at the New World Center. No ticket required."
     },
     {
       "kind": "free",
@@ -132,6 +81,19 @@
       "free": true,
       "tag": "Sounds of the Season",
       "details": "Holiday chamber music. No tickets required."
+    },
+    {
+      "kind": "free",
+      "band": "Miami Beach Classical Music Festival Orchestra",
+      "venue": "Lummus Park",
+      "town": "Miami Beach",
+      "when": "Sun Dec 20 · 6 PM",
+      "start": "2026-12-20T18:00",
+      "end": "2026-12-20T21:00",
+      "address": "Ocean Drive between 13th and 14th Streets, Miami Beach, FL 33139",
+      "source": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/",
+      "tag": "Miami Beach Holiday Festival of Lights",
+      "details": "Live orchestra with projection mapping. Performances at 6 PM and 7:30 PM on Dec 19 and Dec 20."
     },
     {
       "kind": "free",
@@ -153,12 +115,12 @@
       "town": "Miami Beach",
       "when": "Sat Dec 26 · 6 PM",
       "start": "2026-12-26T18:00",
-      "end": "2026-12-26T23:59",
+      "end": "2026-12-27T00:00",
       "address": "1440 Ocean Drive, Miami Beach, FL 33139",
       "source": "https://www.miamiandbeaches.com/event/overture-to-overtown-jazz-legacy-series-lenard-rutledge-duo/44283",
       "free": true,
       "tag": "Overture to Overtown Jazz Legacy Series",
-      "details": "With pianist Howard \"Jaui\" Schneider. No cover or minimum."
+      "details": "No cover or minimum."
     },
     {
       "kind": "free",
@@ -171,12 +133,12 @@
       "address": "Ocean Drive between 14th Street and 14th Place, Miami Beach, FL 33139",
       "source": "https://www.miamiandbeaches.com/event/rambling-string-band/44074",
       "free": true,
-      "tag": "Ocean Drive Promenade Music Series"
+      "details": "On the lawn along Ocean Drive. Moves indoors to The Betsy Hotel if it rains."
     },
     {
       "kind": "free",
       "band": "Orchestra Miami",
-      "with": "Orchestra Miami String Quartet, AfroBeta",
+      "with": "AfroBeta",
       "venue": "Collins Park Beach",
       "town": "Miami Beach",
       "when": "Thu Dec 31 · 8 PM",
@@ -185,8 +147,46 @@
       "address": "21st Street and the beach, Miami Beach, FL 33140",
       "source": "https://events.miamibeachfl.gov/event/orchestra-miamis-new-years-eve-celebration",
       "free": true,
-      "tag": "New Year's Eve Celebration",
-      "details": "String quartet at 8 PM, full orchestra at 10 PM, fireworks at midnight. Upgraded seating available for a fee."
+      "tag": "New Year's Eve celebration",
+      "details": "String quartet at 8 PM, full orchestra at 10 PM, fireworks at midnight. On the sand between 21st and 22nd Streets. Upgraded seating available for a fee."
+    },
+    {
+      "kind": "concert",
+      "band": "Lettuce",
+      "venue": "Miami Beach Bandshell",
+      "town": "Miami Beach",
+      "when": "Thu Dec 31 · 9:30 PM",
+      "start": "2026-12-31T21:30",
+      "end": "2027-01-01T00:30",
+      "address": "7275 Collins Ave, Miami Beach, FL 33141",
+      "source": "https://miamibeachbandshell.com/event/lettuce/",
+      "tag": "New Year's Eve, night one of two",
+      "details": "Doors 8 PM."
+    },
+    {
+      "kind": "free",
+      "band": "Miami Beach Classical Music Festival Youth Program and Alumni Singers",
+      "venue": "Lummus Park",
+      "town": "Miami Beach",
+      "when": "Fri Jan 1 · 6 PM",
+      "start": "2027-01-01T18:00",
+      "end": "2027-01-01T19:30",
+      "address": "12th Street and Ocean Drive, Miami Beach, FL 33139",
+      "source": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/",
+      "tag": "New Year's Day Celebration"
+    },
+    {
+      "kind": "concert",
+      "band": "Smooth Jazz Syndicate",
+      "venue": "Adrienne Arsht Center, Thomson Plaza for the Arts",
+      "town": "Miami",
+      "when": "Sun Jan 3 · 6:30 PM",
+      "start": "2027-01-03T18:30",
+      "end": "2027-01-03T21:30",
+      "address": "1300 Biscayne Blvd, Miami, FL 33132",
+      "source": "https://www.miamiandbeaches.com/event/live-on-the-plaza-smooth-jazz-syndicate/42819",
+      "tag": "Live on the Plaza",
+      "details": "Tickets from $29.25."
     }
   ]
 }

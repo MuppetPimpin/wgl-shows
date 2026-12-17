@@ -1,33 +1,20 @@
 {
   "_readme": "What's Good Local weekly show feed for Fort Lauderdale. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "shows": [
-    {
-      "kind": "concert",
-      "band": "ReaXtion Band",
-      "venue": "Ali Cultural Arts Center",
-      "town": "Pompano Beach",
-      "when": "Sun Dec 13 · 6 PM",
-      "start": "2026-12-13T18:00",
-      "end": "2026-12-13T21:00",
-      "address": "353 Dr Martin Luther King Jr Blvd, Pompano Beach, FL 33060",
-      "source": "https://www.pompanobeacharts.org/events/soulful-sundays",
-      "tag": "Soulful Sundays",
-      "details": "$15 tickets sold online only through Eventbrite; none sold at the door."
-    },
     {
       "kind": "free",
       "band": "Indigo Dreamers",
-      "venue": "Old Town's Backyard (behind Bailey Contemporary Arts)",
+      "venue": "Old Town's Backyard (Bailey Contemporary Arts Center)",
       "town": "Pompano Beach",
       "when": "Fri Dec 18 · 6 PM",
       "start": "2026-12-18T18:00",
       "end": "2026-12-18T21:00",
       "address": "41 NE 1st St, Pompano Beach, FL 33060",
       "source": "https://www.pompanobeachfl.gov/events/backyard-jam",
-      "free": true,
-      "tag": "Backyard Jam",
-      "details": "Soul-pop duo from Delray Beach. Extra parking at City Hall (100 W. Atlantic Blvd.) and the Cultural Center (50 W. Atlantic Blvd.)."
+      "tag": "Backyard Jam concert series",
+      "details": "Free. Outdoors behind the Bailey Contemporary Arts Center; parking at City Hall and the Cultural Center.",
+      "free": true
     },
     {
       "kind": "free",
@@ -37,10 +24,37 @@
       "when": "Fri Dec 18 · 7 PM",
       "start": "2026-12-18T19:00",
       "end": "2026-12-18T21:00",
-      "address": "Atlantic Blvd & Pompano Beach Blvd, Pompano Beach, FL 33062",
-      "source": "https://pompanobeachfl.gov/events/music-under-the-stars",
+      "address": "Atlantic Blvd & N Pompano Beach Blvd, Pompano Beach, FL 33062",
+      "source": "https://parks.pompanobeachfl.gov/events/music-under-the-stars",
       "tag": "Music Under the Stars",
-      "details": "Oldies band playing 1950s to 1970s rock and roll."
+      "details": "Oldies rock and roll from the 1950s through the 1970s. Outdoor city concert series."
+    },
+    {
+      "kind": "concert",
+      "band": "Turnstiles: The Ultimate Tribute to the Music of Billy Joel",
+      "venue": "Pompano Beach Cultural Center",
+      "town": "Pompano Beach",
+      "when": "Fri Dec 18 · 7:30 PM",
+      "start": "2026-12-18T19:30",
+      "end": "2026-12-18T22:30",
+      "address": "50 W Atlantic Blvd, Pompano Beach, FL 33060",
+      "source": "https://cms.pompanobeachfl.gov/events/turnstiles-the-ultimate-tribute-to-the-music-of-billy-joel",
+      "tag": "Billy Joel tribute",
+      "details": "Tickets from $45."
+    },
+    {
+      "kind": "concert",
+      "band": "Eric & The Jazzers",
+      "with": "Ritah Wilburn",
+      "venue": "Charlotte Burrie Center",
+      "town": "Pompano Beach",
+      "when": "Fri Dec 18 · 8 PM",
+      "start": "2026-12-18T20:00",
+      "end": "2026-12-18T23:00",
+      "address": "2669 N Federal Hwy, Pompano Beach, FL 33064",
+      "source": "https://cms.pompanobeachfl.gov/events/eric-the-jazzers-featuring-ritah-wilburn",
+      "tag": "Jazz",
+      "details": "$35, all ages. Doors 7 PM."
     }
   ]
 }
