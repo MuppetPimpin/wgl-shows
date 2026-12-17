@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Maui. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "deals": [
     {
       "category": "Food",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://coconutsfishcafe.com/menu/happy-hour/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mbcrestaurants.com/kihei/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "(808) 201-2337"
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://merrimanshawaii.com/kapalua/hh-menu",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "(808) 669-6400"
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://monkeypodkitchen.com/menus/Wailea-Menu-Dinner.pdf",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": ""
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sanseihawaii.com/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thepintandcork.com/happy-hour",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": ""
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.tommybahama.com/restaurants-and-marlin-bars/locations/wailea",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "(808) 875-9983"
     },
@@ -126,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cafeoleirestaurants.com/cafe-olei-kihei",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "808-891-1368"
     },
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://coconutsfishcafe.com/menu/happy-hour/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": ""
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.dukesmaui.com/menus/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "808-662-2900"
     },
@@ -166,15 +166,15 @@
       "category": "Drinks",
       "name": "Hula Grill Kāʻanapali",
       "deal": "Aloha Hour: $13 select cocktails, $7 16 oz drafts, 2-4 PM",
-      "details": "Aloha Hour at the Barefoot Bar daily from 2 to 4 PM with select cocktails at $13 and 16 oz drafts at $7, plus small bites.",
+      "details": "Aloha Hour from 2 to 4 PM with select cocktails at $13, 16 oz drafts at $7 and 6 oz cellar-pick wines at $9, plus small bites.",
       "town": "Kāʻanapali",
       "location": "Kāʻanapali · Whalers Village",
-      "days": "Daily",
+      "days": "",
       "hours": "2-4 PM",
       "valid_through": "",
       "featured": false,
       "source": "https://www.hulagrillkaanapali.com/wp-content/uploads/2026/10/26_TS_HGK_Aloha-Hour_OCT26_Web.pdf",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": ""
     },
@@ -190,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.manolispizzacompany.com/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "(808) 874-7499"
     },
@@ -206,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://milagrosfoodcompany.com/menus/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "(808) 579-8755"
     },
@@ -222,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://monkeypodkitchen.com/menus/Ka-Anapali-Menu-Dinner.pdf",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": ""
     },
@@ -238,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.napilikai.com/dining/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": ""
     },
@@ -254,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.southshoretiki.com/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "808-874-6444"
     },
@@ -270,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kapalua.com/dining/taverna/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "(808) 667-2426"
     },
@@ -286,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kapalua.com/dining/pour-house/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "(808) 214-5296"
     },
@@ -302,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.waikikibrewing.com/location/waikiki-brewing-south-side/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "(808) 868-0935"
     },
@@ -318,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://bluewaterrafting.com/tour/5-5-hours-sea-caves-along-kanaio-coast-molokini-snorkel-adventure-turtle-town/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "(808) 879-7238"
     },
@@ -334,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fourwindsmaui.com/book-maui-molokini-snorkel-tours/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "(808) 879-1571"
     },
@@ -350,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kaanapaligolfcourses.com/golf-specials/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "808-661-3691"
     },
@@ -366,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mauioceancenter.com/maui-aquarium-tickets/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "(808) 270-7000"
     },
@@ -382,7 +382,7 @@
       "valid_through": "2026-12-20",
       "featured": false,
       "source": "https://pacwhale.com/ecotour/whalewatch-maalaea/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "808-249-8811"
     },
@@ -398,7 +398,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ufoparasail.net/maui-activities/maui-parasailing/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "1-800-359-4836"
     },
@@ -414,7 +414,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.waileagolf.com/rates-offers",
-      "checked": "2026-12-10",
+      "checked": "2026-12-17",
       "link": "",
       "phone": "808-875-7450"
     }
