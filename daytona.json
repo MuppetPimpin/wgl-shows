@@ -1,83 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Daytona Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "shows": [
-    {
-      "kind": "free",
-      "band": "The Click",
-      "venue": "Main Street Station",
-      "town": "Daytona Beach",
-      "when": "Thu Dec 10 · 8 PM",
-      "start": "2026-12-10T20:00",
-      "end": "2026-12-10T23:00",
-      "address": "316 Main St, Daytona Beach, FL 32118",
-      "source": "https://www.eventbrite.com/e/the-click-at-main-street-station-tickets-2003683025868",
-      "details": "Free admission.",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Green Tree Brothers",
-      "venue": "Hard Rock Hotel Daytona Beach (Sessions)",
-      "town": "Daytona Beach",
-      "when": "Fri Dec 11 · 8 PM",
-      "start": "2026-12-11T20:00",
-      "end": "2026-12-11T23:00",
-      "address": "918 N Atlantic Ave, Daytona Beach, FL 32118",
-      "source": "https://hotel.hardrock.com/daytona-beach/calendar-of-events.aspx?date=12/11/2026&display=event&eventid=2601095",
-      "tag": "Classic rock"
-    },
-    {
-      "kind": "free",
-      "band": "Crashrocket",
-      "venue": "Main Street Station",
-      "town": "Daytona Beach",
-      "when": "Fri Dec 11 · 8 PM",
-      "start": "2026-12-11T20:00",
-      "end": "2026-12-11T23:00",
-      "address": "316 Main St, Daytona Beach, FL 32118",
-      "source": "https://www.eventbrite.com/e/crashrocket-live-at-main-street-station-tickets-2003683830274",
-      "details": "Free admission.",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "September Dogs",
-      "venue": "Hard Rock Hotel Daytona Beach (Sessions)",
-      "town": "Daytona Beach",
-      "when": "Sat Dec 12 · 8 PM",
-      "start": "2026-12-12T20:00",
-      "end": "2026-12-12T23:00",
-      "address": "918 N Atlantic Ave, Daytona Beach, FL 32118",
-      "source": "https://hotel.hardrock.com/daytona-beach/calendar-of-events.aspx?date=12/12/2026&display=event&eventid=2601096"
-    },
-    {
-      "kind": "free",
-      "band": "Burnside",
-      "venue": "Main Street Station",
-      "town": "Daytona Beach",
-      "when": "Wed Dec 16 · 8 PM",
-      "start": "2026-12-16T20:00",
-      "end": "2026-12-16T23:00",
-      "address": "316 Main St, Daytona Beach, FL 32118",
-      "source": "https://www.eventbrite.com/e/burnside-rocks-at-main-street-station-tickets-2005734892055",
-      "details": "Free admission.",
-      "free": true
-    },
-    {
-      "kind": "concert",
-      "band": "Lucy Spotts",
-      "venue": "The Gray Room",
-      "town": "New Smyrna Beach",
-      "when": "Thu Dec 17 · 7 PM",
-      "start": "2026-12-17T19:00",
-      "end": "2026-12-17T22:00",
-      "address": "320 Canal St, New Smyrna Beach, FL 32168",
-      "source": "https://www.eventbrite.com/e/christmas-glow-an-evening-with-lucy-spotts-tickets-2004381375651",
-      "tag": "Christmas concert",
-      "details": "Tickets from $47.41.",
-      "tickets": "https://www.eventbrite.com/e/christmas-glow-an-evening-with-lucy-spotts-tickets-2004381375651"
-    },
     {
       "kind": "free",
       "band": "5 Time Shag",
@@ -87,9 +11,7 @@
       "start": "2026-12-17T20:00",
       "end": "2026-12-17T23:00",
       "address": "316 Main St, Daytona Beach, FL 32118",
-      "source": "https://www.eventbrite.com/e/5-time-shag-live-at-main-street-station-tickets-2003720339474",
-      "details": "Free admission.",
-      "free": true
+      "source": "https://mainstreetlive.com/upcoming-events/"
     },
     {
       "kind": "free",
@@ -104,6 +26,28 @@
     },
     {
       "kind": "free",
+      "band": "Gun Shy",
+      "venue": "Main Street Station",
+      "town": "Daytona Beach",
+      "when": "Sat Dec 19 · 8 PM",
+      "start": "2026-12-19T20:00",
+      "end": "2026-12-20T00:00",
+      "address": "316 Main St, Daytona Beach, FL 32118",
+      "source": "https://mainstreetlive.com/upcoming-events/"
+    },
+    {
+      "kind": "free",
+      "band": "Just Peachy Duo",
+      "venue": "Hard Rock Hotel Daytona Beach (Sessions)",
+      "town": "Daytona Beach",
+      "when": "Thu Dec 24 · 7 PM",
+      "start": "2026-12-24T19:00",
+      "end": "2026-12-24T22:00",
+      "address": "918 N Atlantic Ave, Daytona Beach, FL 32118",
+      "source": "https://hotel.hardrock.com/daytona-beach/calendar-of-events.aspx?date=12/24/2026&display=event&eventid=2316476"
+    },
+    {
+      "kind": "free",
       "band": "Maygen Navarro Trio",
       "venue": "Hard Rock Hotel Daytona Beach (Sessions)",
       "town": "Daytona Beach",
@@ -112,6 +56,59 @@
       "end": "2026-12-25T23:00",
       "address": "918 N Atlantic Ave, Daytona Beach, FL 32118",
       "source": "https://hotel.hardrock.com/daytona-beach/calendar-of-events.aspx?date=12/25/2026&display=event&eventid=2583105"
+    },
+    {
+      "kind": "free",
+      "band": "One by One",
+      "with": "84main",
+      "venue": "Riverfront Esplanade (Splash Pad)",
+      "town": "Daytona Beach",
+      "when": "Sat Dec 26 · 7 PM",
+      "start": "2026-12-26T19:00",
+      "end": "2026-12-26T23:00",
+      "address": "179 S Beach St, Daytona Beach, FL 32114",
+      "source": "https://allevents.in/daytona-beach/santas-riverfront-rager/100002005717773854",
+      "tag": "Santa's Riverfront Rager",
+      "details": "Free general admission; RSVP requested.",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Naughty Naughty Band",
+      "venue": "Main Street Station",
+      "town": "Daytona Beach",
+      "when": "Sat Dec 26 · 8 PM",
+      "start": "2026-12-26T20:00",
+      "end": "2026-12-27T00:00",
+      "address": "316 Main St, Daytona Beach, FL 32118",
+      "source": "https://mainstreetlive.com/upcoming-events/"
+    },
+    {
+      "kind": "free",
+      "band": "Papa Wheelee",
+      "venue": "Main Street Station",
+      "town": "Daytona Beach",
+      "when": "Thu Dec 31 · 4 PM",
+      "start": "2026-12-31T16:00",
+      "end": "2027-01-01T01:00",
+      "address": "316 Main St, Daytona Beach, FL 32118",
+      "source": "https://www.eventbrite.com/e/new-years-eve-neon-party-at-main-street-station-tickets-1988608313999",
+      "tag": "New Year's Eve Neon Party",
+      "details": "Party starts 4 PM; band set time not posted. Free general entry; VIP $100. Midnight ball drop and fireworks. 21+ to drink.",
+      "free": true
+    },
+    {
+      "kind": "concert",
+      "band": "Crashrocket",
+      "venue": "The Bank",
+      "town": "Daytona Beach",
+      "when": "Thu Dec 31 · 7 PM",
+      "start": "2026-12-31T19:00",
+      "end": "2026-12-31T22:00",
+      "address": "701 Main St, Daytona Beach, FL 32118",
+      "source": "https://allevents.in/daytona-beach/new-years-eve-with-crashrocket-at-the-bank-on-main-street-in-daytona/200031176260823",
+      "tag": "New Year's Eve",
+      "details": "General admission $25 with champagne toast; VIP $100."
     }
   ]
 }

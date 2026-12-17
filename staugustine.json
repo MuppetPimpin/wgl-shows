@@ -1,107 +1,28 @@
 {
   "_readme": "What's Good Local weekly show feed for St. Augustine. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "shows": [
     {
-      "kind": "concert",
-      "band": "Ax and the Hatchetmen",
-      "venue": "Colonial Oak Music Park",
-      "town": "St. Augustine",
-      "when": "Fri Dec 11 · 6 PM",
-      "start": "2026-12-11T18:00",
-      "end": "2026-12-11T22:00",
-      "address": "27 St. George St, St. Augustine, FL 32084",
-      "source": "https://www.visitstaugustine.com/event/ax-and-hatchetmen-colonial-oak-music-park-2026",
-      "tickets": "https://www.eventbrite.com/e/ax-the-hatchetmen-st-augustine-tickets-1985470920972",
-      "tag": "Late Check Out Tour",
-      "details": "Tickets $36.63."
-    },
-    {
       "kind": "free",
-      "band": "New Guys on the Dock",
-      "venue": "O.C. White's Restaurant",
-      "town": "St. Augustine",
-      "when": "Fri Dec 11 · 6:30 PM",
-      "start": "2026-12-11T18:30",
-      "end": "2026-12-11T21:30",
-      "source": "https://www.visitstaugustine.com/restaurant/oc-whites-seafood"
-    },
-    {
-      "kind": "free",
-      "band": "Chase Fouraker",
-      "venue": "Pierre's Pub",
-      "town": "St. Augustine",
-      "when": "Fri Dec 11 · 7 PM",
-      "start": "2026-12-11T19:00",
-      "end": "2026-12-11T23:00",
-      "source": "https://www.visitstaugustine.com/restaurant/pierres-pub"
-    },
-    {
-      "kind": "free",
-      "band": "Shine and the Shakers",
+      "band": "House Cats",
       "venue": "Prohibition Kitchen",
       "town": "St. Augustine",
-      "when": "Sat Dec 12 · 6 PM",
-      "start": "2026-12-12T18:00",
-      "end": "2026-12-12T21:00",
+      "when": "Thu Dec 17 · 6 PM",
+      "start": "2026-12-17T18:00",
+      "end": "2026-12-17T21:00",
       "address": "119 St. George St, St. Augustine, FL 32084",
       "source": "https://visitstaugustine.com/restaurant/prohibition-kitchen"
     },
     {
       "kind": "free",
-      "band": "Chuck & Eliot",
-      "venue": "Mill Top Tavern",
-      "town": "St. Augustine",
-      "when": "Sat Dec 12 · 9 PM",
-      "start": "2026-12-12T21:00",
-      "end": "2026-12-13T00:00",
-      "source": "https://www.visitstaugustine.com/restaurant/mill-top-tavern"
-    },
-    {
-      "kind": "concert",
-      "band": "Mike Zito",
-      "venue": "Café Eleven",
-      "town": "St. Augustine Beach",
-      "when": "Sun Dec 13 · 8 PM",
-      "start": "2026-12-13T20:00",
-      "end": "2026-12-13T23:00",
-      "address": "501 A1A Beach Blvd, St. Augustine, FL 32080",
-      "source": "https://www.eventbrite.com/e/1998433553555",
-      "tickets": "https://www.eventbrite.com/e/1998433553555",
-      "details": "Doors 7 PM. $5 door fee under 21. Also plays Mon Dec 14."
-    },
-    {
-      "kind": "free",
-      "band": "Johnson/Burns",
+      "band": "Contact Buzz",
       "venue": "Tradewinds Lounge",
       "town": "St. Augustine",
-      "when": "Sun Dec 13 · 9 PM",
-      "start": "2026-12-13T21:00",
-      "end": "2026-12-14T01:00",
+      "when": "Thu Dec 17 · 9 PM",
+      "start": "2026-12-17T21:00",
+      "end": "2026-12-18T01:00",
       "address": "124 Charlotte St, St. Augustine, FL 32084",
-      "source": "https://www.visitstaugustine.com/restaurant/tradewinds-lounge?page=0"
-    },
-    {
-      "kind": "free",
-      "band": "Aslyn & the Naysayer",
-      "venue": "Prohibition Kitchen",
-      "town": "St. Augustine",
-      "when": "Tue Dec 15 · 6 PM",
-      "start": "2026-12-15T18:00",
-      "end": "2026-12-15T21:00",
-      "address": "119 St. George St, St. Augustine, FL 32084",
-      "source": "https://visitstaugustine.com/restaurant/prohibition-kitchen"
-    },
-    {
-      "kind": "free",
-      "band": "Al Canali",
-      "venue": "Harry's Seafood Bar & Grille",
-      "town": "St. Augustine",
-      "when": "Wed Dec 16 · 6 PM",
-      "start": "2026-12-16T18:00",
-      "end": "2026-12-16T22:00",
-      "address": "46 Avenida Menendez, St. Augustine, FL 32084",
-      "source": "https://visitstaugustine.com/restaurant/harrys-seafood-bar-grille"
+      "source": "https://www.visitstaugustine.com/restaurant/tradewinds-lounge"
     },
     {
       "kind": "free",
@@ -112,18 +33,53 @@
       "start": "2026-12-18T19:00",
       "end": "2026-12-18T22:00",
       "address": "27 St. George St, St. Augustine, FL 32084",
-      "source": "https://www.visitstaugustine.com/thing-to-do/colonial-oak-music-park?page=0"
+      "source": "https://www.visitstaugustine.com/thing-to-do/colonial-oak-music-park"
+    },
+    {
+      "kind": "concert",
+      "band": "Eric Johanson",
+      "venue": "The Original Café Eleven",
+      "town": "St. Augustine Beach",
+      "when": "Fri Dec 18 · 8 PM",
+      "start": "2026-12-18T20:00",
+      "end": "2026-12-18T23:00",
+      "address": "501 A1A Beach Blvd, St. Augustine Beach, FL 32080",
+      "source": "https://www.eventbrite.com/e/1998894658733",
+      "tickets": "https://www.eventbrite.com/e/1998894658733",
+      "details": "Doors 7 PM. Tickets on Eventbrite; $5 door fee for under 21."
     },
     {
       "kind": "free",
-      "band": "Shawn Ryan",
-      "venue": "Meehan's Irish Pub & Seafood House",
+      "band": "ZaZa Flamenca",
+      "venue": "Prohibition Kitchen",
       "town": "St. Augustine",
-      "when": "Sat Dec 19 · 7 PM",
-      "start": "2026-12-19T19:00",
-      "end": "2026-12-19T22:00",
-      "address": "20 Avenida Menendez, St. Augustine, FL 32084",
-      "source": "https://www.visitstaugustine.com/restaurant/meehans-irish-pub-seafood-house"
+      "when": "Sat Dec 19 · 6 PM",
+      "start": "2026-12-19T18:00",
+      "end": "2026-12-19T21:00",
+      "address": "119 St. George St, St. Augustine, FL 32084",
+      "source": "https://visitstaugustine.com/restaurant/prohibition-kitchen"
+    },
+    {
+      "kind": "free",
+      "band": "Sizemore",
+      "venue": "Tradewinds Lounge",
+      "town": "St. Augustine",
+      "when": "Sun Dec 20 · 5:30 PM",
+      "start": "2026-12-20T17:30",
+      "end": "2026-12-20T20:30",
+      "address": "124 Charlotte St, St. Augustine, FL 32084",
+      "source": "https://www.visitstaugustine.com/restaurant/tradewinds-lounge"
+    },
+    {
+      "kind": "free",
+      "band": "Ancient City Rock",
+      "venue": "Tradewinds Lounge",
+      "town": "St. Augustine",
+      "when": "Tue Dec 22 · 9 PM",
+      "start": "2026-12-22T21:00",
+      "end": "2026-12-23T01:00",
+      "address": "124 Charlotte St, St. Augustine, FL 32084",
+      "source": "https://www.visitstaugustine.com/restaurant/tradewinds-lounge"
     },
     {
       "kind": "free",
@@ -134,18 +90,18 @@
       "start": "2026-12-24T18:00",
       "end": "2026-12-24T21:00",
       "address": "27 St. George St, St. Augustine, FL 32084",
-      "source": "https://www.visitstaugustine.com/thing-to-do/colonial-oak-music-park?page=0"
+      "source": "https://www.visitstaugustine.com/thing-to-do/colonial-oak-music-park"
     },
     {
       "kind": "free",
       "band": "Cottonmouth",
       "venue": "Tradewinds Lounge",
       "town": "St. Augustine",
-      "when": "Sat Dec 26 · 9 PM",
-      "start": "2026-12-26T21:00",
-      "end": "2026-12-27T00:00",
+      "when": "Fri Dec 25 · 8:30 PM",
+      "start": "2026-12-25T20:30",
+      "end": "2026-12-25T23:30",
       "address": "124 Charlotte St, St. Augustine, FL 32084",
-      "source": "https://visitstaugustine.com/musician/cottonmouth"
+      "source": "https://www.visitstaugustine.com/restaurant/tradewinds-lounge"
     },
     {
       "kind": "free",
@@ -159,16 +115,55 @@
       "source": "https://visitstaugustine.com/restaurant/prohibition-kitchen"
     },
     {
+      "kind": "concert",
+      "band": "Gent Treadly featuring Stanley Jordan",
+      "venue": "The Original Café Eleven",
+      "town": "St. Augustine Beach",
+      "when": "Mon Dec 28 · 8 PM",
+      "start": "2026-12-28T20:00",
+      "end": "2026-12-28T23:00",
+      "address": "501 A1A Beach Blvd, St. Augustine Beach, FL 32080",
+      "source": "https://www.eventbrite.com/e/2002380369588",
+      "tickets": "https://www.eventbrite.com/e/2002380369588",
+      "details": "Doors 7 PM. Tickets on Eventbrite; $5 door fee for under 21."
+    },
+    {
       "kind": "free",
-      "band": "Heather Craig",
-      "venue": "Meehan's Irish Pub & Seafood House",
+      "band": "Dewey Via Band",
+      "venue": "Colonial Oak Music Park",
       "town": "St. Augustine",
       "when": "Thu Dec 31 · 8 PM",
       "start": "2026-12-31T20:00",
       "end": "2026-12-31T23:00",
-      "address": "20 Avenida Menendez, St. Augustine, FL 32084",
-      "source": "https://www.visitstaugustine.com/restaurant/meehans-irish-pub-seafood-house",
+      "address": "27 St. George St, St. Augustine, FL 32084",
+      "source": "https://www.visitstaugustine.com/thing-to-do/colonial-oak-music-park",
       "tag": "New Year's Eve"
+    },
+    {
+      "kind": "concert",
+      "band": "Goldpine",
+      "venue": "The Original Café Eleven",
+      "town": "St. Augustine Beach",
+      "when": "Sat Jan 2 · 8 PM",
+      "start": "2027-01-02T20:00",
+      "end": "2027-01-02T23:00",
+      "address": "501 A1A Beach Blvd, St. Augustine Beach, FL 32080",
+      "source": "https://www.eventbrite.com/e/goldpine-tickets-2002913843222",
+      "tickets": "https://www.eventbrite.com/e/goldpine-tickets-2002913843222",
+      "details": "Seated show. Doors 7 PM. Tickets on Eventbrite; $5 door fee for under 21."
+    },
+    {
+      "kind": "concert",
+      "band": "Carolyn Wonderland",
+      "venue": "The Original Café Eleven",
+      "town": "St. Augustine Beach",
+      "when": "Tue Jan 5 · 8 PM",
+      "start": "2027-01-05T20:00",
+      "end": "2027-01-05T23:00",
+      "address": "501 A1A Beach Blvd, St. Augustine Beach, FL 32080",
+      "source": "https://www.eventbrite.com/e/2002914277521",
+      "tickets": "https://www.eventbrite.com/e/2002914277521",
+      "details": "Doors 7 PM. Tickets on Eventbrite; $5 door fee for under 21."
     }
   ]
 }

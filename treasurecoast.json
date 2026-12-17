@@ -1,94 +1,19 @@
 {
   "_readme": "What's Good Local weekly show feed for the Treasure Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-17",
   "shows": [
     {
       "kind": "free",
-      "band": "Chemistry",
-      "venue": "Riverside Theatre (Live in the Loop)",
-      "town": "Vero Beach",
-      "when": "Fri Dec 11 · 5:30 PM",
-      "start": "2026-12-11T17:30",
-      "end": "2026-12-11T20:30",
-      "address": "3250 Riverside Park Drive, Vero Beach, FL 32963",
-      "source": "https://www.riversidetheatre.com/loop-music-calendar",
-      "tag": "Live in the Loop"
-    },
-    {
-      "kind": "concert",
-      "band": "Keller Williams",
+      "band": "Kevin McLoughlin Band",
       "venue": "Terra Fermata",
       "town": "Stuart",
-      "when": "Sat Dec 12 · 7 PM",
-      "start": "2026-12-12T19:00",
-      "end": "2026-12-12T22:00",
-      "address": "26 SE 6th Street, Stuart, FL 34994",
-      "source": "https://terrafermata.com/event/463930/keller-williams",
-      "details": "Doors 6 PM. All ages. Advance tickets $35.26."
-    },
-    {
-      "kind": "free",
-      "band": "The Mighty Flea Circus",
-      "venue": "Rock'n Riverwalk (Riverwalk Stage)",
-      "town": "Stuart",
-      "when": "Sun Dec 13 · 1 PM",
-      "start": "2026-12-13T13:00",
-      "end": "2026-12-13T16:00",
-      "address": "49 SW Seminole Street, Stuart, FL 34994",
-      "source": "https://www.rocknriverwalk.com/event-calendar",
-      "tag": "Rock'n Riverwalk Sunday series"
-    },
-    {
-      "kind": "concert",
-      "band": "Secondhand Serenade",
-      "with": "Every Avenue, The Electric Shoes",
-      "venue": "Guadalajara Night Club",
-      "town": "Fort Pierce",
-      "when": "Sun Dec 13 · 6 PM",
-      "start": "2026-12-13T18:00",
-      "end": "2026-12-13T22:00",
-      "address": "1702 Delaware Avenue, Fort Pierce, FL 34950",
-      "source": "https://events.humanitix.com/121326",
-      "details": "Doors 6 PM. 18+.",
-      "tickets": "https://events.humanitix.com/121326"
-    },
-    {
-      "kind": "free",
-      "band": "Fil Pate Trio",
-      "venue": "The Heritage Center",
-      "town": "Vero Beach",
-      "when": "Wed Dec 16 · 6:30 PM",
-      "start": "2026-12-16T18:30",
-      "end": "2026-12-16T21:30",
-      "address": "2140 14th Avenue, Vero Beach, FL 32960",
-      "source": "https://www.veroheritage.org/events/heritage-bluegrass-music-series",
-      "tag": "Heritage Bluegrass Music Series",
-      "details": "Doors 6 PM. Free admission; optional reserved seating $20.",
+      "when": "Thu Dec 17 · 7 PM",
+      "start": "2026-12-17T19:00",
+      "end": "2026-12-17T22:00",
+      "tag": "Terra Thursday Jam",
+      "details": "No cover. Doors 6 PM. 21+.",
+      "source": "https://terrafermata.com/event/469962/terra-thursday-jam-with-feature-kevin-mcloughlin-band",
       "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Hairpeace",
-      "venue": "Riverside Theatre (Live in the Loop)",
-      "town": "Vero Beach",
-      "when": "Thu Dec 17 · 5:30 PM",
-      "start": "2026-12-17T17:30",
-      "end": "2026-12-17T20:30",
-      "address": "3250 Riverside Park Drive, Vero Beach, FL 32963",
-      "source": "https://www.riversidetheatre.com/loop-music-calendar",
-      "tag": "Live in the Loop"
-    },
-    {
-      "kind": "free",
-      "band": "Eastern Standard Time",
-      "venue": "Riverside Theatre (Live in the Loop)",
-      "town": "Vero Beach",
-      "when": "Fri Dec 18 · 5:30 PM",
-      "start": "2026-12-18T17:30",
-      "end": "2026-12-18T20:30",
-      "address": "3250 Riverside Park Drive, Vero Beach, FL 32963",
-      "source": "https://www.riversidetheatre.com/loop-music-calendar",
-      "tag": "Live in the Loop"
     },
     {
       "kind": "free",
@@ -99,34 +24,9 @@
       "when": "Fri Dec 18 · 7 PM",
       "start": "2026-12-18T19:00",
       "end": "2026-12-18T22:00",
-      "address": "26 SE 6th Street, Stuart, FL 34994",
+      "details": "$15 advance, $20 at the door. Doors 6 PM. 21+.",
       "source": "https://terrafermata.com/event/469418/vern-daysel-the-burning-breeze-with-opener-the-jack-shealy-band",
-      "details": "Doors 6 PM. 21+. $15 advance, $20 at the door."
-    },
-    {
-      "kind": "free",
-      "band": "Mighty Flea Circus",
-      "venue": "Riverside Theatre (Live in the Loop)",
-      "town": "Vero Beach",
-      "when": "Sat Dec 19 · 5:30 PM",
-      "start": "2026-12-19T17:30",
-      "end": "2026-12-19T20:30",
-      "address": "3250 Riverside Park Drive, Vero Beach, FL 32963",
-      "source": "https://www.riversidetheatre.com/loop-music-calendar",
-      "tag": "Live in the Loop"
-    },
-    {
-      "kind": "free",
-      "band": "More Better Band",
-      "with": "Joey Caldeitro & Future Buds, Kairo Reef",
-      "venue": "Terra Fermata",
-      "town": "Stuart",
-      "when": "Sat Dec 19 · 7 PM",
-      "start": "2026-12-19T19:00",
-      "end": "2026-12-19T22:00",
-      "address": "26 SE 6th Street, Stuart, FL 34994",
-      "source": "https://terrafermata.com/event/469844/more-better-band-with-openers-joey-caldeitro-future-buds-kairo-reef",
-      "details": "Doors 6 PM. 21+. $17.85 advance, $20 at the door."
+      "tickets": "https://terrafermata.com/event/469418/vern-daysel-the-burning-breeze-with-opener-the-jack-shealy-band"
     },
     {
       "kind": "free",
@@ -136,10 +36,9 @@
       "when": "Sun Dec 20 · 1 PM",
       "start": "2026-12-20T13:00",
       "end": "2026-12-20T16:00",
-      "address": "49 SW Seminole Street, Stuart, FL 34994",
-      "source": "https://www.rocknriverwalk.com/event-calendar",
-      "tag": "Rock'n Riverwalk Sunday series",
-      "details": "Rolling Stones tribute."
+      "tag": "Rolling Stones tribute",
+      "address": "49 SW Seminole St, Stuart, FL 34994",
+      "source": "https://www.rocknriverwalk.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt-dzfx3-l5k8w"
     },
     {
       "kind": "free",
@@ -150,21 +49,9 @@
       "when": "Sat Dec 26 · 7 PM",
       "start": "2026-12-26T19:00",
       "end": "2026-12-26T22:00",
-      "address": "26 SE 6th Street, Stuart, FL 34994",
+      "details": "Tickets $10. Doors 6 PM. 21+.",
       "source": "https://terrafermata.com/event/468770/sounds-of-seattle-grunge-tribute-leo-lee-band-opening",
-      "details": "Doors 6 PM. 21+. Tickets $10."
-    },
-    {
-      "kind": "concert",
-      "band": "Pure Zeppelin",
-      "venue": "The Lyric Theatre",
-      "town": "Stuart",
-      "when": "Sat Dec 26 · 7:30 PM",
-      "start": "2026-12-26T19:30",
-      "end": "2026-12-26T22:30",
-      "address": "59 SW Flagler Avenue, Stuart, FL 34994",
-      "source": "https://www.lyrictheatre.com/show/11990-x-radio-fm-presents-pure-zeppelin",
-      "details": "Led Zeppelin tribute. Presented by X Radio FM."
+      "tickets": "https://terrafermata.com/event/468770/sounds-of-seattle-grunge-tribute-leo-lee-band-opening"
     },
     {
       "kind": "free",
@@ -174,10 +61,21 @@
       "when": "Sun Dec 27 · 1 PM",
       "start": "2026-12-27T13:00",
       "end": "2026-12-27T16:00",
-      "address": "49 SW Seminole Street, Stuart, FL 34994",
-      "source": "https://www.rocknriverwalk.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt-dzfx3-l5k8w-9wjtw",
-      "tag": "Rock'n Riverwalk Sunday series",
-      "details": "Blues rock."
+      "tag": "Blues rock",
+      "address": "49 SW Seminole St, Stuart, FL 34994",
+      "source": "https://www.rocknriverwalk.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt-dzfx3-l5k8w-9wjtw"
+    },
+    {
+      "kind": "free",
+      "band": "Donna the Buffalo",
+      "venue": "Terra Fermata",
+      "town": "Stuart",
+      "when": "Fri Jan 1 · 7 PM",
+      "start": "2027-01-01T19:00",
+      "end": "2027-01-01T22:00",
+      "details": "$25 advance, $35 at the door. Doors 6 PM.",
+      "source": "https://terrafermata.com/event/468755/donna-the-buffalo",
+      "tickets": "https://terrafermata.com/event/468755/donna-the-buffalo"
     }
   ]
 }
