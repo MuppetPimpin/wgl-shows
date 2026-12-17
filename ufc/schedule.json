@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local UFC schedule. All times Central. Written by the Monday/Thursday scheduled task; see ufc/CLAUDE.md in github.com/MuppetPimpin/wgl-shows.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-17",
   "events": [
     {
       "date": "2027-01-16",
@@ -73,7 +73,7 @@
       "main": "Joe Pyfer vs. Bo Nickal",
       "main_short": "Pyfer vs. Nickal",
       "title_fight": null,
-      "co_main": null,
+      "co_main": "Cody Garbrandt vs. Carlos Vera",
       "venue": "Rocket Arena",
       "city": "Cleveland, OH",
       "early_prelims": null,
@@ -131,6 +131,22 @@
       "source": "https://www.ufc.com/event/ufc-fight-night-march-06-2027"
     },
     {
+      "date": "2027-03-20",
+      "event": "UFC Fight Night",
+      "kind": "fight_night",
+      "main": "",
+      "main_short": "",
+      "title_fight": null,
+      "co_main": null,
+      "venue": "The O2",
+      "city": "London, United Kingdom",
+      "early_prelims": null,
+      "prelims": "12:00",
+      "main_card": "15:00",
+      "tv": "Paramount+",
+      "source": "https://www.ufc.com/event/ufc-fight-night-march-20-2027"
+    },
+    {
       "date": "2027-03-27",
       "event": "UFC Fight Night",
       "kind": "fight_night",
@@ -141,7 +157,7 @@
       "venue": "IG Arena",
       "city": "Nagoya, Japan",
       "early_prelims": null,
-      "prelims": null,
+      "prelims": "18:00",
       "main_card": "21:00",
       "tv": "Paramount+",
       "source": "https://www.ufc.com/event/ufc-fight-night-march-27-2027"
