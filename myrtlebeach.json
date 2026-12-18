@@ -1,7 +1,18 @@
 {
   "_readme": "What's Good Local weekly show feed for Myrtle Beach & the Grand Strand. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "shows": [
+    {
+      "kind": "free",
+      "band": "Jimmy Roca",
+      "venue": "LuLu's North Myrtle Beach",
+      "town": "North Myrtle Beach",
+      "when": "Fri Dec 18 · 4 PM",
+      "start": "2026-12-18T16:00",
+      "end": "2026-12-18T20:00",
+      "address": "4954 Hwy 17 S, North Myrtle Beach, SC 29582",
+      "source": "https://lulusfunfoodmusic.com/venue/north-myrtle-beach/"
+    },
     {
       "kind": "free",
       "band": "The Mercenaries",
@@ -11,8 +22,7 @@
       "start": "2026-12-18T19:00",
       "end": "2026-12-18T22:00",
       "address": "9895 US-17 Bypass S, Murrells Inlet, SC 29576",
-      "source": "https://allevents.in/murrells-inlet/merry-xmas-from-the-mercenaries/200030510728326",
-      "tag": "Christmas show"
+      "source": "https://allevents.in/murrells-inlet/merry-xmas-from-the-mercenaries/200030510728326"
     },
     {
       "kind": "free",
@@ -22,9 +32,19 @@
       "when": "Fri Dec 18 · 7 PM",
       "start": "2026-12-18T19:00",
       "end": "2026-12-18T22:00",
-      "address": "1901 Mr Joe White Ave, Suite V, Myrtle Beach, SC 29577",
       "source": "https://allevents.in/myrtle-beach/tim-elliott-country-christmas/200031239896436",
-      "tag": "Country Christmas show"
+      "tag": "Country Christmas"
+    },
+    {
+      "kind": "free",
+      "band": "Big Jon Kelly",
+      "venue": "LuLu's North Myrtle Beach",
+      "town": "North Myrtle Beach",
+      "when": "Sat Dec 19 · 4 PM",
+      "start": "2026-12-19T16:00",
+      "end": "2026-12-19T20:00",
+      "address": "4954 Hwy 17 S, North Myrtle Beach, SC 29582",
+      "source": "https://lulusfunfoodmusic.com/venue/north-myrtle-beach/"
     },
     {
       "kind": "free",
@@ -34,7 +54,6 @@
       "when": "Sat Dec 19 · 6 PM",
       "start": "2026-12-19T18:00",
       "end": "2026-12-19T21:00",
-      "address": "1021 2nd Ave N, North Myrtle Beach, SC 29582",
       "source": "https://allevents.in/north-myrtle-beach/rick-and-lesa-at-mother-tuckers-pour-house-christmas-pajama-ball/200031249659241",
       "tag": "Christmas Pajama Ball"
     },
@@ -55,12 +74,32 @@
       "band": "Daniel Sharpe",
       "venue": "The Javelina Texas Bar & Grill",
       "town": "Murrells Inlet",
-      "when": "Fri Dec 25 · 12 PM",
+      "when": "Fri Dec 25 · Noon",
       "start": "2026-12-25T12:00",
       "end": "2026-12-25T15:00",
-      "address": "10785 SC-707, Murrells Inlet, SC 29576",
       "source": "https://allevents.in/murrells-inlet/christmas-party-at-the-javelina/200031044959455",
-      "tag": "Christmas party"
+      "tag": "Christmas Day party"
+    },
+    {
+      "kind": "free",
+      "band": "Smoke and Mirrors",
+      "venue": "Murphy's on the Beach",
+      "town": "North Myrtle Beach",
+      "when": "Sat Dec 26 · 6:30 PM",
+      "start": "2026-12-26T18:30",
+      "end": "2026-12-26T22:30",
+      "address": "2302 N Ocean Blvd, North Myrtle Beach, SC 29582",
+      "source": "https://allevents.in/north-myrtle-beach/smoke-and-mirrors-rocking-murphys-on-the-beach/200031263065629"
+    },
+    {
+      "kind": "free",
+      "band": "Radio Source",
+      "venue": "Wahoo's",
+      "town": "Murrells Inlet",
+      "when": "Sat Dec 26 · 7 PM",
+      "start": "2026-12-26T19:00",
+      "end": "2026-12-26T22:00",
+      "source": "https://allevents.in/murrells-inlet/boxing-day-rock-with-radio-source-at-wahoos/200031170700142"
     },
     {
       "kind": "free",
@@ -70,20 +109,7 @@
       "when": "Thu Dec 31 · 8 PM",
       "start": "2026-12-31T20:00",
       "end": "2026-12-31T23:00",
-      "address": "10785 SC-707, Murrells Inlet, SC 29576",
       "source": "https://allevents.in/murrells-inlet/new-years-eve-with-rebellium-javelina/200030973556318",
-      "tag": "New Year's Eve"
-    },
-    {
-      "kind": "free",
-      "band": "The Formers",
-      "venue": "Neal's Creekhouse",
-      "town": "Murrells Inlet",
-      "when": "Thu Dec 31 · 8 PM",
-      "start": "2026-12-31T20:00",
-      "end": "2026-12-31T23:00",
-      "address": "3797 US-17 Business, Murrells Inlet, SC 29576",
-      "source": "https://allevents.in/murrells-inlet/new-years-eve-with-the-formers-live-at-neals-creekhouse/200030967268202",
       "tag": "New Year's Eve"
     },
     {
@@ -94,9 +120,37 @@
       "when": "Thu Dec 31 · 8:30 PM",
       "start": "2026-12-31T20:30",
       "end": "2027-01-01T00:00",
-      "address": "4079 US-17 Business, Murrells Inlet, SC 29576",
+      "address": "4079 Highway 17 Business, Murrells Inlet, SC 29576",
       "source": "https://allevents.in/murrells-inlet/new-years-eve-with-hwy-17-at-dead-dog-saloon/200031249777006",
-      "tag": "New Year's Eve on the MarshWalk"
+      "tag": "New Year's Eve"
+    },
+    {
+      "kind": "free",
+      "band": "The Paul Grimshaw Band",
+      "venue": "Big Fish",
+      "town": "Myrtle Beach",
+      "when": "Thu Dec 31 · 8:30 PM",
+      "start": "2026-12-31T20:30",
+      "end": "2027-01-01T00:00",
+      "address": "1321 Celebrity Circle, Myrtle Beach, SC 29577",
+      "source": "https://allevents.in/myrtle-beach/new-years-eve-with-the-paul-grimshaw-band/200031253257429",
+      "tag": "New Year's Eve",
+      "details": "Broadway at the Beach. No cover.",
+      "free": true
+    },
+    {
+      "kind": "concert",
+      "band": "Chris Sacks Band",
+      "with": "Peyton Benton",
+      "venue": "Hard Rock Cafe Myrtle Beach",
+      "town": "Myrtle Beach",
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T01:00",
+      "address": "1318 Celebrity Circle, Myrtle Beach, SC 29577",
+      "source": "https://allevents.in/myrtle-beach/new-years-eve-celebration/200031198257734",
+      "tag": "New Year's Eve",
+      "details": "General admission $25."
     },
     {
       "kind": "concert",
@@ -108,8 +162,18 @@
       "end": "2027-01-01T01:00",
       "address": "1525 13th Ave N, North Myrtle Beach, SC 29582",
       "source": "https://allevents.in/north-myrtle-beach/nye-2027at-local-on-the-water-north-myrtle-beach-new-years-eve-party/100002004734081604",
-      "tag": "New Year's Eve party",
-      "details": "Advance tickets from $29.57. 21 and up."
+      "tag": "New Year's Eve"
+    },
+    {
+      "kind": "free",
+      "band": "Kennady Murlin",
+      "venue": "LuLu's North Myrtle Beach",
+      "town": "North Myrtle Beach",
+      "when": "Fri Jan 1 · 4 PM",
+      "start": "2027-01-01T16:00",
+      "end": "2027-01-01T20:00",
+      "address": "4954 Hwy 17 S, North Myrtle Beach, SC 29582",
+      "source": "https://lulusfunfoodmusic.com/venue/north-myrtle-beach/"
     }
   ]
 }

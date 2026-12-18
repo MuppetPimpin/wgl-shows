@@ -1,77 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Outer Banks. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Phil Watson",
-      "venue": "Outer Banks Brewing Station",
-      "town": "Kill Devil Hills",
-      "when": "Fri Dec 11 · 5:30 PM",
-      "start": "2026-12-11T17:30",
-      "end": "2026-12-11T20:30",
-      "address": "600 S Croatan Hwy, Kill Devil Hills, NC 27948",
-      "source": "https://outerbanksthisweek.com/brewing-station/events/phil-watson-music"
-    },
-    {
-      "kind": "free",
-      "band": "The Tillett Sisters",
-      "venue": "Kill Devil Grill",
-      "town": "Kill Devil Hills",
-      "when": "Fri Dec 11 · 6 PM",
-      "start": "2026-12-11T18:00",
-      "end": "2026-12-11T20:00",
-      "address": "2008 S Virginia Dare Trail, Kill Devil Hills, NC 27948",
-      "source": "https://outerbanksthisweek.com/misfitsobx/events/tillett-sisters",
-      "tag": "Holiday music, Misfit Bars of Christmas crawl"
-    },
-    {
-      "kind": "free",
-      "band": "Jeremy Russell",
-      "venue": "BCD Distillery (Buffalo City Distillery)",
-      "town": "Point Harbor",
-      "when": "Fri Dec 11 · 6 PM",
-      "start": "2026-12-11T18:00",
-      "end": "2026-12-11T21:00",
-      "address": "8821 Caratoke Hwy, Point Harbor, NC 27964",
-      "source": "https://outerbanksthisweek.com/buffalocitydistillery/events/jeremy-russell-0",
-      "drive": "On the mainland at the Wright Memorial Bridge"
-    },
-    {
-      "kind": "free",
-      "band": "Fletcher White",
-      "venue": "Jolly Roger Restaurant",
-      "town": "Kill Devil Hills",
-      "when": "Fri Dec 11 · 9 PM",
-      "start": "2026-12-11T21:00",
-      "end": "2026-12-12T00:00",
-      "address": "1836 N Virginia Dare Trail, Kill Devil Hills, NC 27948",
-      "source": "https://outerbanksthisweek.com/jollyroger/events/fletcher-white",
-      "tag": "Country"
-    },
-    {
-      "kind": "free",
-      "band": "Joe Mapp and the Coordinates",
-      "venue": "Rundown Cafe",
-      "town": "Kitty Hawk",
-      "when": "Mon Dec 14 · 7:30 PM",
-      "start": "2026-12-14T19:30",
-      "end": "2026-12-14T22:30",
-      "address": "5218 N Virginia Dare Trail, Kitty Hawk, NC 27949",
-      "source": "https://obxguides.com/nags-head/rundowncafe/events",
-      "tag": "Jazz Nights in the Lounge"
-    },
-    {
-      "kind": "free",
-      "band": "Harrison & Wentz",
-      "venue": "Rundown Cafe",
-      "town": "Kitty Hawk",
-      "when": "Thu Dec 17 · 8:30 PM",
-      "start": "2026-12-17T20:30",
-      "end": "2026-12-17T23:30",
-      "address": "5218 N Virginia Dare Trail, Kitty Hawk, NC 27949",
-      "source": "https://obxguides.com/nags-head/rundowncafe/events"
-    },
     {
       "kind": "free",
       "band": "Phil Watson",
@@ -80,8 +10,77 @@
       "when": "Fri Dec 18 · 5:30 PM",
       "start": "2026-12-18T17:30",
       "end": "2026-12-18T20:30",
-      "address": "600 S Croatan Hwy, Kill Devil Hills, NC 27948",
+      "address": "600 S. Croatan Highway, Kill Devil Hills, NC 27948",
       "source": "https://outerbanksthisweek.com/brewing-station/events/phil-watson-music"
+    },
+    {
+      "kind": "free",
+      "band": "Toolan & Evans",
+      "venue": "NouVines",
+      "town": "Manteo",
+      "when": "Fri Dec 18 · 6:30 PM",
+      "start": "2026-12-18T18:30",
+      "end": "2026-12-18T21:30",
+      "address": "105 Budleigh Street, Manteo, NC 27954",
+      "source": "https://outerbanksthisweek.com/nouvines/events/toolan-evans"
+    },
+    {
+      "kind": "free",
+      "band": "The Walking Dolphins",
+      "venue": "Old Tom's Beer, Wine & Provisions",
+      "town": "Manteo",
+      "when": "Fri Dec 18 · 7 PM",
+      "start": "2026-12-18T19:00",
+      "end": "2026-12-18T22:00",
+      "address": "107 Budleigh Street, Manteo, NC 27954",
+      "source": "https://outerbanksthisweek.com/oldtoms/events/live-music-walking-dolphins",
+      "details": "No cover.",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Bryan Campbell",
+      "venue": "Outer Banks Brewing Station",
+      "town": "Kill Devil Hills",
+      "when": "Sat Dec 19 · 5:30 PM",
+      "start": "2026-12-19T17:30",
+      "end": "2026-12-19T20:30",
+      "address": "600 S. Croatan Highway, Kill Devil Hills, NC 27948",
+      "source": "https://outerbanksthisweek.com/brewing-station/events/bryan-campbell"
+    },
+    {
+      "kind": "free",
+      "band": "Kyrle Preis",
+      "venue": "Blue Crab Tavern",
+      "town": "Kill Devil Hills",
+      "when": "Sat Dec 19 · 6 PM",
+      "start": "2026-12-19T18:00",
+      "end": "2026-12-19T21:00",
+      "address": "1180 Colington Rd, Kill Devil Hills, NC 27948",
+      "source": "https://outerbanksthisweek.com/misfitsobx/events/kyrle-preis",
+      "tag": "Christmas music"
+    },
+    {
+      "kind": "free",
+      "band": "Snackbar Jones",
+      "venue": "Jolly Roger Restaurant",
+      "town": "Kill Devil Hills",
+      "when": "Sat Dec 19 · 9 PM",
+      "start": "2026-12-19T21:00",
+      "end": "2026-12-20T00:00",
+      "address": "1836 N. Virginia Dare Trail, Kill Devil Hills, NC 27948",
+      "source": "https://outerbanksthisweek.com/jollyroger/events/snackbar-jones"
+    },
+    {
+      "kind": "free",
+      "band": "The Tillett Sisters",
+      "venue": "Stormy Seas Bottle Shop",
+      "town": "Kill Devil Hills",
+      "when": "Sun Dec 20 · 6 PM",
+      "start": "2026-12-20T18:00",
+      "end": "2026-12-20T21:00",
+      "address": "3105 N. Croatan Hwy, Unit 22, Kill Devil Hills, NC 27948",
+      "source": "https://outerbanksthisweek.com/stormyseas/events/tillett-sisters"
     },
     {
       "kind": "free",
@@ -91,20 +90,54 @@
       "when": "Mon Dec 21 · 7:30 PM",
       "start": "2026-12-21T19:30",
       "end": "2026-12-21T22:30",
-      "address": "5218 N Virginia Dare Trail, Kitty Hawk, NC 27949",
-      "source": "https://obxguides.com/nags-head/rundowncafe/events",
-      "tag": "Jazz Nights in the Lounge"
+      "address": "5218 N. Virginia Dare Trail, Kitty Hawk, NC 27949",
+      "source": "https://outerbanksthisweek.com/rundowncafe/events/jazz-night-lounge",
+      "tag": "Jazz night"
+    },
+    {
+      "kind": "free",
+      "band": "Harrison & Wentz",
+      "venue": "Rundown Cafe",
+      "town": "Kitty Hawk",
+      "when": "Thu Dec 24 · 8:30 PM",
+      "start": "2026-12-24T20:30",
+      "end": "2026-12-24T23:30",
+      "address": "5218 N. Virginia Dare Trail, Kitty Hawk, NC 27949",
+      "source": "https://outerbanksthisweek.com/rundowncafe/events/harrison-wentz"
+    },
+    {
+      "kind": "free",
+      "band": "Saunders, Kelly & the Other Guy",
+      "venue": "NouVines",
+      "town": "Manteo",
+      "when": "Sat Dec 26 · 6:30 PM",
+      "start": "2026-12-26T18:30",
+      "end": "2026-12-26T21:30",
+      "address": "105 Budleigh Street, Manteo, NC 27954",
+      "source": "https://outerbanksthisweek.com/nouvines/events/saunders-kelly-other-guy"
+    },
+    {
+      "kind": "free",
+      "band": "SRCH",
+      "venue": "Jack Brown's Beer & Burger Joint",
+      "town": "Kill Devil Hills",
+      "when": "Sat Dec 26 · 10 PM",
+      "start": "2026-12-26T22:00",
+      "end": "2026-12-27T01:00",
+      "address": "800 S. Virginia Dare Trail, Kill Devil Hills, NC 27948",
+      "source": "https://outerbanksthisweek.com/jackbrownskdh/events/srch",
+      "details": "$5 cover. 21 and up."
     },
     {
       "kind": "free",
       "band": "Kim Kalman",
-      "venue": "The Froggy Dog",
+      "venue": "The Froggy Dog Restaurant & Pub",
       "town": "Avon",
       "when": "Wed Dec 30 · 5:30 PM",
       "start": "2026-12-30T17:30",
       "end": "2026-12-30T20:30",
-      "address": "40050 NC-12, Avon, NC 27915",
-      "source": "https://obxguides.com/hatteras/froggydog/events"
+      "address": "40050 NC Hwy 12, Avon, NC 27915",
+      "source": "https://outerbanksthisweek.com/froggydog/events/kim-kalman-patio"
     },
     {
       "kind": "free",
@@ -114,19 +147,32 @@
       "when": "Thu Dec 31 · 8:30 PM",
       "start": "2026-12-31T20:30",
       "end": "2026-12-31T23:30",
-      "address": "5218 N Virginia Dare Trail, Kitty Hawk, NC 27949",
-      "source": "https://obxguides.com/nags-head/rundowncafe/events"
+      "address": "5218 N. Virginia Dare Trail, Kitty Hawk, NC 27949",
+      "source": "https://outerbanksthisweek.com/rundowncafe/events/harrison-wentz",
+      "tag": "New Year's Eve"
     },
     {
       "kind": "free",
       "band": "Kim Kalman",
-      "venue": "The Froggy Dog",
+      "venue": "The Froggy Dog Restaurant & Pub",
       "town": "Avon",
       "when": "Fri Jan 1 · 5:30 PM",
       "start": "2027-01-01T17:30",
       "end": "2027-01-01T20:30",
-      "address": "40050 NC-12, Avon, NC 27915",
-      "source": "https://obxguides.com/hatteras/froggydog/events"
+      "address": "40050 NC Hwy 12, Avon, NC 27915",
+      "source": "https://outerbanksthisweek.com/froggydog/events/kim-kalman-patio"
+    },
+    {
+      "kind": "free",
+      "band": "Joe Mapp and the Coordinates",
+      "venue": "Rundown Cafe",
+      "town": "Kitty Hawk",
+      "when": "Mon Jan 4 · 7:30 PM",
+      "start": "2027-01-04T19:30",
+      "end": "2027-01-04T22:30",
+      "address": "5218 N. Virginia Dare Trail, Kitty Hawk, NC 27949",
+      "source": "https://outerbanksthisweek.com/rundowncafe/events/jazz-night-lounge",
+      "tag": "Jazz night"
     }
   ]
 }
