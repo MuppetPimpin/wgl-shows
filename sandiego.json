@@ -1,45 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for San Diego. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "shows": [
-    {
-      "kind": "concert",
-      "band": "Strung Out",
-      "venue": "The Holding Company",
-      "town": "Ocean Beach",
-      "when": "Fri Dec 11 · 7 PM",
-      "start": "2026-12-11T19:00",
-      "end": "2026-12-11T22:00",
-      "address": "5046 Newport Ave, San Diego, CA 92107",
-      "source": "https://www.songkick.com/concerts/43533822-strung-out-at-holding-company",
-      "details": "Doors 7 PM."
-    },
-    {
-      "kind": "concert",
-      "band": "The Jayhawks",
-      "with": "Mary Gauthier",
-      "venue": "Belly Up",
-      "town": "Solana Beach",
-      "when": "Fri Dec 11 · 9 PM",
-      "start": "2026-12-11T21:00",
-      "end": "2026-12-12T00:00",
-      "address": "143 S Cedros Ave, Solana Beach, CA 92075",
-      "source": "https://venues.bellyup.com/calendar/14204024/the-jayhawks-sanctuary-park-tour-celebrating-40-years-of-the-jayhawks",
-      "details": "Doors 8:30 PM. $40 advance, $45 day of show. 21 and up."
-    },
-    {
-      "kind": "concert",
-      "band": "The Bobby Lees",
-      "with": "MUTTLEE, Doc Hammer",
-      "venue": "Belly Up",
-      "town": "Solana Beach",
-      "when": "Sun Dec 13 · 8 PM",
-      "start": "2026-12-13T20:00",
-      "end": "2026-12-13T23:00",
-      "address": "143 S Cedros Ave, Solana Beach, CA 92075",
-      "source": "https://thesound.bellyup.com/calendar/14907153/the-bobby-lees",
-      "details": "Doors 7 PM. $25 advance, $28 day of show. 21 and up."
-    },
     {
       "kind": "concert",
       "band": "Ziggy Shuffledust & the Spiders From Mars",
@@ -53,17 +15,17 @@
       "details": "Doors 8:30 PM. Tickets from $25."
     },
     {
-      "kind": "concert",
-      "band": "Gin Blossoms",
-      "with": "Honeygirl",
-      "venue": "Belly Up",
-      "town": "Solana Beach",
+      "kind": "free",
+      "band": "The Resinators",
+      "with": "Faux Fur",
+      "venue": "Winston's Beach Club",
+      "town": "Ocean Beach",
       "when": "Sat Dec 19 · 9 PM",
       "start": "2026-12-19T21:00",
       "end": "2026-12-20T00:00",
-      "address": "143 S Cedros Ave, Solana Beach, CA 92075",
-      "source": "https://venues.bellyup.com/calendar/14262924/gin-blossoms-honeygirl",
-      "details": "Doors 8 PM. $85 advance, $90 day of show. 21 and up."
+      "address": "1921 Bacon St, San Diego, CA 92107",
+      "source": "https://winstonsob.com/calendar/week/resinators-faux-fur",
+      "details": "$10 cover. Doors 8:30 PM."
     },
     {
       "kind": "concert",
@@ -91,16 +53,27 @@
     },
     {
       "kind": "concert",
-      "band": "Never Die Young",
-      "tag": "James Taylor and Carole King holiday show",
-      "venue": "Belly Up",
+      "band": "Never Die Young - A James Taylor and Carole King Holiday Show",
+      "venue": "Belly Up Tavern",
       "town": "Solana Beach",
       "when": "Tue Dec 22 · 7 PM",
       "start": "2026-12-22T19:00",
       "end": "2026-12-22T22:00",
-      "address": "143 S Cedros Ave, Solana Beach, CA 92075",
+      "address": "143 S. Cedros Ave, Solana Beach, CA 92075",
       "source": "https://bellyup.com/calendar/14300534/never-die-young-the-james-taylor-and-carole-king-holiday-show",
-      "details": "Doors 6 PM. $23 advance, $26 day of show. 21 and up."
+      "details": "Seated show. 21+. $23 advance, $26 day of show. Doors 6 PM."
+    },
+    {
+      "kind": "concert",
+      "band": "Abbey Road - A Tribute to the Beatles",
+      "venue": "Belly Up Tavern",
+      "town": "Solana Beach",
+      "when": "Wed Dec 23 · 8 PM",
+      "start": "2026-12-23T20:00",
+      "end": "2026-12-23T23:00",
+      "address": "143 S. Cedros Ave, Solana Beach, CA 92075",
+      "source": "https://bellyup.com/calendar/14221404/abbey-road-christmas-show",
+      "details": "Christmas show. 21+. $22 advance, $25 day of show. Doors 7 PM."
     },
     {
       "kind": "concert",
@@ -113,21 +86,98 @@
       "end": "2026-12-26T23:30",
       "address": "2501 Kettner Blvd, San Diego, CA 92101",
       "source": "https://songkick.com/concerts/43526188-big-sandy-and-his-flyrite-boys-at-casbah",
-      "details": "Doors 8:30 PM."
+      "details": "Doors 8:30 PM. Tickets from $25."
+    },
+    {
+      "kind": "free",
+      "band": "Fish & The Seaweeds",
+      "venue": "Winston's Beach Club",
+      "town": "Ocean Beach",
+      "when": "Sat Dec 26 · 9 PM",
+      "start": "2026-12-26T21:00",
+      "end": "2026-12-27T00:00",
+      "address": "1921 Bacon St, San Diego, CA 92107",
+      "source": "https://winstonsob.com/calendar/week/fish-seaweeds",
+      "details": "$15 cover. Allman Brothers set."
     },
     {
       "kind": "concert",
-      "band": "Starcrawler",
-      "with": "Plague Vendor, The Creepy Creeps",
+      "band": "The Steely Damned 2",
+      "venue": "Belly Up Tavern",
+      "town": "Solana Beach",
+      "when": "Mon Dec 28 · 7 PM",
+      "start": "2026-12-28T19:00",
+      "end": "2026-12-28T22:00",
+      "address": "143 S. Cedros Ave, Solana Beach, CA 92075",
+      "source": "https://bellyup.com/calendar/15000833/the-steely-damned-2-holiday-show",
+      "details": "Seated show. 21+. $42 advance, $45 day of show. Doors 6 PM."
+    },
+    {
+      "kind": "free",
+      "band": "Viva Santana",
+      "with": "Mark Fisher",
+      "venue": "Winston's Beach Club",
+      "town": "Ocean Beach",
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T00:30",
+      "address": "1921 Bacon St, San Diego, CA 92107",
+      "source": "https://winstonsob.com/calendar/week/new-years-eve-viva-santana-mark-fisher",
       "tag": "New Year's Eve",
-      "venue": "The Casbah",
-      "town": "San Diego",
+      "details": "$39 advance, $49 at the door. Doors 8:30 PM."
+    },
+    {
+      "kind": "concert",
+      "band": "The Floozies",
+      "with": "Kaipora, Bray Radbury",
+      "venue": "Belly Up Tavern",
+      "town": "Solana Beach",
       "when": "Thu Dec 31 · 9:30 PM",
       "start": "2026-12-31T21:30",
       "end": "2027-01-01T00:30",
+      "address": "143 S. Cedros Ave, Solana Beach, CA 92075",
+      "source": "https://bellyup.com/calendar/14369984/the-floozies-nye",
+      "tag": "New Year's Eve",
+      "details": "Doors 8:30 PM."
+    },
+    {
+      "kind": "free",
+      "band": "Sixty-One Candles",
+      "venue": "Winston's Beach Club",
+      "town": "Ocean Beach",
+      "when": "Sat Jan 2 · 9 PM",
+      "start": "2027-01-02T21:00",
+      "end": "2027-01-03T00:00",
+      "address": "1921 Bacon St, San Diego, CA 92107",
+      "source": "https://winstonsob.com/calendar/week/alt-80s-new-year-party-w-sixty-one-candles",
+      "tag": "Alt 80s New Year Party",
+      "details": "$10 cover. Doors 8:30 PM."
+    },
+    {
+      "kind": "concert",
+      "band": "Mustard Plug",
+      "with": "The Planet Smashers, the venomous pinks",
+      "venue": "The Holding Company",
+      "town": "Ocean Beach",
+      "when": "Thu Jan 7 · 7 PM",
+      "start": "2027-01-07T19:00",
+      "end": "2027-01-07T22:00",
+      "address": "5046 Newport Ave, San Diego, CA 92107",
+      "source": "https://www.songkick.com/concerts/43465572-mustard-plug-at-holding-company",
+      "details": "Doors 7 PM."
+    },
+    {
+      "kind": "concert",
+      "band": "Swirlies",
+      "with": "SEKO",
+      "venue": "The Casbah",
+      "town": "San Diego",
+      "when": "Thu Jan 7 · 8:30 PM",
+      "start": "2027-01-07T20:30",
+      "end": "2027-01-07T23:30",
       "address": "2501 Kettner Blvd, San Diego, CA 92101",
-      "source": "https://songkick.com/concerts/43500862-starcrawler-at-casbah",
-      "details": "Doors 9:30 PM. Tickets from $60."
+      "source": "https://songkick.com/concerts/43444085-swirlies-at-casbah",
+      "details": "Doors 8:30 PM. Tickets from $25."
     }
   ]
 }

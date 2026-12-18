@@ -1,68 +1,18 @@
 {
   "_readme": "What's Good Local weekly show feed for Los Angeles beaches. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "shows": [
     {
-      "kind": "concert",
-      "band": "Oliver Hazard",
-      "venue": "The Venice West",
-      "town": "Venice",
-      "when": "Fri Dec 11 · 8 PM",
-      "start": "2026-12-11T20:00",
-      "end": "2026-12-11T23:00",
-      "address": "1717 Lincoln Blvd, Venice, CA 90291",
-      "source": "https://www.axs.com/fr/venues/130826",
-      "tickets": "https://www.axs.com/fr/events/1487162"
-    },
-    {
       "kind": "free",
-      "band": "Western Revenge",
-      "venue": "Harvelle's",
-      "town": "Santa Monica",
-      "when": "Fri Dec 11 · 9:30 PM",
-      "start": "2026-12-11T21:30",
-      "end": "2026-12-12T00:30",
-      "address": "1432 4th St, Santa Monica, CA 90401",
-      "source": "https://santamonica-harvelles-com.seatengine.com/shows/376544",
-      "details": "Doors 8 PM. 21+, two-drink minimum. Tickets online or at the door."
-    },
-    {
-      "kind": "concert",
-      "band": "Camila Fernández: Mariachi Holiday",
-      "venue": "BroadStage",
-      "town": "Santa Monica",
-      "when": "Sat Dec 12 · 7:30 PM",
-      "start": "2026-12-12T19:30",
-      "end": "2026-12-12T21:00",
-      "address": "1310 11th St, Santa Monica, CA 90401",
-      "source": "https://www.santamonica.com/event/camila-fernandez-mariachi-holiday/",
-      "tickets": "https://broadstage.org/tickets-shows/calendar/camila-fernandez-mariachi-holiday/"
-    },
-    {
-      "kind": "concert",
-      "band": "Dengue Fever",
-      "venue": "The Venice West",
-      "town": "Venice",
-      "when": "Sat Dec 12 · 8 PM",
-      "start": "2026-12-12T20:00",
-      "end": "2026-12-12T23:00",
-      "address": "1717 Lincoln Blvd, Venice, CA 90291",
-      "source": "https://www.axs.com/fr/events/1481126",
-      "tickets": "https://www.axs.com/fr/events/1481126",
+      "band": "Brightsiders",
+      "venue": "The Lighthouse Cafe",
+      "town": "Hermosa Beach",
+      "when": "Fri Dec 18 · 8 PM",
+      "start": "2026-12-18T20:00",
+      "end": "2026-12-18T23:00",
+      "address": "30 Pier Ave, Hermosa Beach, CA 90254",
+      "source": "https://www.thelighthousecafe.net/",
       "details": "21+."
-    },
-    {
-      "kind": "free",
-      "band": "Solomon King & The Chosen",
-      "venue": "Harvelle's",
-      "town": "Santa Monica",
-      "when": "Thu Dec 17 · 9 PM",
-      "start": "2026-12-17T21:00",
-      "end": "2026-12-18T00:00",
-      "address": "1432 4th St, Santa Monica, CA 90401",
-      "source": "https://santamonica-harvelles-com.seatengine.com/shows/376544",
-      "with": "Squid Overlords",
-      "details": "21+, two-drink minimum. Tickets online or at the door."
     },
     {
       "kind": "concert",
@@ -73,8 +23,84 @@
       "start": "2026-12-19T19:30",
       "end": "2026-12-19T21:30",
       "address": "1310 11th St, Santa Monica, CA 90401",
-      "source": "https://www.santamonica.com/event/the-hot-sardines-holiday-stomp",
+      "source": "https://broadstage.org/tickets-shows/calendar/the-hot-sardines-holiday-stomp/",
       "tickets": "https://broadstage.org/tickets-shows/calendar/the-hot-sardines-holiday-stomp/"
+    },
+    {
+      "kind": "concert",
+      "band": "Petty or Not",
+      "venue": "The Venice West",
+      "town": "Venice",
+      "when": "Sat Dec 19 · 8 PM",
+      "start": "2026-12-19T20:00",
+      "end": "2026-12-19T23:00",
+      "address": "1717 Lincoln Blvd, Venice, CA 90291",
+      "source": "https://www.thevenicewest.com/calendar",
+      "tickets": "https://www.tixr.com/groups/thevenicewest/events/petty-or-not-a-tribute-to-tom-petty-the-heartbreakers-199223",
+      "details": "Tom Petty & The Heartbreakers tribute."
+    },
+    {
+      "kind": "free",
+      "band": "Smokestack Lightning",
+      "venue": "Harvelle's",
+      "town": "Santa Monica",
+      "when": "Sat Dec 19 · 9:30 PM",
+      "start": "2026-12-19T21:30",
+      "end": "2026-12-20T00:30",
+      "address": "1432 4th St, Santa Monica, CA 90401",
+      "source": "https://santamonica-harvelles-com.seatengine.com/shows/396880",
+      "details": "Doors 8 PM. 21+, two-drink minimum. Tickets online or at the door."
+    },
+    {
+      "kind": "free",
+      "band": "The Toledo Show",
+      "venue": "Harvelle's",
+      "town": "Santa Monica",
+      "when": "Sun Dec 20 · 9:30 PM",
+      "start": "2026-12-20T21:30",
+      "end": "2026-12-21T00:30",
+      "address": "1432 4th St, Santa Monica, CA 90401",
+      "source": "https://santamonica-harvelles-com.seatengine.com/shows/393203",
+      "details": "Doors 8 PM. 21+, two-drink minimum. Tickets online or at the door."
+    },
+    {
+      "kind": "concert",
+      "band": "Cobra Cowboy",
+      "venue": "Deep End Live",
+      "town": "Redondo Beach",
+      "when": "Wed Dec 23 · 7:30 PM",
+      "start": "2026-12-23T19:30",
+      "end": "2026-12-23T22:30",
+      "address": "100 Fisherman's Wharf, Redondo Beach, CA 90277",
+      "source": "https://deependlive.com/event/boots-on-the-pier-wednesday-country-night-ft-cobra-cowboy-17/deep-end-live/redondo-beach-california/",
+      "tickets": "https://www.etix.com/ticket/p/36600738/boots-on-the-pierwednesday-country-night-ftcobra-cowboy-redondo-beach-deep-end-live?partner_id=100",
+      "details": "Boots on the Pier country line dance night with a caller. Doors 7 PM. 21+."
+    },
+    {
+      "kind": "free",
+      "band": "Lily & The Thorns",
+      "venue": "The Lighthouse Cafe",
+      "town": "Hermosa Beach",
+      "when": "Fri Dec 25 · 8 PM",
+      "start": "2026-12-25T20:00",
+      "end": "2026-12-25T23:00",
+      "address": "30 Pier Ave, Hermosa Beach, CA 90254",
+      "source": "https://www.thelighthousecafe.net/",
+      "tag": "Christmas night",
+      "details": "21+."
+    },
+    {
+      "kind": "concert",
+      "band": "Wall of Sound",
+      "venue": "Deep End Live",
+      "town": "Redondo Beach",
+      "when": "Sat Dec 26 · 8 PM",
+      "start": "2026-12-26T20:00",
+      "end": "2026-12-26T23:00",
+      "address": "100 Fisherman's Wharf, Redondo Beach, CA 90277",
+      "source": "https://deependlive.com/event/wall-of-sound/deep-end-live/redondo-beach-california/",
+      "tickets": "https://www.etix.com/ticket/p/70650011/wall-of-sound-redondo-beach-deep-end-live?partner_id=100",
+      "details": "Grateful Dead tribute. Doors 7 PM. 21+."
     },
     {
       "kind": "free",
@@ -85,20 +111,21 @@
       "start": "2026-12-26T21:30",
       "end": "2026-12-27T00:30",
       "address": "1432 4th St, Santa Monica, CA 90401",
-      "source": "https://santamonica-harvelles-com.seatengine.com/shows/376544",
-      "details": "21+, two-drink minimum. Tickets online or at the door."
+      "source": "https://santamonica-harvelles-com.seatengine.com/shows/398756",
+      "details": "Doors 8 PM. 21+, two-drink minimum. Tickets online or at the door."
     },
     {
-      "kind": "concert",
-      "band": "Whole Lotta Swing",
-      "venue": "The Venice West",
-      "town": "Venice",
-      "when": "Sun Dec 27 · 8 PM",
-      "start": "2026-12-27T20:00",
-      "end": "2026-12-27T23:00",
-      "address": "1717 Lincoln Blvd, Venice, CA 90291",
-      "source": "https://www.axs.com/fr/venues/130826",
-      "tickets": "https://www.axs.com/fr/events/1709733"
+      "kind": "free",
+      "band": "Rockstallion",
+      "venue": "The Lighthouse Cafe",
+      "town": "Hermosa Beach",
+      "when": "Sun Dec 27 · 3 PM",
+      "start": "2026-12-27T15:00",
+      "end": "2026-12-27T18:00",
+      "address": "30 Pier Ave, Hermosa Beach, CA 90254",
+      "source": "https://www.thelighthousecafe.net/",
+      "tickets": "https://rockstallionhermosa.eventbrite.com",
+      "details": "Limited free tickets through Eventbrite. 21+."
     },
     {
       "kind": "concert",
@@ -109,9 +136,24 @@
       "start": "2026-12-29T20:00",
       "end": "2026-12-29T23:00",
       "address": "1717 Lincoln Blvd, Venice, CA 90291",
-      "source": "https://www.axs.com/fr/venues/130826",
-      "tickets": "https://www.axs.com/fr/events/1706501",
-      "tag": "Allman Brothers tribute"
+      "source": "https://www.thevenicewest.com/calendar",
+      "tickets": "https://www.tixr.com/groups/thevenicewest/events/the-midnight-rider-band-an-allman-brothers-revival--213446",
+      "details": "Allman Brothers tribute."
+    },
+    {
+      "kind": "concert",
+      "band": "No Duh",
+      "venue": "The Venice West",
+      "town": "Venice",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2026-12-31T23:00",
+      "address": "1717 Lincoln Blvd, Venice, CA 90291",
+      "source": "https://www.thevenicewest.com/calendar",
+      "with": "Tribute to The Presidents of the USA",
+      "tickets": "https://www.tixr.com/groups/thevenicewest/events/no-duh-no-doubt-tribute-new-year-s-eve-w-tribute-to-the-presidents-of-the-usa-217418",
+      "tag": "New Year's Eve",
+      "details": "No Doubt tribute."
     },
     {
       "kind": "free",
@@ -122,10 +164,35 @@
       "start": "2026-12-31T21:30",
       "end": "2027-01-01T00:30",
       "address": "1432 4th St, Santa Monica, CA 90401",
-      "source": "https://santamonica-harvelles-com.seatengine.com/shows/376544",
+      "source": "https://santamonica-harvelles-com.seatengine.com/shows/394965",
       "with": "Paco Taco",
       "tag": "New Year's Eve",
-      "details": "Reservations available. 21+, two-drink minimum. Tickets online or at the door."
+      "details": "Champagne toast at midnight. Reservations available. Doors 8 PM. 21+, two-drink minimum."
+    },
+    {
+      "kind": "concert",
+      "band": "Steely Dead",
+      "venue": "The Venice West",
+      "town": "Venice",
+      "when": "Sat Jan 2 · 8 PM",
+      "start": "2027-01-02T20:00",
+      "end": "2027-01-02T23:00",
+      "address": "1717 Lincoln Blvd, Venice, CA 90291",
+      "source": "https://www.thevenicewest.com/calendar",
+      "tickets": "https://www.tixr.com/groups/thevenicewest/events/steely-dead-a-sonic-fusion-of-the-grateful-dead-and-steely-dan-198443",
+      "details": "Grateful Dead and Steely Dan tribute."
+    },
+    {
+      "kind": "free",
+      "band": "Dick The Citizen",
+      "venue": "The Lighthouse Cafe",
+      "town": "Hermosa Beach",
+      "when": "Thu Jan 7 · 8:30 PM",
+      "start": "2027-01-07T20:30",
+      "end": "2027-01-07T23:30",
+      "address": "30 Pier Ave, Hermosa Beach, CA 90254",
+      "source": "https://www.thelighthousecafe.net/",
+      "details": "1990s alternative covers. 21+."
     }
   ]
 }

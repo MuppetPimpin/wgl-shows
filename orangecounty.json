@@ -1,57 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Orange County. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-11",
+  "updated": "2026-12-18",
   "shows": [
-    {
-      "kind": "concert",
-      "band": "Voices of Rock and Laurel Canyon Dreamin'",
-      "venue": "Campus JAX",
-      "town": "Newport Beach",
-      "when": "Sat Dec 12 · 7 PM",
-      "start": "2026-12-12T19:00",
-      "end": "2026-12-12T22:00",
-      "address": "3950 Campus Dr, Newport Beach, CA 92660",
-      "source": "https://visitnewportbeach.com/events/voices-of-rock-and-laurel-canyon-dreamin-at-campus-jax/",
-      "tickets": "https://eventvesta.com/events/172117/t/tickets"
-    },
-    {
-      "kind": "concert",
-      "band": "David Benoit Christmas Show",
-      "with": "Special guest Courtney Fortune",
-      "venue": "The Coach House",
-      "town": "San Juan Capistrano",
-      "when": "Sun Dec 13 · 7 PM",
-      "start": "2026-12-13T19:00",
-      "end": "2026-12-13T22:00",
-      "address": "33157 Camino Capistrano, San Juan Capistrano, CA 92675",
-      "source": "https://thecoachhouse.com/concert-schedule/?event_id=14251034",
-      "details": "Doors 5 PM. $35 cash, $44.05 online."
-    },
-    {
-      "kind": "concert",
-      "band": "Stephen Alva",
-      "venue": "Campus JAX",
-      "town": "Newport Beach",
-      "when": "Tue Dec 15 · 6:30 PM",
-      "start": "2026-12-15T18:30",
-      "end": "2026-12-15T20:00",
-      "address": "3950 Campus Dr, Newport Beach, CA 92660",
-      "source": "https://visitnewportbeach.com/events/stephen-alva-at-campus-jax/",
-      "tickets": "https://eventvesta.com/events/174930/t/tickets",
-      "details": "Doors 5 PM."
-    },
-    {
-      "kind": "concert",
-      "band": "Will Johns",
-      "venue": "Ivan'z House at Mozambique",
-      "town": "Laguna Beach",
-      "when": "Thu Dec 17 · 8 PM",
-      "start": "2026-12-17T20:00",
-      "end": "2026-12-17T23:00",
-      "address": "1740 S Coast Hwy, 2nd Floor, Laguna Beach, CA 92651",
-      "source": "https://www.songkick.com/concerts/43396203-will-johns-at-ivanz-house-at-mozambique",
-      "details": "Doors 8 PM."
-    },
     {
       "kind": "concert",
       "band": "Flock of 80s",
@@ -59,34 +9,58 @@
       "town": "Laguna Beach",
       "when": "Fri Dec 18 · 8:30 PM",
       "start": "2026-12-18T20:30",
-      "end": "2026-12-18T22:30",
-      "address": "1740 S Coast Hwy, 2nd Floor, Laguna Beach, CA 92651",
-      "source": "https://allevents.in/laguna-beach/flock-of-80s/210002538794322"
+      "end": "2026-12-18T23:30",
+      "address": "1740 S. Coast Hwy, 2nd Floor, Laguna Beach, CA 92651",
+      "source": "https://ivanzhouselive.com/"
     },
     {
       "kind": "concert",
-      "band": "Gary Ho Ho Hoey's Rockin' Holiday Show",
-      "with": "Special guest Ian Hoey",
+      "band": "Gary Hoey",
+      "with": "Ian Hoey",
       "venue": "The Coach House",
       "town": "San Juan Capistrano",
       "when": "Sat Dec 19 · 8 PM",
       "start": "2026-12-19T20:00",
       "end": "2026-12-19T23:00",
       "address": "33157 Camino Capistrano, San Juan Capistrano, CA 92675",
-      "source": "https://thecoachhouse.com/concert-schedule/?event_id=14816913",
+      "source": "https://thecoachhouse.com/concert-schedule/14816913/gary-ho-ho-hoey-s-rockin-holiday-show",
+      "tag": "Rockin' Holiday Show",
       "details": "Doors 6 PM. $30 cash, $38.90 online."
     },
     {
       "kind": "concert",
+      "band": "Family Style",
+      "venue": "Ivan'z House at Mozambique",
+      "town": "Laguna Beach",
+      "when": "Sat Dec 19 · 8:30 PM",
+      "start": "2026-12-19T20:30",
+      "end": "2026-12-19T23:30",
+      "address": "1740 S. Coast Hwy, 2nd Floor, Laguna Beach, CA 92651",
+      "source": "https://ivanzhouselive.com/"
+    },
+    {
+      "kind": "concert",
       "band": "Mando Cordova",
-      "tag": "Jazz brunch",
       "venue": "Ivan'z House at Mozambique",
       "town": "Laguna Beach",
       "when": "Sun Dec 20 · 12:30 PM",
       "start": "2026-12-20T12:30",
-      "end": "2026-12-20T14:30",
-      "address": "1740 S Coast Hwy, 2nd Floor, Laguna Beach, CA 92651",
-      "source": "https://allevents.in/laguna-beach/jazz-brunch-mando-cordova/200031027977047"
+      "end": "2026-12-20T15:30",
+      "address": "1740 S. Coast Hwy, 2nd Floor, Laguna Beach, CA 92651",
+      "source": "https://ivanzhouselive.com/",
+      "tag": "Jazz brunch"
+    },
+    {
+      "kind": "concert",
+      "band": "Einstein Brown",
+      "venue": "Ivan'z House at Mozambique",
+      "town": "Laguna Beach",
+      "when": "Sun Dec 20 · 3:30 PM",
+      "start": "2026-12-20T15:30",
+      "end": "2026-12-20T18:30",
+      "address": "1740 S. Coast Hwy, 2nd Floor, Laguna Beach, CA 92651",
+      "source": "https://ivanzhouselive.com/",
+      "tag": "Reggae Sunday early show"
     },
     {
       "kind": "concert",
@@ -116,19 +90,6 @@
     },
     {
       "kind": "concert",
-      "band": "Gold Standard",
-      "tag": "New Year's Eve",
-      "venue": "Balboa Bay Resort",
-      "town": "Newport Beach",
-      "when": "Thu Dec 31 · 8 PM",
-      "start": "2026-12-31T20:00",
-      "end": "2026-12-31T23:45",
-      "address": "1221 W Coast Hwy, Newport Beach, CA 92663",
-      "source": "https://visitnewportbeach.com/events/new-years-eve-celebration/",
-      "details": "21 and over. DJ also on the bill."
-    },
-    {
-      "kind": "concert",
       "band": "Donavon Frankenreiter",
       "venue": "The Coach House",
       "town": "San Juan Capistrano",
@@ -136,21 +97,22 @@
       "start": "2026-12-31T20:00",
       "end": "2026-12-31T23:00",
       "address": "33157 Camino Capistrano, San Juan Capistrano, CA 92675",
-      "source": "https://thecoachhouse.com/concert-schedule/?event_id=14309424",
+      "source": "https://thecoachhouse.com/concert-schedule/14309424/donavon-frankenreiter",
+      "tag": "New Year's Eve",
       "details": "Doors 6 PM. $58 cash, $67.74 online."
     },
     {
       "kind": "concert",
-      "band": "SlapBak",
-      "with": "DJ Reesso",
-      "tag": "New Year's Eve",
-      "venue": "Ivan'z House at Mozambique",
-      "town": "Laguna Beach",
-      "when": "Thu Dec 31 · 9 PM",
-      "start": "2026-12-31T21:00",
-      "end": "2026-12-31T23:00",
-      "address": "1740 S Coast Hwy, 2nd Floor, Laguna Beach, CA 92651",
-      "source": "https://allevents.in/laguna-beach/new-years-eve-celebration-at-ivanz-house-featuring-slapbak-and-dj-reesso/210001981664040"
+      "band": "The Gold Standard",
+      "venue": "Balboa Bay Resort",
+      "town": "Newport Beach",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2026-12-31T23:45",
+      "address": "1221 W. Coast Hwy, Newport Beach, CA 92663",
+      "source": "https://visitnewportbeach.com/events/new-years-eve-celebration/",
+      "tag": "New Year's Eve celebration",
+      "details": "Band and DJ. Reservations at (949) 630-4801."
     },
     {
       "kind": "concert",
@@ -161,8 +123,20 @@
       "start": "2027-01-01T20:00",
       "end": "2027-01-01T23:00",
       "address": "33157 Camino Capistrano, San Juan Capistrano, CA 92675",
-      "source": "https://thecoachhouse.com/concert-schedule/?event_id=14988103",
+      "source": "https://thecoachhouse.com/concert-schedule/14988103/l-a-guns",
       "details": "Doors 6 PM. $35 cash, $44.05 online."
+    },
+    {
+      "kind": "concert",
+      "band": "Steel Pulse",
+      "venue": "The Coach House",
+      "town": "San Juan Capistrano",
+      "when": "Sun Jan 3 · 7 PM",
+      "start": "2027-01-03T19:00",
+      "end": "2027-01-03T22:00",
+      "address": "33157 Camino Capistrano, San Juan Capistrano, CA 92675",
+      "source": "https://thecoachhouse.com/concert-schedule/14450574/steel-pulse",
+      "details": "Doors 5 PM. $68 cash, $78.04 online."
     }
   ]
 }
