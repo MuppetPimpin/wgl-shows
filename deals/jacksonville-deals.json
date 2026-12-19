@@ -1,12 +1,28 @@
 {
   "_readme": "What's Good Local weekly deals feed for Jacksonville Beach & Amelia Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "deals": [
     {
       "category": "Adventures",
       "name": "Amelia Island Museum of History",
+      "deal": "Free Brown Bag Lunch lecture, first Wednesday of each month at noon",
+      "details": "Free monthly lecture held at noon in Baker Hall on the first Wednesday of every month.",
+      "town": "Fernandina Beach",
+      "location": "233 S 3rd St",
+      "days": "First Wed",
+      "hours": "12 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://ameliamuseum.org/events/",
+      "checked": "2026-12-19",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Amelia Island Museum of History",
       "deal": "Free Friday hours, 4-6 PM",
-      "details": "The museum lists Free Friday hours from 4 to 6 PM. Regular hours are Monday to Saturday 10 AM-4 PM and Sunday 1-4 PM; admission includes a docent-led tour.",
+      "details": "The museum lists Free Friday hours from 4 to 6 PM. Regular hours are Monday to Saturday 10 AM-4 PM and Sunday 1-4 PM; docent-led tours are included with ticket purchase.",
       "town": "Fernandina Beach",
       "location": "233 S 3rd St",
       "days": "Fri",
@@ -14,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ameliamuseum.org/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -30,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beachesmuseum.org/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "904-241-5657"
     },
@@ -46,7 +62,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.floridastateparks.org/hours-and-fees/Fort-Clinch",
-      "checked": "2026-12-05",
+      "checked": "2026-12-19",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Jacksonville Beach Pier",
+      "deal": "$15 bundle pass for 20 walking entries; $0.50 per-person cash discount",
+      "details": "Walking day passes are $2.50 (non-local) or $1.50 (local); a $60 bundle pass covers 20 fishing entries. Open daily 6 AM-10:30 PM, closed in dangerous weather.",
+      "town": "Jacksonville Beach",
+      "location": "Jacksonville Beach Pier",
+      "days": "Daily",
+      "hours": "6 AM-10:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.jacksonvillebeach.org/Facilities/Facility/Details/Jacksonville-Beach-Fishing-Pier-13",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -65,22 +97,6 @@
       "checked": "2026-12-12",
       "link": "",
       "phone": ""
-    },
-    {
-      "category": "Drinks",
-      "name": "Burlingame",
-      "deal": "25% off all bottles of wine, Tue Dec 15, 5:30-10:30 PM",
-      "details": "Dated special posted on the restaurant's specials page for Tuesday, December 15.",
-      "town": "Fernandina Beach",
-      "location": "20 S 5th St",
-      "days": "Tue",
-      "hours": "5:30-10:30 PM",
-      "valid_through": "2026-12-15",
-      "featured": false,
-      "source": "https://burlingamerestaurant.com/fernandina-beach-burlingame-happy-hours-specials",
-      "checked": "2026-12-12",
-      "link": "",
-      "phone": "904-432-7671"
     },
     {
       "category": "Drinks",
@@ -406,7 +422,7 @@
   "pending": [
     {
       "name": "TacoLu (Jacksonville Beach)",
-      "note": "last-known: happy hour Tue-Fri 2-7 PM, Sat-Sun 10 AM-2 PM (Visit Jacksonville listing). Own site still returns 403 to automated reads (Dec 12). Confirm + find source."
+      "note": "last-known: happy hour Tue-Fri 2-7 PM, Sat-Sun 10 AM-2 PM (Visit Jacksonville listing). Own site could not be read (403 Dec 12; not reachable Dec 19). Confirm + find source."
     },
     {
       "name": "Salty Pelican Bar & Grill (Fernandina Beach)",
@@ -418,7 +434,7 @@
     },
     {
       "name": "Coop 303 (Atlantic Beach)",
-      "note": "last-known: own site lists happy hour Mon-Thu 4-6 PM (also shown as Mon-Fri) and late happy hour Mon-Fri 8:30 PM-close; still no offers stated (Dec 12). Confirm + find source."
+      "note": "last-known: own site lists happy hour Mon-Thu 4-6 PM (also shown as Mon-Fri) and late happy hour Mon-Fri 8:30 PM-close; no offers stated (Dec 12). Own site not reachable Dec 19. Confirm + find source."
     },
     {
       "name": "European Street Cafe (Jacksonville Beach)",
@@ -438,23 +454,19 @@
     },
     {
       "name": "Salt Life Food Shack (Jacksonville Beach)",
-      "note": "last-known: none. Own site returns 403 to automated reads (Dec 12). Confirm current deal + find source."
+      "note": "last-known: none. Own site could not be read (403 Dec 12; not reachable Dec 19). Confirm current deal + find source."
     },
     {
       "name": "Kelly Seahorse Ranch / Amelia Island Horseback Riding",
-      "note": "last-known: beach trail rides; no discount stated as of Dec 5; ameliaislandhorsebackriding.com timed out Dec 12. Confirm any standing offer + find source."
+      "note": "last-known: beach trail rides; no discount stated as of Dec 5; own site not reachable Dec 12 or Dec 19. Confirm any standing offer + find source."
     },
     {
       "name": "Amelia River Cruises",
-      "note": "last-known: no tour discount stated on the homepage (Dec 12; site offers a newsletter for discounts). Check for a standing tour discount + find source."
+      "note": "last-known: no tour discount stated on the homepage (Dec 12; site offers a newsletter for discounts). Own site not reachable Dec 19 (Groupon lists the operator; lead only). Check for a standing tour discount + find source."
     },
     {
       "name": "Fernandina Beach Golf Club",
-      "note": "last-known: site lists no twilight or specific rate (Dec 5). Confirm + find source."
-    },
-    {
-      "name": "Jacksonville Beach Pier",
-      "note": "last-known: $15 bundle pass for 20 walking entries; $0.50 cash discount per person. City page dates these fees from 2023; thejaxpier.com renders by script and could not be read (Dec 12). Confirm there."
+      "note": "last-known: site lists no twilight or specific rate (Dec 5). Dec 19: only third-party rate pages found (GolfPass, Greenskeeper); leads only. Confirm on the club's own site."
     },
     {
       "name": "The Patio at 5th and Ash (Fernandina Beach)",
@@ -463,6 +475,10 @@
     {
       "name": "Tides Pool Bar & Grill at Courtyard Amelia Island",
       "note": "lead (Amelia Island Hotels guide): daily 5-7 PM, $8 Tito's cocktails, $30 buckets, $8 appetizers. Marriott dining page returns 403 to automated reads (Dec 5). Confirm + find source."
+    },
+    {
+      "name": "Burlingame (Fernandina Beach)",
+      "note": "Dated special (25% off wine bottles, Tue Dec 15) expired and was removed Dec 19. Specials page (burlingamerestaurant.com/fernandina-beach-burlingame-happy-hours-specials) could not be read Dec 19. Check for a current recurring special."
     }
   ]
 }
