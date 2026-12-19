@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Miami & Miami Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ballandchainmiami.com/sabor-wednesday/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -30,25 +30,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://icamiami.org/visit/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
-    },
-    {
-      "category": "Adventures",
-      "name": "Jewish Museum of Florida-FIU",
-      "deal": "Free admission every Saturday",
-      "details": "Regular admission is $12 for adults and $10 for seniors and students.",
-      "town": "Miami Beach",
-      "location": "South Beach · 301 Washington Ave, Miami Beach, FL 33139",
-      "days": "Sat",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://jmof.fiu.edu/visit/",
-      "checked": "2026-12-12",
-      "link": "",
-      "phone": "305-672-5044"
     },
     {
       "category": "Adventures",
@@ -62,23 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mbgarden.org/visit",
-      "checked": "2026-12-12",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Adventures",
-      "name": "Pérez Art Museum Miami (PAMM)",
-      "deal": "Free admission all day on the second Saturday of each month",
-      "details": "Free Second Saturdays include art-making from 11 AM to 3 PM.",
-      "town": "Miami",
-      "location": "Downtown · 1103 Biscayne Blvd, Miami, FL 33132",
-      "days": "Second Saturday",
-      "hours": "All day",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.pamm.org/en/learn/pamm-free-second-saturdays/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -94,23 +62,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thebass.org/visit/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
     {
       "category": "Adventures",
       "name": "The Wolfsonian-FIU",
-      "deal": "Free admission Fridays 6-9 PM",
-      "details": "Regular admission is $12 for adults; Florida residents are admitted free. Free for everyone every Friday evening.",
+      "deal": "Free admission for Florida residents (adults $12)",
+      "details": "Florida residents, members and children under 6 get in free; open Wed-Sun.",
       "town": "Miami Beach",
       "location": "South Beach · 1001 Washington Ave, Miami Beach, FL 33139",
-      "days": "Fri",
-      "hours": "6-9 PM",
+      "days": "",
+      "hours": "",
       "valid_through": "",
       "featured": false,
       "source": "https://wolfsonian.org/visit/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -126,25 +94,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bodegataqueria.com/event/happy-hour-sobe/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "https://www.bodegataqueria.com/location/southbeach/",
       "phone": "305-704-2145"
-    },
-    {
-      "category": "Drinks",
-      "name": "Kush Wynwood",
-      "deal": "Half off all local drafts under $10, Mondays 6-10 PM",
-      "details": "Local Pint Night on Mondays.",
-      "town": "Miami",
-      "location": "Wynwood · 2003 N Miami Ave, Miami, FL 33127",
-      "days": "Mon",
-      "hours": "6-10 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://kushhospitality.com/kush-wynwood-menu",
-      "checked": "2026-12-12",
-      "link": "",
-      "phone": ""
     },
     {
       "category": "Drinks",
@@ -158,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.macsclubdeuce.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "305-532-6200"
     },
@@ -174,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://minibarmiami.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "https://minibarmiami.com/",
       "phone": ""
     },
@@ -190,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://montyssobe.com/miami-beach-monty-s-sunset-happy-hour",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "https://montyssobe.com/",
       "phone": "305-672-1148"
     },
@@ -206,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rhousewynwood.com/happy-hour-wynwood",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "https://www.rhousewynwood.com/",
       "phone": "305-576-0201"
     },
@@ -222,15 +174,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.therustypelican.com/posts/sunset-hour",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "https://www.therustypelican.com/",
       "phone": ""
     },
     {
       "category": "Drinks",
       "name": "Sweet Liberty Drinks & Supply Co.",
-      "deal": "$6 beers, $8 wines by the glass, cocktails from $9, daily 4-8 PM",
-      "details": "Happy hour drinks include Estrella and Stiegl Radler at $6, rosé and Lambrusco at $8, and most cocktails and sangria at $10.",
+      "deal": "Happy hour cocktails $9-$15 and $6 oyster shooters, daily 4-8 PM",
+      "details": "Daily happy hour menu, 4 to 8 PM.",
       "town": "Miami Beach",
       "location": "Collins Park · 237-B 20th St, Miami Beach, FL 33139",
       "days": "Daily",
@@ -238,9 +190,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mysweetliberty.com/menu/happy-hour",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "https://www.mysweetliberty.com/",
       "phone": "305-763-8217"
+    },
+    {
+      "category": "Drinks",
+      "name": "The River Oyster Bar",
+      "deal": "$5 La Tropical draft pints, $8 wines, $8 well cocktails and basic martinis, daily 3-7 PM",
+      "details": "Daily happy hour, 3 to 7 PM; on football Sundays happy hour runs all day.",
+      "town": "Miami",
+      "location": "Brickell · Miami",
+      "days": "Daily",
+      "hours": "3-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.therivermiami.com/menus/",
+      "checked": "2026-12-19",
+      "link": "",
+      "phone": "305-530-1915"
     },
     {
       "category": "Drinks",
@@ -254,25 +222,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.esmehotel.com/dining-entertainment/happenings",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "https://www.esmehotel.com/dining-entertainment/the-roof",
       "phone": "786-605-9655"
-    },
-    {
-      "category": "Drinks",
-      "name": "The Social Club at Kimpton Surfcomber",
-      "deal": "$10 drinks and $12 small plates, Mon-Thu 5-7 PM",
-      "details": "Happy hour at the Surfcomber hotel restaurant on Collins Avenue.",
-      "town": "Miami Beach",
-      "location": "South Beach · 1717 Collins Ave, Miami Beach, FL 33139",
-      "days": "Mon-Thu",
-      "hours": "5-7 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.socialclubatsurfcomber.com/menus/happy-hour",
-      "checked": "2026-12-12",
-      "link": "",
-      "phone": ""
     },
     {
       "category": "Food",
@@ -286,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bodegataqueria.com/event/happy-hour-sobe/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "https://www.bodegataqueria.com/location/southbeach/",
       "phone": "305-704-2145"
     },
@@ -302,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://montyssobe.com/miami-beach-monty-s-sunset-happy-hours-specials",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "https://montyssobe.com/",
       "phone": "305-672-1148"
     },
@@ -318,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rhousewynwood.com/happy-hour-wynwood",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "https://www.rhousewynwood.com/",
       "phone": "305-576-0201"
     },
@@ -334,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.therustypelican.com/posts/sunset-hour",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "https://www.therustypelican.com/",
       "phone": ""
     },
@@ -350,47 +302,31 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mysweetliberty.com/menu/happy-hour",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "https://www.mysweetliberty.com/",
       "phone": "305-763-8217"
     },
     {
       "category": "Food",
-      "name": "Uchi Miami",
-      "deal": "Daily happy hour 5-6:30 PM with $3.50 oysters, $10 wagyu or pork belly skewers and a $120 nine-course omakase for two",
-      "details": "Happy hour menu also lists $10-$11 cocktails, $10 sake, $9 wine and $7 beer. Days and hours are on the location page; prices are on the menu page.",
+      "name": "The River Oyster Bar",
+      "deal": "$2 chef's selection oysters, daily 3-7 PM",
+      "details": "Daily happy hour, 3 to 7 PM; on football Sundays happy hour runs all day.",
       "town": "Miami",
-      "location": "Wynwood · 252 NW 25th St, Miami, FL 33127",
+      "location": "Brickell · Miami",
       "days": "Daily",
-      "hours": "5-6:30 PM",
+      "hours": "3-7 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://uchi.uchirestaurants.com/location/sushi-miami/",
-      "checked": "2026-12-12",
-      "link": "https://uchi.uchirestaurants.com/location/sushi-miami/menu/",
-      "phone": "305-995-0915"
-    },
-    {
-      "category": "Food",
-      "name": "Uchiko Miami Beach",
-      "deal": "Daily happy hour 5-6:30 PM with hand rolls from $10 and a $120 nine-course omakase for two",
-      "details": "A second happy hour runs Sun-Thu 9-11 PM. Menu lists $10 cocktails, wine and sake and $7 beer. Days and hours are on the location page; prices are on the menu page.",
-      "town": "Miami Beach",
-      "location": "Sunset Harbour · 1759 Purdy Ave, Ste 102, Miami Beach, FL 33139",
-      "days": "Daily",
-      "hours": "5-6:30 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://uchiko.uchirestaurants.com/location/sushi-miami-beach/",
-      "checked": "2026-12-12",
-      "link": "https://uchiko.uchirestaurants.com/location/sushi-miami-beach/menu/",
-      "phone": "305-995-0915"
+      "source": "https://www.therivermiami.com/menus/",
+      "checked": "2026-12-19",
+      "link": "",
+      "phone": "305-530-1915"
     }
   ],
   "pending": [
     {
       "name": "Santorini by Georgios",
-      "note": "own specials page (santorinibygeorgios.com) lists happy hour Mon-Thu 4-7 PM, Fri-Sun 3-6 PM but no prices; drink menu has no happy hour section. last-known: $7 menu items and $7 drinks. 2026-12-12"
+      "note": "own specials page lists happy hour Mon-Thu 4-7 PM, Fri-Sun 3-6 PM but no prices. Lead (miamiandbeaches.com, Feb 2026): $7 items and $7 drinks, Mon-Thu 3-7 PM, Fri-Sun 3-5 PM. 2026-12-19"
     },
     {
       "name": "Havana 1957",
@@ -434,11 +370,39 @@
     },
     {
       "name": "Ball & Chain (happy hour)",
-      "note": "own page ballandchainmiami.com/little-havana-nightlife says happy hour 4 to 7, two cocktails for one, but gives no days. Confirm days. 2026-12-12"
+      "note": "own page ballandchainmiami.com/little-havana-nightlife (2026-12-19) still says happy hour 4 to 7, two cocktails for one, with no days. Confirm days."
     },
     {
       "name": "Tropezón",
       "note": "lead: miamiandbeaches.com lists happy hour Mon-Fri 5-6:30 PM, no prices; own site not found. 2026-12-12"
+    },
+    {
+      "name": "Jewish Museum of Florida-FIU",
+      "note": "last-known: free admission every Saturday. jmof.fiu.edu could not be reached on 2026-12-19."
+    },
+    {
+      "name": "Pérez Art Museum Miami (PAMM)",
+      "note": "last-known: free admission on the second Saturday of each month. pamm.org blocked automated access (403) on 2026-12-19."
+    },
+    {
+      "name": "Kush Wynwood",
+      "note": "last-known: half off local drafts under $10, Mondays 6-10 PM. Wynwood menu page returned 404 on 2026-12-19."
+    },
+    {
+      "name": "The Social Club at Kimpton Surfcomber",
+      "note": "last-known: $10 drinks and $12 small plates, Mon-Thu 5-7 PM. Own happy hour menu page shows no readable items (2026-12-19)."
+    },
+    {
+      "name": "Uchi Miami",
+      "note": "own location page (2026-12-19) confirms happy hour daily 5-6:30 PM but no prices; happy hour menu tab not readable. last-known: $3.50 oysters, $10 skewers, $120 omakase for two."
+    },
+    {
+      "name": "Uchiko Miami Beach",
+      "note": "own location page (2026-12-19) confirms happy hour daily 5-6:30 PM plus late-night Sun-Thu 9-11 PM, but no prices. last-known: hand rolls from $10, $120 omakase for two."
+    },
+    {
+      "name": "Cote Miami (Design District)",
+      "note": "lead: Time Out (2024) lists Magic Hours daily 5-7 PM with $8.88 wines, cocktails and snacks. Own site not found 2026-12-19."
     }
   ]
 }

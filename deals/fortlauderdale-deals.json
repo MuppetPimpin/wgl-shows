@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Fort Lauderdale. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "deals": [
     {
       "category": "Adventures",
@@ -14,23 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://bonnethouse.org/hours-admission/",
-      "checked": "2026-12-12",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Adventures",
-      "name": "Museum of Discovery and Science",
-      "deal": "Free general admission for Bank of America cardholders, first full weekend of each month",
-      "details": "Show a Bank of America, Merrill or U.S. Trust credit or debit card and photo ID at the box office. Cannot be combined with other offers.",
-      "town": "Fort Lauderdale",
-      "location": "Fort Lauderdale · 401 SW 2nd St",
-      "days": "First full weekend",
-      "hours": "Sat 10 AM-5 PM, Sun 12-5 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://mods.org/bank-of-america-museums-on-us/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -46,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://nsuartmuseum.org/event",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -62,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://parks.pompanobeachfl.gov/fisher-family-pier/pier-information",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "954-532-9724"
     },
@@ -78,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://seaxp.com/?p=2775",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -94,25 +78,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://watertaxi.com/frequently-asked-questions",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "954-467-6677"
-    },
-    {
-      "category": "Drinks",
-      "name": "American Social",
-      "deal": "$6 margaritas, house wines and select drafts; $10 specialty cocktails, Mon-Fri 2-7 PM",
-      "details": "House, call and premium spirit specials are $6, $7 and $8. Select cocktails and wines are 2-for-1 on Thursdays.",
-      "town": "Fort Lauderdale",
-      "location": "Fort Lauderdale · 721 E Las Olas Blvd",
-      "days": "Mon-Fri",
-      "hours": "2-7 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://americansocialbar.com/las-olas/",
-      "checked": "2026-12-12",
-      "link": "",
-      "phone": ""
     },
     {
       "category": "Drinks",
@@ -126,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.arubabeachcafe.com/whats-going-on/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -142,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://eatbaresco.com/happy-hour-pompano-beach/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -158,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://casasensei.com/happenings/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -174,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://elcaminoftlauderdale.com/late-night-happy-hour/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -190,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.flanigans.net/specials",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -206,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.galuppis.com/restaurant-specials/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -222,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://maikai.com/faqs/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -238,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ocean-prime.com/locations-menus/fort-lauderdale/frequently-asked-questions/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -254,23 +222,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.shooterswaterfront.com/events/happy-hour",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
       "name": "Tap 42",
-      "deal": "$7 craft beer, $8 spirits and shots, $10 craft cocktails, Mon-Fri 4-7 PM",
-      "details": "Happy hour Monday to Friday, 4 to 7 PM.",
+      "deal": "$2 off beer, $3 off wine, $4 off spirits, $3 off craft cocktails, Mon-Fri 3-6 PM",
+      "details": "Weekday happy hour, 3 to 6 PM.",
       "town": "Fort Lauderdale",
       "location": "Fort Lauderdale · 1411 S Andrews Ave",
       "days": "Mon-Fri",
-      "hours": "4-7 PM",
+      "hours": "3-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://tap42.com/?p=4652",
-      "checked": "2026-12-12",
+      "source": "https://tap42.com/",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -286,15 +254,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://trulucks.com/locations/fort-lauderdale-florida/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
     {
       "category": "Food",
       "name": "Aruba Beach Cafe",
-      "deal": "Bar small plates $4.95-$8 at happy hour, 4-7 PM",
-      "details": "Two Blue Point oysters and classic hummus are $4.95; sliders, jerk wings and tuna sashimi are $7; nachos, peel-and-eat shrimp, calamari and fish tacos are $8. Bar only.",
+      "deal": "Happy hour small plates $4.95 each at the bars, weekdays 4-7 PM",
+      "details": "Happy hour small plates are served at the bars only.",
       "town": "Lauderdale-by-the-Sea",
       "location": "Lauderdale-by-the-Sea · 1 Commercial Blvd",
       "days": "Mon-Fri",
@@ -302,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.arubabeachcafe.com/whats-going-on/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -318,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://eatbaresco.com/happy-hour-pompano-beach/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -334,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.flanigans.net/specials",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -350,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.galuppis.com/restaurant-specials/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -366,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kaluzrestaurant.com/kaluz-fort-lauderdale/ftl-happy-hour/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "954-772-2209"
     },
@@ -382,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.roccostacos.com/news-item/happy-hour-fort-lauderdale-las-olas/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -398,9 +366,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.shooterswaterfront.com/events/happy-hour",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Tap 42",
+      "deal": "Monday Night Burger Bash: $5 off all burgers with a beverage purchase, 4 PM-close",
+      "details": "Mondays from 4 PM to close, dine-in only; burgers include crispy fries.",
+      "town": "Fort Lauderdale",
+      "location": "1411 S Andrews Ave, Fort Lauderdale, FL 33316",
+      "days": "Mon",
+      "hours": "4 PM-close",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://tap42.com/",
+      "checked": "2026-12-19",
+      "link": "",
+      "phone": "954-463-4900"
     },
     {
       "category": "Food",
@@ -414,7 +398,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://trulucks.com/locations/fort-lauderdale-florida/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     }
@@ -463,6 +447,14 @@
     {
       "name": "Oceanic",
       "note": "last-known: $9 happy hour bites (Korean BBQ cauliflower, crispy shrimp, hummus), weekdays 3:30-6:30 PM. Own happy hour menu confirms Mon-Fri 3:30-6:30 PM but prices are not readable on the page. 2026-12-12"
+    },
+    {
+      "name": "Museum of Discovery and Science",
+      "note": "last-known: free general admission for Bank of America cardholders, first full weekend of each month (Museums on Us). The mods.org Museums on Us page returned 404 on 2026-12-19; find the current page."
+    },
+    {
+      "name": "American Social",
+      "note": "last-known: $6 margaritas, house wines and select drafts, $10 specialty cocktails, Mon-Fri 2-7 PM. Las Olas page now redirects to /locations/ft-lauderdale/, which does not show happy hour details in readable text (2026-12-19)."
     }
   ]
 }

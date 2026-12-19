@@ -1,23 +1,7 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Florida Keys. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-12",
+  "updated": "2026-12-19",
   "deals": [
-    {
-      "category": "Adventures",
-      "name": "Danger Charters",
-      "deal": "15% off the Morning Half-Day Sail, Snorkel and Kayak trip with code FALLSAIL15",
-      "details": "Book directly through the Danger Charters website or reservations team. Not valid on private charters.",
-      "town": "Key West",
-      "location": "Key West · Opal Key Resort & Marina, 255 Front St",
-      "days": "",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.dangercharters.com/pricing-specials/",
-      "checked": "2026-12-12",
-      "link": "",
-      "phone": "(305) 304-7999"
-    },
     {
       "category": "Adventures",
       "name": "Danger Charters",
@@ -30,7 +14,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.dangercharters.com/pricing-specials/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
+      "link": "",
+      "phone": "(305) 304-7999"
+    },
+    {
+      "category": "Adventures",
+      "name": "Danger Charters",
+      "deal": "15% off the Morning Half-Day Sail, Snorkel and Kayak trip with code FALLSAIL15",
+      "details": "Book directly through the Danger Charters website or reservations team. Not valid on private charters.",
+      "town": "Key West",
+      "location": "Key West · Opal Key Resort & Marina, 255 Front St",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.dangercharters.com/pricing-specials/",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "(305) 304-7999"
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.trolleytours.com/key-west/tickets",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -62,25 +62,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rainbowreef.com/key-largo-diving-package-specials/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "1-800-457-4354"
-    },
-    {
-      "category": "Adventures",
-      "name": "Sebago Watersports",
-      "deal": "Extra 10% off with code FALL10 through Dec 15",
-      "details": "Promo code offer listed on the operator's site. Some blackout dates apply.",
-      "town": "Key West",
-      "location": "Key West",
-      "days": "",
-      "hours": "",
-      "valid_through": "2026-12-15",
-      "featured": false,
-      "source": "https://keywestsebago.com/",
-      "checked": "2026-12-12",
-      "link": "",
-      "phone": ""
     },
     {
       "category": "Adventures",
@@ -94,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://keywestsebago.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -110,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sunsetwatersports.info/specials/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -126,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sunsetwatersports.info/specials/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -142,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://theaterofthesea.com/attractions/general-admission/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "305-664-2431"
     },
@@ -158,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://theaterofthesea.com/attractions/discounts-coupons/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "305-664-2431"
     },
@@ -174,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://conchrepublicseafood.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "305-294-4403"
     },
@@ -190,7 +174,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://firstflightkw.com/happy-hour",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Hog Heaven",
+      "deal": "$4 house wines and well drinks, $2.50 Bud Light and Miller Lite drafts, $2 off premium drafts, Mon-Fri 4-7 PM",
+      "details": "Weekday happy hour, 4 to 7 PM; domestic bottles $3.",
+      "town": "Islamorada",
+      "location": "MM 85 · 85361 Overseas Hwy, Islamorada",
+      "days": "Mon-Fri",
+      "hours": "4-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://hogheavenbarandgrill.com/",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -206,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://santiagosbodega.com/faqs",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -222,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.skippersdockside.com/happy-hour",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -238,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.solbythesea.com/menu/happy-hour/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -254,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sundownerskeylargo.com/key-largo-milemarker104-bayside-sundowners-key-largo-happy-hour",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "(305) 831-9899"
     },
@@ -270,7 +270,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.islamoradaresortcollection.com/amara-cay-resort/restaurants/tiki-bar",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Alonzo's Oyster Bar",
+      "deal": "Half off all small plates, daily 4-6 PM",
+      "details": "Daily happy hour on the Harborwalk; ask about the $3 oyster of the day.",
+      "town": "Key West",
+      "location": "Harborwalk · 700 Front St, Key West, FL 33040",
+      "days": "Daily",
+      "hours": "4-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://alonzosoysterbar.com/",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -286,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://danteskeywest.com/wp-content/uploads/2024/04/Happy-Hour.pdf",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "https://danteskeywest.com/",
       "phone": ""
     },
@@ -302,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.halfshellrawbar.com/menu/happy-hour/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "(305) 294-7496"
     },
@@ -318,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://islandfishco.com/mexican-sunday/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -334,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mangoeskeywest.com/images/mangoes_happyhourmenu_v1.pdf",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     },
@@ -350,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.islamoradaresortcollection.com/amara-cay-resort/restaurants/reelcatch",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "305-664-0073"
     },
@@ -366,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sswreck.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": "305-517-6484"
     },
@@ -382,7 +398,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.turtlekraals.com/key-west-happy-hour",
-      "checked": "2026-12-12",
+      "checked": "2026-12-19",
       "link": "",
       "phone": ""
     }
@@ -402,7 +418,7 @@
     },
     {
       "name": "Lorelei (Islamorada)",
-      "note": "happy hour 4-6 PM daily on own site, no prices."
+      "note": "own site (2026-12-19) confirms daily happy hour 4-6 PM, no prices."
     },
     {
       "name": "Pilot House (Key Largo)",
@@ -418,7 +434,7 @@
     },
     {
       "name": "Sunset Grille (Marathon)",
-      "note": "last-known: $2.50 domestic beers, daily 3-6 PM."
+      "note": "last-known: $2.50 domestic beers, daily 3-6 PM. Own site (2026-12-19) labels happy hour 3-5 PM in its menu and links /pages/happy-hour-3-6pm, which has no readable items; times conflict."
     },
     {
       "name": "Key Colony Inn (Marathon)",
@@ -427,14 +443,6 @@
     {
       "name": "Square Grouper Islamorada",
       "note": "last-known: 20% off alcohol, $2 oysters, Wed-Sun 4:20-6 PM."
-    },
-    {
-      "name": "Hog Heaven (Islamorada)",
-      "note": "last-known: $2.50 drafts, Mon-Fri 4-7 PM."
-    },
-    {
-      "name": "Alonzo's Oyster Bar (Key West)",
-      "note": "last-known: half-off wells, beer and wine, daily 4-6:30 PM. Own happy hour page (2026-12-12) confirms daily 4-6 PM but prices are only in an image; not confirmable."
     },
     {
       "name": "Bagatelle (Key West)",
