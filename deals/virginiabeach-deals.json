@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Virginia Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://awhm.org/plan-your-visit/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fws.gov/refuge/back-bay/entrance-fees",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -42,11 +42,11 @@
       "town": "Virginia Beach",
       "location": "583 Atlantic Ave, Fort Story",
       "days": "Tue-Sun",
-      "hours": "10 AM-5 PM",
+      "hours": "10 AM-4 PM",
       "valid_through": "",
       "featured": false,
       "source": "https://preservationvirginia.org/historic-sites/cape-henry-lighthouse/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -62,7 +62,7 @@
       "valid_through": "2026-12-28",
       "featured": false,
       "source": "https://beacheventsvb.com/event/holiday-trail-of-lights/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rudeetours.com/whale-watching/whale-watching-cruises/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://www.rudeetours.com/",
       "phone": "757-425-3400"
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://virginiaaquarium.com/admission-information",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -110,9 +110,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://virginiamoca.org/visit/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Beachside Social",
+      "deal": "Happy hour: $8 cocktails, $4-$5 beers, $5 wines and well drinks",
+      "details": "Weekdays 5-7 PM (closed Mondays). Happy hour food runs $5-$11, including $9 wings and $10 fish and chips.",
+      "town": "Virginia Beach",
+      "location": "2728 Atlantic Avenue, 2nd Floor, Oceanfront",
+      "days": "Tue-Fri",
+      "hours": "5-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://beachsidesocialvb.com/qr-menu",
+      "checked": "2026-12-20",
+      "link": "https://beachsidesocialvb.com/",
+      "phone": "757-578-2399"
     },
     {
       "category": "Drinks",
@@ -126,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://oceanfront.cpshuckers.com/virginia-beach-cp-shuckers-oceanfront-happy-hours-specials",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -142,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://shoredrive.cpshuckers.com/virginia-beach-cp-shuckers-shore-drive-happy-hours-specials",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "757-412-2929"
     },
@@ -158,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.catch31.com/happy-hour-menu",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://www.catch31.com/",
       "phone": "757-213-3474"
     },
@@ -174,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://driftwoodkitchenvb.com/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "757-233-8753"
     },
@@ -185,29 +201,29 @@
       "details": "Every weeknight 4-6 PM. Appetizers are $7.",
       "town": "Virginia Beach",
       "location": "The Cavalier Hotel, 42nd Street (North End)",
-      "days": "Mon-Fri",
+      "days": "Weeknights",
       "hours": "4-6 PM",
       "valid_through": "",
       "featured": false,
       "source": "https://www.huntroomvb.com/events/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://www.huntroomvb.com/menus/",
       "phone": ""
     },
     {
       "category": "Drinks",
-      "name": "Jumpin' Shrimp",
-      "deal": "Breakfast happy hour: $5 Bloody Marys and mimosas",
-      "details": "Daily 7-11 AM. The restaurant is open daily 7 AM-10 PM (seasonal hours).",
+      "name": "Lager Heads",
+      "deal": "Happy hour: $5 well drinks, $8 rum punch and Skinny Coladas, $2 off wine and draft beer",
+      "details": "Monday through Thursday, 3-7 PM. The happy hour menu also lists $8 wings, loaded fries and flatbread, and a $10 smash burger.",
       "town": "Virginia Beach",
-      "location": "1211 Atlantic Avenue, Boardwalk",
-      "days": "Daily",
-      "hours": "7-11 AM",
+      "location": "3315 Atlantic Avenue, Oceanfront",
+      "days": "Mon-Thu",
+      "hours": "3-7 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://jumpinshrimpvb.com/specials/",
-      "checked": "2026-12-13",
-      "link": "",
+      "source": "https://www.lagerheads.com/",
+      "checked": "2026-12-20",
+      "link": "https://www.lagerheads.com/happy-hour-menu",
       "phone": ""
     },
     {
@@ -222,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mermaidwinery.com/virginia-beach-menus/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -238,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://oceanfront.cpshuckers.com/virginia-beach-cp-shuckers-oceanfront-happy-hours-specials",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -254,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://oceanfront.cpshuckers.com/virginia-beach-cp-shuckers-oceanfront-happy-hours-specials",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -270,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://shoredrive.cpshuckers.com/virginia-beach-cp-shuckers-shore-drive-happy-hours-specials",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "757-412-2929"
     },
@@ -286,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://shoredrive.cpshuckers.com/virginia-beach-cp-shuckers-shore-drive-happy-hours-specials",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "757-412-2929"
     },
@@ -302,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.catch31.com/happy-hour-menu",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://www.catch31.com/",
       "phone": "757-213-3474"
     },
@@ -318,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mermaidwinery.com/virginia-beach-menus/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -334,7 +350,7 @@
       "valid_through": "2027-02-28",
       "featured": false,
       "source": "https://rudees.com/promos/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://rudees.com/",
       "phone": ""
     },
@@ -350,8 +366,24 @@
       "valid_through": "2027-02-28",
       "featured": false,
       "source": "https://rudees.com/promos/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://rudees.com/",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Surf Club Ocean Grille",
+      "deal": "Gift card bonus: buy $100 in gift cards, get an extra $50",
+      "details": "Winter gift card sale, in person only, through January 31. Bonus cards must be used by March 31, 2027.",
+      "town": "Virginia Beach",
+      "location": "5700 Atlantic Avenue (North End)",
+      "days": "Daily",
+      "hours": "",
+      "valid_through": "2027-01-31",
+      "featured": false,
+      "source": "https://surfclubvabeach.com/",
+      "checked": "2026-12-20",
+      "link": "",
       "phone": ""
     },
     {
@@ -366,7 +398,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://surfclubvabeach.com/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -382,12 +414,16 @@
       "valid_through": "",
       "featured": false,
       "source": "https://theatlanticvb.com/virginia-beach-the-atlantic-on-pacific-happy-hours-specials",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "757-422-2122"
     }
   ],
   "pending": [
+    {
+      "name": "Jumpin' Shrimp (breakfast happy hour)",
+      "note": "Was in deals: $5 Bloody Marys and mimosas, daily 7-11 AM. jumpinshrimpvb.com/specials (read 2026-12-20) still lists breakfast happy hour 7-11 AM but no items or prices; /breakfast-happy-hour/ failed to load. Re-confirm prices."
+    },
     {
       "name": "Waterman's Surfside Grille",
       "note": "watermans.com/specials (read 2026-12-13): happy hour Mon-Thu 2-5 PM, not on holiday weekends; items and prices only in a linked PDF (could not be fetched). Weekly dinner specials posted only on social media. Confirm terms."
@@ -402,7 +438,7 @@
     },
     {
       "name": "Chick's Oyster Bar",
-      "note": "Happy hour items known (1/2 off select apps, $1 oysters and wings, $7 crushes etc.) but no days/hours on the site; chicksoysterbar.com could not be fetched 2026-12-13. Confirm days/hours."
+      "note": "Happy hour items known (1/2 off select apps, $1 oysters and wings, $7 crushes etc.) but no days/hours on the site; site search 2026-12-20 surfaced only event pages. Confirm days/hours."
     },
     {
       "name": "Calypso Bar & Grill",
@@ -418,7 +454,7 @@
     },
     {
       "name": "Surf Club Ocean Grille (Wyndham Oceanfront, 5700 Atlantic Ave)",
-      "note": "Wing Wednesday is in deals. Menu page (2026-11-29) shows undated social posts only: happy hour 3-7 PM (Tue tacos, Thu shrimp, no prices; Fri 3-6 PM); football specials Sat/Sun $5 domestics, $6 wells, $8 Deep Eddy Orange Crushes (no hours). Confirm (surfclubvabeach.com)."
+      "note": "Wing Wednesday and gift card bonus are in deals. Homepage (2026-12-20): happy hour 3-7 PM in posts (no set days); Taco Tuesday (no price); weekend football $5 domestics, $6 wells, $8 Deep Eddy Orange Crushes (no hours). Confirm (surfclubvabeach.com)."
     },
     {
       "name": "Esoteric (ViBe District)",
@@ -437,12 +473,8 @@
       "note": "hottunavb.com/happy-hour-specials and /dailyspecials (read 2026-12-13): happy hour daily 3-6 PM, dine in only; items and prices only in images. Confirm terms."
     },
     {
-      "name": "Lager Heads (3315 Atlantic Ave)",
-      "note": "Official site lagerheads.com found 2026-12-13 but could not be fetched. Check happy hour/specials there."
-    },
-    {
       "name": "Rockafeller's (Rudee Inlet)",
-      "note": "rockafellers.com/happy-hour-specials/ could not be read 2026-12-13 (robots.txt unreachable). Check happy hour terms."
+      "note": "rockafellers.com/happy-hour-specials/ could not be read 2026-12-13 or 2026-12-20 (robots.txt unreachable). Check happy hour terms."
     },
     {
       "name": "Lucy's Sky Bar at Abbey Road (Oceanfront)",
@@ -450,11 +482,11 @@
     },
     {
       "name": "Murphy's Irish Pub (2914 Pacific Ave)",
-      "note": "Homepage (2026-12-06) mentions '75-cent oysters at happy hour' only in meta text; no days/hours. Last-known (vabeach.com): Mon-Fri 3-8 PM, Tue $2 fish tacos, Wed wing night. Find a text source on murphyspubvb.com."
+      "note": "murphyspubvb.com/happy-hour/ (read 2026-12-20) has no days, hours or prices. Last-known (vabeach.com): Mon-Fri 3-8 PM, Tue $2 fish tacos, Wed wing night. Find a text source."
     },
     {
-      "name": "Oceans 14, Beachside Social, The Back Deck (Shore Drive)",
-      "note": "Leads from a happy hour list (2026-12-13): oceans14vb.com, beachsidesocialvb.com, thebackdeckvb.com. Not yet read; check each for a current happy hour."
+      "name": "Oceans 14, The Back Deck (Shore Drive)",
+      "note": "2026-12-20: oceans14vb.com/food-menu only says 'ask about daily or weekly specials'; thebackdeckvb.com shows happy hour only in an image. Beachside Social moved to deals. Find text sources."
     }
   ]
 }

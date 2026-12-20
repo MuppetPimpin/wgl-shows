@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Crystal Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "deals": [
     {
       "category": "Adventures",
@@ -14,9 +14,25 @@
       "valid_through": "2027-02-15",
       "featured": false,
       "source": "https://www.beauforthotelnc.com/vacation-on-ice",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(252) 728-3000"
+    },
+    {
+      "category": "Adventures",
+      "name": "Fort Macon State Park",
+      "deal": "Free admission to the fort and park",
+      "details": "Day use is free. The fort, visitor center and coastal education center are open daily 9 AM to 5 PM; closed Christmas Day.",
+      "town": "Atlantic Beach",
+      "location": "2303 E. Fort Macon Road",
+      "days": "Daily",
+      "hours": "9 AM-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.ncparks.gov/state-parks/fort-macon-state-park",
+      "checked": "2026-12-20",
+      "link": "",
+      "phone": "252-726-3775"
     },
     {
       "category": "Adventures",
@@ -30,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://islandferryadventures.com/rates/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://islandferryadventures.com/rates/",
       "phone": "(252) 728-4129"
     },
@@ -46,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ncaquariums.com/tickets-pks",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://www.ncaquariums.com/tickets-pks",
       "phone": ""
     },
@@ -62,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ncmaritimemuseumbeaufort.com/about/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -78,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://aquaexperience.com/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "252-728-7777"
     },
@@ -94,15 +110,31 @@
       "valid_through": "",
       "featured": false,
       "source": "https://aquaexperience.com/bar/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "252-728-7777"
+    },
+    {
+      "category": "Drinks",
+      "name": "Rainbowl Café",
+      "deal": "Juice Happy Hour: half-off juices, Mon-Sat 3-5 PM",
+      "details": "Half-off fresh-pressed juices from 3 to 5 PM, Monday through Saturday. Open Monday through Saturday, 11 AM to 8 PM.",
+      "town": "Morehead City",
+      "location": "5208-E Hwy 70 West",
+      "days": "Mon-Sat",
+      "hours": "3-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.rainbowlcafe.com/",
+      "checked": "2026-12-20",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Food",
       "name": "Caribsea Restaurant",
       "deal": "$10 sushi rolls + kids eat free with an adult entree, Wednesdays",
-      "details": "Wednesday night sushi with $10 rolls, 5-9 PM. Kids 10 and under eat free with the purchase of one adult entree, one child per adult.",
+      "details": "Wednesday night sushi with $10 rolls, 5-9 PM. Kids 10 and under eat free from the kids menu with the purchase of one adult entree, one child per adult. Closed Christmas Day.",
       "town": "Emerald Isle",
       "location": "8921 Crew Drive",
       "days": "Wed",
@@ -110,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://caribsearestaurant.com/events/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://caribsearestaurant.com/menu/",
       "phone": ""
     },
@@ -126,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://caribsearestaurant.com/events/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://caribsearestaurant.com/menu/",
       "phone": ""
     },
@@ -142,7 +174,7 @@
       "valid_through": "2027-03-02",
       "featured": false,
       "source": "https://www.crystalcoastrestaurantweek.com/eat",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://www.crystalcoastrestaurantweek.com",
       "phone": ""
     },
@@ -158,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://gaffersemeraldisle.com/events/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://gaffersemeraldisle.com/events/",
       "phone": "252-764-0074"
     },
@@ -174,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.islandgrillenc.com/contact/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://www.islandgrillenc.com/",
       "phone": "252.240.0000"
     },
@@ -182,7 +214,7 @@
       "category": "Food",
       "name": "The Shark Shack",
       "deal": "$6 Local Hero Meal (meal + soda or tea) for on-duty first responders and active-duty military",
-      "details": "Customers can buy a $6 meal to gift; in-uniform, on-duty police, fire, EMS and active-duty military receive one gifted meal per day, first come, first served. Offered all day, every day.",
+      "details": "Customers can buy a meal to gift; in-uniform, on-duty police, fire, EMS and active-duty military receive one gifted meal per day, first come, first served. Offered all day, every day.",
       "town": "Atlantic Beach",
       "location": "100 S Durham Avenue",
       "days": "Daily",
@@ -190,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.sharkshacknc.com/localheromeals",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "252-269-9941"
     }
@@ -198,19 +230,19 @@
   "pending": [
     {
       "name": "Aqua (Beaufort) - tapas",
-      "note": "Re-checked 2026-12-13: aquaexperience.com home and /bar/ list no tapas special. Friday 33% off wine bottles now listed in deals. Confirm current tapas days and terms."
+      "note": "Re-checked 2026-12-20: aquaexperience.com home and /bar/ list no tapas special. Confirm current tapas days and terms."
     },
     {
       "name": "Circa 81 (Morehead City)",
-      "note": "Holiday '$120 gift card for $100' promo not re-verified: circa81.com could not be found or read 2026-12-06 or 2026-12-13. Re-verify on circa81.com; add a valid_through date if confirmed."
+      "note": "Holiday '$120 gift card for $100' promo not re-verified: no circa81.com page found in search 2026-12-06, 2026-12-13 or 2026-12-20 (only OpenTable/aggregator listings). Re-verify on the business's own page; add a valid_through date if confirmed."
     },
     {
       "name": "Amos Mosquito's (Atlantic Beach)",
-      "note": "Lead (atlanticbeachnc.org guide): Wednesday Locals Night, 25% off adult dine-in entrees. amosmosquitos.com home page (2026-12-13) states no Locals Night terms; mentions Sushi Thursdays with no price. Confirm terms on amosmosquitos.com."
+      "note": "Lead (atlanticbeachnc.org guide): Wednesday Locals Night, 25% off adult dine-in entrees. amosmosquitos.com event pages (checked 2026-12-20) list 'Locals Night (4:45-8:30 PM)' but state no discount terms. Confirm terms on amosmosquitos.com."
     },
     {
       "name": "Caribsea Restaurant (Emerald Isle)",
-      "note": "Lead (emeraldislenc.co guide): 15% off for active and retired military. Not found on caribsearestaurant.com menu or events pages (2026-12-13). Bar Bites (Sun-Thu 5-7 PM) now listed in deals; no drink pricing stated."
+      "note": "Lead (emeraldislenc.co guide): 15% off for active and retired military. Not found on caribsearestaurant.com events page (2026-12-20). Torpedo Lounge closed until March 2027."
     },
     {
       "name": "Full Moon Oyster Bar (Atlantic Beach)",
@@ -218,15 +250,15 @@
     },
     {
       "name": "Ruddy Duck Tavern (Morehead City)",
-      "note": "ruddyducktavern.com/Specials still shows only headings with no items as of 2026-12-13 ('Ask about our monthly wine features'). Confirm happy hour days/hours/prices."
+      "note": "ruddyducktavern.com/drinkmenu could not be fetched 2026-12-20 (site robots.txt unreachable); /Specials showed only headings as of 2026-12-13. Confirm happy hour days/hours/prices."
     },
     {
       "name": "Shark's Den Sports Bar & Grill (Emerald Isle)",
-      "note": "sharksdensportsbar.com home read 2026-12-13: no happy hour or priced specials (only undated Instagram posts). Confirm on the site."
+      "note": "sharksdensportsbar.com home read 2026-12-20: weekly specials and a Tuesday cocktail mentioned with no prices or days. Confirm on the site."
     },
     {
       "name": "Surf's Up Grill & Bar (Emerald Isle)",
-      "note": "Open year round. surfsupemeraldisle.com/drinks and /specials show drink specials only as images (unreadable, 2026-12-13). Confirm specifics in text."
+      "note": "surfsupemeraldisle.com/specials (2026-12-20) shows Mon-Sun drink specials only as images with no alt text; no prices or hours in text. Confirm specifics in text."
     },
     {
       "name": "Tackle Box Tavern (Atlantic Beach)",
@@ -278,7 +310,11 @@
     },
     {
       "name": "Beaufort Hotel / 34 North (Beaufort)",
-      "note": "beauforthotelnc.com links a 'Winter Dining Specials' page with no details on the home page (2026-12-13); hotel points to 34degreesnorthrestaurant.com for dining. 2026 Restaurant Week prix fixe is past. Check 34degreesnorthrestaurant.com for a winter special."
+      "note": "34degreesnorthrestaurant.com home and events pages (2026-12-20) list no priced specials; wine club meets first Thursday monthly, no price stated. Check for a winter special."
+    },
+    {
+      "name": "Beaufort Grocery Co. (Beaufort)",
+      "note": "Lead 2026-12-20: own site is beaufortgrocery.com (per visitbeaufortnc.com); daily seafood specials mentioned with no details. Check the site for a priced deal."
     }
   ]
 }
