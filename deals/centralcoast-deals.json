@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Central Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://golfmorrobay.com/golf/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://golfmorrobay.com/tee-times-groups/",
       "phone": "(805) 772-1923"
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.parks.ca.gov/?page_id=594",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -38,7 +38,7 @@
       "category": "Adventures",
       "name": "San Luis Obispo Botanical Garden",
       "deal": "Free admission for kids 12 and under; groups of 10+ adults save 20% paying in advance",
-      "details": "Adult admission is $10; seniors, students and military $8. Children 12 and under enter free. El Chorro Regional Park charges $5 per vehicle for parking Friday to Sunday and select holidays from March through October; otherwise parking is free.",
+      "details": "Adult admission is $10; seniors, students and military $8. Children 12 and under enter free. El Chorro Regional Park charges a $5 day-use fee Friday to Sunday and on select holidays from March 1 through September 30.",
       "town": "San Luis Obispo",
       "location": "El Chorro Regional Park · 3450 Dairy Creek Rd",
       "days": "",
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://slobg.org/visit/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(805) 541-1400"
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.slocm.org/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://www.slocm.org/visit",
       "phone": ""
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://morrobaywhalewatching.com/rentals",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(805) 772-9463"
     },
@@ -94,9 +94,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sycamoresprings.com/offer/hot-tub-happy-hour/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(805) 595-7302"
+    },
+    {
+      "category": "Drinks",
+      "name": "Black Sheep Bar & Grill",
+      "deal": "$2 off draft beers, well drinks, wine by the glass and specialty cocktails, Mon-Fri 3-6 PM",
+      "details": "Happy hour Monday to Friday, 3 to 6 PM. Wine Down Wednesday takes $2 off wine all day.",
+      "town": "San Luis Obispo",
+      "location": "Downtown SLO · 1117 Chorro St",
+      "days": "Mon-Fri",
+      "hours": "3-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.blacksheepslo.com/",
+      "checked": "2026-12-20",
+      "link": "",
+      "phone": "(805) 544-7433"
     },
     {
       "category": "Drinks",
@@ -110,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cypressbeachhouse.com/happyhour",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -126,9 +142,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.firestonegrill.com/menu/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Granada Bistro",
+      "deal": "Wine Wednesday: half-off wine bottles with the purchase of an entrée",
+      "details": "Weekly Wednesday special at the bistro inside Granada Hotel. Dinner is served Sunday to Thursday 5 to 9 PM.",
+      "town": "San Luis Obispo",
+      "location": "Granada Hotel · 1130 Morro St",
+      "days": "Wed",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.granadahotelandbistro.com/bistro",
+      "checked": "2026-12-20",
+      "link": "",
+      "phone": "(805) 544-9100"
     },
     {
       "category": "Drinks",
@@ -142,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://houseofjuju.com/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -158,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thedolphinbay.com/lido",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(805) 773-8900"
     },
@@ -174,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lunaredslo.com/menus/happy-hour",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -190,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.motherstavern.com/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -206,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://oldcustomhouse.com/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://qrco.de/bfuAO5",
       "phone": ""
     },
@@ -222,9 +254,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://westerlyshellbeach.com/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://qrco.de/bgxkHV",
       "phone": "(805) 556-9123"
+    },
+    {
+      "category": "Drinks",
+      "name": "Windows on the Water",
+      "deal": "Happy hour Mon-Fri 5-6 PM, in the bar",
+      "details": "Happy hour Monday to Friday, 5 to 6 PM, in the bar only. No happy hour Wednesday, Dec 23 and Thursday, Dec 24.",
+      "town": "Morro Bay",
+      "location": "Embarcadero · 699 Embarcadero, upstairs",
+      "days": "Mon-Fri",
+      "hours": "5-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.windowsmb.com/",
+      "checked": "2026-12-20",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Food",
@@ -238,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://eurekarestaurantgroup.com/locations/san-luis-obispo",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(805) 903-1141"
     },
@@ -254,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hotel-slo.com/dining/high-bar/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -270,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://libertinebrewing.com/san-luis-obispo-2",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(805) 548-2337"
     },
@@ -286,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lurefishhouse.com/location/san-luis-obispo/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -302,25 +350,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://missionpizzaavila.com/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(805) 595-7429"
-    },
-    {
-      "category": "Food",
-      "name": "Splash Cafe",
-      "deal": "Weekday specials Mon-Thu: $2 off featured dishes",
-      "details": "Each weekday has featured dishes at $2 off, such as Monday lobster roll $16.95 (reg. $18.95) and Wednesday fish and chips $16.95 (reg. $18.95).",
-      "town": "Pismo Beach",
-      "location": "Near Pismo Beach Pier · 197 Pomeroy Ave",
-      "days": "Mon-Thu",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.splashcafe.com/menu-2/",
-      "checked": "2026-12-13",
-      "link": "",
-      "phone": "(805) 773-4653"
     },
     {
       "category": "Food",
@@ -334,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.woodstockspizza.com/locations/san-luis-obispo/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(805) 541-4420"
     },
@@ -350,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://zorroscafe.com/happy-hour/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(805) 773-9676"
     }
@@ -358,8 +390,13 @@
   "pending": [
     {
       "name": "San Luis Obispo Museum of Art",
-      "note": "last-known: Free admission, always. sloma.org blocks automated requests (403 on 2026-12-13); only a cached copy was read. Confirm on the live page before listing.",
+      "note": "last-known: Free admission, always. sloma.org blocks automated requests (403 on 2026-12-13; on 2026-12-20 curl got 403 and Chromium got a Cloudflare bot-verification page). Only a cached copy has been read. Confirm on the live page before listing.",
       "last_source": "https://sloma.org/visit/hours-admission"
+    },
+    {
+      "name": "Splash Cafe",
+      "note": "last-known: Weekday specials Mon-Thu, $2 off featured dishes (e.g., Monday lobster roll $16.95, reg. $18.95; Wednesday fish and chips $16.95, reg. $18.95), 197 Pomeroy Ave, Pismo Beach. Could not load on 2026-12-20 (splashcafe.com timed out with curl and returned 502 upstream error in Chromium).",
+      "last_source": "https://www.splashcafe.com/menu-2/"
     }
   ]
 }

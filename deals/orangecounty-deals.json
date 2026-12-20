@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Orange County beaches. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.balboaislandmuseum.org/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://danawharf.com/1-2-price-tuesdays-whale-watching/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://danawharf.com/",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "2026-12-31",
       "featured": false,
       "source": "https://www.duffyboats.com/rentalpromos/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(949) 645-6812"
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lagunaartmuseum.org/plan-your-visit/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(949) 494-8971"
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://newportwhales.com/whalewatchingprices.html",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(949) 675-0551"
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pacificmmc.org/plan-your-visit",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "949-494-3050"
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://wheelfunrentals.com/ca/huntington-beach/waterfront-adventures/discounts/2nd-hour-free",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://wheelfunrentals.com/ca/huntington-beach/waterfront-adventures/rentals",
       "phone": ""
     },
@@ -126,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bluewatergrill.com/location/newport/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "949-675-3474"
     },
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cabocantina.com/locations/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(949) 675-7760"
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chart-house.com/location/chart-house-dana-point-ca/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -174,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hennesseystavern.com/happy-hour",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://www.hennesseystavern.com/locations-laguna-beach",
       "phone": "(949) 494-2743"
     },
@@ -190,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://raresociety.com/happy-hour-san-clemente",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(949) 669-7273"
     },
@@ -206,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://starfishhospitalitygroup.com/lagunabeach/menu/happy-hour/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -222,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thebungalow.com/huntington-beach/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -238,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cannerynewport.com/menu.html",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(949) 566-0060"
     },
@@ -254,25 +254,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://woodyswharf.com/newport-beach-the-peninsula-woody-s-wharf-happy-hours-specials",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
     {
       "category": "Food",
-      "name": "Baja Sharkeez Huntington Beach",
-      "deal": "Happy hour food: $2.99 street tacos, $3.49 sliders, $6.99 wings, Mon-Fri 3-7 PM",
-      "details": "Happy hour Monday to Friday, 3 to 7 PM, with food specials such as $2.99 street tacos, $3.49 burger sliders and $6.99 Buffalo wings, plus drink features.",
+      "name": "BJ's Restaurant & Brewhouse (Main Street)",
+      "deal": "$7 select appetizers, $4 chips and dips, $5 house beers, Mon-Fri 3-7 PM",
+      "details": "Happy hour in the bar only: all day Sunday, Monday to Friday 3 to 7 PM, and Monday to Thursday 9 PM to close. Includes $6 Brewhouse margaritas and call drinks.",
       "town": "Huntington Beach",
-      "location": "Huntington Beach",
-      "days": "Mon-Fri",
-      "hours": "3-7 PM",
+      "location": "Downtown Huntington Beach · 200 Main St",
+      "days": "Sun; Mon-Fri",
+      "hours": "Sun all day; Mon-Fri 3-7 PM; Mon-Thu 9 PM-close",
       "valid_through": "",
       "featured": false,
-      "source": "https://sharkeez.net/huntington-beach/happy-hour/",
-      "checked": "2026-12-13",
+      "source": "https://bjsrestaurants.com/locations/ca/hb-main-st",
+      "checked": "2026-12-20",
       "link": "",
-      "phone": ""
+      "phone": "(714) 374-2224"
     },
     {
       "category": "Food",
@@ -286,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cabocantina.com/happy-hours-specials/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(949) 675-7760"
     },
@@ -294,7 +294,7 @@
       "category": "Food",
       "name": "Duke's Huntington Beach",
       "deal": "$20 burger and a beer, Mondays 4-9 PM",
-      "details": "Every Monday: a burger with a draft beer, soda or glass of house wine for $20. The restaurant is closed December 14-18 for maintenance and reopens December 19.",
+      "details": "Every Monday, 4 to 9 PM: a burger with a draft beer, soda or glass of house wine for $20.",
       "town": "Huntington Beach",
       "location": "Huntington Beach Pier · 317 Pacific Coast Hwy",
       "days": "Mon",
@@ -302,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.dukeshuntington.com/wp-content/uploads/2026/11/26_DHB_Menus_BurgerandBeer_NOV20_Web.pdf",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://www.dukeshuntington.com/menus/",
       "phone": "714.374.6446"
     },
@@ -318,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lasbrisaslagunabeach.com/happy-hour/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "949.497.5434"
     },
@@ -334,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://loreahb.com/wp-content/uploads/2024/12/Pasea_Lorea_HappyHourMenu_11426.pdf",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://loreahb.com/menus/",
       "phone": ""
     },
@@ -350,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mozambiqueoc.com/menus/weekly-specials",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "949.715.7777"
     },
@@ -366,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.newportbeachbrewingcompany.com/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -382,10 +382,16 @@
       "valid_through": "",
       "featured": false,
       "source": "https://woodyswharf.com/newport-beach-the-peninsula-woody-s-wharf-happy-hours-specials",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "name": "Baja Sharkeez Huntington Beach",
+      "note": "last-known: Happy hour food: $2.99 street tacos, $3.49 sliders, $6.99 wings, Mon-Fri 3-7 PM (Huntington Beach). Could not load on 2026-12-20 (sharkeez.net connection failed through proxy, all URLs).",
+      "last_source": "https://sharkeez.net/huntington-beach/happy-hour/"
+    }
+  ]
 }

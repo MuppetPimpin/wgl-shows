@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Los Angeles beaches. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-13",
+  "updated": "2026-12-20",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://adamsonhouse.org/visit.html",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.getty.edu/visit/villa/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(310) 440-7300"
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pacpark.com/tickets/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "310-260-8744"
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://redondo.whalewatchreservations.com/sales/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://www.redondobeachwhalewatch.com/",
       "phone": "(310) 372-2111"
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://roundhouseaquarium.org/about-us/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://santamonicahistory.org/visit/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -102,7 +102,7 @@
       "category": "Adventures",
       "name": "Unlimited Biking",
       "deal": "20% off all gift cards with code holiday, through Dec 31",
-      "details": "The Santa Monica page lists 20% off all gift cards with the code holiday until December 31. E-bike rentals start at $20, and guided bike tours start at $65.",
+      "details": "The Santa Monica page lists 20% off all gift cards with the code holiday until December 31. Bike rentals start at $10, and guided bike tours start at $65.",
       "town": "Santa Monica",
       "location": "Santa Monica",
       "days": "",
@@ -110,7 +110,7 @@
       "valid_through": "2026-12-31",
       "featured": false,
       "source": "https://www.unlimitedbiking.com/santa-monica/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -126,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.bluewatergrill.com/locations/redondo-beach/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "310-318-3474"
     },
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hennesseystavern.com/happy-hour",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hinanocafevenice.com/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -174,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kalaveras.com/redondo-beach/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -190,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.libraryalehouse.com/happy-hour",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -206,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.patrickmolloys.com/drink?tab=happy-hour",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -222,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://seasideonthepier.com/menu/happy-hour/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -238,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thebrig.com/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(310) 399-7537"
     },
@@ -254,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.townhousevenice.com/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -270,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lezinque.com/malibu",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -286,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sharkeez.net/hermosa-beach/happy-hour/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -302,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.brewcomb.com/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -318,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.eatmbpost.com/menu/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(310) 545-5405"
     },
@@ -334,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.patrickmolloys.com/eat?tab=weekly-specials",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -350,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rockandbrews.com/events/taco-tuesday",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -366,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rocknfish.com/s/RNF-Happy-Hour-6326.pdf",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "https://www.rocknfish.com/",
       "phone": ""
     },
@@ -382,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thesunsetrestaurant.com/winter-lunch-special/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "310-589-1007"
     },
@@ -398,7 +398,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tower12hb.com/happy-hour/",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(310) 379-6400"
     },
@@ -414,7 +414,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.westsideoysterclub.com/happy-hour",
-      "checked": "2026-12-13",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     }
@@ -422,7 +422,7 @@
   "pending": [
     {
       "name": "Ercole's",
-      "note": "last-known: happy hour discounts daily, 10 AM-6 PM (Manhattan Beach). Website ercoles1101.com did not load on 2026-12-06 or 2026-12-13 (curl and Chromium: 502/upstream request failed); no other official page found. Re-confirm on the business page.",
+      "note": "last-known: happy hour discounts daily, 10 AM-6 PM (Manhattan Beach). Website ercoles1101.com did not load on 2026-12-06, 2026-12-13 or 2026-12-20 (curl and Chromium: connection reset / 502 upstream request failed); no other official page found (search shows only directories and reviews). Re-confirm on the business page.",
       "last_source": "https://www.ercoles1101.com/"
     }
   ]
