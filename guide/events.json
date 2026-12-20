@@ -83,6 +83,38 @@
       "notes": "Events Plaza Lawn"
     },
     {
+      "repeats": "",
+      "ages": "All",
+      "featured": true,
+      "notes": "",
+      "category": "Holiday",
+      "event": "Santa's Departure Send Off",
+      "venue": "HarborWalk Village",
+      "town": "Destin",
+      "address": "10 Harbor Blvd, Destin, FL 32541",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "time": "4–4:30 PM",
+      "cost": "Free",
+      "source": "https://www.emeraldgrande.com/harborwalk-village/harborwalk-village-events"
+    },
+    {
+      "repeats": "",
+      "ages": "All",
+      "featured": false,
+      "notes": "",
+      "category": "Holiday",
+      "event": "Visits With Santa",
+      "venue": "HarborWalk Village",
+      "town": "Destin",
+      "address": "10 Harbor Blvd, Destin, FL 32541",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "time": "1–4 PM",
+      "cost": "Free",
+      "source": "https://www.emeraldgrande.com/harborwalk-village/harborwalk-village-events"
+    },
+    {
       "category": "Holiday",
       "event": "Winter WonderIsland",
       "venue": "The Island Resort",
@@ -95,7 +127,7 @@
       "cost": "See details",
       "ages": "All",
       "featured": false,
-      "source": "https://www.destinfwb.com/event/winter-wonderisland-2026/50928/",
+      "source": "https://www.theislandfl.com/winter-wonderisland/",
       "notes": "Santa photos, letters to the North Pole, holiday displays; Noon Year's Eve balloon drop Dec 31 at noon (theislandfl.com/winter-wonderisland)"
     },
     {
@@ -129,6 +161,22 @@
       "featured": true,
       "source": "https://business.destinchamber.com/events/details/holiday-events-at-grand-boulevard-nov-20-thru-dec-22-61295",
       "notes": "Grand Park; horse-drawn carriage rides; weather permitting"
+    },
+    {
+      "repeats": "",
+      "ages": "All",
+      "featured": false,
+      "notes": "",
+      "category": "Holiday",
+      "event": "Festivus at The Beach House",
+      "venue": "The Beach House (Sandestin)",
+      "town": "Miramar Beach",
+      "address": "9300 Emerald Coast Pkwy W, Miramar Beach, FL 32550",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "time": "5–7 PM",
+      "cost": "$40 (buffet and two cocktail tickets)",
+      "source": "https://www.sandestin.com/things-to-do/events/festivus-at-the-beach-house"
     },
     {
       "category": "Comedy",
@@ -179,6 +227,22 @@
       "notes": "Family celebration 6–8 PM on the Baytowne LIVE Stage; The Party Feels on the Events Plaza Stage 7 PM–1 AM; midnight fireworks over the lagoon"
     },
     {
+      "repeats": "",
+      "ages": "21+",
+      "featured": false,
+      "notes": "Four-course dinner, DJ, midnight champagne toast.",
+      "category": "Holiday",
+      "event": "New Year's Eve SOLARIS Dinner Cruise",
+      "venue": "SOLARIS Yacht, Baytowne Marina",
+      "town": "Miramar Beach",
+      "address": "8330 Mike Hayes Dr, Miramar Beach, FL 32550",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "Check-in 7 PM; cruise 8 PM–12:30 AM",
+      "cost": "Ticketed",
+      "source": "https://www.sandestin.com/things-to-do/events/new-years-eve-solaris-dinner-cruise-21"
+    },
+    {
       "category": "Holiday",
       "event": "New Year's Eve at HarborWalk Village",
       "venue": "HarborWalk Village",
@@ -219,12 +283,28 @@
       "start_date": "2026-12-31",
       "end_date": "2026-12-31",
       "repeats": "",
-      "time": "10 AM–noon; fireworks smoke show at noon",
+      "time": "11 AM–2 PM; firecracker smoke show at noon",
       "cost": "Free face painting and crafts",
       "ages": "All",
       "featured": true,
-      "source": "https://www.destinfwb.com/event/noon-years-eve/50935/",
+      "source": "https://www.emeraldgrande.com/harborwalk-village/harborwalk-village-events",
       "notes": "DJ dance party, festive crafts, smoke show over Destin Harbor at noon"
+    },
+    {
+      "repeats": "",
+      "ages": "All",
+      "featured": false,
+      "notes": "",
+      "category": "Family",
+      "event": "Noon Year's Eve Balloon Drop",
+      "venue": "The Island Resort",
+      "town": "Fort Walton Beach",
+      "address": "1500 Miracle Strip Pkwy SE, Fort Walton Beach, FL 32548",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "Noon",
+      "cost": "See details",
+      "source": "https://www.theislandfl.com/winter-wonderisland/"
     },
     {
       "category": "Holiday",
@@ -243,6 +323,22 @@
       "notes": "Pirate performances, magic, face painting, crafts"
     },
     {
+      "repeats": "",
+      "ages": "All",
+      "featured": true,
+      "notes": "Family activities from 4 PM, Monsters of Yacht at the Amphitheater from 5:30 PM, fireworks over the Gulf at 9 PM.",
+      "category": "Holiday",
+      "event": "Seaside New Year's Eve Celebration",
+      "venue": "Seaside Central Square",
+      "town": "Santa Rosa Beach",
+      "address": "Central Square, Seaside, FL 32459",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "4–9 PM; fireworks 9 PM",
+      "cost": "Free",
+      "source": "https://seasidefl.com/event/seaside-new-years-eve-celebration"
+    },
+    {
       "category": "Family",
       "event": "Polar Plunge",
       "venue": "The Beach House (Sandestin)",
@@ -255,7 +351,7 @@
       "cost": "See details",
       "ages": "All",
       "featured": false,
-      "source": "https://www.sandestin.com/things-to-do/events/12-nights-of-lights-0",
+      "source": "https://www.sandestin.com/things-to-do/events/polar-plunge",
       "notes": ""
     },
     {
