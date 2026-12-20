@@ -1,7 +1,23 @@
 {
   "_readme": "What's Good Local weekly deals feed for New York City & Long Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-06",
+  "updated": "2026-12-20",
   "deals": [
+    {
+      "category": "Adventures",
+      "name": "BLDG 92 at the Brooklyn Navy Yard",
+      "deal": "Free admission to the Navy Yard exhibition center, Thu-Sun 11 AM-5 PM",
+      "details": "Exhibits on the history of the Brooklyn Navy Yard. Open Thursday to Sunday, 11 AM to 5 PM.",
+      "town": "Brooklyn",
+      "location": "Brooklyn Navy Yard · 63 Flushing Ave",
+      "days": "Thu-Sun",
+      "hours": "11 AM-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.brooklynnavyyard.org/public-spaces/",
+      "checked": "2026-12-20",
+      "link": "",
+      "phone": ""
+    },
     {
       "category": "Adventures",
       "name": "Brooklyn Botanic Garden",
@@ -14,7 +30,7 @@
       "valid_through": "2027-02-28",
       "featured": false,
       "source": "https://www.bbg.org/visit/hours",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -30,14 +46,14 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.brooklynkids.org/visit/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
     {
       "category": "Adventures",
       "name": "Brooklyn Museum",
-      "deal": "Free general admission for ages 19 and under; adult admission is a suggested $16",
+      "deal": "Free general admission for ages 4 to 19; adult general admission is a suggested $20",
       "details": "General admission prices are suggested contributions and do not apply to ticketed exhibitions. Open Wednesday to Sunday, 11 AM to 6 PM.",
       "town": "Brooklyn",
       "location": "Prospect Heights · 200 Eastern Pkwy",
@@ -45,8 +61,8 @@
       "hours": "11 AM-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.brooklynmuseum.org/visit/hours_admission/museum_hours",
-      "checked": "2026-12-06",
+      "source": "https://brooklynmuseum.org/visit",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -62,9 +78,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.green-wood.com/visit/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Jones Beach Energy & Nature Center",
+      "deal": "Free admission, open daily 9 AM-4:30 PM",
+      "details": "Open year-round in the West End II East parking lot. Public programs are $4 per person; children under 3 are free.",
+      "town": "Jones Beach",
+      "location": "Jones Beach State Park · West End II East lot",
+      "days": "Daily",
+      "hours": "9 AM-4:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://parks.ny.gov/parks/jonesbeach/facilities.aspx",
+      "checked": "2026-12-20",
+      "link": "",
+      "phone": "516-809-8222"
     },
     {
       "category": "Adventures",
@@ -78,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lakeside.prospectpark.org/?p=376",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -94,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://nyaquarium.com/faq",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -110,14 +142,14 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.barchuzo.com/happyhour",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "929-471-5499"
     },
     {
       "category": "Drinks",
       "name": "Brooklyn Crab",
-      "deal": "$1 oysters, $1 wings, $6 beers, $10 margaritas, $3 off specialty cocktails",
+      "deal": "$1 oysters, $1 wings, $10 peel-and-eat shrimp, $6 beers, $10 margaritas, $3 off specialty cocktails",
       "details": "Happy hour Wednesday and Thursday 3 to 6 PM, and Sunday until 5 PM at the bar only. Not offered on holidays.",
       "town": "Brooklyn",
       "location": "Red Hook · 24 Reed St",
@@ -126,14 +158,14 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.brooklyncrab.com/menu/fall-winter-2025-2026/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(718) 643-2722"
     },
     {
       "category": "Drinks",
       "name": "Diamond Lil",
-      "deal": "$12 cocktails and $6 beer Mon-Fri 4-7 PM; $2 oysters Wed-Fri 5-7 PM",
+      "deal": "$12 cocktails, $11 wine and $6 beer Mon-Fri 4-7 PM; $2 oysters Wed-Fri 5-7 PM",
       "details": "Weekday happy hour with an oyster happy hour Wednesday to Friday.",
       "town": "Brooklyn",
       "location": "Greenpoint · 179 Nassau Ave",
@@ -142,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://diamondlilbar.com/DiamondLil-Menu.pdf",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -158,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kokomonyc.com/kokomo-koko-hour-menu-2/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -173,8 +205,8 @@
       "hours": "3-5 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://therockawayhotel.com/dining/margies",
-      "checked": "2026-12-06",
+      "source": "https://www.therockawayhotel.com/rockaway-beach-restaurants/margies-rockaway-hotel",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "718-474-1216"
     },
@@ -190,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://rocandolive.com/nightly-promotions",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(516) 442-1090"
     },
@@ -206,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.sayraswinebar.com/menu",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "347-619-8009"
     },
@@ -222,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cloverclubny.com/happy-hour",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -238,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.adornyc.com/lunch-special",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(929) 429-2264"
     },
@@ -254,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://restaurants.applebees.com/en-us/ny/brooklyn/2505-emmons-ave.-96090/happy-hour",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(718) 769-4889"
     },
@@ -270,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.barchuzo.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "929-471-5499"
     },
@@ -278,7 +310,7 @@
       "category": "Food",
       "name": "Greenpoint Fish & Lobster Co. at Threes Brewing",
       "deal": "Burger and a beer for $20, Mon-Fri 4-6 PM",
-      "details": "Part of the weekday happy hour.",
+      "details": "Part of the weekday happy hour, which also includes an oyster happy hour Monday to Friday, 4 to 6 PM.",
       "town": "Brooklyn",
       "location": "Greenpoint · 113 Franklin St",
       "days": "Mon-Fri",
@@ -286,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://greenpointfish.com/pages/restaurant",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": ""
     },
@@ -301,31 +333,31 @@
       "hours": "Wed oysters 5-7 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://therockawayhotel.com/dining/margies",
-      "checked": "2026-12-06",
+      "source": "https://www.therockawayhotel.com/rockaway-beach-restaurants/margies-rockaway-hotel",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "718-474-1216"
     },
     {
       "category": "Food",
       "name": "Pilot House",
-      "deal": "Burger and beer $20 (Tue 12-4 PM); salad, pasta and wine $29 (Wed from 4 PM)",
-      "details": "Tuesday burger special and Wednesday pasta night.",
+      "deal": "$5 off flatbread (Mon 12-4 PM); burger and beer $20 (Tue 12-4 PM); salad, pasta and wine $29 (Wed from 4 PM)",
+      "details": "Monday flatbread special, Tuesday burger special and Wednesday pasta night.",
       "town": "Rockaway Beach",
       "location": "Arverne · 190 Beach 69th St",
-      "days": "Tue, Wed",
-      "hours": "Tue 12-4 PM; Wed from 4 PM",
+      "days": "Mon, Tue, Wed",
+      "hours": "Mon-Tue 12-4 PM; Wed from 4 PM",
       "valid_through": "",
       "featured": false,
       "source": "https://www.pilothouserbny.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "347-727-7033"
     },
     {
       "category": "Food",
       "name": "Red Hook Lobster Pound",
-      "deal": "$1 oysters, $10 fish tacos, $5 Gansett drafts, $5 wine, Mon-Fri 4-6 PM",
+      "deal": "$1 oysters, $10 fish tacos, $5 Gansett drafts, $5 wine, $10 margaritas, Mon-Fri 4-6 PM",
       "details": "Happy hour Monday to Friday, 4 to 6 PM. Dine-in only; not offered on weekday holidays.",
       "town": "Brooklyn",
       "location": "Red Hook · 284 Van Brunt St",
@@ -334,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.redhooklobster.com/menu/happy-hour/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(718) 858-7650"
     },
@@ -350,31 +382,43 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.shorehouselb.com/",
-      "checked": "2026-12-06",
+      "checked": "2026-12-20",
       "link": "",
       "phone": "(516) 632-5350"
+    },
+    {
+      "category": "Food",
+      "name": "The Kettle Black (Bay Ridge)",
+      "deal": "92¢ boneless wings Mon with a beverage; buy one burger, get one half off Tue; 92¢ wings Wed",
+      "details": "Weekly specials are dine-in only.",
+      "town": "Brooklyn",
+      "location": "Bay Ridge",
+      "days": "Mon, Tue, Wed",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.kettleblackbar.com/specials",
+      "checked": "2026-12-20",
+      "link": "",
+      "phone": "718-680-7862"
     }
   ],
   "pending": [
     {
-      "name": "The Kettle Black (Bay Ridge)",
-      "note": "specials page text shows 92¢ wings Wed and 92¢ boneless Mon with a beverage, BOGO half-off burgers Tue, dine-in; page meta description still says 69¢. Confirm the price before listing. https://www.kettleblackbar.com/specials"
-    },
-    {
       "name": "Roc & Olive Taco Tuesday (Long Beach)",
-      "note": "nightly-promotions page (2026-12-06) now says 3 tacos for $10, $5 house and spicy margaritas, $5 Corona/Pacifico; the separate taco-tuesdays and happy-hour pages would not load, so the earlier price conflict is unresolved. Weekday happy hour Mon-Fri 4-6:30 PM, prices in a PDF."
+      "note": "2026-12-20: still conflicting. nightly-promotions page says 3 tacos for $10, $5 house and spicy margaritas, $5 Corona/Pacifico; taco-tuesdays page says 3 tacos for $12 (mix and match 3 for $14), $6 margaritas and Mexican beers with food purchase. Happy hour Mon-Fri 4-6:30 PM at the bar; prices only in a PDF."
     },
     {
       "name": "Gage & Tollner (Brooklyn)",
-      "note": "daily happy hour confirmed on gageandtollner.com/gage-and-tollner-menus (Mon-Fri 5-6 PM, Sat-Sun 3-5 PM); prices only in a PDF that could not be opened."
+      "note": "happy hour Mon-Fri 5-6 PM, Sat-Sun 3-5 PM confirmed on gageandtollner.com/gage-and-tollner-menus (2026-12-20); prices only in a PDF that could not be opened."
     },
     {
       "name": "Pilot House happy hour (Rockaway)",
-      "note": "happy hour Mon-Thu 4-6 PM, oyster happy hour Fri 5-7 PM; no prices listed."
+      "note": "happy hour Mon-Thu 4-6 PM, oyster happy hour Fri 5-7 PM; still no prices listed (2026-12-20)."
     },
     {
       "name": "Felicia (Long Beach)",
-      "note": "has a happy-hour page (felicialbny.com/happy-hour/) that would not load on 2026-12-06."
+      "note": "happy-hour page loads (2026-12-20): Mon-Fri 4-6 PM at the bar (opening-hours block says 4-5:45 PM); boards, bites and $2 bites headings but no prices. Confirm prices before listing."
     },
     {
       "name": "Brooklyn Museum First Saturdays",
@@ -391,6 +435,10 @@
     {
       "name": "Lokum (Sheepshead Bay)",
       "note": "last-known: $12 weekday cocktails 3-6 PM (listing site). Not on own page."
+    },
+    {
+      "name": "Wyckoff House Museum (East Flatbush)",
+      "note": "donation-based admission and free guided tours Saturdays 11 AM-2 PM, but the season runs mid-February to mid-December. Recheck in February. https://wyckoffmuseum.org/visit"
     }
   ]
 }
