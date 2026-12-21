@@ -8,12 +8,12 @@ The WGL casino review pages read these files from
 
 | File | Casino | Official site (start here; only this site counts as a source) |
 |---|---|---|
-| `hard-rock.json` | Hard Rock Hotel & Casino Biloxi | hardrockbiloxi.com (also the Hard Rock Live venue page on ticketmaster.com for show dates) |
+| `hard-rock.json` | Hard Rock Hotel & Casino Biloxi | hrhcbiloxi.com (promotions.aspx, calendar-of-events.aspx; Hard Rock Live show dates also come from tm.json) |
 | `beau-rivage.json` | Beau Rivage Resort & Casino, Biloxi | beaurivage.mgmresorts.com |
-| `ip.json` | IP Casino Resort Spa, Biloxi | ipbiloxi.com |
+| `ip.json` | IP Casino Resort Spa, Biloxi | ipbiloxi.boydgaming.com |
 | `boomtown.json` | Boomtown Casino Biloxi | boomtownbiloxi.com |
 | `golden-nugget.json` | Golden Nugget Biloxi | goldennugget.com (Biloxi pages) |
-| `wind-creek-atmore.json` | Wind Creek Casino & Hotel, Atmore, AL | windcreek.com (Atmore pages) |
+| `wind-creek-atmore.json` | Wind Creek Casino & Hotel, Atmore, AL | windcreek.com/atmore |
 
 If the official site has moved, follow the casino's own redirect; never use a look-alike or third-party site as a source.
 
