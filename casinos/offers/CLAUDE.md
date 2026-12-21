@@ -9,7 +9,7 @@ The WGL casino review pages read these files from
 | File | Casino | Official site (start here; only this site counts as a source) |
 |---|---|---|
 | `hard-rock.json` | Hard Rock Hotel & Casino Biloxi | hrhcbiloxi.com (promotions.aspx, calendar-of-events.aspx; Hard Rock Live show dates also come from tm.json) |
-| `beau-rivage.json` | Beau Rivage Resort & Casino, Biloxi | beaurivage.mgmresorts.com |
+| `beau-rivage.json` | Beau Rivage Resort & Casino, Biloxi | beaurivage.com (redirects to the MGM site; it may block automated readers: if it does after 3 tries, keep the file as is and say so) |
 | `ip.json` | IP Casino Resort Spa, Biloxi | ipbiloxi.boydgaming.com |
 | `boomtown.json` | Boomtown Casino Biloxi | boomtownbiloxi.com |
 | `golden-nugget.json` | Golden Nugget Biloxi | goldennugget.com (Biloxi pages) |
