@@ -1,17 +1,94 @@
 {
  "casino": "hard-rock",
  "name": "Hard Rock Hotel & Casino Biloxi",
- "updated": "",
- "offers": [],
+ "updated": "2026-12-21",
+ "offers": [
+  {
+   "kind": "Drawing",
+   "title": "$500K Rockin Sweepstakes",
+   "detail": "Earn entries at the Rock Box Kiosk. Drawings Saturday Dec 26 and a grand finale Jan 2; 100 winners per drawing win up to $1,000 Xtra Credit, and one midnight Jan 2 winner gets $10,000 cash.",
+   "who": "All members",
+   "days": "",
+   "start_date": "2026-11-29",
+   "end_date": "2027-01-02",
+   "url": "https://www.hrhcbiloxi.com/promotions.aspx",
+   "source": "https://www.hrhcbiloxi.com/promotions.aspx",
+   "checked": "2026-12-21"
+  },
+  {
+   "kind": "Drawing",
+   "title": "Electric bike drawing",
+   "detail": "Earn entries while playing; drawing Friday, Jan 1, 5–11 PM at the Gifts & Promotions Lobby Booth. Bonus entries Dec 25 and Dec 31–Jan 1.",
+   "who": "All members",
+   "days": "",
+   "start_date": "2026-12-01",
+   "end_date": "2027-01-01",
+   "url": "https://www.hrhcbiloxi.com/promotions.aspx",
+   "source": "https://www.hrhcbiloxi.com/promotions.aspx",
+   "checked": "2026-12-21"
+  },
+  {
+   "kind": "Promotion",
+   "title": "Fortune Palace Baccarat Hot Seat",
+   "detail": "Ten winners get $500 in Lucky Bet Vouchers, valid 24 hours. 9–11 PM.",
+   "who": "Encore members playing Baccarat in Fortune Palace",
+   "days": "",
+   "start_date": "2026-12-27",
+   "end_date": "2026-12-27",
+   "url": "https://www.hrhcbiloxi.com/promotions.aspx",
+   "source": "https://www.hrhcbiloxi.com/promotions.aspx",
+   "checked": "2026-12-21"
+  },
+  {
+   "kind": "Free Play",
+   "title": "Play $300 On Us",
+   "detail": "$10 Xtra Credit at sign-up, plus up to $300 back in Xtra Credit on first-day slot losses, issued in three two-week offers tied to base slot points.",
+   "who": "New members",
+   "days": "",
+   "start_date": "",
+   "end_date": "",
+   "url": "https://www.hrhcbiloxi.com/promotions.aspx",
+   "source": "https://www.hrhcbiloxi.com/promotions.aspx",
+   "checked": "2026-12-21"
+  },
+  {
+   "kind": "Hotel",
+   "title": "Member and local room discounts",
+   "detail": "Online booking discounts: Hall of Fame 50%, Double Platinum 35%, Platinum 25%, Locals 20% (Three Coast Counties, ID required).",
+   "who": "Members by tier; locals",
+   "days": "",
+   "start_date": "",
+   "end_date": "",
+   "url": "https://www.hrhcbiloxi.com/promotions.aspx",
+   "source": "https://www.hrhcbiloxi.com/promotions.aspx",
+   "checked": "2026-12-21"
+  },
+  {
+   "kind": "Dining",
+   "title": "Bets & Beverages",
+   "detail": "A free drink with every $25-or-higher bet at Bally Bet Sportsbook & Bar, up to 3 coupons a day.",
+   "who": "Sportsbook guests 21+",
+   "days": "",
+   "start_date": "",
+   "end_date": "",
+   "url": "https://www.hrhcbiloxi.com/promotions.aspx",
+   "source": "https://www.hrhcbiloxi.com/promotions.aspx",
+   "checked": "2026-12-21"
+  }
+ ],
  "rewards": {
-  "name": "",
+  "name": "Encore Club",
   "join": "",
-  "new_member": "",
+  "new_member": "Play $300 On Us: $10 Xtra Credit at sign-up plus up to $300 back in Xtra Credit on first-day slot losses (see promotions page).",
   "how_it_works": "",
-  "tiers": [],
-  "url": "",
-  "source": "",
-  "checked": ""
+  "tiers": [
+   "Platinum",
+   "Double Platinum",
+   "Hall of Fame"
+  ],
+  "url": "https://www.hrhcbiloxi.com/player-services.aspx",
+  "source": "https://www.hrhcbiloxi.com/promotions.aspx",
+  "checked": "2026-12-21"
  },
  "dining": [],
  "highlights": []
