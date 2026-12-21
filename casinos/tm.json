@@ -4,7 +4,7 @@
  "days": 180,
  "counts": {
   "hard-rock": 7,
-  "beau-rivage": 23,
+  "beau-rivage": 24,
   "ip": 12,
   "golden-nugget": 0,
   "boomtown": 0,
@@ -683,6 +683,22 @@
    "tickets": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-18-2027/event/1B006588BB39DE59",
    "source": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-18-2027/event/1B006588BB39DE59",
    "tm_id": "G5viZ_bxDCqy_"
+  },
+  {
+   "casino": "beau-rivage",
+   "kind": "Show",
+   "event": "The Wizard of Oz",
+   "venue": "Beau Rivage Theatre",
+   "start_date": "2027-06-19",
+   "end_date": "2027-06-19",
+   "time": "2 PM",
+   "start": "2027-06-19T14:00",
+   "genre": "Theatre",
+   "price_from": null,
+   "img": "https://s1.ticketm.net/dam/e/8e4/384b1638-1ee6-45d2-adf6-dd15eda768e4_SOURCE",
+   "tickets": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-19-2027/event/1B006588BB43DE6B",
+   "source": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-19-2027/event/1B006588BB43DE6B",
+   "tm_id": "G5viZ_bxD8Wyl"
   }
  ]
 }
