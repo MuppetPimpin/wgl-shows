@@ -1,61 +1,20 @@
 {
   "_readme": "What's Good Local weekly show feed for Puerto Rico. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "shows": [
     {
       "kind": "concert",
-      "band": "Tuna los Segreles",
-      "venue": "Museo de Arte de Puerto Rico",
-      "town": "San Juan",
-      "when": "Tue Dec 15 · 5:30 PM",
-      "start": "2026-12-15T17:30",
-      "end": "2026-12-15T20:30",
-      "address": "299 Ave. José de Diego, Santurce, San Juan, PR 00909",
-      "tag": "Christmas concert",
-      "details": "Tickets $25 for museum members, $45 general public.",
-      "source": "https://www.plateapr.com/en/events/christmas-concert-with-tuna-los-segreles"
-    },
-    {
-      "kind": "free",
-      "band": "Orquesta El Macabeo",
-      "venue": "El Boricua",
-      "town": "San Juan",
-      "when": "Thu Dec 17 · 5 PM",
-      "start": "2026-12-17T17:00",
-      "end": "2026-12-17T20:00",
-      "tag": "Album release: La Inmortal",
-      "details": "Río Piedras. Special guests. Free admission.",
-      "source": "https://www.plateapr.com/eventos/presentacion-del-disco-la-inmortal-orquesta-el-macabeo-2026-12-17",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "The Eddie Palmieri Experience",
-      "with": "Plena Libre, Julio César Sanabria",
-      "venue": "La Placita de Santurce",
-      "town": "San Juan",
-      "when": "Fri Dec 18 · 4 PM",
-      "start": "2026-12-18T16:00",
-      "end": "2026-12-19T00:00",
-      "address": "154 Calle Dos Hermanos, Santurce, San Juan, PR",
-      "tag": "Navidad en La Placita",
-      "details": "DJ set opens; The Eddie Palmieri Experience closes the night. Free admission.",
-      "source": "https://www.discoverpuertorico.com/es/node/112123",
-      "free": true
-    },
-    {
-      "kind": "free",
       "band": "Puerto Rico Symphony Orchestra",
-      "venue": "Caribe Hilton",
+      "venue": "Centro de Bellas Artes Luis A. Ferré (Sala de Festivales)",
       "town": "San Juan",
-      "when": "Sat Dec 26 · 6:30 PM",
-      "start": "2026-12-26T18:30",
-      "end": "2026-12-26T21:30",
-      "address": "1 Calle San Gerónimo, San Juan, PR 00901",
-      "tag": "Caribe Hilton presents",
-      "details": "Doors 6 PM. Complimentary admission; registration required. Cocktail attire.",
-      "source": "https://allevents.in/san-juan/caribe-hilton-presents-puerto-rico-symphony-orchestra/200031247948028",
-      "free": true
+      "when": "Tue Jan 5 · 4 PM",
+      "start": "2027-01-05T16:00",
+      "end": "2027-01-05T19:00",
+      "address": "Ave. Ponce de León, Santurce, San Juan, PR",
+      "tag": "Reyando con tu Sinfónica",
+      "details": "Three Kings concert with young performers; Puerto Rican and international music. Tickets through Ticketera.",
+      "tickets": "https://www.ticketera.com/events/detail/reyando-con-tu-sinfonica-1",
+      "source": "https://discoverpuertorico.com/event/reyando-con-tu-sinfonica/1090"
     }
   ]
 }

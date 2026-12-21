@@ -1,8 +1,59 @@
-{"_readme": "What's Good Local weekly show feed for the Big Island. Written by the weekly scheduled task; see CLAUDE.md.", "updated": "2026-12-14", "shows": [
-{"kind":"free","band":"Kōkua Kaʻū Benefit Relief Concert","with":"Kimié Miner, Jeremiah Kaholoaʻa, Hāwane Rios and others","venue":"Nāʻālehu Elementary School","town":"Nāʻālehu","when":"Sat Dec 19 · 10 AM","start":"2026-12-19T10:00","end":"2026-12-19T18:00","address":"95-5545 Mamalahoa Hwy, Nāʻālehu, HI 96772","source":"https://www.hawaiipublicradio.org/social-club/2026-12-10/hpr-social-club-your-winter-break-sorted-library-love-holiday-concerts-and-more","tag":"Benefit concert","details":"Free; reserve a ticket in advance through Zeffy. Includes hula performances.","drive":"Kaʻū district, south of Volcano","free":true},
-{"kind":"free","band":"Hilo Community SingAlong Messiah","venue":"Church of the Holy Cross","town":"Hilo","when":"Sat Dec 19 · 4 PM","start":"2026-12-19T16:00","end":"2026-12-19T17:30","address":"440 W. Lanikaula St, Hilo, HI 96720","source":"https://allevents.in/hilo/17th-annual-tom-and-emma-mcalexander-community-singalong-messiah/80001768649613","tag":"Holiday sing-along","details":"17th annual. Part I of Handel's Messiah and the Hallelujah Chorus. Free; bring a score or borrow one at the door.","url":"https://www.hilosingalong.com/","free":true},
-{"kind":"free","band":"Jazz Mele","venue":"Paradise Warehouse","town":"Hilo","when":"Sat Dec 19 · 7 PM","start":"2026-12-19T19:00","end":"2026-12-19T22:00","address":"34 Wiwoole St, Hilo, HI 96720","source":"https://www.hawaiipublicradio.org/community-calendar/event/live-swing-dance-music-04-12-2026-22-23-35","tag":"Swing dance night","details":"$20 at the door; children under 14 free."},
-{"kind":"free","band":"Kona Choral Society & Orchestra","venue":"Outrigger Kona Resort & Spa Convention Center","town":"Kailua-Kona","when":"Sun Dec 20 · 4 PM","start":"2026-12-20T16:00","end":"2026-12-20T17:30","address":"78-128 Ehukai St, Kailua-Kona, HI 96740","source":"https://www.hawaiipublicradio.org/community-calendar/event/annual-performance-of-handels-messiah-part-i-16-11-2026-00-28-32","tag":"Handel's Messiah, Part I","details":"$20 general admission, free for 18 and under; tickets online, at Kona Stories Bookstore or at the door. Free parking with validation."},
-{"kind":"concert","band":"John Denver Christmas Tribute with Rick Schuler","venue":"Palace Theater","town":"Hilo","when":"Sat Dec 26 · 2 PM","start":"2026-12-26T14:00","end":"2026-12-26T16:00","address":"38 Haili St, Hilo, HI 96720","source":"https://hilopalace.com/palace-event/rocky-mountain-high-experience/","tag":"Rocky Mountain High Experience","details":"Doors 1 PM. $48.50 to $68.50.","tickets":"https://johndenverchristmas.com/"},
-{"kind":"concert","band":"John Denver Christmas Tribute with Rick Schuler","venue":"Aloha Theatre","town":"Kealakekua","when":"Mon Dec 28 · 7:30 PM","start":"2026-12-28T19:30","end":"2026-12-28T21:30","source":"https://www.hawaiipublicradio.org/community-calendar/event/john-denver-christmas-aloha-thetre-26-08-2026-15-46-20","tag":"Rocky Mountain High Experience","details":"$35 to $65.","tickets":"https://johndenverchristmas.com/","drive":"South Kona, about 25 minutes from Kailua-Kona"}
-]}
+{
+  "_readme": "What's Good Local weekly show feed for the Big Island. Written by the weekly scheduled task; see CLAUDE.md.",
+  "updated": "2026-12-21",
+  "shows": [
+    {
+      "kind": "concert",
+      "band": "John Denver Christmas Tribute with Rick Schuler",
+      "venue": "Palace Theater",
+      "town": "Hilo",
+      "when": "Sat Dec 26 · 2 PM",
+      "start": "2026-12-26T14:00",
+      "end": "2026-12-26T16:00",
+      "address": "38 Haili St, Hilo, HI 96720",
+      "source": "https://www.hawaiipublicradio.org/community-calendar/event/john-denver-christmas-palace-theater-26-08-2026-15-26-41",
+      "tag": "Rocky Mountain High Experience",
+      "details": "$48.50 to $68.50.",
+      "tickets": "https://johndenverchristmas.com/"
+    },
+    {
+      "kind": "concert",
+      "band": "John Denver Christmas Tribute with Rick Schuler",
+      "venue": "Aloha Theatre",
+      "town": "Kealakekua",
+      "when": "Mon Dec 28 · 7:30 PM",
+      "start": "2026-12-28T19:30",
+      "end": "2026-12-28T21:30",
+      "address": "79-7384 Mamalahoa Hwy, Kealakekua, HI 96750",
+      "source": "https://allevents.in/kailua-kona/john-denver-christmas-tribute-with-rick-schuler-kona/200031263999459",
+      "tag": "Rocky Mountain High Experience",
+      "tickets": "https://johndenverchristmas.com/",
+      "drive": "South Kona, about 25 minutes from Kailua-Kona"
+    },
+    {
+      "kind": "concert",
+      "band": "Long Beach Dub Allstars",
+      "venue": "Willie's Hot Chicken",
+      "town": "Kailua-Kona",
+      "when": "Thu Jan 7 · 6 PM",
+      "start": "2027-01-07T18:00",
+      "end": "2027-01-07T21:00",
+      "address": "74-5599 Pawai Pl, Kailua-Kona, HI 96740",
+      "source": "https://allevents.in/kailua-kona/long-beach-dub-allstars/200031028799532",
+      "url": "https://www.songkick.com/concerts/43468869-long-beach-dub-allstars-at-willies-hot-chicken",
+      "details": "Tickets from $35."
+    },
+    {
+      "kind": "concert",
+      "band": "John Cruz",
+      "venue": "Kahilu Theatre",
+      "town": "Waimea",
+      "when": "Sat Jan 9 · 7 PM",
+      "start": "2027-01-09T19:00",
+      "end": "2027-01-09T22:00",
+      "address": "67-1186 Lindsey Rd, Waimea, HI 96743",
+      "source": "https://www.songkick.com/concerts/43529718-john-cruz-at-kahilu-theatre",
+      "details": "A 2 PM matinee is also listed the same day."
+    }
+  ]
+}

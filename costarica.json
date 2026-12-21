@@ -1,1 +1,33 @@
-{"_readme": "What's Good Local weekly show feed for Guanacaste, Costa Rica. Written by the weekly scheduled task; see CLAUDE.md.", "updated": "2026-12-14", "shows": []}
+{
+  "_readme": "What's Good Local weekly show feed for Guanacaste, Costa Rica. Written by the weekly scheduled task; see CLAUDE.md.",
+  "updated": "2026-12-21",
+  "shows": [
+    {
+      "kind": "concert",
+      "band": "Sean Paul",
+      "with": "Blaiz Fayah, Toledo, DJP & Pure Vibez Band, Gimario, Bombocat",
+      "venue": "CocoLand 2026 at Baulas Sunset Community",
+      "town": "Huacas",
+      "when": "Mon Dec 28 · 3 PM",
+      "start": "2026-12-28T15:00",
+      "end": "2026-12-29T02:00",
+      "tag": "Year-end festival",
+      "details": "Ages 18 and up. Tickets sold through OMTICKET Costa Rica. Runs 3 PM to 2 AM.",
+      "drive": "Huacas, near Tamarindo",
+      "source": "https://www.lateja.cr/farandula/sean-paul-pondra-a-bailar-a-guanacaste-en-festival/NKIIKHFG2VDNLBRACQ7LWOE7YY/story/"
+    },
+    {
+      "kind": "free",
+      "band": "Sebas Guillem, Holy F*nk and Kurt Dyer",
+      "venue": "W Costa Rica - Reserva Conchal (Living Room)",
+      "town": "Playa Conchal",
+      "when": "Thu Dec 31 · 7 PM",
+      "start": "2026-12-31T19:00",
+      "end": "2027-01-01T01:30",
+      "tag": "New Year's Eve",
+      "details": "Resort New Year's Eve celebration; live music 7 PM to 1:30 AM. Contact the resort about access for non-guests.",
+      "drive": "Playa Conchal, near Brasilito and Flamingo",
+      "source": "https://www.marriott.com/es/hotels/lirwh-w-costa-rica-reserva-conchal/experiences/holidays"
+    }
+  ]
+}
