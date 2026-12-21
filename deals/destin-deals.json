@@ -755,26 +755,6 @@
     },
     {
       "category": "Adventures",
-      "name": "Wednesday Night Concert Series - Holiday Edition",
-      "price_chip": "FREE",
-      "deal": "Free live music + visits with Santa, Wednesday Dec 16",
-      "details": "Free Wednesday Night Concert Series, holiday edition, at the Village of Baytowne Wharf with visits with Santa: Dec 16 Fort Walton Beach Choir, 6-8 PM.",
-      "town": "Sandestin",
-      "location": "Village of Baytowne Wharf, Sandestin",
-      "days": "Dec 16",
-      "hours": "6-8 PM",
-      "valid_through": "2026-12-16",
-      "featured": false,
-      "source": "https://www.baytownewharf.com/what_to_do.php?month=12",
-      "img": "https://beachsmart.b-cdn.net/cards%20done/Wednesday%20Night%20Concert%20Series.webp",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": "",
-      "partner": true,
-      "go": "baytowneconcerts"
-    },
-    {
-      "category": "Adventures",
       "name": "Wild Willy's Adventure Zone",
       "price_chip": "+45 bonus",
       "deal": "Point packages with bonus arcade points: $150 gets 150 points + 45 bonus",
@@ -815,6 +795,28 @@
       "img": "https://beachsmart.b-cdn.net/cards%20done/Crab%20Island%20Tours.webp",
       "source": "https://www.destinpontooncharters.com/copy-of-24-passenger-with-restroom",
       "note": "last-known: shared Crab Island tour adults $54.99, children $34.99, infants $14.99. Operator's posted non-private prices cover Mar 1-May 21 and Sep 8-Oct 31 (and May 22-Sep 7 at higher rates) only, so nothing applies in winter; restore when a current-season price is posted."
+    },
+    {
+      "category": "Adventures",
+      "name": "Wednesday Night Concert Series - Holiday Edition",
+      "price_chip": "FREE",
+      "deal": "Free live music + visits with Santa, Wednesday Dec 16",
+      "details": "Free Wednesday Night Concert Series, holiday edition, at the Village of Baytowne Wharf with visits with Santa: Dec 16 Fort Walton Beach Choir, 6-8 PM.",
+      "town": "Sandestin",
+      "location": "Village of Baytowne Wharf, Sandestin",
+      "days": "Dec 16",
+      "hours": "6-8 PM",
+      "valid_through": "2026-12-16",
+      "featured": false,
+      "source": "https://www.baytownewharf.com/what_to_do.php?month=12",
+      "img": "https://beachsmart.b-cdn.net/cards%20done/Wednesday%20Night%20Concert%20Series.webp",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": "",
+      "partner": true,
+      "go": "baytowneconcerts",
+      "pending_reason": "expired",
+      "pulled": "2026-12-20"
     }
   ]
 }
