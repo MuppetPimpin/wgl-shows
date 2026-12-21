@@ -3,6 +3,7 @@ name: Casino bus feed
 on:
   schedule:
     - cron: "30 12 * * *"   # every day, 6:30 AM CST / 7:30 AM CDT (after the 6 AM sheet update)
+    - cron: "17 18 * * *"   # backup: GitHub sometimes drops scheduled runs (Dec 21)
   workflow_dispatch: {}      # lets you run it by hand from the Actions tab
 
 permissions:

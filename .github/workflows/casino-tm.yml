@@ -3,6 +3,7 @@ name: Casino Ticketmaster feed
 on:
   schedule:
     - cron: "41 10 * * *"   # every day, 4:41 AM CST (off the hour, away from the casino-bus run)
+    - cron: "53 19 * * *"   # backup: GitHub sometimes drops scheduled runs
   workflow_dispatch: {}
 
 permissions:
