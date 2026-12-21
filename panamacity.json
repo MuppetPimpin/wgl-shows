@@ -1,132 +1,18 @@
 {
   "_readme": "What's Good Local weekly show feed for Panama City. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "shows": [
     {
-      "kind": "free",
-      "band": "Lane Maury",
-      "venue": "Patches Pub & Grill",
+      "kind": "concert",
+      "band": "Weston Hines",
+      "venue": "Privateer catamaran (Live Music Sunset Sail)",
       "town": "Panama City Beach",
-      "when": "Mon Dec 14 · 5 PM",
-      "start": "2026-12-14T17:00",
-      "end": "2026-12-14T20:00",
-      "source": "https://baselocal.com/fl/panama-city/events/"
-    },
-    {
-      "kind": "free",
-      "band": "Corey Hall",
-      "venue": "The Dive",
-      "town": "Panama City",
-      "when": "Mon Dec 14 · 6:30 PM",
-      "start": "2026-12-14T18:30",
-      "end": "2026-12-14T21:30",
-      "address": "1118 Bayview Ave, Panama City, FL 32401",
-      "source": "https://baselocal.com/fl/panama-city/events/"
-    },
-    {
-      "kind": "free",
-      "band": "Lori Ubowski",
-      "venue": "SpringHill Suites Panama City Beach Beachfront",
-      "town": "Panama City Beach",
-      "when": "Tue Dec 15 · 6:30 PM",
-      "start": "2026-12-15T18:30",
-      "end": "2026-12-15T21:30",
-      "address": "12513 Front Beach Rd, Panama City Beach, FL 32407",
-      "source": "https://baselocal.com/fl/panama-city/events/"
-    },
-    {
-      "kind": "free",
-      "band": "Prodigal Blues",
-      "venue": "The Ghetto Palace",
-      "town": "Panama City",
-      "when": "Wed Dec 16 · 6 PM",
-      "start": "2026-12-16T18:00",
-      "end": "2026-12-16T21:00",
-      "address": "3128 E 5th St, Panama City, FL 32401",
-      "source": "https://baselocal.com/fl/panama-city/events/",
-      "with": "Laura Vida"
-    },
-    {
-      "kind": "free",
-      "band": "Sons of Saints",
-      "venue": "Grace O'Malley's Irish Tavern",
-      "town": "Panama City",
-      "when": "Wed Dec 16 · 7 PM",
-      "start": "2026-12-16T19:00",
-      "end": "2026-12-16T22:00",
-      "address": "461 Harrison Ave, Panama City, FL",
-      "source": "https://happeningnext.com/event/ugly-sweater-party-with-sons-of-saints-eid3a0eeofms6",
-      "tag": "Ugly sweater party"
-    },
-    {
-      "kind": "free",
-      "band": "Leana Carter",
-      "venue": "Little Village",
-      "town": "Panama City",
-      "when": "Thu Dec 17 · 6 PM",
-      "start": "2026-12-17T18:00",
-      "end": "2026-12-17T21:00",
-      "address": "2808 W 12th St, Panama City, FL 32401",
-      "source": "https://baselocal.com/fl/panama-city/events/"
-    },
-    {
-      "kind": "free",
-      "band": "Cava E Mundi",
-      "venue": "Mosey's Downtown",
-      "town": "Panama City",
-      "when": "Fri Dec 18 · 7 PM",
-      "start": "2026-12-18T19:00",
-      "end": "2026-12-18T22:00",
-      "address": "425 Grace Ave, Panama City, FL 32401",
-      "source": "https://baselocal.com/fl/panama-city/events/",
-      "tag": "Psych Night",
-      "with": "Kirkos, Elder Flovvers"
-    },
-    {
-      "kind": "free",
-      "band": "Funk Potion",
-      "venue": "Moe's",
-      "town": "Panama City Beach",
-      "when": "Fri Dec 18 · 7 PM",
-      "start": "2026-12-18T19:00",
-      "end": "2026-12-18T22:00",
-      "address": "14896 Front Beach Rd, Panama City Beach, FL",
-      "source": "https://baselocal.com/fl/panama-city/events/"
-    },
-    {
-      "kind": "free",
-      "band": "Sandspur Junction",
-      "venue": "T's On Thomas",
-      "town": "Panama City Beach",
-      "when": "Fri Dec 18 · 9 PM",
-      "start": "2026-12-18T21:00",
-      "end": "2026-12-19T00:00",
-      "address": "8011 Thomas Dr, Panama City Beach, FL 32408",
-      "source": "https://baselocal.com/fl/panama-city/events/"
-    },
-    {
-      "kind": "free",
-      "band": "Velvet Gypsy",
-      "venue": "Neons Bar 72 Event Barn",
-      "town": "Panama City Beach",
-      "when": "Sat Dec 19 · 6 PM",
-      "start": "2026-12-19T18:00",
-      "end": "2026-12-19T21:00",
-      "address": "4701 Bay Point Rd, Panama City Beach, FL 32408",
-      "source": "https://baselocal.com/fl/panama-city/events/",
-      "tag": "Merry Grinchmas Party"
-    },
-    {
-      "kind": "free",
-      "band": "Nights in White Satin",
-      "venue": "Mosey's Downtown",
-      "town": "Panama City",
-      "when": "Sun Dec 20 · 7 PM",
-      "start": "2026-12-20T19:00",
-      "end": "2026-12-20T22:00",
-      "address": "425 Grace Ave, Panama City, FL 32401",
-      "source": "https://baselocal.com/fl/panama-city/events/",
-      "tag": "A Moody Blues Christmas"
+      "when": "Tue Dec 22 · 3 PM",
+      "start": "2026-12-22T15:00",
+      "end": "2026-12-22T17:00",
+      "address": "4114 Jan Cooley Dr, Panama City Beach, FL 32408",
+      "source": "https://happeningnext.com/event/live-music-sunset-sail-dec-22-eid3a0egh121a",
+      "tag": "Sunset sail with live music"
     },
     {
       "kind": "free",
@@ -136,9 +22,30 @@
       "when": "Wed Dec 23 · 6 PM",
       "start": "2026-12-23T18:00",
       "end": "2026-12-23T20:00",
-      "address": "461 Harrison Ave, Panama City, FL",
-      "source": "https://happeningnext.com/event/stevie-monce-and-his-elves-take-over-grace-o%E2%80%99malley%E2%80%99s-eid3a0ebg8krq",
-      "tag": "Christmas party"
+      "address": "461 Harrison Ave, Panama City, FL 32401",
+      "source": "https://happeningnext.com/event/stevie-monce-and-his-elves-take-over-grace-o%E2%80%99malley%E2%80%99s-eid3a0ebg8krq"
+    },
+    {
+      "kind": "free",
+      "band": "Matt Seigel",
+      "venue": "Little Village",
+      "town": "Panama City",
+      "when": "Wed Dec 23 · 6 PM",
+      "start": "2026-12-23T18:00",
+      "end": "2026-12-23T21:00",
+      "address": "2808 W 12th St, Panama City, FL 32401",
+      "source": "https://baselocal.com/fl/panama-city/events/"
+    },
+    {
+      "kind": "free",
+      "band": "Lane Maury",
+      "venue": "The Alibi Beach Lounge & Grill",
+      "town": "Panama City Beach",
+      "when": "Wed Dec 23 · 7 PM",
+      "start": "2026-12-23T19:00",
+      "end": "2026-12-23T22:00",
+      "address": "8010 Surf Dr, Panama City Beach, FL 32408",
+      "source": "https://baselocal.com/fl/panama-city/events/"
     },
     {
       "kind": "free",
@@ -151,7 +58,7 @@
       "address": "4701 Bay Point Rd, Panama City Beach, FL 32408",
       "source": "https://baselocal.com/fl/panama-city/events/",
       "tag": "New Year's Eve party",
-      "details": "Prime rib dinner; DJ Danny D also on the bill."
+      "details": "Aerosmith tribute. Prime rib dinner."
     },
     {
       "kind": "concert",
@@ -161,10 +68,10 @@
       "when": "Thu Dec 31 · 9:30 PM",
       "start": "2026-12-31T21:30",
       "end": "2027-01-01T00:30",
-      "address": "461 Harrison Ave, Panama City, FL",
+      "address": "461 Harrison Ave, Panama City, FL 32401",
       "source": "https://happeningnext.com/event/new-year-eve-midnight-gala-with-scratch-2020-at-grace-omalleys-eid3a0eedo2j8",
-      "tag": "New Year's Eve",
-      "details": "Doors 7 PM. Table reservations required. Champagne toast at midnight."
+      "tag": "New Year's Eve Midnight Gala",
+      "details": "Doors 7 PM. Table reservations required."
     },
     {
       "kind": "free",
@@ -178,6 +85,44 @@
       "address": "1113 Beck Ave, Panama City, FL 32401",
       "source": "https://happeningnext.com/event/oinkliteration-behead-the-traitor-pattern-screamer-sound-collective-eid3a0eddmd0t",
       "details": "$10. All ages."
+    },
+    {
+      "kind": "concert",
+      "band": "The New 76ers",
+      "venue": "Camp Helen State Park, Historic Lodge",
+      "town": "Panama City Beach",
+      "when": "Sat Jan 9 · 6:30 PM",
+      "start": "2027-01-09T18:30",
+      "end": "2027-01-09T20:30",
+      "address": "23937 Panama City Beach Pkwy, Panama City Beach, FL 32413",
+      "source": "https://www.floridastateparks.org/events/americana-concert-series-new-76ers",
+      "tickets": "https://www.floridastateparks.org/events/americana-concert-series-new-76ers",
+      "tag": "Americana Concert Series",
+      "details": "$20, park admission included. Limit four tickets per person."
+    },
+    {
+      "kind": "concert",
+      "band": "Ramblin' Ricky Tate & WollyBooger",
+      "venue": "Floriopolis",
+      "town": "Panama City",
+      "when": "Sat Jan 9 · 7 PM",
+      "start": "2027-01-09T19:00",
+      "end": "2027-01-09T22:00",
+      "address": "2528 W 10th St, Panama City, FL 32401",
+      "source": "https://happeningnext.com/event/ramblin-ricky-tate-andamp-wollybooger-live-at-floriopolis-eid1ef0ladeglbr",
+      "details": "Doors 6 PM, first set 7 PM."
+    },
+    {
+      "kind": "free",
+      "band": "Sowing",
+      "with": "ihatesundays, Machina",
+      "venue": "Sound Collective",
+      "town": "Panama City",
+      "when": "Sat Jan 9 · 7 PM",
+      "start": "2027-01-09T19:00",
+      "end": "2027-01-09T22:00",
+      "address": "1113 Beck Ave, Panama City, FL 32401",
+      "source": "https://happeningnext.com/event/sowing-ffo-chillin-ihatesundays-machina-sound-collective-eid3a0ebrcqqe"
     }
   ]
 }

@@ -1,96 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Destin. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Logan Lee",
-      "venue": "Auston's on 98",
-      "town": "Miramar Beach",
-      "when": "Mon Dec 14 · 5:30 PM",
-      "start": "2026-12-14T17:30",
-      "end": "2026-12-14T20:30",
-      "address": "125 Poinciana Blvd, Miramar Beach, FL 32550",
-      "source": "https://wgl-img.b-cdn.net/austons/austons-december-2026-calendar.webp",
-      "tag": "Live music at Auston's",
-      "drive": "About 20 min east of Destin, across from Silver Sands"
-    },
-    {
-      "kind": "free",
-      "band": "Fred Domulot",
-      "venue": "Seaside Amphitheater",
-      "town": "Santa Rosa Beach",
-      "when": "Wed Dec 16 · 4 PM",
-      "start": "2026-12-16T16:00",
-      "end": "2026-12-16T18:00",
-      "address": "Central Square, Seaside, FL 32459",
-      "source": "https://sowal.com/node/156159",
-      "free": true,
-      "tag": "Sounds of Seaside",
-      "details": "Free. All ages. Bring a blanket or chair."
-    },
-    {
-      "kind": "free",
-      "band": "Kyle Lamonica",
-      "venue": "Auston's on 98",
-      "town": "Miramar Beach",
-      "when": "Wed Dec 16 · 5:30 PM",
-      "start": "2026-12-16T17:30",
-      "end": "2026-12-16T20:30",
-      "address": "125 Poinciana Blvd, Miramar Beach, FL 32550",
-      "source": "https://wgl-img.b-cdn.net/austons/austons-december-2026-calendar.webp",
-      "tag": "Toys for Tots night",
-      "drive": "About 20 min east of Destin, across from Silver Sands"
-    },
-    {
-      "kind": "free",
-      "band": "Fort Walton Beach Choir",
-      "venue": "The Village of Baytowne Wharf",
-      "town": "Miramar Beach",
-      "when": "Wed Dec 16 · 6 PM",
-      "start": "2026-12-16T18:00",
-      "end": "2026-12-16T20:00",
-      "address": "9300 Baytowne Wharf Blvd, Miramar Beach, FL 32550",
-      "source": "https://www.baytownewharf.com/what_to_do.php",
-      "tag": "Wednesday Night Concert Series, Holiday Edition"
-    },
-    {
-      "kind": "free",
-      "band": "Justus 2",
-      "venue": "Auston's on 98",
-      "town": "Miramar Beach",
-      "when": "Fri Dec 18 · 5:30 PM",
-      "start": "2026-12-18T17:30",
-      "end": "2026-12-18T20:30",
-      "address": "125 Poinciana Blvd, Miramar Beach, FL 32550",
-      "source": "https://wgl-img.b-cdn.net/austons/austons-december-2026-calendar.webp",
-      "tag": "Live music at Auston's",
-      "drive": "About 20 min east of Destin, across from Silver Sands"
-    },
-    {
-      "kind": "free",
-      "band": "GypsyPearl Duo",
-      "venue": "LuLu's Destin",
-      "town": "Destin",
-      "when": "Sat Dec 19 · 4 PM",
-      "start": "2026-12-19T16:00",
-      "end": "2026-12-19T20:00",
-      "address": "4607 Legendary Marina Dr, Destin, FL 32541",
-      "source": "https://lulusfunfoodmusic.com/event/gypsy-pearl-destin-2/2026-12-19/"
-    },
-    {
-      "kind": "free",
-      "band": "Kara VonWyl",
-      "venue": "Auston's on 98",
-      "town": "Miramar Beach",
-      "when": "Sun Dec 20 · 5:30 PM",
-      "start": "2026-12-20T17:30",
-      "end": "2026-12-20T20:30",
-      "address": "125 Poinciana Blvd, Miramar Beach, FL 32550",
-      "source": "https://wgl-img.b-cdn.net/austons/austons-december-2026-calendar.webp",
-      "tag": "Live music at Auston's",
-      "drive": "About 20 min east of Destin, across from Silver Sands"
-    },
     {
       "kind": "free",
       "band": "Logan Lee",
@@ -140,6 +51,17 @@
       "source": "https://wgl-img.b-cdn.net/austons/austons-december-2026-calendar.webp",
       "tag": "Live music at Auston's",
       "drive": "About 20 min east of Destin, across from Silver Sands"
+    },
+    {
+      "kind": "free",
+      "band": "Martin Lane",
+      "venue": "LuLu's Destin",
+      "town": "Destin",
+      "when": "Sat Dec 26 · 4 PM",
+      "start": "2026-12-26T16:00",
+      "end": "2026-12-26T20:00",
+      "address": "4607 Legendary Marina Dr, Destin, FL 32541",
+      "source": "https://lulusfunfoodmusic.com/event/martin-lane-destin-2/2026-12-26/"
     },
     {
       "kind": "free",
@@ -227,7 +149,7 @@
       "address": "Central Square, Seaside, FL 32459",
       "source": "https://homeownerscollection.com/events/holidays/new-years-eve-celebration-seaside-fl",
       "tag": "Seaside New Year's Eve",
-      "details": "Family activities from 4 PM. Fireworks close the evening."
+      "details": "Family activities from 4 PM. Fireworks follow the music."
     },
     {
       "kind": "free",
@@ -241,7 +163,7 @@
       "source": "https://www.sandestin.com/things-to-do/events/baytowne-nye-countdown",
       "free": true,
       "tag": "Baytowne Countdown NYE",
-      "details": "Free admission. Events Plaza Stage. Family fireworks at 8 PM, New Year's fireworks at midnight."
+      "details": "Free admission. Events Plaza Stage. Fireworks at 8 PM and midnight."
     }
   ]
 }

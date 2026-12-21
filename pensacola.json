@@ -1,114 +1,18 @@
 {
   "_readme": "What's Good Local weekly show feed for Pensacola. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-14",
+  "updated": "2026-12-21",
   "shows": [
     {
       "kind": "free",
-      "band": "Wadeview",
-      "venue": "The Handlebar",
-      "town": "Pensacola",
-      "when": "Mon Dec 14 · 6 PM",
-      "start": "2026-12-14T18:00",
-      "end": "2026-12-14T21:00",
-      "address": "319 N Tarragona St, Pensacola, FL 32501",
-      "source": "https://www.visitpensacola.com/events/wadeview-at-the-handlebar/",
-      "with": "Spider Shed, Bastard Son, 10,000 Pound Manatee"
-    },
-    {
-      "kind": "free",
-      "band": "Jazz Pensacola",
-      "venue": "Museum Plaza (Pensacola Christmas Market)",
-      "town": "Pensacola",
-      "when": "Tue Dec 15 · 7 PM",
-      "start": "2026-12-15T19:00",
-      "end": "2026-12-15T20:00",
-      "address": "120 S Church St, Pensacola, FL",
-      "source": "https://allevents.in/pensacola/wine-and-jazz-night-at-pensacola-christmas-market/200031080798706",
-      "tag": "Wine & Jazz Night",
-      "details": "Live jazz on the main stage is free. Wine tasting is $40 (limited to 50 guests).",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Rickshaw Billie's Burger Patrol",
-      "venue": "The Handlebar",
-      "town": "Pensacola",
-      "when": "Thu Dec 17 · 7 PM",
-      "start": "2026-12-17T19:00",
-      "end": "2026-12-17T22:00",
-      "address": "319 N Tarragona St, Pensacola, FL 32501",
-      "source": "https://www.visitpensacola.com/events/rickshaw-billie-s-burger-patrol-at-the-handlebar/",
-      "with": "Brass Wizard, The Family Magic"
-    },
-    {
-      "kind": "free",
-      "band": "Cat Daddy Blues Band",
-      "venue": "Five Sisters Blues Café",
-      "town": "Pensacola",
-      "when": "Fri Dec 18 · 6 PM",
-      "start": "2026-12-18T18:00",
-      "end": "2026-12-18T22:00",
-      "address": "421 W Belmont St, Pensacola, FL 32501",
-      "source": "https://www.visitpensacola.com/events/live-music-at-five-sisters-blues-caf%C3%A9-cat-daddy-blues-band10/"
-    },
-    {
-      "kind": "free",
-      "band": "One Tripper",
-      "venue": "Bamboo Willie's",
-      "town": "Pensacola Beach",
-      "when": "Fri Dec 18 · 8 PM",
-      "start": "2026-12-18T20:00",
-      "end": "2026-12-18T23:00",
-      "address": "400 Quietwater Beach Rd, Pensacola Beach, FL 32561",
-      "source": "https://www.visitpensacola.com/events/one-tripper-performing-live-at-bamboo-willie-s-5/"
-    },
-    {
-      "kind": "free",
-      "band": "Five Eight",
-      "venue": "The Handlebar",
-      "town": "Pensacola",
-      "when": "Sat Dec 19 · 7 PM",
-      "start": "2026-12-19T19:00",
-      "end": "2026-12-19T22:00",
-      "address": "319 N Tarragona St, Pensacola, FL 32501",
-      "source": "https://www.visitpensacola.com/events/heavy-holiday-hoedown-at-the-handlebar1/",
-      "tag": "Heavy-Holiday-Hoedown",
-      "with": "Heavy Kid, The Bottoms"
-    },
-    {
-      "kind": "free",
-      "band": "Dad Bod",
-      "venue": "Bamboo Willie's",
-      "town": "Pensacola Beach",
-      "when": "Sat Dec 19 · 8 PM",
-      "start": "2026-12-19T20:00",
-      "end": "2026-12-19T23:00",
-      "address": "400 Quietwater Beach Rd, Pensacola Beach, FL 32561",
-      "source": "https://www.visitpensacola.com/events/dad-bod-performing-live-at-bamboo-willie-s-1/"
-    },
-    {
-      "kind": "free",
-      "band": "Margo",
-      "venue": "Mathieson Brewing Company",
-      "town": "Pensacola",
-      "when": "Sun Dec 20 · 5 PM",
-      "start": "2026-12-20T17:00",
-      "end": "2026-12-20T18:00",
-      "source": "https://www.visitpensacola.com/events/hiya-margo-live-at-mathieson-brewing-company/",
-      "details": "Performing the debut album \"Perspectives.\""
-    },
-    {
-      "kind": "free",
-      "band": "Pensacola Symphony Orchestra Brass Quartet",
-      "venue": "Museum Plaza (Pensacola Christmas Market)",
-      "town": "Pensacola",
-      "when": "Sun Dec 20 · 6 PM",
-      "start": "2026-12-20T18:00",
-      "end": "2026-12-20T21:00",
-      "address": "120 S Church St, Pensacola, FL",
-      "source": "https://allevents.in/pensacola/brass-quartet-from-pensacola-symphony-orchestra-pensacola-christmas-market/200031175586046",
-      "tag": "Pensacola Christmas Market",
-      "free": true
+      "band": "RATFT (Recess All the Freakin' Time)",
+      "venue": "Emerald Waterfront Bar and Grille",
+      "town": "Navarre",
+      "when": "Wed Dec 23 · 6 PM",
+      "start": "2026-12-23T18:00",
+      "end": "2026-12-23T21:00",
+      "address": "8491 Navarre Pkwy, Navarre, FL 32566",
+      "source": "https://www.baselocal.com/fl/pensacola/events/",
+      "tag": "Jingle Rock Fest"
     },
     {
       "kind": "free",
@@ -117,23 +21,43 @@
       "town": "Pensacola",
       "when": "Thu Dec 24 · 6 PM",
       "start": "2026-12-24T18:00",
-      "end": "2026-12-24T22:00",
+      "end": "2026-12-24T21:00",
       "address": "421 W Belmont St, Pensacola, FL 32501",
-      "source": "https://www.visitpensacola.com/events/live-music-at-five-sisters-blues-cafe-d-scott-riggs14/"
+      "source": "https://www.baselocal.com/fl/pensacola/events/",
+      "tag": "Blues on the Blocks"
     },
     {
       "kind": "free",
-      "band": "Uranium Willy",
-      "with": "Cookies & Cake, Basilantros, Earl's Killer Squirrel",
-      "venue": "The Handlebar",
-      "town": "Pensacola",
+      "band": "Josh Drake",
+      "venue": "The Country Gym",
+      "town": "Gulf Breeze",
+      "when": "Thu Dec 24 · 7 PM",
+      "start": "2026-12-24T19:00",
+      "end": "2026-12-24T22:00",
+      "address": "4580 Gulf Breeze Pkwy, Gulf Breeze, FL 32563",
+      "source": "https://www.baselocal.com/fl/pensacola/events/"
+    },
+    {
+      "kind": "free",
+      "band": "Riptide",
+      "venue": "Paddy O'Leary's Irish Pub",
+      "town": "Pensacola Beach",
       "when": "Fri Dec 25 · 8 PM",
       "start": "2026-12-25T20:00",
       "end": "2026-12-25T23:00",
-      "address": "319 N Tarragona St, Pensacola, FL 32501",
-      "source": "https://allevents.in/pensacola/xmas-punk-show-at-the-handlebar/200031252128557",
-      "tag": "Christmas punk show",
-      "details": "Doors 7 PM. $10, or $5 with a canned food donation."
+      "address": "49 Via de Luna Dr, Pensacola Beach, FL 32561",
+      "source": "https://www.baselocal.com/fl/pensacola/events/"
+    },
+    {
+      "kind": "free",
+      "band": "Glenn Parker Band",
+      "venue": "Five Sisters Blues Café",
+      "town": "Pensacola",
+      "when": "Sat Dec 26 · 6 PM",
+      "start": "2026-12-26T18:00",
+      "end": "2026-12-26T21:00",
+      "address": "421 W Belmont St, Pensacola, FL 32501",
+      "source": "https://www.baselocal.com/fl/pensacola/events/"
     },
     {
       "kind": "free",
@@ -144,43 +68,44 @@
       "start": "2026-12-26T20:00",
       "end": "2026-12-26T23:00",
       "address": "4580 Gulf Breeze Pkwy, Gulf Breeze, FL 32563",
-      "source": "https://allevents.in/gulf-breeze/ariel-casey-acoustic-at-the-country-gym-in-gulf-breeze/200031248443512"
+      "source": "https://www.baselocal.com/fl/pensacola/events/"
     },
     {
       "kind": "free",
-      "band": "Cat Daddy Blues Band",
-      "venue": "Five Sisters Blues Café",
+      "band": "The Panhandle Dusters",
+      "venue": "D&R Lounge",
       "town": "Pensacola",
-      "when": "Thu Dec 31 · 6 PM",
-      "start": "2026-12-31T18:00",
-      "end": "2026-12-31T22:00",
-      "address": "421 W Belmont St, Pensacola, FL 32501",
-      "source": "https://www.visitpensacola.com/events/live-music-at-five-sisters-blues-caf%C3%A9-cat-daddy-blues-band11/",
-      "tag": "New Year's Eve"
-    },
-    {
-      "kind": "free",
-      "band": "Blue Levee",
-      "venue": "The Country Gym",
-      "town": "Gulf Breeze",
-      "when": "Thu Dec 31 · 8 PM",
-      "start": "2026-12-31T20:00",
-      "end": "2027-01-01T00:30",
-      "address": "4580 Gulf Breeze Pkwy, Gulf Breeze, FL 32563",
-      "source": "https://allevents.in/gulf-breeze/new-years-eve-with-blue-levee-at-the-country-gym/200031172055511",
-      "tag": "New Year's Eve"
+      "when": "Sat Dec 26 · 9 PM",
+      "start": "2026-12-26T21:00",
+      "end": "2026-12-27T00:00",
+      "address": "4680 Cerny Rd, Pensacola, FL",
+      "source": "https://www.baselocal.com/fl/pensacola/events/"
     },
     {
       "kind": "free",
       "band": "Thin Ice",
-      "venue": "Bamboo Willie's",
+      "venue": "Bamboo Willie's Beachside Bar",
       "town": "Pensacola Beach",
       "when": "Thu Dec 31 · 8 PM",
       "start": "2026-12-31T20:00",
       "end": "2026-12-31T23:00",
-      "address": "400 Quietwater Beach Rd, Pensacola Beach, FL 32561",
-      "source": "https://www.visitpensacola.com/events/bamboo-willies-nye-party-featuring-thin-ice/",
-      "tag": "New Year's Eve"
+      "address": "400 Quietwater Beach Rd, Suite 14, Pensacola Beach, FL 32561",
+      "source": "https://allevents.in/gulf-breeze/entertainment",
+      "tag": "New Year's Eve party",
+      "details": "Fireworks and a champagne toast at midnight."
+    },
+    {
+      "kind": "free",
+      "band": "The Rowdies",
+      "venue": "Navarre Beach Marine Park",
+      "town": "Navarre",
+      "when": "Fri Jan 1 · 11 AM",
+      "start": "2027-01-01T11:00",
+      "end": "2027-01-01T14:00",
+      "address": "8739 Gulf Blvd, Navarre, FL 32566",
+      "source": "https://www.baselocal.com/fl/pensacola/events/",
+      "tag": "9th Annual Pirate Plunge",
+      "details": "Plunge admission includes an event T-shirt and food."
     }
   ]
 }
