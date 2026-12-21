@@ -17,6 +17,10 @@ from it, through the casino events widget, and adds them to Google's event listi
 `wine/`, `deals/`, `foodtrucks/`, `boardwalk/` or `casino-bus/`, and never edit any page on the WGL servers.**
 A scheduled task refreshes this file every Monday.
 
+Two neighbors live in this folder and the Monday task never touches them: `tm.json` (Ticketmaster events at each casino's
+own venues, rebuilt daily by `.github/workflows/casino-tm.yml`) and `offers/` (one file per casino, each kept by its
+own weekly bot; rules in `offers/CLAUDE.md`). The pages merge all three. Leave Ticketmaster-sold shows to tm.json.
+
 ## The one rule: no source, no listing
 
 Every event needs a `source`: an https link to the casino's own entertainment/events/promotions page (or the

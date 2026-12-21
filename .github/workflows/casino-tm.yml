@@ -1,0 +1,28 @@
+name: Casino Ticketmaster feed
+
+on:
+  schedule:
+    - cron: "41 10 * * *"   # every day, 4:41 AM CST (off the hour, away from the casino-bus run)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build casinos/tm.json
+        run: python3 casinos/tm_build.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- casinos/tm.json && git ls-files --error-unmatch casinos/tm.json >/dev/null 2>&1; then
+            echo "Feed unchanged."; exit 0
+          fi
+          git config user.name "wgl-casino-tm-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add casinos/tm.json
+          git commit -m "Casino Ticketmaster feed: $(date -u +%Y-%m-%d)"
+          git push
+          curl -s https://purge.jsdelivr.net/gh/MuppetPimpin/wgl-shows@main/casinos/tm.json >/dev/null || true
