@@ -1,7 +1,39 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Mississippi Gulf Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-08",
+  "updated": "2026-12-22",
   "deals": [
+    {
+      "category": "Adventures",
+      "name": "Hippie Fish (Play Yay Thursday)",
+      "deal": "50% off all arcade games, all day Thursdays",
+      "details": "Two-story arcade inside Centennial Plaza Resort.",
+      "town": "Gulfport",
+      "location": "200 E Beach Blvd, Gulfport, MS 39507",
+      "days": "Thu",
+      "hours": "All day",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.hippiefishms.com/offers",
+      "checked": "2026-12-22",
+      "link": "https://www.hippiefishms.com/",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Hippie Fish (Two for Tuesday)",
+      "deal": "Two mini golf rounds for $20, $2 off draft beer and buy-one-get-one red beans and rice with pork chop, Tuesdays",
+      "details": "Mini golf (two 18-hole courses) and arcade inside Centennial Plaza Resort. Regular all-day golf is $15 for adults.",
+      "town": "Gulfport",
+      "location": "200 E Beach Blvd, Gulfport, MS 39507",
+      "days": "Tue",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.hippiefishms.com/offers",
+      "checked": "2026-12-22",
+      "link": "https://www.hippiefishms.com/",
+      "phone": ""
+    },
     {
       "category": "Adventures",
       "name": "INFINITY Science Center",
@@ -13,8 +45,8 @@
       "hours": "9 AM-4 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.visitinfinity.com/visit-infinity/",
-      "checked": "2026-12-08",
+      "source": "https://visitinfinity.com/visit-infinity/",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -30,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lmdc.org/?p=222",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -38,7 +70,7 @@
       "category": "Adventures",
       "name": "Margaritaville Resort Biloxi",
       "deal": "WooHoo Wednesday: 50% off green card reader games at Escape Family Entertainment Center",
-      "details": "Half-price arcade play every Wednesday at the resort's family entertainment center.",
+      "details": "Half-price arcade play every Wednesday: all green card reader games 50% off at the resort's Escape Family Entertainment Center.",
       "town": "Biloxi",
       "location": "Margaritaville Resort Biloxi, Beach Blvd",
       "days": "Wed",
@@ -46,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavilleresortbiloxi.com/stay/specials/woohoo-wednesday",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -62,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.maritimemuseum.org/visit",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -78,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.msaquarium.org/p/plan-your-visit1/offers-and-promotions",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "228-241-1300"
     },
@@ -94,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://georgeohr.org/visit/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -109,8 +141,8 @@
       "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.walterandersonmuseum.org/visit",
-      "checked": "2026-12-01",
+      "source": "https://www.walterandersonmuseum.org/",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -126,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://chandeleurbrew.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -142,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://felixs.com/happy-hour/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "228-284-3710"
     },
@@ -158,14 +190,14 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.margaritavilleresortbiloxi.com/stay/specials/marys-mimosas",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
       "name": "Murky Waters Blues & BBQ",
-      "deal": "Pint Night: $5 draft beer, $5 house margaritas and $7 half nachos, Tue from 5 PM",
+      "deal": "Pint Night: $5 draft beer, $5 house margaritas and $7 half nachos, Tue 5-9 PM",
       "details": "Weekly Tuesday special.",
       "town": "Gulfport",
       "location": "1320 27th Ave, Gulfport, MS 39501",
@@ -174,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://murkywatersbbq.com/specials",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -190,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.shrimpbasket.com/promo",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -206,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://chandeleurbrew.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -222,9 +254,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://felixs.com/happy-hour/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "228-284-3710"
+    },
+    {
+      "category": "Food",
+      "name": "Hard Rock Cafe Biloxi",
+      "deal": "15% off food and non-alcoholic drinks for military, every day",
+      "details": "Military discount offered all day, every day. Breakfast is served daily 7-11 AM.",
+      "town": "Biloxi",
+      "location": "Hard Rock Hotel & Casino Biloxi",
+      "days": "Daily",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://cafe.hardrock.com/biloxi/",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Food",
@@ -238,24 +286,24 @@
       "valid_through": "",
       "featured": false,
       "source": "https://murkywatersbbq.com/specials",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
     {
       "category": "Food",
       "name": "Salute Italian & Seafood",
-      "deal": "Weeknight Date Night: one appetizer, two entrees and one dessert for $49, Mon-Thu",
-      "details": "Dinner for two in downtown Gulfport.",
+      "deal": "Weeknight Date Night: one appetizer, two entrees, one dessert and a tea or soda each for $49 per couple, Mon-Thu 4-8 PM",
+      "details": "Dine-in only, in downtown Gulfport.",
       "town": "Gulfport",
       "location": "1712 15th St, Gulfport, MS 39501",
       "days": "Mon-Thu",
-      "hours": "",
+      "hours": "4-8 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.saluteitalian.com/",
-      "checked": "2026-12-08",
-      "link": "",
+      "source": "https://saluteitalian.com/images/Menu/D-I-WEEKNIGHT-DATENIGHT-MENU.pdf",
+      "checked": "2026-12-22",
+      "link": "https://saluteitalian.com/",
       "phone": "228-864-2500"
     },
     {
@@ -270,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.shrimpbasket.com/promo",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     }
@@ -278,31 +326,39 @@
   "pending": [
     {
       "name": "Margaritaville Resort Biloxi (Happy Happy Hour)",
-      "note": "Specials page lists $3 domestic beers and $6 margaritas during Happy Happy Hour but gives no days, hours or bar (checked 2026-12-01). Also a Stocking Stuffer Special at Escape FEC: buy four $25 game cards, get a fifth free, Nov 27-Dec 24 (not added; business already has 2 entries). Confirm terms."
+      "note": "Specials page still lists $3 domestic beers and $6 margaritas during Happy Happy Hour with no days, hours or bar (checked 2026-12-22). Also lists Unlimited Play Hour ($30, one hour of green card reader games, two attractions and 300 E-tickets, no days given) and a Stocking Stuffer Special at Escape FEC (buy four $25 game cards, get a fifth free, Nov 27-Dec 24, valid_through 2026-12-24). Not added; business already has 2 entries. Confirm terms."
     },
     {
       "name": "Shaggy's (Biloxi Beach, Pass Christian Harbor)",
-      "note": "Location pages say Happy Hour Monday through Friday with daily food and drink specials, but list no prices (checked 2026-12-01). Confirm terms."
+      "note": "Biloxi Beach page still says Happy Hour Monday through Friday with daily food and drink specials but lists no times or prices (checked 2026-12-22). Confirm terms."
     },
     {
       "name": "Half Shell Oyster House (Gulfport/Biloxi)",
-      "note": "Site mentions a daily happy hour on martinis, wine, draft and bottled beer but gives no hours or prices (checked 2026-12-01). Confirm terms."
+      "note": "Homepage still mentions a daily happy hour on martinis, wine by the glass, draft and bottled beer with no hours, prices or locations (checked 2026-12-22). Confirm terms."
     },
     {
       "name": "Hooters Gulfport",
-      "note": "Location page says daily happy hour specials but lists no terms (checked 2026-12-01). Confirm terms."
+      "note": "Location page says daily happy hour specials but lists no terms (checked 2026-12-01; not rechecked 2026-12-22). Confirm terms."
     },
     {
       "name": "Chandeleur Island Brewing ($3 wine Wednesday / 15% military Monday)",
-      "note": "Homepage also lists $3 wine on Wednesday and a 15% military discount on Monday (trivia night); not added due to 2-entry cap (checked 2026-12-01)."
+      "note": "Homepage still lists $3 wine on Wednesday (no hours) and a 15% military discount on Monday trivia night, 6:30-8:30 PM; not added due to 2-entry cap (checked 2026-12-22)."
     },
     {
-      "name": "Murky Waters (Half Rack Thursday)",
-      "note": "Specials page also lists $10 half rack with fries and half off all bourbon, Thursdays from 5 PM at all locations; not added due to 2-entry cap (checked 2026-12-01)."
+      "name": "Murky Waters (Half Rack Thursday / weekend game day)",
+      "note": "Specials page lists $10 half rack with fries and half off all bourbon, Thu 5-9 PM, all locations; also weekend game day specials ($2 PBR, $12 Ultra pitchers, 2-for-1 well drinks, Sat-Sun 11 AM-5 PM, bar only, locations not stated). Not added due to 2-entry cap (checked 2026-12-22)."
+    },
+    {
+      "name": "Hippie Fish (Military Monday / Stocking Stuffer)",
+      "note": "Offers page (https://www.hippiefishms.com/offers) also lists Military Monday ($10 all-day golf, $3 domestic pints and 10% off food with military ID) and a Stocking Stuffer Special (buy four $25 game cards, get a fifth free, Nov 27-Dec 24, valid_through 2026-12-24). Not added due to 2-entry cap (checked 2026-12-22)."
+    },
+    {
+      "name": "Fly Llama Brewing (Biloxi)",
+      "note": "Homepage says 'Starting today through Christmas Eve, for every $50 you spend in the taproom, receive a FREE $5 Gift card,' but states no year (checked 2026-12-22); would carry valid_through 2026-12-24. No standing happy hour listed. 186 Bohn St, Biloxi."
     },
     {
       "name": "Bay St. Louis / Pass Christian / Ocean Springs bars (Cuz's Old Town Oyster Bar, Bacchus on the Beach, Knuckleheads, Charred, Capone's, Adventures Pub, Ole Biloxi Fillin Station)",
-      "note": "A 2021 article lists happy hours at these, but no business-owned page with current terms could be loaded; most post specials only on Facebook (checked 2026-12-01). Confirm terms."
+      "note": "A 2021 article lists happy hours at these, but no business-owned page with current terms was found; most post specials only on Facebook (checked 2026-12-01; not rechecked 2026-12-22). Confirm terms."
     }
   ]
 }

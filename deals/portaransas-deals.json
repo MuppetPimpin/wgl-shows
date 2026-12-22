@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Port Aransas & Mustang Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fishermanswharfporta.com/boats/jetty-boat/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Island Boy Charters",
+      "deal": "10% off bay fishing trips for active military, veterans, people with disabilities and seniors",
+      "details": "Half-day trips (5 hours) are $600 for two and full-day trips (8 hours) $850 for two, plus $100 per additional person, maximum 4. A $200 deposit is required.",
+      "town": "Port Aransas",
+      "location": "Port Aransas",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://islandboycharters.com/port_aransas_bay_fishing_guide_charters_rates_services.html",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -29,8 +45,8 @@
       "hours": "8 AM-5 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://tpwd.texas.gov/state-parks/mustang-island/fees-facilities/entrance-fees",
-      "checked": "2026-12-15",
+      "source": "https://tpwd.texas.gov/state-parks/mustang-island",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -46,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://utmsi.utexas.edu/visit/port-aransas/patton-center/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -62,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.portaransas.org/plan/transportation/ferry/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -78,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://portaransasmuseum.org/visit-the-museum/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(361) 749-3800"
     },
@@ -94,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cityofportaransas.org/departments/parks-and-recreation/nature-preserve/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -110,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://utmsi.utexas.edu/visit/port-aransas/wetlands-education-center/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -118,7 +134,7 @@
       "category": "Drinks",
       "name": "Bernie's Beach House",
       "deal": "$1 and $2 select drafts, $3 domestic bottles and wells, $4/$5 select liquors until 7 PM daily",
-      "details": "Happy hour pricing runs from opening until 7 PM every day. The site notes specials are subject to change.",
+      "details": "Happy hour pricing runs until 7 PM every day.",
       "town": "Port Aransas",
       "location": "730 Trout St",
       "days": "Daily",
@@ -126,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.berniesporta.com/bernies-bar",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(361) 749-4440"
     },
@@ -142,7 +158,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://castawaysporta.com/menu-drinks/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Castaway's Seafood & Grill",
+      "deal": "All wine bottles half price every Monday and Thursday",
+      "details": "The drinks menu lists half-price wine bottles on Mondays and Thursdays.",
+      "town": "Port Aransas",
+      "location": "337 N Alister St",
+      "days": "Mon, Thu",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://castawaysporta.com/menu-drinks/",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -158,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://grumblesseafoodco.com/specials-menu/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -174,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://castawaysporta.com/menu-drinks/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -190,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://htseafoodcompany.com/padre-location",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -206,23 +238,55 @@
       "valid_through": "",
       "featured": false,
       "source": "https://htseafoodcompany.com/padre-location",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
     {
       "category": "Food",
       "name": "Kody's Restaurant",
-      "deal": "All-you-can-eat fried shrimp on Wednesdays from 4 PM",
-      "details": "Weekly all-you-can-eat fried shrimp night. The website does not list a price.",
+      "deal": "All-you-can-eat cracker-crusted fried shrimp on Wednesdays, 4 PM to close",
+      "details": "Weekly all-you-can-eat shrimp night. The website lists no price and says specials are subject to change.",
       "town": "Port Aransas",
       "location": "2034 State Hwy 361",
       "days": "Wed",
-      "hours": "from 4 PM",
+      "hours": "4 PM-close",
       "valid_through": "",
       "featured": false,
       "source": "https://www.kodysrestaurant.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "(361) 749-8226"
+    },
+    {
+      "category": "Food",
+      "name": "Kody's Restaurant",
+      "deal": "All-you-can-eat fried catfish on Fridays until close",
+      "details": "Weekly Friday catfish night. The website lists no price and says specials are subject to change.",
+      "town": "Port Aransas",
+      "location": "2034 State Hwy 361",
+      "days": "Fri",
+      "hours": "Until close",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.kodysrestaurant.com/",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "(361) 749-8226"
+    },
+    {
+      "category": "Food",
+      "name": "Kody's Restaurant",
+      "deal": "All-you-can-eat fried shrimp Mondays (coconut, 5 PM to close) and Sundays (Southern fried, open to close)",
+      "details": "The website lists no price and says specials are subject to change.",
+      "town": "Port Aransas",
+      "location": "2034 State Hwy 361",
+      "days": "Mon, Sun",
+      "hours": "Mon 5 PM-close; Sun open-close",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.kodysrestaurant.com/",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(361) 749-8226"
     },
@@ -238,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.portapizzeria.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "361-749-5226"
     }
@@ -246,47 +310,59 @@
   "pending": [
     {
       "name": "Bierhaus PortA",
-      "note": "Site links a 'Daily Specials & Happy Hour' page (bierhausporta.com/custom/page/specials) but it still fails to load; no terms on the homepage (checked 2026-12-15). Confirm terms."
+      "note": "bierhausporta.com/custom/page/specials ('Daily Specials & Happy Hour') still fails to load; homepage lists no happy hour or specials terms (checked 2026-12-22). Confirm terms."
     },
     {
       "name": "Bernie's Beach House (weeknight specials)",
-      "note": "Homepage says 'Drink Specials Monday, Tuesday, Wednesday Nights' and 'Free Pool All Day and Night Tuesdays' with no prices for the weeknight specials (checked 2026-12-15). Confirm terms."
+      "note": "Homepage says drink specials Monday, Tuesday and Wednesday nights and free pool all day Tuesdays, with no prices for the weeknight specials; the bar page lists none (checked 2026-12-22). Confirm terms."
     },
     {
       "name": "Kody's Restaurant (Prime Rib Thursdays)",
-      "note": "Homepage lists 'Prime Rib Thursdays 5 p.m.' and 'Fried Catfish Fridays' with no price or discount (checked 2026-12-15). Confirm terms."
+      "note": "Homepage lists 'Prime Rib Night' Thursdays from 5 PM until they run out, with no price or discount (checked 2026-12-22). Confirm terms."
     },
     {
       "name": "Doc's Seafood & Steaks (North Padre Island)",
-      "note": "Visit Corpus Christi lists rotating 'Daily Specials'; docsseafoodandsteaks.com homepage shows no specials or happy hour terms (checked 2026-12-15). Confirm terms."
+      "note": "Visit Corpus Christi lists rotating daily specials (margarita nights, Wednesday wine); docsseafoodandsteaks.com homepage and /menu/ show no specials or happy hour terms; /sunday-brunch/ failed to load (checked 2026-12-22). Confirm terms."
     },
     {
       "name": "HT Seafood Company (Padre Island) happy hour drinks",
-      "note": "htseafoodcompany.com/padre-location states 'Happy Hour Specials Mon-Fri 3p-7p'; drink prices are in a drink-menu PDF that could not be read (checked 2026-12-15). Confirm prices."
+      "note": "htseafoodcompany.com/padre-location states 'Happy Hour Specials Mon-Fri 3p-7p'; prices are in the 'Padre Drink Menu and Happy Hour Specials' PDF linked from /our-menus, which could not be read (checked 2026-12-22). Confirm prices."
     },
     {
       "name": "Beach Bums Sports Bar",
-      "note": "A local blog mentions $2 Margarita Monday promos, sourced to Facebook; no business website found (checked 2026-12-01; not re-checked 2026-12-15). Confirm terms."
+      "note": "A local blog mentions $2 Margarita Monday promos, sourced to Facebook; no business website found (checked 2026-12-01; not re-checked 2026-12-22). Confirm terms."
     },
     {
       "name": "Ridley's (North Padre Island)",
-      "note": "The Bend Magazine says daily happy hour 2-5 PM; ridleysontheisland.com lists hours 7 AM-3 PM and no happy hour terms (checked 2026-12-15). Confirm terms."
+      "note": "Visit Corpus Christi and The Bend Magazine list a daily happy hour (3-6 PM / 2-5 PM); ridleysontheisland.com lists hours 7 AM-3 PM and no happy hour terms (checked 2026-12-22). Confirm terms."
     },
     {
       "name": "Padre Island Burger Company (North Padre Island)",
-      "note": "padreislandburgercompany.com/dailyspecials says specials change regularly with no posted days or prices (checked 2026-12-15). Confirm terms."
+      "note": "padreislandburgercompany.com/dailyspecials says specials change regularly with no posted days or prices; Visit Corpus Christi mentions Wednesday house wine and seltzer specials; cocktails page lists none (checked 2026-12-22). Confirm terms."
     },
     {
       "name": "Moby Dick's",
-      "note": "mobydicksporta.com mentions a happy hour and lunch specials with no terms; menu page failed to load (checked 2026-12-15). Confirm terms."
+      "note": "mobydicksporta.com mentions a happy hour and lunch specials with no terms; menu page shows menus only as images (checked 2026-12-22). Confirm terms."
+    },
+    {
+      "name": "North Padre Island happy hours: Brewster Street Icehouse (island location) / Costa Sur Wok & Ceviche Bar / Sunset Island / HardKnocks Sports Grill",
+      "note": "Leads from Visit Corpus Christi's happy hour list (e.g., Costa Sur Tue-Sat 2-6 PM; Brewster Street weekday 3-7 PM); no official business page found that states terms (checked 2026-12-22). Find official pages."
+    },
+    {
+      "name": "Come and Take It Sport Fishing",
+      "note": "catsportfishing.com/rates mentions a 10% discount for combat veterans only in the page's meta description, not in the visible page text (checked 2026-12-22). Confirm on the visible page."
+    },
+    {
+      "name": "Fisherman's Wharf (dolphin watch / bay fishing)",
+      "note": "fishermanswharfporta.com dolphin watch and bay fishing pages list no prices or discounts; pricing is on FareHarbor or by phone (checked 2026-12-22)."
     },
     {
       "name": "Fins Grill & Icehouse / Tortuga's Saltwater Grill / Lelo's Island Bar",
-      "note": "No official site found for Fins or Tortuga's; lelosbar.com home and menu pages list no specials (checked 2026-12-15). Check for happy hour pages."
+      "note": "No official site found for Fins or Tortuga's; lelosbar.com home and menu pages list no specials (checked 2026-12-15; not re-checked 2026-12-22). Check for happy hour pages."
     },
     {
       "name": "Shorty's Place / Stingrays / Salty Dog / Treasure Island / Sip Yard / Roosevelt's / The Gaff / Woody's / Port A Brewing",
-      "note": "Sites read where available; none list happy hour or drink specials (checked 2026-12-15)."
+      "note": "Sites read where available; none list happy hour or drink specials (checked 2026-12-15; not re-checked 2026-12-22). Visit Port Aransas page for Roosevelt's mentions 'daily specials' with no terms (checked 2026-12-22)."
     }
   ]
 }

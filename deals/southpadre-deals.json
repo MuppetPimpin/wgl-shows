@@ -1,22 +1,22 @@
 {
   "_readme": "What's Good Local weekly deals feed for South Padre Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "deals": [
     {
       "category": "Adventures",
-      "name": "Osprey Cruises",
-      "deal": "$15 early-bird dolphin watch on the 11 AM departure (regularly $20 adults)",
-      "details": "Children 2 and under ride free; child pricing applies for ages 12 and under.",
-      "town": "Port Isabel",
-      "location": "Pirates Landing, Port Isabel",
-      "days": "Daily",
-      "hours": "11 AM departure",
+      "name": "Breakaway Cruises",
+      "deal": "Veteran and first-responder rates: dolphin watch $14.40 (adults $18), snorkeling trip $36 (adults $40)",
+      "details": "ID required on site for the veteran and first-responder rates. Dolphin watch children 3-12 are $16; infants 0-2 ride free.",
+      "town": "South Padre Island",
+      "location": "South Padre Island",
+      "days": "",
+      "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.ospreycruises.com/dolphin-watch-south-padre-island/",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": "956-943-6283"
+      "source": "https://breakawaycruises.com/activities/dolphin-watch/",
+      "checked": "2026-12-22",
+      "link": "https://breakawaycruises.com/activities/snorkeling-trip/",
+      "phone": "956-761-2212"
     },
     {
       "category": "Adventures",
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thc.texas.gov/state-historic-sites/port-isabel-lighthouse/plan-your-visit-port-isabel-lighthouse",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://seaturtleinc.org/visit/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -78,9 +78,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://southpadreislandadventures.com/bucket-list-package/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "South Padre Island Birding, Nature Center & Alligator Sanctuary",
+      "deal": "$8 admission for students, military and seniors 65+ (adults $10), $5 children 4-12",
+      "details": "Open daily 8 AM to 5 PM, subject to change; the visitor center is closed on Thanksgiving, Christmas and Easter.",
+      "town": "South Padre Island",
+      "location": "South Padre Island",
+      "days": "Daily",
+      "hours": "8 AM-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.spibirding.com/your-visit",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "956-761-6801"
     },
     {
       "category": "Drinks",
@@ -94,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.palmsresortcafe.com/cafe",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -110,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pelicanstation.co/specials/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "956-943-3344"
     },
@@ -126,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pelicanstation.co/specials/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "956-943-3344"
     },
@@ -142,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://senordonkey.com/specials/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "956-761-4843"
     },
@@ -158,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://blackbeardsspi.com/menu/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "956-761-2962"
     },
@@ -174,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://daddysrestaurant.com/specials/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "956-761-1975"
     },
@@ -190,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://daddysrestaurant.com/specials/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "956-761-1975"
     },
@@ -206,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pelicanstation.co/specials/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "956-943-3344"
     },
@@ -222,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.gulfseafoodmarket.com/specials/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "956-943-4501"
     },
@@ -238,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://senordonkey.com/specials/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "956-761-4843"
     }
@@ -246,43 +262,56 @@
   "pending": [
     {
       "name": "Daddy's Seafood Market & Cajun Kitchen",
-      "note": "Specials page lists a Mon-Fri 3-6 PM happy hour (house margaritas, wells, house wine, domestic beers, etc.) but still no prices (checked 2026-12-15). Confirm terms."
+      "note": "Specials page lists a Mon-Fri 3-6 PM happy hour (house margaritas on the rocks, wells, house wine, domestic beers, etc.) but still no prices (checked 2026-12-22). Confirm terms."
     },
     {
       "name": "LandShark Bar & Grill (Margaritaville Beach Resort)",
-      "note": "Mon-Fri 4-6 PM happy hour ($3 LandShark Lagers, $2 off signature cocktails and wine) and Fri-Sat 10 PM-midnight late-night happy hour were sourced to resort events-calendar pages that list them as running June 3 to Oct 30/31, 2024; the restaurant page lists no current happy hour. Pulled from deals (checked 2026-12-15). Confirm a current posting."
+      "note": "Mon-Fri 4-6 PM happy hour and Fri-Sat late-night happy hour were sourced to resort events-calendar pages dated June-Oct 2024; no current posting found on margaritavilleresorts.com (checked 2026-12-22). Confirm a current posting."
     },
     {
       "name": "White Sands Bar & Grill (Port Isabel)",
-      "note": "wsbargrill.com/happy-hour mentions daily happy hour specials but gives no terms; /specials has an undated 'monthly special' seafood boil with two pints for $17.99. Site could not be fetched this week (checked 2026-12-15). Confirm current month and terms."
+      "note": "wsbargrill.com/happy-hour says only 'Daily Happy Hour Specials' with no days, hours or prices (checked 2026-12-22). Confirm terms."
     },
     {
       "name": "Josephine's Kitchen",
-      "note": "Daily lunch specials listed by day at https://josephineskitchenspi.com/specials/ but no prices (checked 2026-12-15). Confirm terms."
+      "note": "Daily specials (7 AM-2 PM) listed by day at https://josephineskitchenspi.com/specials/ but no prices (checked 2026-12-22). Confirm terms."
     },
     {
       "name": "Dirty Al's (South Padre Island)",
-      "note": "https://dirtyalspi.com/specials shows large margaritas $8 and shrimp pachanga $8.99 with no days or hours (checked 2026-12-15). Confirm terms."
+      "note": "https://dirtyalspi.com/specials shows large margaritas $8 and shrimp pachanga $8.99 with no days or hours and no happy hour (checked 2026-12-22). Confirm terms."
     },
     {
       "name": "Salty Rim Bar & Grill (Margaritaville)",
-      "note": "Happy hour and mid-day specials are limited to resort and day-pass guests, and the event pages are dated 2024; left out (checked 2026-12-15)."
+      "note": "Mid-day happy hour page is dated June 3-Oct 30, 2024 and limited to resort and day-pass guests; left out (checked 2026-12-22)."
     },
     {
       "name": "Padre Island Brewing Co.",
-      "note": "Reviews mention happy hour specials, but pibrewingcompany.com redirects in a loop and had no readable deal text (checked 2026-12-15). Confirm terms."
+      "note": "No business page with deal text found; only aggregator listings (checked 2026-12-22). Confirm terms."
     },
     {
       "name": "Bar Louie (South Padre Island)",
-      "note": "Location page (https://locations.barlouie.com/tx/south-padre-island/365) says happy hour times vary by location and gives no terms (checked 2026-12-15). Confirm with the location."
+      "note": "Location page says happy hour times vary by location and gives no terms; no SPI-specific terms found (checked 2026-12-22). Confirm with the location."
     },
     {
       "name": "Laguna BOB",
-      "note": "Visitor bureau blog mentions half-price wings on Mondays; no business page found to confirm (checked 2026-12-15)."
+      "note": "Visitor bureau blog mentions half-price wings on Mondays; no business page found to confirm (checked 2026-12-22)."
     },
     {
-      "name": "Breakaway Cruises (veteran/first-responder dolphin watch price)",
-      "note": "Last week listed $16.20; a cached copy of the dolphin-watch page (dated 2026-11-19) shows $14.40 with ID. Live page not confirmed 2026-12-15. Confirm the current price on https://breakawaycruises.com/activities/dolphin-watch/ before listing."
+      "category": "Adventures",
+      "name": "Osprey Cruises",
+      "deal": "$15 early-bird dolphin watch on the 11 AM departure (regularly $20 adults)",
+      "details": "Children 2 and under ride free; child pricing applies for ages 12 and under.",
+      "town": "Port Isabel",
+      "location": "Pirates Landing, Port Isabel",
+      "days": "Daily",
+      "hours": "11 AM departure",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.ospreycruises.com/dolphin-watch-south-padre-island/",
+      "link": "",
+      "phone": "956-943-6283",
+      "note": "Source page https://www.ospreycruises.com/dolphin-watch-south-padre-island/ could not be loaded 2026-12-22. The operator's schedule and prices page (https://www.ospreycruises.com/schedule-prices/) lists the 11 AM Sea Life dolphin watch at $20 adults / $18 children with no early-bird rate. Confirm before relisting.",
+      "pulled": "2026-12-22"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Gulf Shores & Orange Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.alabamagulfcoastzoo.com/tickets/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "251-256-7008"
     },
@@ -30,23 +30,71 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.alabamagulfcoastzoo.com/tickets/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "251-256-7008"
     },
     {
-      "category": "Drinks",
-      "name": "LuLu's Gulf Shores",
-      "deal": "$6 Homeport Margarita, $5 wells and house wines, $2.50-$3 canned beers",
-      "details": "Weekday happy hour at the Gulf Shores location; the page also lists $5 off select apparel at LuLu's T-Shirt Shop during happy hour.",
-      "town": "Gulf Shores",
-      "location": "200 E 25th Ave, Gulf Shores, AL 36542",
-      "days": "Mon-Fri",
-      "hours": "4-7 PM",
+      "category": "Adventures",
+      "name": "Brandon Styles Theater at OWA",
+      "deal": "20% off the Brandon Styles Variety Show on Tuesdays with code 20Tuesday",
+      "details": "Use code 20Tuesday when buying tickets at BrandonStyles.com or by phone at 251-237-3330. The Variety Show runs Tuesdays and Saturdays at 7 PM.",
+      "town": "Foley",
+      "location": "Downtown OWA, 1501 S Beltline Hwy, Foley, AL",
+      "days": "Tue",
+      "hours": "7 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://lulusfunfoodmusic.com/happy-hour-2026/",
-      "checked": "2026-12-08",
+      "source": "https://visitowa.com/special-offers/terrific-tuesdays/",
+      "checked": "2026-12-22",
+      "link": "https://brandonstyles.com",
+      "phone": "251-237-3330"
+    },
+    {
+      "category": "Adventures",
+      "name": "Tropic Falls at OWA",
+      "deal": "$45 winter general admission for Gulf Coast Neighbors",
+      "details": "For residents of Baldwin, Mobile and Escambia counties in Alabama and Escambia and Santa Rosa counties in Florida; credit card ZIP code required for purchase. Gulf Coast Neighbor Family 4 Pack tickets are $57.49 each in person or $47.49 online.",
+      "town": "Foley",
+      "location": "OWA, 1501 S Beltline Hwy, Foley, AL",
+      "days": "Open dates",
+      "hours": "",
+      "valid_through": "2027-01-03",
+      "featured": false,
+      "source": "https://visitowa.com/seasonpass",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Tropic Falls at OWA",
+      "deal": "10% off tickets bought 7+ days ahead; 15% off 30+ days ahead",
+      "details": "Plan-ahead savings on Tropic Falls tickets. Tickets are valid only for the date selected; kids under 3 are free.",
+      "town": "Foley",
+      "location": "OWA, 1501 S Beltline Hwy, Foley, AL",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://visitowa.com/seasonpass",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Tropic Falls at OWA",
+      "deal": "Seniors 55+ 20% off (in person); military 15% off",
+      "details": "Senior discount tickets are sold in person at the gate. Kids 3 and under are free. Tropic Falls is open over Christmas break except Dec 24-25.",
+      "town": "Foley",
+      "location": "OWA, 1501 S Beltline Hwy, Foley, AL",
+      "days": "Open dates",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://visitowa.com/seasonpass",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -61,8 +109,8 @@
       "hours": "11 AM-7 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.moesoriginalbbq.com/lo/foley",
-      "checked": "2026-12-08",
+      "source": "https://www.moesoriginalbbq.com/lo/foley/",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -77,10 +125,26 @@
       "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.moesoriginalbbq.com/lo/foley",
-      "checked": "2026-12-08",
+      "source": "https://www.moesoriginalbbq.com/lo/foley/",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Papa Rocco's",
+      "deal": "$3 domestic beers, $3.50 house liquor, Mon-Fri 11 AM-7 PM; $2 Busch Light daily 11 AM-7 PM",
+      "details": "Weekday happy hour excludes holidays and pay-per-view events.",
+      "town": "Gulf Shores",
+      "location": "101 W 6th Ave, Gulf Shores, AL",
+      "days": "Mon-Fri",
+      "hours": "11 AM-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://paparoccos.com/happy-hour",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "251-948-7262"
     },
     {
       "category": "Drinks",
@@ -93,8 +157,8 @@
       "hours": "2-5 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.shrimpbasket.com/promo",
-      "checked": "2026-12-08",
+      "source": "https://shrimpbasket.com/promo",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -110,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.yohorumandtacos.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "251-923-0644"
     },
@@ -126,9 +190,57 @@
       "valid_through": "",
       "featured": false,
       "source": "https://gtsonthebay.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "251-980-8400"
+    },
+    {
+      "category": "Food",
+      "name": "Jon Smith's Subs at OWA",
+      "deal": "Free kids meal with any 12-inch sub, Mondays (dine-in, kids 12 and under)",
+      "details": "One free kids meal per qualifying 12-inch sub purchased. Dine-in only; children must be 12 or under.",
+      "town": "Foley",
+      "location": "Downtown OWA, 1501 S Beltline Hwy, Foley, AL",
+      "days": "Mon",
+      "hours": "",
+      "valid_through": "2026-12-31",
+      "featured": false,
+      "source": "https://visitowa.com/special-offers/kids-eat-free-mondays/",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Papa Rocco's",
+      "deal": "$7.95 weekday lunch specials, 11 AM-2 PM",
+      "details": "Chicken pot pie Monday, tacos Tuesday, pork chop Wednesday, hamburger steak Thursday, blackened fish Friday. Offered August through February.",
+      "town": "Gulf Shores",
+      "location": "101 W 6th Ave, Gulf Shores, AL",
+      "days": "Mon-Fri",
+      "hours": "11 AM-2 PM",
+      "valid_through": "2027-02-28",
+      "featured": false,
+      "source": "https://paparoccos.com/",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "251-948-7262"
+    },
+    {
+      "category": "Food",
+      "name": "Papa Rocco's",
+      "deal": "$6.95 all-you-can-eat spaghetti, Wednesdays and Sundays all day",
+      "details": "With a drink purchase; no sharing, no coupons. Offered September through February.",
+      "town": "Gulf Shores",
+      "location": "101 W 6th Ave, Gulf Shores, AL",
+      "days": "Wed, Sun",
+      "hours": "All day",
+      "valid_through": "2027-02-28",
+      "featured": false,
+      "source": "https://paparoccos.com/",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "251-948-7262"
     },
     {
       "category": "Food",
@@ -141,8 +253,8 @@
       "hours": "Until 5 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.shrimpbasket.com/promo",
-      "checked": "2026-12-08",
+      "source": "https://shrimpbasket.com/promo",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -150,23 +262,23 @@
       "category": "Food",
       "name": "Wolf Bay Restaurant (Foley)",
       "deal": "8 wings for $12, daily 3 PM to close",
-      "details": "Football-season wing special with Garlic Parmesan and Sticky Bourbon Hot Honey flavors.",
+      "details": "Football-season wing special at the Foley location, with Garlic Parmesan and Sticky Bourbon Hot Honey flavors for a limited time.",
       "town": "Foley",
       "location": "20801 Miflin Rd, Foley, AL 36535",
       "days": "Daily",
       "hours": "3 PM-close",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.wolfbaylodge.com/foleyseasonalmenus",
-      "checked": "2026-12-08",
+      "source": "https://www.wolfbaylodge.com/2026-wolf-bay-foley-winter-menus",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "251-987-5129"
     },
     {
       "category": "Food",
       "name": "YoHo Rum & Tacos",
-      "deal": "Taco Tuesday: $2.50 classic beef or chicken tacos",
-      "details": "Taco Tuesday pricing on classic beef or chicken tacos at the taco bar at The Wharf.",
+      "deal": "Taco Tuesday: $2.50 classic beef or chicken tacos, $5 margaritas, $20 cocktail pitchers",
+      "details": "Taco Tuesday pricing at the taco bar at The Wharf.",
       "town": "Orange Beach",
       "location": "4851 Wharf Pkwy, Suite D-132, Orange Beach, AL 36561",
       "days": "Tue",
@@ -174,65 +286,29 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.yohorumandtacos.com/",
-      "checked": "2026-12-08",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "251-923-0644"
     }
   ],
   "pending": [
     {
-      "category": "Adventures",
-      "name": "Brandon Styles Theater at OWA",
-      "deal": "20% off the Brandon Styles Variety Show on Tuesdays with code 20Tuesday",
-      "details": "Tickets are sold at BrandonStyles.com or by phone at 251-237-3330.",
-      "town": "Foley",
-      "location": "Downtown OWA, 1501 S Beltline Hwy, Foley, AL",
-      "days": "Tue",
-      "hours": "",
+      "category": "Drinks",
+      "name": "LuLu's Gulf Shores",
+      "deal": "$6 Homeport Margarita, $5 wells and house wines, $2.50-$3 canned beers",
+      "details": "Weekday happy hour at the Gulf Shores location; the page also lists $5 off select apparel at LuLu's T-Shirt Shop during happy hour.",
+      "town": "Gulf Shores",
+      "location": "200 E 25th Ave, Gulf Shores, AL 36542",
+      "days": "Mon-Fri",
+      "hours": "4-7 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://visitowa.com/special-offers/terrific-tuesdays/",
-      "checked": "2026-12-01",
-      "link": "https://brandonstyles.com",
-      "phone": "251-237-3330",
-      "note": "Last confirmed 2026-12-01; source page could not be loaded on 2026-12-15 (fetch blocked), so pulled until re-verified. Restore to deals if the source still states it.",
-      "pulled": "2026-12-15"
-    },
-    {
-      "category": "Adventures",
-      "name": "Tropic Falls at OWA",
-      "deal": "$45 Gulf Coast Neighbor tickets through Jan 3, 2027",
-      "details": "For residents of Baldwin, Mobile and Escambia counties in Alabama and Escambia and Santa Rosa counties in Florida; proof of residency required at the gate. Valid on all open dates.",
-      "town": "Foley",
-      "location": "OWA, 1501 S Beltline Hwy, Foley, AL",
-      "days": "Open dates",
-      "hours": "",
-      "valid_through": "2027-01-03",
-      "featured": false,
-      "source": "https://visitowa.com/special-offers/gulf-coast-neighbors-winter-special/",
-      "checked": "2026-12-01",
+      "source": "https://lulusfunfoodmusic.com/happy-hour-2026/",
+      "checked": "2026-12-08",
       "link": "",
       "phone": "",
-      "note": "Last confirmed 2026-12-01; source page could not be loaded on 2026-12-15 (fetch blocked), so pulled until re-verified. Restore to deals if the source still states it.",
-      "pulled": "2026-12-15"
-    },
-    {
-      "category": "Adventures",
-      "name": "Tropic Falls at OWA",
-      "deal": "10% off tickets bought online 7+ days ahead; 15% off 30+ days ahead",
-      "details": "Savings apply automatically at online checkout; no promo code. Tickets are valid only for the date selected.",
-      "town": "Foley",
-      "location": "OWA, 1501 S Beltline Hwy, Foley, AL",
-      "days": "",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://visitowa.com/special-offers/plan-ahead-save-more/",
-      "checked": "2026-12-01",
-      "link": "",
-      "phone": "",
-      "note": "Last confirmed 2026-12-01; source page could not be loaded on 2026-12-15 (fetch blocked), so pulled until re-verified. Restore to deals if the source still states it.",
-      "pulled": "2026-12-15"
+      "note": "Last confirmed 2026-12-08 on https://lulusfunfoodmusic.com/happy-hour-2026/; that page could not be loaded 2026-12-22. LuLu's /happy-hour/ and Happy Hour Menu category pages show $5 house wines, wells and 12 oz Homeport margaritas, $3 domestic drafts and a $6 food menu but no days or hours, and gulfshores.com says weekdays 3-5 PM in fall and winter. Confirm current terms before restoring.",
+      "pulled": "2026-12-22"
     },
     {
       "category": "Drinks",
@@ -249,25 +325,7 @@
       "checked": "2026-12-01",
       "link": "",
       "phone": "",
-      "note": "Last confirmed 2026-12-01; source page could not be loaded on 2026-12-15 (fetch blocked), so pulled until re-verified. Restore to deals if the source still states it.",
-      "pulled": "2026-12-15"
-    },
-    {
-      "category": "Food",
-      "name": "Jon Smith's Subs at OWA",
-      "deal": "Free kids meal with any 12-inch sub, Mondays (dine-in, kids 12 and under)",
-      "details": "One free kids meal per qualifying 12-inch sub purchased. Dine-in only; children must be 12 or under.",
-      "town": "Foley",
-      "location": "Downtown OWA, 1501 S Beltline Hwy, Foley, AL",
-      "days": "Mon",
-      "hours": "",
-      "valid_through": "2026-12-31",
-      "featured": false,
-      "source": "https://visitowa.com/special-offers/kids-eat-free-mondays/",
-      "checked": "2026-12-01",
-      "link": "",
-      "phone": "",
-      "note": "Last confirmed 2026-12-01; source page could not be loaded on 2026-12-15 (fetch blocked), so pulled until re-verified. Restore to deals if the source still states it.",
+      "note": "Could not be confirmed 2026-12-22: the happy hour offer is no longer listed on https://visitowa.com/special-offers/, and the OWA dining page (https://visitowa.com/dining/waffles-r-wild/) mentions happy hour with no days, hours or prices. That page lists Tuesday Tacos, Tequila & Trivia with $10 tacos and $7 margaritas. Last confirmed 2026-12-01.",
       "pulled": "2026-12-15"
     },
     {
@@ -285,48 +343,48 @@
       "checked": "2026-12-01",
       "link": "",
       "phone": "",
-      "note": "Last confirmed 2026-12-01; source page could not be loaded on 2026-12-15 (fetch blocked), so pulled until re-verified. Restore to deals if the source still states it.",
+      "note": "Could not be confirmed 2026-12-22: the happy hour offer is no longer listed on https://visitowa.com/special-offers/, and the OWA dining page (https://visitowa.com/dining/waffles-r-wild/) mentions happy hour with no days, hours or prices. That page lists Tuesday Tacos, Tequila & Trivia with $10 tacos and $7 margaritas. Last confirmed 2026-12-01.",
       "pulled": "2026-12-15"
     },
     {
       "name": "GTs on the Bay (Orange Beach)",
-      "note": "https://gtsonthebay.com/happy-hour/ says happy hour daily 4-6 PM with specials on draft beer, house wines and appetizers, but no prices (checked 2026-12-01). Confirm terms. Could not re-check 2026-12-15 (business pages could not be loaded this run)."
+      "note": "https://gtsonthebay.com/happy-hour/ and the home page say happy hour daily 4-6 PM with specials on draft beer, house wines and appetizers, but no prices (checked 2026-12-22). gulfshores.com lists $3 house wine and $3.50 wells at 3-5 PM; not on GTs' own page. Confirm terms."
     },
     {
       "name": "Cobalt, The Restaurant (Orange Beach)",
-      "note": "https://cobaltrestaurant.net/happy-hour/ says happy hour daily 4-6 PM with specials on draft beer, house wines and appetizers, but no prices (checked 2026-12-01). Could not re-check 2026-12-15 (business pages could not be loaded this run)."
+      "note": "https://cobaltrestaurant.net/happy-hour/ says happy hour daily 4-6 PM with specials on draft beer, house wines and appetizers, but no prices (checked 2026-12-01). Could not re-check 2026-12-15 (business pages could not be loaded this run). Not re-checked 2026-12-22 (business site not reachable through search this run)."
     },
     {
       "name": "Wolf Bay Restaurant (Orange Beach and Foley)",
-      "note": "Seasonal pages say happy hour daily 3-6 PM with drink specials and nightly dinner specials (Steak & Martinis Monday, Prime Rib Wednesday) but give no prices (checked 2026-12-01). An older 2023 post on the same page lists 'You Hook Em We Cook Em' at $18.99; confirm it is still current. Could not re-check 2026-12-15 (business pages could not be loaded this run)."
+      "note": "https://www.wolfbaylodge.com/2026-wolf-bay-foley-winter-menus (checked 2026-12-22): Foley happy hour daily 3-6 PM with drink specials and appetizers but no prices; fall/winter dinner specials Mon-Fri 4 PM-close and all day Sat-Sun (Steak & Martinis Mon, Prime Rib Pasta Wed, Bourbon Glazed Salmon Fri, Prime Rib Sun) with no prices; 'You Hook Em We Cook Em' $18.99 is from a July 2023 post. Orange Beach terms not checked."
     },
     {
       "name": "Mellow Mushroom Foley",
-      "note": "Location page lists happy hour daily 3-6 PM with 'Draft Beer Specials (Excludes High Gravity)' but no prices (checked 2026-12-01). Could not re-check 2026-12-15 (business pages could not be loaded this run)."
+      "note": "Location page lists happy hour daily 3-6 PM with 'Draft Beer Specials (Excludes High Gravity)' but no prices (checked 2026-12-01). Could not re-check 2026-12-15 (business pages could not be loaded this run). Not re-checked 2026-12-22 (business site not reachable through search this run)."
     },
     {
       "name": "Original Oyster House (Gulf Shores)",
-      "note": "Has a Gulf Shores Happy Hour page and Winter Specials page, but the content is an image with no readable text (checked 2026-12-01). Kids-eat-free Tuesday is Mobile Causeway only, not Gulf Shores. Could not re-check 2026-12-15 (business pages could not be loaded this run)."
+      "note": "https://www.originaloysterhouse.com/promos/ (checked 2026-12-22) lists no Gulf Shores promos; kids-eat-free and happy hour posts are Mobile Causeway only. Gulf Shores happy hour and winter specials pages remain image-only/unconfirmed."
     },
     {
       "name": "Doc's Seafood Shack (Orange Beach)",
-      "note": "Site links a Blue Plate Specials PDF and a Happy Hour section, but the PDF is image-only and the page shows no terms (checked 2026-12-01). Could not re-check 2026-12-15 (business pages could not be loaded this run)."
+      "note": "Site links a Blue Plate Specials PDF and a Happy Hour section, but the PDF is image-only and the page shows no terms (checked 2026-12-01). Could not re-check 2026-12-15 (business pages could not be loaded this run). Not re-checked 2026-12-22 (business site not reachable through search this run)."
     },
     {
       "name": "Texas Roadhouse Foley",
-      "note": "Location page names Early Dine, Kids Night and Wild West Wednesday but the descriptions are placeholder text with no terms (checked 2026-12-01). Could not re-check 2026-12-15 (business pages could not be loaded this run)."
+      "note": "Location page names Early Dine, Kids Night and Wild West Wednesday but the descriptions are placeholder text with no terms (checked 2026-12-01). Could not re-check 2026-12-15 (business pages could not be loaded this run). Not re-checked 2026-12-22 (business site not reachable through search this run)."
     },
     {
       "name": "Hooters Gulf Shores",
-      "note": "Location page mentions daily happy hour specials but no terms (checked 2026-12-01). Could not re-check 2026-12-15 (business pages could not be loaded this run)."
+      "note": "Location page mentions daily happy hour specials but no terms (checked 2026-12-01). Could not re-check 2026-12-15 (business pages could not be loaded this run). Not re-checked 2026-12-22 (business site not reachable through search this run)."
     },
     {
       "name": "Visitor-bureau leads (gulfshores.com happy hour blog)",
-      "note": "Lists terms for Villaggio Grille, Last Mango, Galway Irish Pub, Icehouse Taproom, Mile Marker 158, Ginny Lane, Cosmo's, Pub 6, Fresco, Woodside, Avenue Pub, Zeke's, Picnic Beach. Their own sites were JS-only, blocked, or did not show the terms (checked 2026-12-01). Confirm on each business site. Could not re-check 2026-12-15 (business pages could not be loaded this run). Also from obawebsite.com winter happy-hour article (Jan 2024, terms may be stale): OSO at Bear Point Harbor (Tue-Fri 3-6 PM, $1 off domestics, house wines, wells), Tiki Bar at Safe Harbor Sportsman, Luna's Eat and Drink, The Village Hideaway (Fort Morgan), Bubba's Seafood House, Buzzcat's Coffee and Sweets, Tacky Jack's. Confirm on each business site."
+      "note": "Lists terms for Villaggio Grille, Last Mango, Galway Irish Pub, Icehouse Taproom, Mile Marker 158, Ginny Lane, Cosmo's, Pub 6, Fresco, Woodside, Avenue Pub, Zeke's, Picnic Beach. Their own sites were JS-only, blocked, or did not show the terms (checked 2026-12-01). Confirm on each business site. Could not re-check 2026-12-15 (business pages could not be loaded this run). Also from obawebsite.com winter happy-hour article (Jan 2024, terms may be stale): OSO at Bear Point Harbor (Tue-Fri 3-6 PM, $1 off domestics, house wines, wells), Tiki Bar at Safe Harbor Sportsman, Luna's Eat and Drink, The Village Hideaway (Fort Morgan), Bubba's Seafood House, Buzzcat's Coffee and Sweets, Tacky Jack's. Confirm on each business site. Update 2026-12-22: Villaggio Grille's own happy-hour page (https://www.villaggiogrille.com/happy-hour) is JS-only and shows no terms; Mile Marker 158's hotel dining page (Marriott SpringHill Suites) lists no happy hour. Tacky Jack's Gulf Shores (https://www.tackyjacks.com/locations-gs) has happy hour and winter lunch specials only as images and is closed for renovations until Dec 26, 2026."
     },
     {
       "name": "Hunter's Bend Bar & Bites at Hotel Indigo (Orange Beach)",
-      "note": "IHG dining page (https://www.ihg.com/hotelindigo/hotels/us/en/orange-beach/orbit/hoteldetail/dining) says happy hour Sun-Thu 4-6 PM with handcrafted cocktails and bites, but lists no prices (checked 2026-12-15). Confirm terms."
+      "note": "IHG dining page (https://www.ihg.com/hotelindigo/hotels/us/en/orange-beach/orbit/hoteldetail/dining) says happy hour Sun-Thu 4-6 PM with handcrafted cocktails and bites, but lists no prices (checked 2026-12-15). Confirm terms. Not re-checked 2026-12-22 (business site not reachable through search this run)."
     }
   ]
 }
