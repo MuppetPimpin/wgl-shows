@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local casino bus feed: upcoming Good Time Tours trips from Pensacola to Biloxi. Built every morning by .github/workflows/casino-bus.yml from the Casino Trips sheet (Pensacola tab + Other pickups tab); see casino-bus/CLAUDE.md.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "hub": "https://whatsgoodlocal.com/casino-bus-trips/",
   "reserve_phone": "(850) 476-0046 ext. 0",
   "next": {
@@ -232,7 +232,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "New Year's Eve must pre pay"
+      "notes": ""
     },
     {
       "date": "2026-12-31",
@@ -248,7 +248,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "New Year's Eve must pre pay"
+      "notes": ""
     },
     {
       "date": "2027-01-01",
@@ -264,7 +264,7 @@
       "free_buffet": true,
       "pickup": "Mary Esther",
       "pickup_address": "Piggly Wiggly, 251 Mary Esther Blvd",
-      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown Casino"
+      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown"
     },
     {
       "date": "2027-01-01",
@@ -280,7 +280,7 @@
       "free_buffet": true,
       "pickup": "Navarre",
       "pickup_address": "Winn Dixie, 8674 Navarre Pkwy",
-      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown Casino"
+      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown"
     },
     {
       "date": "2027-01-01",
@@ -296,7 +296,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday and Friday Morning"
+      "notes": "Free Lunch and $20 Free Play at Boomtown on Friday morning"
     },
     {
       "date": "2027-01-02",
@@ -424,7 +424,7 @@
       "free_buffet": true,
       "pickup": "Mary Esther",
       "pickup_address": "Piggly Wiggly, 251 Mary Esther Blvd",
-      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown Casino"
+      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown"
     },
     {
       "date": "2027-01-07",
@@ -440,7 +440,7 @@
       "free_buffet": true,
       "pickup": "Navarre",
       "pickup_address": "Winn Dixie, 8674 Navarre Pkwy",
-      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown Casino"
+      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown"
     },
     {
       "date": "2027-01-07",
@@ -456,7 +456,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday and Friday Morning"
+      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday morning"
     },
     {
       "date": "2027-01-08",
@@ -472,7 +472,7 @@
       "free_buffet": true,
       "pickup": "Navarre",
       "pickup_address": "Winn Dixie, 8674 Navarre Pkwy",
-      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown Casino"
+      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown"
     },
     {
       "date": "2027-01-08",
@@ -488,7 +488,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday and Friday Morning"
+      "notes": "Free Lunch and $20 Free Play at Boomtown on Friday morning"
     },
     {
       "date": "2027-01-10",
@@ -584,7 +584,7 @@
       "free_buffet": true,
       "pickup": "Mary Esther",
       "pickup_address": "Piggly Wiggly, 251 Mary Esther Blvd",
-      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown Casino"
+      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown"
     },
     {
       "date": "2027-01-14",
@@ -600,7 +600,7 @@
       "free_buffet": true,
       "pickup": "Navarre",
       "pickup_address": "Winn Dixie, 8674 Navarre Pkwy",
-      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown Casino"
+      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown"
     },
     {
       "date": "2027-01-14",
@@ -616,7 +616,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday and Friday Morning"
+      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday morning"
     },
     {
       "date": "2027-01-15",
@@ -632,7 +632,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday and Friday Morning"
+      "notes": "Free Lunch and $20 Free Play at Boomtown on Friday morning"
     },
     {
       "date": "2027-01-17",
@@ -802,7 +802,7 @@
       "departs": "7:00 PM",
       "start": "2027-01-22T19:00",
       "leave_casino": "2:00 AM",
-      "returns": "4:00 PM",
+      "returns": "4:00 AM",
       "fare": "$30",
       "free_play": "$20",
       "free_buffet": false,
@@ -936,7 +936,7 @@
       "free_buffet": true,
       "pickup": "Mary Esther",
       "pickup_address": "Piggly Wiggly, 251 Mary Esther Blvd",
-      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown Casino"
+      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown"
     },
     {
       "date": "2027-01-28",
@@ -952,7 +952,7 @@
       "free_buffet": true,
       "pickup": "Navarre",
       "pickup_address": "Winn Dixie, 8674 Navarre Pkwy",
-      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown Casino"
+      "notes": "Free Lunch Buffet and $20 Free Play on Thursdays and Fridays at Boomtown"
     },
     {
       "date": "2027-01-28",
@@ -968,7 +968,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday and Friday Morning"
+      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday morning"
     },
     {
       "date": "2027-01-30",
