@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Nature Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "deals": [
     {
       "category": "Adventures",
@@ -14,31 +14,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://birdsunderwater.com/kayak/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://birdsunderwater.com/kayak/",
       "phone": "(352) 563-2763"
     },
     {
       "category": "Adventures",
-      "name": "Cedar Key Museum State Park",
-      "deal": "$2 museum admission; kids 5 and under free",
-      "details": "Museum fee $2 per person; children 5 and younger admitted free. Open 10 AM to 5 PM Friday through Sunday.",
-      "town": "Cedar Key",
-      "location": "Cedar Key",
-      "days": "Fri-Sun",
-      "hours": "10 AM-5 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.floridastateparks.org/parks-and-trails/cedar-key-museum-state-park",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Adventures",
       "name": "Cedar Key Paddling",
       "deal": "Single kayak rental $40 per day",
-      "details": "Single kayaks $40 per day; single fishing kayaks $50, regular tandems $60, canoes $65. Call before booking.",
+      "details": "Single kayaks $40 per day; single fishing kayaks $50, regular tandems $60, canoes $65. The site asks renters to check wind speed and direction before booking.",
       "town": "Cedar Key",
       "location": "Cedar Key",
       "days": "",
@@ -46,41 +30,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cedarkeypaddling.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://cedarkeypaddling.com/",
       "phone": "(352) 665-1276"
     },
     {
       "category": "Adventures",
-      "name": "Crystal River Archaeological State Park",
-      "deal": "$3 per vehicle, up to 8 people",
-      "details": "Pedestrians and bicyclists $2. Park open 8 AM to sundown daily; museum open 9 AM to 5 PM Thursday to Monday.",
+      "name": "Crystal River Kayak Company",
+      "deal": "2-hour single kayak rental $40",
+      "details": "Single kayak $40 for 2 hours, $70 all day; paddleboards from $43. Self-launch $15 per vessel, booked online. Reservations required.",
       "town": "Crystal River",
-      "location": "Crystal River",
-      "days": "Daily",
-      "hours": "8 AM-sundown",
+      "location": "1420 SE US Hwy 19",
+      "days": "",
+      "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.floridastateparks.org/parks-and-trails/crystal-river-archaeological-state-park/hours-fees",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Adventures",
-      "name": "Ellie Schiller Homosassa Springs Wildlife State Park",
-      "deal": "Kids 5 and under free; ages 6-12 $5",
-      "details": "Admission is $13 for ages 13 and older, $5 for ages 6 to 12, and free for children 5 and under. Ticket counters close at 4:45 PM.",
-      "town": "Homosassa",
-      "location": "Homosassa Springs",
-      "days": "Daily",
-      "hours": "9 AM-5:30 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://floridastateparks.org/parks-and-trails/ellie-schiller-homosassa-springs-wildlife-state-park/hours-and-fees",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": ""
+      "source": "https://crystalriverkayakcompany.com/kayak-rentals",
+      "checked": "2026-12-22",
+      "link": "https://crystalriverkayakcompany.com/kayak-rentals",
+      "phone": "(352) 795-2255"
     },
     {
       "category": "Adventures",
@@ -94,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fun2dive.com/crystal-river-wildlife-sightseeing-tour/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://www.fun2dive.com/crystal-river-wildlife-sightseeing-tour/",
       "phone": "(352) 228-2279"
     },
@@ -110,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fun2dive.com/tours/manatee-encounters/classic-manatee-swim/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://www.fun2dive.com/tours/manatee-encounters/classic-manatee-swim/",
       "phone": "(352) 228-2279"
     },
@@ -126,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fun2dive.com/shrimp-landing/kayak-rental/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://www.fun2dive.com/shrimp-landing/kayak-rental/",
       "phone": "(352) 228-2279"
     },
@@ -134,17 +102,33 @@
       "category": "Adventures",
       "name": "Homosassa Distillery & Brewing Company",
       "deal": "Free distillery tours; tastings $15",
-      "details": "Tours are complimentary. Tasting flights are $15 per person and include a souvenir tasting glass.",
+      "details": "Tours are complimentary and given on request daily until 5 PM. Spirit tastings are $15 for six spirits of your choice and include a monogrammed dram tasting glass to keep.",
       "town": "Homosassa",
       "location": "8759 W Tradeways Ct",
+      "days": "Daily",
+      "hours": "Tours until 5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://homosassadistillery.com/tours-%26-tastings",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Manatee Tour & Dive",
+      "deal": "90-minute sightseeing tour from $55; manatee snorkel tour from $65",
+      "details": "Shaded pontoon sightseeing tour of Kings Bay, about 90 minutes, from $55. Three-hour manatee snorkel tour from $65 to $80. All ages.",
+      "town": "Crystal River",
+      "location": "11 NE 4th Ave",
       "days": "",
       "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://homosassadistillery.com/tours-%26-tastings",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": ""
+      "source": "https://www.manateetouranddive.com/",
+      "checked": "2026-12-22",
+      "link": "https://www.manateetouranddive.com/",
+      "phone": "352-795-1333"
     },
     {
       "category": "Adventures",
@@ -158,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://riversafaris.com/homosassa-airboat-tours/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://riversafaris.com/homosassa-airboat-tours/",
       "phone": "(352) 628-5222"
     },
@@ -174,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.tidewatertours.com/tours-and-services/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://www.tidewatertours.com/tours-and-services/",
       "phone": "352-641-7708"
     },
@@ -190,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.tidewatertours.com/tours-and-services/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://www.tidewatertours.com/tours-and-services/",
       "phone": "352-641-7708"
     },
@@ -206,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chilis.com/locations/us/florida/crystal-river/crystal-river",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(352) 563-2392"
     },
@@ -222,15 +206,31 @@
       "valid_through": "",
       "featured": false,
       "source": "https://homosassadistillery.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
     {
+      "category": "Drinks",
+      "name": "Kelly's Half Shell",
+      "deal": "Happy hour Mon-Fri 1-6 PM: $3 house liquors",
+      "details": "$1 off 20 oz domestic draughts, $2 off 20 oz craft draughts and wines by the glass, $3 house liquors, $4 select spirits including Tito's, Captain Morgan and Buffalo Trace.",
+      "town": "Crystal River",
+      "location": "390 N Suncoast Blvd",
+      "days": "Mon-Fri",
+      "hours": "1-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.kellyshalfshell.com/menus/",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "(352) 228-8366"
+    },
+    {
       "category": "Food",
       "name": "Applebee's",
-      "deal": "6 free boneless wings with a $15+ online to-go order, Sun-Thu",
-      "details": "Order on the website or app Sunday through Thursday; $15 minimum before alcohol, tax and fees, one per week.",
+      "deal": "6 free boneless wings to go every week, Sun-Thu (NFL Season Wing Ticket)",
+      "details": "NFL Season Wing Ticket holders get 6 free boneless wings to go every week, Sunday through Thursday. Price and participation vary by location.",
       "town": "Crystal River",
       "location": "200 N Suncoast Blvd",
       "days": "Sun-Thu",
@@ -238,9 +238,25 @@
       "valid_through": "2027-01-10",
       "featured": false,
       "source": "https://restaurants.applebees.com/en-us/fl/crystal-river/200-n.-suncoast-blvd.-96023",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(352) 563-2800"
+    },
+    {
+      "category": "Food",
+      "name": "Beef 'O' Brady's",
+      "deal": "Friday $12.99 fish and chips",
+      "details": "Friday daily deal on the Crystal River location page. Daily deals can be used all day Sunday.",
+      "town": "Crystal River",
+      "location": "6738 W Gulf to Lake Hwy",
+      "days": "Fri",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.beefobradys.com/crystalriver",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "(352) 564-0544"
     },
     {
       "category": "Food",
@@ -254,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beefobradys.com/crystalriver",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(352) 564-0544"
     },
@@ -270,7 +286,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beefobradys.com/crystalriver",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "(352) 564-0544"
+    },
+    {
+      "category": "Food",
+      "name": "Beef 'O' Brady's",
+      "deal": "Tuesday $8.99 tacos",
+      "details": "Tuesday daily deal on the Crystal River location page. Daily deals can be used all day Sunday.",
+      "town": "Crystal River",
+      "location": "6738 W Gulf to Lake Hwy",
+      "days": "Tue",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.beefobradys.com/crystalriver",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(352) 564-0544"
     },
@@ -286,47 +318,55 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beefobradys.com/crystalriver",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(352) 564-0544"
     },
     {
       "category": "Food",
-      "name": "Beef 'O' Brady's",
-      "deal": "Friday $12.99 fish and chips",
-      "details": "Friday daily deal on the Crystal River location page. Daily deals can be used all day Sunday.",
+      "name": "Norton's Riverside Sports Bar & Grill",
+      "deal": "85-cent wings all day on Christmas Eve",
+      "details": "Wings are 85 cents all day on Christmas Eve, dine-in or carry out, per the restaurant's posted update.",
       "town": "Crystal River",
-      "location": "6738 W Gulf to Lake Hwy",
-      "days": "Fri",
-      "hours": "",
-      "valid_through": "",
+      "location": "Downtown Crystal River, near Kings Bay Park",
+      "days": "Thu Dec 24",
+      "hours": "All day",
+      "valid_through": "2026-12-24",
       "featured": false,
-      "source": "https://www.beefobradys.com/crystalriver",
-      "checked": "2026-12-15",
+      "source": "https://nortonsriverside.com/happenings",
+      "checked": "2026-12-22",
       "link": "",
-      "phone": "(352) 564-0544"
+      "phone": ""
     }
   ],
   "pending": [
     {
+      "name": "Cedar Key Museum State Park",
+      "note": "floridastateparks.org page could not be loaded 2026-12-22 (Cloudflare challenge). Last-known: $2 museum admission; kids 5 and under free (Museum fee $2 per person; children 5 and younger admitted free. Open 10 AM to 5 PM Friday through Sunday.) Source: https://www.floridastateparks.org/parks-and-trails/cedar-key-museum-state-park. Confirm current deal + find source."
+    },
+    {
+      "name": "Crystal River Archaeological State Park",
+      "note": "floridastateparks.org page could not be loaded 2026-12-22 (Cloudflare challenge). Last-known: $3 per vehicle, up to 8 people (Pedestrians and bicyclists $2. Park open 8 AM to sundown daily; museum open 9 AM to 5 PM Thursday to Monday.) Source: https://www.floridastateparks.org/parks-and-trails/crystal-river-archaeological-state-park/hours-fees. Confirm current deal + find source."
+    },
+    {
+      "name": "Ellie Schiller Homosassa Springs Wildlife State Park",
+      "note": "floridastateparks.org page could not be loaded 2026-12-22 (Cloudflare challenge). Last-known: Kids 5 and under free; ages 6-12 $5 (Admission is $13 for ages 13 and older, $5 for ages 6 to 12, and free for children 5 and under. Ticket counters close at 4:45 PM.) Source: https://floridastateparks.org/parks-and-trails/ellie-schiller-homosassa-springs-wildlife-state-park/hours-and-fees. Confirm current deal + find source."
+    },
+    {
       "name": "River Ventures",
-      "note": "OG Swim with Manatee Tour listed at $64.00 on riverventures.com/store, but the page does not say per person, what is included or duration (2026-12-15). Confirm current deal + find source."
+      "note": "OG Swim with Manatee Tour listed at $64.00 on riverventures.com/store, but the page does not say per person, what is included or duration (2026-12-15). Confirm current deal + find source. riverventures.com read 2026-12-22: store lists The OG Swim with Manatee Tour at $64.00 but does not say per person, inclusions or duration; tour pages list no prices."
     },
     {
       "name": "Plantation Adventure Center",
-      "note": "last-known: 20% off Mon-Thu tours with a promo code, expired Dec 31, 2023; no prices posted (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
-    },
-    {
-      "name": "Norton's Riverside Sports Bar & Grill",
-      "note": "nortonsriverside.com/happenings shows a Taco Tuesday post (3 tacos for $7) but it does not say the deal repeats weekly; no happy hour listed (2026-12-15). Confirm current deal + find source."
+      "note": "last-known: 20% off Mon-Thu tours with a promo code, expired Dec 31, 2023; no prices posted (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source. plantationadventurecenter.com could not be loaded 2026-12-22 (bot challenge)."
     },
     {
       "name": "Cracker's Bar & Grill",
-      "note": "crackersbarandgrill.com home and menu pages read 2026-12-15: no happy hour or priced specials listed, only 'daily specials' in general terms. Confirm current deal + find source."
+      "note": "crackersbarandgrill.com home and menu pages read 2026-12-15: no happy hour or priced specials listed, only 'daily specials' in general terms. Confirm current deal + find source. crackersbarandgrill.com returned no content 2026-12-22."
     },
     {
       "name": "Monkey Bar (Florida Cracker Riverside Resort)",
-      "note": "last-known: happy hour 2-5 PM weekdays per a vacation-rental guide; the Monkey Bar menu PDF on floridacrackerkitchen.com lists no happy hour (2026-12-15). Confirm current deal + find source."
+      "note": "last-known: happy hour 2-5 PM weekdays per a vacation-rental guide; the Monkey Bar menu PDF on floridacrackerkitchen.com lists no happy hour (2026-12-15). Confirm current deal + find source. floridacrackerkitchen.com could not be loaded 2026-12-22 (bot challenge); flacracker.com lists no Homosassa location page."
     },
     {
       "name": "Island Girl Cruises",
@@ -334,15 +374,15 @@
     },
     {
       "name": "Seagrass Waterfront",
-      "note": "seagrassresort.com menu page failed to load; homepage lists no specials (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
+      "note": "seagrassresort.com menu page failed to load; homepage lists no specials (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source. seagrassresort.com could not be loaded 2026-12-22 (bot challenge)."
     },
     {
       "name": "Crump's Landing",
-      "note": "crumpslanding.com/menu failed to load (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
+      "note": "crumpslanding.com/menu failed to load (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source. crumpslanding.com could not be loaded 2026-12-22 (bot challenge)."
     },
     {
       "name": "Clawdaddy's Raw Bar and Grill",
-      "note": "last-known: happy hour oysters item on its Toast ordering page; page failed to load (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
+      "note": "last-known: happy hour oysters item on its Toast ordering page; page failed to load (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source. clawdaddysrawbar.com returned no content 2026-12-22."
     },
     {
       "name": "Rooting Around Downtown",
@@ -350,15 +390,19 @@
     },
     {
       "name": "The Restaurants at 83 West",
-      "note": "83westcedarkey.com redirect loop, could not be read (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source."
+      "note": "83westcedarkey.com redirect loop, could not be read (2026-12-01). Not re-checked or not reachable 2026-12-08. Confirm current deal + find source. 83westcedarkey.com returned 429 Too Many Requests 2026-12-22."
     },
     {
       "name": "Three Sisters Springs",
-      "note": "crystalriverfl.org pages read 2026-12-15: hours 8:30 AM-4:30 PM daily and a $5 waiver for Federal Recreational Land Pass/Duck Stamp holders on adult, senior or military tickets; ticket prices are on the shuttle page/FareHarbor, not reached. Confirm current deal + find source."
+      "note": "crystalriverfl.org pages read 2026-12-15: hours 8:30 AM-4:30 PM daily and a $5 waiver for Federal Recreational Land Pass/Duck Stamp holders on adult, senior or military tickets; ticket prices are on the shuttle page/FareHarbor, not reached. Confirm current deal + find source. crystalriverfl.org/sisters ticket page returned 404 on 2026-12-22."
     },
     {
       "name": "Bayside Kraft Kitchen",
       "note": "OpenTable lists a happy hour (reviewers say weekdays 3-5 PM); no own website found to confirm (2026-12-15). Confirm current deal + find source."
+    },
+    {
+      "name": "Cody's Original Roadhouse",
+      "note": "codysoriginalroadhouse.com/specials (read 2026-12-22) lists chain-wide specials (Kids Eat Free Tuesday, BOGO fajitas, 2-for-1 drinks until 7 PM) with 'participation may vary'; the Crystal River page (305 SE US Hwy 19) does not confirm it takes part. Confirm current deal + find source."
     }
   ]
 }

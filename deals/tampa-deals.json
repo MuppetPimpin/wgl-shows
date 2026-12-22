@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Clearwater & St. Pete beaches. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "deals": [
     {
       "category": "Adventures",
@@ -14,47 +14,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://captainmemo.com/reservations/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://captainmemo.com/reservations/",
       "phone": "727-446-2587"
     },
     {
       "category": "Adventures",
-      "name": "Clearwater Marine Aquarium",
-      "deal": "$2 off general admission when bought online a day ahead",
-      "details": "Buy advance admission online at least one day before the visit for $2 off general admission. Tickets are valid only for the date selected; cannot be combined with other offers.",
-      "town": "Clearwater",
-      "location": "Island Estates, Clearwater",
-      "days": "",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://cmaquarium.org/visit/special-offers-discounts/",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Adventures",
-      "name": "Clearwater Marine Aquarium",
-      "deal": "Free admission on your birthday",
-      "details": "One free admission per person on their birthday with proof of birth date (ID, school photo ID, or birth certificate for minors). Available onsite at ticketing only.",
-      "town": "Clearwater",
-      "location": "Island Estates, Clearwater",
-      "days": "",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://cmaquarium.org/visit/special-offers-discounts/",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Adventures",
       "name": "Hubbard's Marina",
-      "deal": "Florida residents 50% off dolphin and pirate ship cruises",
-      "details": "Florida residents get 50% off adult and senior fares with valid Florida ID at check-in (promo code LOCAL online), plus $7 all-day parking. Dolphin cruise is $14.95 ages 3-11 and free for ages 2 and under.",
+      "deal": "Florida residents 50% off dolphin cruise adult and senior fares",
+      "details": "Florida residents get 50% off adult ($29.95) and senior ($26.95) dolphin cruise fares with valid Florida resident ID at check-in (promo code LOCAL online), plus $7 all-day parking. Ages 3-11 $14.95; ages 2 and under free.",
       "town": "Madeira Beach",
       "location": "John's Pass · 170 Johns Pass Boardwalk",
       "days": "Daily",
@@ -62,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hubbardsmarina.com/dolphin-watching-cruises",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "727-393-1947"
     },
@@ -78,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hubbardsmarina.com/free-birthday-stuff-tampa-bay-florida/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "727-393-1947"
     },
@@ -94,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.littletoot.us/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -110,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://shellkeyshuttle.com/shell_key_shuttle.php",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "727-360-1348"
     },
@@ -118,7 +86,7 @@
       "category": "Drinks",
       "name": "Badfins Food + Brew",
       "deal": "Half off beers of the month and appetizers, Mon-Fri 4-5 PM",
-      "details": "Happy hour Monday to Friday, 4 to 5 PM, at the Wyndham Grand Clearwater Beach. Wednesday pint night from 5 PM: half off all beers after buying a $3 pint glass.",
+      "details": "Happy hour Monday to Friday, 4 to 5 PM, at the Wyndham Grand Clearwater Beach. Wednesday pint night from 5 PM: buy a pint glass and get all beers half off until close.",
       "town": "Clearwater Beach",
       "location": "215 S Gulfview Blvd",
       "days": "Mon-Fri",
@@ -126,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://badfins.com/clearwaterbeachhappyhour/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -142,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://caddys.com/caddys-indian-shores-just-extended-happy-hour%F0%9F%8D%B9%E2%98%80%EF%B8%8F/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -152,13 +120,13 @@
       "deal": "$3.50 select beer, $5 house rum runners and margaritas, Mon-Fri 3-5 PM",
       "details": "Happy hour Monday to Friday, 3 to 5 PM, also includes $5 house wine and BOGO select seltzers.",
       "town": "Madeira Beach",
-      "location": "Madeira Beach",
+      "location": "14080 Gulf Blvd",
       "days": "Mon-Fri",
       "hours": "3-5 PM",
       "valid_through": "",
       "featured": false,
       "source": "https://caddys.com/menus/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -174,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://caddys.com/new-breakfast-at-caddys-ti-well-cover-your-parking/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -182,15 +150,15 @@
       "category": "Drinks",
       "name": "Clear Sky Beachside Cafe",
       "deal": "Daily happy hour 2-6 PM",
-      "details": "Clear Sky Beachside Cafe lists happy hour Monday to Sunday, 2 to 6 PM.",
+      "details": "Clear Sky Beachside Cafe at 490 Mandalay Ave lists happy hour Monday to Sunday, 2 to 6 PM.",
       "town": "Clearwater Beach",
       "location": "490 Mandalay Ave",
       "days": "Daily",
       "hours": "2-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://clearskyrestaurants.com/cafe/",
-      "checked": "2026-12-15",
+      "source": "https://clearskyrestaurants.com/",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -206,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.clearwaterwinebar.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "727-446-8805"
     },
@@ -222,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://crabbybills.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -238,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://dunedinbrewery.com/dunedin-s-favorite-happy-hour",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "727-736-0606"
     },
@@ -254,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.jimmysontheedge.com/happy-hours/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -270,23 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kerapizzatavern.com/lunch-specials/",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Drinks",
-      "name": "OffSHOR (Hyatt Regency Clearwater Beach)",
-      "deal": "Daily happy hour 3-5 PM",
-      "details": "OffSHOR at the Hyatt Regency Clearwater Beach Resort lists a daily happy hour, 3 to 5 PM.",
-      "town": "Clearwater Beach",
-      "location": "Hyatt Regency Clearwater Beach",
-      "days": "Daily",
-      "hours": "3-5 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.hyatt.com/hyatt-regency/en-US/pierc-hyatt-regency-clearwater-beach-resort-and-suites/dining",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -302,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://rumfishgrill.com/menu/happy-hour/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "727-329-1428"
     },
@@ -318,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://wharfpag.com/st-pete-beach-pass-a-grille-the-wharf-restaurant-and-sports-bar-happy-hour",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -334,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.clearwaterwinebar.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "727-446-8805"
     },
@@ -350,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.clearwaterwinebar.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "727-446-8805"
     },
@@ -366,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.clearwaterwinebar.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "727-446-8805"
     },
@@ -382,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://dunedinbrewery.com/dunedin-s-favorite-happy-hour",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "727-736-0606"
     },
@@ -398,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://dunedinbrewery.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "727-736-0606"
     },
@@ -414,9 +366,41 @@
       "valid_through": "",
       "featured": false,
       "source": "https://dunedinbrewery.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "727-736-0606"
+    },
+    {
+      "category": "Food",
+      "name": "Hooters (John's Pass)",
+      "deal": "10 boneless wings with fries or tots for $12.59, Wednesdays",
+      "details": "Wednesday Wingsday: 10 boneless wings and a side of fries or tots for $12.59.",
+      "town": "Madeira Beach",
+      "location": "John's Pass · 192 John's Pass Boardwalk W",
+      "days": "Wed",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.originalhooters.com/locations/tampa-bay/johns-pass/",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "727-797-4668"
+    },
+    {
+      "category": "Food",
+      "name": "Hooters (John's Pass)",
+      "deal": "Burger with fries or tots from $11.49, Mondays",
+      "details": "Bunday Monday: a burger and a side of fries or tots starting at $11.49.",
+      "town": "Madeira Beach",
+      "location": "John's Pass · 192 John's Pass Boardwalk W",
+      "days": "Mon",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.originalhooters.com/locations/tampa-bay/johns-pass/",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "727-797-4668"
     },
     {
       "category": "Food",
@@ -430,7 +414,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kerapizzatavern.com/lunch-specials/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     }
@@ -450,11 +434,11 @@
     },
     {
       "name": "Crabby Bill's (Indian Rocks Beach) daily specials",
-      "note": "homepage specials show only dated one-off items (Tue Dec 15: $10 half-pound peel-and-eat shrimp); no stated recurring pattern (2026-12-15). Confirm pattern + source."
+      "note": "crabbybills.com/specials/ lists dated one-off items only (e.g. Wed Dec 23 all-you-can-eat snow crab and fried shrimp $70; Thu Dec 24 Cajun shrimp boil $20); no stated recurring pattern (2026-12-22). Confirm pattern + source."
     },
     {
       "name": "Hooters (Clearwater Beach)",
-      "note": "hooters.com/locations/40422-clearwater-beach lists only 'daily happy hour specials' with no items, prices or hours (2026-12-15). Confirm + find source."
+      "note": "hooters.com/locations/40422-clearwater-beach lists only 'daily happy hour specials' with no items, prices or hours (2026-12-15). Confirm + find source. Not re-checked 2026-12-22."
     },
     {
       "name": "Calypso Queen",
@@ -478,7 +462,7 @@
     },
     {
       "name": "Grand Hacienda (St. Pete Beach)",
-      "note": "grandhaciendarestaurant.com/specials/ lists happy hour Mon-Fri 2-6 PM (BOGO small house margarita, wine or domestic draft), $2.99 Taco Tuesday tacos with a beverage, and weekend endless mimosas 10 AM-2 PM, but does not say which location (2026-12-08). Confirm these apply at St. Pete Beach. Re-checked 2026-12-15: specials page still names no location."
+      "note": "grandhaciendarestaurant.com/specials/ lists happy hour Mon-Fri 2-6 PM (BOGO small house margarita, wine or domestic draft), $2.99 Taco Tuesday tacos with a beverage, and weekend endless mimosas 10 AM-2 PM, but does not say which location (2026-12-08). Confirm these apply at St. Pete Beach. Re-checked 2026-12-15: specials page still names no location. Re-checked 2026-12-22: still names no location."
     },
     {
       "name": "Clearwater Marine Aquarium military and teacher discount",
@@ -489,8 +473,16 @@
       "note": "moved from deals 2026-12-15: last-known happy hour Mon-Fri 3-6 PM; seadogbrewing.com Treasure Island page and treasure.seadogbrewing.com could not be read. Confirm + source."
     },
     {
-      "name": "Hooters (John's Pass)",
-      "note": "moved from deals 2026-12-15: last-known Wingsday Wednesday 10 boneless wings with side $12.59 and Bunday Monday burger with side from $11.49 (originalhooters.com/locations/tampa-bay/johns-pass/). That page could not be fetched; hooters.com location page lists no specials. Confirm + source."
+      "name": "Clearwater Marine Aquarium: $2 off general admission when bought online a day ahead",
+      "note": "moved from deals 2026-12-22: last-known '$2 off general admission when bought online a day ahead' (source https://cmaquarium.org/visit/special-offers-discounts/). Page returned 403 this run and could not be read. Confirm + source."
+    },
+    {
+      "name": "Clearwater Marine Aquarium: Free admission on your birthday",
+      "note": "moved from deals 2026-12-22: last-known 'Free admission on your birthday' (source https://cmaquarium.org/visit/special-offers-discounts/). Page returned 403 this run and could not be read. Confirm + source."
+    },
+    {
+      "name": "OffSHOR (Hyatt Regency Clearwater Beach)",
+      "note": "moved from deals 2026-12-22: last-known daily happy hour 3-5 PM (source hyatt.com dining page). Page returned 403 this run and could not be read. Confirm + source."
     }
   ]
 }

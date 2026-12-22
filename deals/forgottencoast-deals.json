@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Forgotten Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://aquabearadventures.com/trips-rates/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://aquabearadventures.com/",
       "phone": "(850) 227-8200"
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.captjacksguideservice.com/tours/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://www.captjacksguideservice.com/tours/",
       "phone": "(850) 247-8134"
     },
@@ -46,7 +46,7 @@
       "valid_through": "2027-02-28",
       "featured": false,
       "source": "https://www.sgislandjourneys.com/rentals/kayak-sup/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://www.sgislandjourneys.com/rentals/kayak-sup/",
       "phone": "(850) 927-3259"
     },
@@ -62,9 +62,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://stgeorgelight.org/visit-us/admission/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Eastpoint Beer Company",
+      "deal": "Wacky Wednesday: 2-topping pizza + 2 pints $20, 4 PM-close",
+      "details": "Wednesday pizza and pints special from 4 PM to close at the waterfront brewery.",
+      "town": "Eastpoint",
+      "location": "374 US-98, Eastpoint (across the bridge from St. George Island)",
+      "days": "Wed",
+      "hours": "4 PM-close",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://eastpointbeer.com/menu/",
+      "checked": "2026-12-22",
+      "link": "https://eastpointbeer.com/events/",
+      "phone": "(850) 370-0776"
     },
     {
       "category": "Drinks",
@@ -78,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mangomarleys.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(850) 648-5000"
     },
@@ -94,9 +110,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.owlcafeflorida.com/tap-room",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(850) 270-6259"
+    },
+    {
+      "category": "Food",
+      "name": "Eastpoint Beer Company",
+      "deal": "Dockside Deal: 2 cheese slices + soda or water $8",
+      "details": "Listed under specials on the menu: 2 cheese slices with a soda or water for $8, or with a glass of wine or a regular beer for $10.",
+      "town": "Eastpoint",
+      "location": "374 US-98, Eastpoint (across the bridge from St. George Island)",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://eastpointbeer.com/menu/",
+      "checked": "2026-12-22",
+      "link": "https://eastpointbeer.com/menu/",
+      "phone": "(850) 370-0776"
     },
     {
       "category": "Food",
@@ -110,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mangomarleys.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(850) 648-5000"
     },
@@ -126,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mangomarleys.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(850) 648-5000"
     },
@@ -142,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.owlcafeflorida.com/tap-room",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(850) 270-6259"
     }
@@ -150,59 +182,63 @@
   "pending": [
     {
       "name": "Paddy's Raw Bar",
-      "note": "2026-12-15: paddysrawbar.net home and menu list no happy hour or specials (says drink specials change; points to Facebook). Confirm current deal + find source."
+      "note": "2026-12-22: paddysrawbar.net still lists no happy hour or specials (says drink specials change). Confirm current deal + find source."
     },
     {
       "name": "Half Shell Dockside",
-      "note": "2026-12-15: halfshelldockside.com home mentions weekly specials but lists none; menu page lists regular prices only. Confirm current deal + find source."
+      "note": "2026-12-22: halfshelldockside.com home mentions weekly specials but lists none; menu page shows regular prices only. Confirm current deal + find source."
     },
     {
       "name": "Up the Creek Raw Bar",
-      "note": "2026-12-15: upthecreekrawbar.com/specials still shows specials only as images (no readable text). Confirm current deal + find source."
+      "note": "2026-12-22: upthecreekrawbar.com mentions chef's daily specials but lists none in readable text. Confirm current deal + find source."
     },
     {
       "name": "Toucan's",
-      "note": "2026-12-15: own site found (toucansmexicobeach.com, reopened at 719 Hwy 98); home and menu pages list no happy hour or specials. Confirm current deal + find source."
+      "note": "2026-12-22: toucansmexicobeach.com lists no happy hour or specials. Confirm current deal + find source."
     },
     {
       "name": "Indian Pass Raw Bar",
-      "note": "2026-12-15: own site found (indianpassrawbar.com); home and menu pages list no specials. Confirm current deal + find source."
+      "note": "2026-12-22: indianpassrawbar.com home lists no specials. Confirm current deal + find source."
     },
     {
       "name": "Harry's Bar & Grill",
-      "note": "2026-12-15: still only chamber/directory listings found; no own page with times or prices. Confirm current deal + find source."
+      "note": "2026-12-22: still only directory listings found; no own page with times or prices. Confirm current deal + find source."
     },
     {
       "name": "Crooked River Grill (St. James Bay)",
-      "note": "2026-12-15: Apalachicola Bay Chamber listing says happy hour daily 2-7 PM plus weekly specials (Thu endless pasta $15, Fri Bloody Mary + BLT $10 7-11 AM, Sun brunch $12/$8), but stjamesbay.com/restaurants-in-carrabelle-fl only mentions 'happy hour' and 'chef-inspired specials' with no days, times or prices. Confirm on own page before listing."
+      "note": "2026-12-22: new own site stjamesbayrestaurant.com mentions happy hour at the bar and chef-inspired specials but gives no days, times or prices; chamber listing (daily happy hour 2-7 PM, weekly specials) not confirmable on own page. Confirm before listing."
     },
     {
       "name": "Apalach Ghost Tour",
-      "note": "2026-12-15: own booking/price page not found (guessed domain unreachable). Confirm current deal + find source."
+      "note": "2026-12-22: own booking/price page still not found. Confirm current deal + find source."
     },
     {
       "name": "Blue Parrot Oceanfront Cafe",
-      "note": "2026-12-15: blueparrotsgi.com home and menu pages list no specials. Confirm current deal + find source."
+      "note": "2026-12-22: blueparrotsgi.com returned almost no readable content; no specials found. Confirm current deal + find source."
     },
     {
       "name": "Mango Mike's / Sand Bar Kitchen + Tavern / Fathom's Steam & Raw Bar",
-      "note": "2026-12-15: own sites still not found. Confirm current deal + find source."
+      "note": "2026-12-22: Sand Bar's own site found (sandbarsgi.com) with a Specials page, but it loads by script and shows no readable text. Mango Mike's and Fathom's own sites still not found. Confirm current deal + find source."
     },
     {
       "name": "Apalachicola River Cruises (Oyster Outfitters)",
-      "note": "2026-12-15: only chamber and booking-site listings found; own site not reached. Confirm current deal + find source."
+      "note": "2026-12-22: only chamber and booking-site listings found; own site not reached. Confirm current deal + find source."
     },
     {
       "name": "The Gibson Inn Parlor Bar",
-      "note": "2026-12-15: gibsoninn.com home mentions Happy Hour at the Parlor Bar but gives no days, times or prices; bar page blocked by bot check. Confirm current deal + find source."
+      "note": "2026-12-22: chamber listing for The Franklin (Gibson Inn) says Happy Hour 3-5 PM, but gibsoninn.com/franklin-cafe-parlor-bar is behind a bot check and the home page gives no times or prices. Confirm on own page before listing."
     },
     {
       "name": "Island Dog Outdoors",
-      "note": "2026-12-15: islanddogoutdoors.com (St. George Island bike/kayak/golf cart rentals) says deals are posted on Facebook only; no deal on own site. Confirm current deal + find source."
+      "note": "2026-12-22: not rechecked this run (own site said deals are posted on Facebook only). Confirm current deal + find source."
     },
     {
       "name": "Uptown Raw Bar / The Brick Wall / Shipwreck Raw Bar (Port St. Joe area)",
-      "note": "2026-12-15: uptownrawbarandgrill.com, thebrickwallpsj.com and shipwreckrawbar.com list no happy hour or specials. Recheck for posted specials."
+      "note": "2026-12-22: uptownrawbarandgrill.com menu page has no readable prices or specials; Brick Wall and Shipwreck sites list none. Recheck for posted specials."
+    },
+    {
+      "name": "The View at St. Joe Bay",
+      "note": "2026-12-22: Apalachicola Bay Chamber listing says rooftop happy hour $2 off sharable plates and drinks, Mon-Fri 4-6 PM ET, plus Thursday ladies night; own site not found. Confirm on own page before listing."
     }
   ]
 }

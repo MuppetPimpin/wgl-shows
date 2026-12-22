@@ -1,23 +1,7 @@
 {
   "_readme": "What's Good Local weekly deals feed for Siesta Key & Sarasota. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "deals": [
-    {
-      "category": "Adventures",
-      "name": "77 Siesta Islander Trolley",
-      "deal": "Free open-air trolley on Siesta Key",
-      "details": "Sarasota County Breeze route connecting downtown Sarasota, Siesta Key Village, Siesta Beach, South Village and Turtle Beach. Everyone rides free.",
-      "town": "Siesta Key",
-      "location": "Siesta Key Village · Siesta Beach · Turtle Beach",
-      "days": "Daily",
-      "hours": "8 AM-10 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.scgov.net/government/breeze-transit/specialty-routes",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": ""
-    },
     {
       "category": "Adventures",
       "name": "Anna Maria Island Trolley",
@@ -30,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mymanatee.org/media/docs/default-source/mcat-documents/mcat-route-documents/mcat-route-5_ami-trolley-brochure_10-2-2024.pdf",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -46,25 +30,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cruisintikis.com/sarasota/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(941) 253-5404"
-    },
-    {
-      "category": "Adventures",
-      "name": "Shore Thing Tiki Cruises",
-      "deal": "Kids 2 and under ride free on the dolphin tour",
-      "details": "1.5-hour dolphin and sightseeing tour: adults $35, kids 10 and under $25, plus tax.",
-      "town": "Bradenton Beach",
-      "location": "119 Bridge St, Suite 140B",
-      "days": "",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://shorethingtikicruises.com/dolphin-tour/",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": "(941) 347-0773"
     },
     {
       "category": "Adventures",
@@ -78,41 +46,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://siestakeyfuntours.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
-      "phone": "(941) 229-8505"
+      "phone": "(941) 241-0034"
     },
     {
-      "category": "Drinks",
-      "name": "Anna Maria Oyster Bar",
-      "deal": "Happy hour: $3.99 house margaritas and select drafts, $4.99 wells, $5.99 house wines",
-      "details": "Daily 3-6 PM, plus 9 PM to close Friday and Saturday. Also $2.99 mocktails and $6.99 select premium spirits.",
-      "town": "Bradenton Beach",
-      "location": "Bridge Street Pier",
-      "days": "Daily",
-      "hours": "3-6 PM; Fri-Sat 9 PM-close",
-      "valid_through": "",
+      "valid_through": "2026-12-24",
       "featured": false,
-      "source": "https://www.oysterbar.net/daily-deals/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Drinks",
-      "name": "Café on St. Armands",
-      "deal": "Happy hour: $6 mixed drinks and select cocktails, 50% off wines by the glass, $4 beer of the week",
-      "details": "Daily 2-5 PM, plus Friday and Saturday 9-10 PM, throughout the restaurant. Also $2 off the signature cocktail menu.",
-      "town": "St. Armands",
-      "location": "431 St. Armands Circle",
-      "days": "Daily",
-      "hours": "2-5 PM; Fri-Sat 9-10 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://cafeonstarmands.com/happy-hour-menu/",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": "(941) 388-4415"
+      "phone": "(941) 961-2041",
+      "category": "Adventures",
+      "name": "Siesta Key Watersports",
+      "deal": "25% off all gift cards with code GIFT25, Dec 17-24",
+      "details": "Holiday gift card offer through December 24, 2026; gift cards cover parasailing, jet ski and boat rentals, banana boat rides and dolphin and sunset cruises.",
+      "town": "Venice",
+      "location": "509 N Tamiami Trail, Venice · 5253 S Tamiami Trl, Sarasota (Siesta Key)",
+      "days": "",
+      "hours": "",
+      "source": "https://www.siestakeywatersports.com/"
     },
     {
       "category": "Drinks",
@@ -126,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chart-house.com/location/chart-house-longboat-key-fl/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(941) 383-5593"
     },
@@ -142,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.crabfinrestaurant.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(941) 388-3964"
     },
@@ -158,9 +110,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.daiquirideck.com/menu/drink-menu",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
+    },
+    {
+      "valid_through": "",
+      "featured": false,
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "(941) 218-6418",
+      "category": "Drinks",
+      "name": "Dockside Waterfront Grill",
+      "deal": "Happy hour every day, 3-6 PM",
+      "details": "Premium happy hour daily from 3 to 6 PM under the tiki hut at Fisherman's Wharf Marina.",
+      "town": "Venice",
+      "location": "509 N Tamiami Trail",
+      "days": "Daily",
+      "hours": "3-6 PM",
+      "source": "https://docksidewaterfrontgrill.com/"
     },
     {
       "category": "Drinks",
@@ -174,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.skob.com/specials",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(941) 346-5443"
     },
@@ -190,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tjcarneys.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(941) 480-9244"
     },
@@ -206,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thefeastrestaurantami.com/the-feast-menus/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(941) 778-5092"
     },
@@ -222,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thehubsiestakey.com/menus/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -238,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lazylobsteroflongboat.com/food-menu",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(941) 383-0440"
     },
@@ -254,73 +222,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://content.tommybahama.com/content/dam/tommy/restaurants/sarasota/happyhour.pdf",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
-    },
-    {
-      "category": "Food",
-      "name": "Anna Maria Oyster Bar",
-      "deal": "$1.99 raw oysters at happy hour",
-      "details": "Daily 3-6 PM, plus 9 PM to close Friday and Saturday.",
-      "town": "Bradenton Beach",
-      "location": "Bridge Street Pier",
-      "days": "Daily",
-      "hours": "3-6 PM; Fri-Sat 9 PM-close",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.oysterbar.net/daily-deals/",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Food",
-      "name": "Anna Maria Oyster Bar",
-      "deal": "Penny an Inch: kids 10 and under eat for one penny per inch of height",
-      "details": "School nights, Sunday to Thursday, from the kids' menu. Beverage not included.",
-      "town": "Bradenton Beach",
-      "location": "Bridge Street Pier",
-      "days": "Sun-Thu",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.oysterbar.net/daily-deals/",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Food",
-      "name": "Anna Maria Oyster Bar",
-      "deal": "Lobster Tuesday: $5 off market price on live steamed whole Maine lobster",
-      "details": "Tuesdays, per the Anna Maria Oyster Bar daily deals page.",
-      "town": "Bradenton Beach",
-      "location": "Bridge Street Pier",
-      "days": "Tue",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.oysterbar.net/daily-deals/",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Food",
-      "name": "Café on St. Armands",
-      "deal": "$10 flatbreads and bar bites at happy hour",
-      "details": "Daily 2-5 PM, plus Friday and Saturday 9-10 PM. Bar bites include crispy chickpeas ($6), truffle Parmesan fries ($7) and choose-two dips ($10).",
-      "town": "St. Armands",
-      "location": "431 St. Armands Circle",
-      "days": "Daily",
-      "hours": "2-5 PM; Fri-Sat 9-10 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://cafeonstarmands.com/happy-hour-menu/",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": "(941) 388-4415"
     },
     {
       "category": "Food",
@@ -334,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chart-house.com/location/chart-house-longboat-key-fl/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(941) 383-5593"
     },
@@ -350,9 +254,41 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.crabfinrestaurant.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(941) 388-3964"
+    },
+    {
+      "valid_through": "",
+      "featured": false,
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "",
+      "category": "Food",
+      "name": "Daiquiri Deck",
+      "deal": "10% Hero's Discount for military and first responders",
+      "details": "Offered to active-duty and retired military and first responders, per the Daiquiri Deck FAQ.",
+      "town": "Siesta Key",
+      "location": "Siesta Key Village · South Siesta Key · St. Armands · Venice · Bradenton Beach",
+      "days": "",
+      "hours": "",
+      "source": "https://www.daiquirideck.com/"
+    },
+    {
+      "valid_through": "",
+      "featured": false,
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": "(941) 999-3467",
+      "category": "Food",
+      "name": "Fins at Sharky's",
+      "deal": "Fins Frenzy lite bites and sushi rolls from $7, daily 3:30-5:30 PM",
+      "details": "On the Cocktail Deck or at the bar; not available on holidays. Includes BBQ meatballs ($7) and sushi rolls ($8), plus $7-$8 cocktails and $8 wines.",
+      "town": "Venice",
+      "location": "1600 Harbor Dr S",
+      "days": "Daily",
+      "hours": "3:30-5:30 PM",
+      "source": "https://www.finsatsharkys.com/menus/fins-frenzy"
     },
     {
       "category": "Food",
@@ -366,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.skob.com/specials",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(941) 346-5443"
     },
@@ -382,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tjcarneys.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(941) 480-9244"
     },
@@ -398,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lazylobsteroflongboat.com/food-menu",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "(941) 383-0440"
     },
@@ -414,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://content.tommybahama.com/content/dam/tommy/restaurants/sarasota/happyhour.pdf",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     }
@@ -422,11 +358,11 @@
   "pending": [
     {
       "name": "The Cottage (Siesta Key)",
-      "note": "last-known: Siesta Hour Mon-Fri 11 AM-6 PM. Own menu page loads no happy hour text (2026-12-15). Confirm current deal + find source."
+      "note": "last-known: Siesta Hour Mon-Fri 11 AM-6 PM. Own site could not be reached (2026-12-22). Confirm current deal + find source."
     },
     {
       "name": "Gilligan's Island Bar & Grill (Siesta Key)",
-      "note": "last-known: happy hour promotions. No own site found (2026-12-01). Confirm current deal + find source."
+      "note": "Own site gilligansislandbar.com shows 'Happy Hour 11-6pm' with no days or prices (2026-12-22). Confirm days and specials + find source."
     },
     {
       "name": "Turtle Beach Grill (Siesta Key)",
@@ -434,7 +370,7 @@
     },
     {
       "name": "Sandbar / Beach House / Mar Vista (Chiseled Chef, AMI & Longboat)",
-      "note": "groupersandwich.com could not be read (connection reset, 2026-12-01, 2026-12-08, 2026-12-15). Confirm current deal + find source."
+      "note": "groupersandwich.com now hosts an unrelated site (2026-12-22). sandbardining.com and beachhousedining.com menu pages list no happy hour. Confirm current deal + find source."
     },
     {
       "name": "Hurricane Hanks (Holmes Beach)",
@@ -442,11 +378,11 @@
     },
     {
       "name": "Crow's Nest (Venice)",
-      "note": "last-known: tavern happy hour 3-6 PM. Own homepage readable but lists no happy hour (2026-12-15). Confirm current deal + find source."
+      "note": "last-known: tavern happy hour 3-6 PM. Own homepage readable but lists no happy hour (2026-12-22). Confirm current deal + find source."
     },
     {
       "name": "Sharky's on the Pier (Venice)",
-      "note": "last-known: happy hour 3-6 PM. Own site could not be read (2026-12-08, 2026-12-15). Confirm current deal + find source."
+      "note": "last-known: happy hour 3-6 PM. Own site now loads, but the dine-in menu page lists no happy hour (2026-12-22). Confirm current deal + find source."
     },
     {
       "name": "Mote SEA aquarium",
@@ -454,7 +390,143 @@
     },
     {
       "name": "Ventura's Italian Kitchen",
-      "note": "last-known: Longboat Key happy hour 3-5:30 PM. Own specials page says specials are being updated (2026-12-15). Confirm location + deal."
+      "note": "last-known: Longboat Key happy hour 3-5:30 PM. Own specials page still says specials are being updated (2026-12-22). Confirm location + deal."
+    },
+    {
+      "category": "Adventures",
+      "name": "77 Siesta Islander Trolley",
+      "deal": "Free open-air trolley on Siesta Key",
+      "details": "Sarasota County Breeze route connecting downtown Sarasota, Siesta Key Village, Siesta Beach, South Village and Turtle Beach. Everyone rides free.",
+      "town": "Siesta Key",
+      "location": "Siesta Key Village · Siesta Beach · Turtle Beach",
+      "days": "Daily",
+      "hours": "8 AM-10 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.scgov.net/government/breeze-transit/specialty-routes",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": "",
+      "note": "Source page could not be loaded this run (scgov.net returned 403, 2026-12-22); deal was confirmed 2026-12-15. Re-check and move back to deals."
+    },
+    {
+      "category": "Adventures",
+      "name": "Shore Thing Tiki Cruises",
+      "deal": "Kids 2 and under ride free on the dolphin tour",
+      "details": "1.5-hour dolphin and sightseeing tour: adults $35, kids 10 and under $25, plus tax.",
+      "town": "Bradenton Beach",
+      "location": "119 Bridge St, Suite 140B",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://shorethingtikicruises.com/dolphin-tour/",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": "(941) 347-0773",
+      "note": "Source page could not be loaded this run (shorethingtikicruises.com returned 403, 2026-12-22); deal was confirmed 2026-12-15. Re-check and move back to deals."
+    },
+    {
+      "category": "Drinks",
+      "name": "Anna Maria Oyster Bar",
+      "deal": "Happy hour: $3.99 house margaritas and select drafts, $4.99 wells, $5.99 house wines",
+      "details": "Daily 3-6 PM, plus 9 PM to close Friday and Saturday. Also $2.99 mocktails and $6.99 select premium spirits.",
+      "town": "Bradenton Beach",
+      "location": "Bridge Street Pier",
+      "days": "Daily",
+      "hours": "3-6 PM; Fri-Sat 9 PM-close",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.oysterbar.net/daily-deals/",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": "",
+      "note": "Source page could not be loaded this run (oysterbar.net returned 403, 2026-12-22); deal was confirmed 2026-12-15. Re-check and move back to deals."
+    },
+    {
+      "category": "Drinks",
+      "name": "Café on St. Armands",
+      "deal": "Happy hour: $6 mixed drinks and select cocktails, 50% off wines by the glass, $4 beer of the week",
+      "details": "Daily 2-5 PM, plus Friday and Saturday 9-10 PM, throughout the restaurant. Also $2 off the signature cocktail menu.",
+      "town": "St. Armands",
+      "location": "431 St. Armands Circle",
+      "days": "Daily",
+      "hours": "2-5 PM; Fri-Sat 9-10 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://cafeonstarmands.com/happy-hour-menu/",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": "(941) 388-4415",
+      "note": "Source page could not be loaded this run (cafeonstarmands.com returned 403, 2026-12-22); deal was confirmed 2026-12-15. Re-check and move back to deals."
+    },
+    {
+      "category": "Food",
+      "name": "Anna Maria Oyster Bar",
+      "deal": "$1.99 raw oysters at happy hour",
+      "details": "Daily 3-6 PM, plus 9 PM to close Friday and Saturday.",
+      "town": "Bradenton Beach",
+      "location": "Bridge Street Pier",
+      "days": "Daily",
+      "hours": "3-6 PM; Fri-Sat 9 PM-close",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.oysterbar.net/daily-deals/",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": "",
+      "note": "Source page could not be loaded this run (oysterbar.net returned 403, 2026-12-22); deal was confirmed 2026-12-15. Re-check and move back to deals."
+    },
+    {
+      "category": "Food",
+      "name": "Anna Maria Oyster Bar",
+      "deal": "Penny an Inch: kids 10 and under eat for one penny per inch of height",
+      "details": "School nights, Sunday to Thursday, from the kids' menu. Beverage not included.",
+      "town": "Bradenton Beach",
+      "location": "Bridge Street Pier",
+      "days": "Sun-Thu",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.oysterbar.net/daily-deals/",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": "",
+      "note": "Source page could not be loaded this run (oysterbar.net returned 403, 2026-12-22); deal was confirmed 2026-12-15. Re-check and move back to deals."
+    },
+    {
+      "category": "Food",
+      "name": "Anna Maria Oyster Bar",
+      "deal": "Lobster Tuesday: $5 off market price on live steamed whole Maine lobster",
+      "details": "Tuesdays, per the Anna Maria Oyster Bar daily deals page.",
+      "town": "Bradenton Beach",
+      "location": "Bridge Street Pier",
+      "days": "Tue",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.oysterbar.net/daily-deals/",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": "",
+      "note": "Source page could not be loaded this run (oysterbar.net returned 403, 2026-12-22); deal was confirmed 2026-12-15. Re-check and move back to deals."
+    },
+    {
+      "category": "Food",
+      "name": "Café on St. Armands",
+      "deal": "$10 flatbreads and bar bites at happy hour",
+      "details": "Daily 2-5 PM, plus Friday and Saturday 9-10 PM. Bar bites include crispy chickpeas ($6), truffle Parmesan fries ($7) and choose-two dips ($10).",
+      "town": "St. Armands",
+      "location": "431 St. Armands Circle",
+      "days": "Daily",
+      "hours": "2-5 PM; Fri-Sat 9-10 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://cafeonstarmands.com/happy-hour-menu/",
+      "checked": "2026-12-15",
+      "link": "",
+      "phone": "(941) 388-4415",
+      "note": "Source page could not be loaded this run (cafeonstarmands.com returned 403, 2026-12-22); deal was confirmed 2026-12-15. Re-check and move back to deals."
     }
   ]
 }
