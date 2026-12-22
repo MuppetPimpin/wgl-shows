@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Destin. Written by the weekly scheduled task; see CLAUDE.md. The Crazy Good Deals page reads this file and merges it with the hand-picked LOCAL_DEALS list inside the page.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "deals": [
     {
       "category": "Food",
@@ -16,7 +16,7 @@
       "featured": false,
       "source": "https://ajsonthebayou.com/fort-walton-beach-shalimar-aj-s-on-the-bayou-happy-hours-specials",
       "img": "https://wgl-img.b-cdn.net/ajs-on-the-bijou.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -34,7 +34,7 @@
       "featured": false,
       "source": "https://ajsdestin.com/destin-aj-s-seafood-and-oyster-bar-happy-hours-specials",
       "img": "https://beachsmart.b-cdn.net/cards%20done/ajs.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -52,7 +52,7 @@
       "featured": true,
       "source": "https://www.austonson98.com/happy-hour",
       "img": "https://beachsmart.b-cdn.net/fort-walton-trips/ao98-fb.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "",
       "partner": true,
@@ -72,7 +72,7 @@
       "featured": false,
       "source": "https://cuvee30a.com/about-cuvee-30a/happyhour/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/cuvee_30a.png",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -88,7 +88,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thelouisianalagniappe.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "",
       "price_chip": "$59 for 2"
@@ -105,10 +105,27 @@
       "valid_through": "",
       "featured": false,
       "source": "https://marinacafe.com/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "",
       "price_chip": "BOGO"
+    },
+    {
+      "category": "Food",
+      "name": "Mezcal Mexican Grill — Locals Discount",
+      "price_chip": "20% OFF",
+      "deal": "Locals get 20% off food all day, every day",
+      "details": "Dine in or takeout.",
+      "town": "Miramar Beach",
+      "location": "Miramar Beach · Seascape Towne Centre, 80 Seascape Dr",
+      "days": "Daily",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.mezcalmexicangrill.com/specials",
+      "checked": "2026-12-22",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Food",
@@ -122,7 +139,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pandorassteakhouse.com/about/early-bird-dinner-deal-buy-one-get-one-bogo-two-for-one-pandoras-steakhouse-harborwalk-village-destin-florida/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "",
       "price_chip": "BOGO"
@@ -141,7 +158,7 @@
       "featured": false,
       "source": "https://thegulfclubdestin.com/specials",
       "img": "https://beachsmart.b-cdn.net/cards%20done/golf-club.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -159,7 +176,7 @@
       "featured": false,
       "source": "https://theoceanclubdestin.com/food-wine-menus/early-dining-menu/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/the%20ocean%20club%20destin.png",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -177,7 +194,7 @@
       "featured": false,
       "source": "https://ajsonthebayou.com/fort-walton-beach-shalimar-aj-s-on-the-bayou-happy-hours-specials",
       "img": "https://wgl-img.b-cdn.net/ajs/ajs-sign.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -195,7 +212,7 @@
       "featured": false,
       "source": "https://ajsdestin.com/destin-aj-s-seafood-and-oyster-bar-happy-hours-specials",
       "img": "https://beachsmart.b-cdn.net/cards%20done/ajs.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -213,7 +230,7 @@
       "featured": false,
       "source": "https://bitterrootdestin.com/destin-bitterroot-happy-hours-specials",
       "img": "https://beachsmart.b-cdn.net/cards%20done/bitterroot.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -231,7 +248,7 @@
       "featured": false,
       "source": "https://boathouseoysterbardestin.com/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/oysters_boathouse.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -249,7 +266,7 @@
       "featured": false,
       "source": "https://www.brotulas.com/happyhour",
       "img": "https://beachsmart.b-cdn.net/cards%20done/brotulas_logo_small.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -265,7 +282,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.harryts.com/harryts_menu/",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "",
       "price_chip": "$2 off"
@@ -282,7 +299,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.jackacudas.com/happyhour",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "",
       "price_chip": "2-4-1 wine"
@@ -301,7 +318,7 @@
       "featured": false,
       "source": "https://jesterdaiquiris.com/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/jester.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "",
       "partner": true,
@@ -321,7 +338,7 @@
       "featured": false,
       "source": "https://marinacafe.com/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/marinas_cafe_small.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -339,7 +356,7 @@
       "featured": false,
       "source": "https://www.mezcalmexicangrill.com/happy-hour",
       "img": "https://beachsmart.b-cdn.net/cards%20done/mexcal-miramar.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://www.mezcalmexicangrill.com/specials",
       "phone": ""
     },
@@ -357,7 +374,7 @@
       "featured": false,
       "source": "https://pandorassteakhouse.com/about/happy-hour-pandoras-steakhouse-harborwalk-village-destin-florida/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/pandoras.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -375,7 +392,7 @@
       "featured": false,
       "source": "https://www.pompano-joes.com/destin-menu",
       "img": "https://beachsmart.b-cdn.net/cards%20done/Pompano%20Joes%20Destin%2C%20Florida.jpg",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -393,7 +410,7 @@
       "featured": false,
       "source": "https://www.theback-porch.com/destinmenu",
       "img": "https://beachsmart.b-cdn.net/cards%20done/back_porch_logo_small.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -411,7 +428,7 @@
       "featured": false,
       "source": "https://www.thecraftbarfl.com/destin-specials",
       "img": "https://beachsmart.b-cdn.net/cards%20done/craft.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://www.thecraftbarfl.com/destin-5-happy-hour",
       "phone": ""
     },
@@ -429,7 +446,7 @@
       "featured": false,
       "source": "https://thegulfclubdestin.com/specials",
       "img": "https://wgl-img.b-cdn.net/gulf-club-bogo-wednesday.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -447,7 +464,7 @@
       "featured": false,
       "source": "https://www.thewinebarfl.com/the-wine-bar-grand-boulevard/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/wine-bar-miramar.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -465,7 +482,7 @@
       "featured": true,
       "source": "https://www.baytownewharf.com/what_to_do.php",
       "img": "https://beachsmart.b-cdn.net/cards%20done/baytowne-on-ice.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "",
       "partner": true,
@@ -485,7 +502,7 @@
       "featured": false,
       "source": "https://buccaneerpiratecruise.com/pirate-cruise/family-pirate-cruise/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/Buccaneer%20Pirate%20Cruise.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://buccaneerpiratecruise.com/specials/",
       "phone": "",
       "partner": true,
@@ -505,7 +522,7 @@
       "featured": false,
       "source": "https://www.destinhelicopters.com/tours",
       "img": "https://beachsmart.b-cdn.net/cards%20done/destin%20helicopter.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -523,7 +540,7 @@
       "featured": false,
       "source": "https://www.destinhistoryandfishingmuseum.org/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/Destin%20History%20%26%20Fishing%20Museum.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -541,7 +558,7 @@
       "featured": false,
       "source": "https://destinvacationboatrentals.com/destin-vacation-boat-rentals-specials/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/Destin%20Vacation%20Boat%20Rentals.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -559,7 +576,7 @@
       "featured": false,
       "source": "https://ecscience.org/admission-info",
       "img": "https://beachsmart.b-cdn.net/cards%20done/Emerald%20Coast%20Science%20Center.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -577,7 +594,7 @@
       "featured": true,
       "source": "https://harborwalkadventures.com/#deals",
       "img": "https://beachsmart.b-cdn.net/cards%20done/harborwalk-adv.jpg",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "",
       "partner": true,
@@ -597,7 +614,7 @@
       "featured": false,
       "source": "https://olinmarlercharterboats.com/tour/party-boat-charter-destin/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/Olin%20Marler%20Party%20Boat%20Fishing.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -615,7 +632,7 @@
       "featured": true,
       "source": "https://pelicanadventures.com/parasailing-in-destin-florida/",
       "img": "https://wgl-img.b-cdn.net/parasailing-in-destin.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "",
       "partner": true,
@@ -635,7 +652,7 @@
       "featured": false,
       "source": "https://pelicanadventures.com/snorkeling-in-destin-florida/",
       "img": "https://wgl-img.b-cdn.net/snorkeling-destin.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "",
       "partner": true,
@@ -644,18 +661,18 @@
     {
       "category": "Adventures",
       "name": "Sandestin Golf",
-      "price_chip": "$69-$89",
-      "deal": "The Links: $89 public, $69 resort guests, Nov 24-Dec 31",
-      "details": "Fall rate was $119 public / $95 resort. Rates include greens fee, cart and practice balls.",
+      "price_chip": "$69-$95",
+      "deal": "The Links: $89 public / $69 resort guests through Dec 31; $95 / $75 Jan 1-Feb 11",
+      "details": "Rates include greens fee, golf car and practice balls. Resort rate is for guests with a Sandestin Amenity Card.",
       "town": "Destin",
       "location": "Miramar Beach · four courses",
       "days": "",
       "hours": "",
-      "valid_through": "2026-12-31",
+      "valid_through": "2027-02-11",
       "featured": false,
       "source": "https://www.sandestin.com/golf/rates-packages",
       "img": "https://wgl-img.b-cdn.net/sandestin-golf.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": "",
       "partner": true,
@@ -675,25 +692,7 @@
       "featured": false,
       "source": "https://destinseablasteradventures.com/coupon/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/dolphin-cruises-sea-blaster.webp",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Adventures",
-      "name": "Serenity by the Sea Spa",
-      "price_chip": "15% OFF",
-      "deal": "15% off select spa services for Walton, Okaloosa, Escambia and Santa Rosa county residents, Mon-Thu",
-      "details": "Valid local ID required; appointments required; not combinable with other spa offers. Prices exclude a 20% service charge.",
-      "town": "Destin",
-      "location": "Destin",
-      "days": "Mon-Thu",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.serenitybytheseaspa.com/destin-spa-packages-specials/",
-      "img": "https://beachsmart.b-cdn.net/cards%20done/serenity%20by%20the%20sea%20spa.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -711,7 +710,7 @@
       "featured": false,
       "source": "https://southernstardolphincruise.com/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/southernstar.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "https://southernstardolphincruise.com/specials/",
       "phone": "",
       "partner": true,
@@ -731,7 +730,7 @@
       "featured": false,
       "source": "https://funatthetrack.com/pages/buy",
       "img": "https://beachsmart.b-cdn.net/cards%20done/The%20Track%20Family%20Fun%20Park.png",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -749,7 +748,7 @@
       "featured": false,
       "source": "https://www.urbanair.com/florida-destin/offers/",
       "img": "https://beachsmart.b-cdn.net/cards%20done/Urban%20Air%20Adventure%20Park.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     },
@@ -767,7 +766,7 @@
       "featured": false,
       "source": "https://wildwillys.centeredgeonline.com/retail/items/g/Pointpacks",
       "img": "https://beachsmart.b-cdn.net/cards%20done/Wild%20Willy%27s%20Adventure%20Zone.webp",
-      "checked": "2026-12-15",
+      "checked": "2026-12-22",
       "link": "",
       "phone": ""
     }
@@ -777,7 +776,7 @@
       "name": "McGuire's Irish Pub",
       "img": "https://beachsmart.b-cdn.net/cards%20done/mcguires.webp",
       "source": "https://www.mcguiresirishpub.com/drink-specials",
-      "note": "last-known: half-price draft beer, wine and well drinks daily 4-6 PM (3-6 PM Fridays). On 2026-12-15 https://www.mcguiresirishpub.com/drink-specials loaded but showed the Pensacola location's specials; find a page that states the Destin location's specials before restoring.",
+      "note": "last-known: half-price draft beer, wine and well drinks daily 4-6 PM (3-6 PM Fridays). On 2026-12-15 https://www.mcguiresirishpub.com/drink-specials loaded but showed the Pensacola location's specials; find a page that states the Destin location's specials before restoring. Still 403 on 2026-12-22.",
       "pending_reason": "source page blocked (403)",
       "pulled": "2026-12-01"
     },
@@ -786,7 +785,7 @@
       "partner": true,
       "go": "screamingeagle",
       "img": "https://beachsmart.b-cdn.net/cards%20done/screaming%20eagle.jpg",
-      "note": "last-known: speedboat thrill ride from $35; sunset ride from $44 (https://screamingeaglespeedboat.com/). Site still says 'Closed for the 2026 season. See you in the spring!' on 2026-12-15; restore when it reopens.",
+      "note": "last-known: speedboat thrill ride from $35; sunset ride from $44 (https://screamingeaglespeedboat.com/). Site still says 'Closed for the 2026 season. See you in the spring!' on 2026-12-22; restore when it reopens.",
       "pending_reason": "closed for the season",
       "pulled": "2026-12-08"
     },
@@ -794,29 +793,15 @@
       "name": "Crab Island Tours",
       "img": "https://beachsmart.b-cdn.net/cards%20done/Crab%20Island%20Tours.webp",
       "source": "https://www.destinpontooncharters.com/copy-of-24-passenger-with-restroom",
-      "note": "last-known: shared Crab Island tour adults $54.99, children $34.99, infants $14.99. Operator's posted non-private prices cover Mar 1-May 21 and Sep 8-Oct 31 (and May 22-Sep 7 at higher rates) only, so nothing applies in winter; restore when a current-season price is posted."
+      "note": "last-known: shared Crab Island tour adults $54.99, children $34.99, infants $14.99. Operator's posted non-private prices cover Mar 1-May 21 and Sep 8-Oct 31 (and May 22-Sep 7 at higher rates) only, so nothing applies in winter; restore when a current-season price is posted. Unchanged on 2026-12-22."
     },
     {
-      "category": "Adventures",
-      "name": "Wednesday Night Concert Series - Holiday Edition",
-      "price_chip": "FREE",
-      "deal": "Free live music + visits with Santa, Wednesday Dec 16",
-      "details": "Free Wednesday Night Concert Series, holiday edition, at the Village of Baytowne Wharf with visits with Santa: Dec 16 Fort Walton Beach Choir, 6-8 PM.",
-      "town": "Sandestin",
-      "location": "Village of Baytowne Wharf, Sandestin",
-      "days": "Dec 16",
-      "hours": "6-8 PM",
-      "valid_through": "2026-12-16",
-      "featured": false,
-      "source": "https://www.baytownewharf.com/what_to_do.php?month=12",
-      "img": "https://beachsmart.b-cdn.net/cards%20done/Wednesday%20Night%20Concert%20Series.webp",
-      "checked": "2026-12-15",
-      "link": "",
-      "phone": "",
-      "partner": true,
-      "go": "baytowneconcerts",
-      "pending_reason": "expired",
-      "pulled": "2026-12-20"
+      "name": "Serenity by the Sea Spa",
+      "img": "https://beachsmart.b-cdn.net/cards%20done/serenity%20by%20the%20sea%20spa.webp",
+      "source": "https://www.serenitybytheseaspa.com/destin-spa-packages-specials/",
+      "note": "last-known: 15% off select spa services for Walton, Okaloosa, Escambia and Santa Rosa county residents, Mon-Thu. On 2026-12-22 the spa's specials page returned 403 to every request, so the offer could not be confirmed; restore once the page loads and still states it.",
+      "pending_reason": "source page blocked (403)",
+      "pulled": "2026-12-22"
     }
   ]
 }
