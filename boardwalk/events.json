@@ -1,35 +1,7 @@
 {
   "_readme": "What's Good Local Pensacola Beach Boardwalk events feed (whatsgoodlocal.com/pensacola-beach-boardwalk/). Written by the weekly scheduled task; see boardwalk/CLAUDE.md in github.com/MuppetPimpin/wgl-shows.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "events": [
-    {
-      "kind": "Holiday",
-      "emoji": "🎅",
-      "event": "Photos with Santa",
-      "venue": "Pensacola Beach Boardwalk",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "time": "11 AM–4 PM",
-      "start": "2026-12-19T11:00",
-      "cost": "",
-      "featured": false,
-      "blurb": "",
-      "source": "https://www.pensacolabeachboardwalk.com/happenings/index.html"
-    },
-    {
-      "kind": "Holiday",
-      "emoji": "🎅",
-      "event": "Photos with Santa",
-      "venue": "Pensacola Beach Boardwalk",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "time": "11 AM–4 PM",
-      "start": "2026-12-20T11:00",
-      "cost": "",
-      "featured": false,
-      "blurb": "",
-      "source": "https://www.pensacolabeachboardwalk.com/happenings/index.html"
-    },
     {
       "kind": "Holiday",
       "emoji": "🎆",
