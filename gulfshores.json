@@ -1,139 +1,72 @@
 {
   "_readme": "What's Good Local weekly show feed for Gulf Shores & Orange Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "shows": [
     {
       "kind": "free",
-      "band": "Trick Zipper Trio",
+      "band": "Light Travelers",
+      "venue": "LuLu's Gulf Shores",
+      "town": "Gulf Shores",
+      "when": "Tue Dec 22 · 4 PM",
+      "start": "2026-12-22T16:00",
+      "end": "2026-12-22T20:00",
+      "address": "200 E 25th Ave, Gulf Shores, AL 36542",
+      "source": "https://lulusfunfoodmusic.com/event/light-travelers-gulf-shores-4/2026-12-22/"
+    },
+    {
+      "kind": "free",
+      "band": "Tennessee Tim and Doug Drake",
+      "venue": "LuLu's Gulf Shores",
+      "town": "Gulf Shores",
+      "when": "Wed Dec 23 · 4 PM",
+      "start": "2026-12-23T16:00",
+      "end": "2026-12-23T20:00",
+      "address": "200 E 25th Ave, Gulf Shores, AL 36542",
+      "source": "https://lulusfunfoodmusic.com/event/tennessee-tim-and-doug-drake-gulf-shores/2026-12-23/"
+    },
+    {
+      "kind": "free",
+      "band": "Dreezy and The Homies",
       "venue": "Tiki & Raw Bar by Barometer",
       "town": "Orange Beach",
-      "when": "Tue Dec 15 · 5 PM",
-      "start": "2026-12-15T17:00",
-      "end": "2026-12-15T20:00",
+      "when": "Thu Dec 24 · 5 PM",
+      "start": "2026-12-24T17:00",
+      "end": "2026-12-24T20:00",
       "address": "Canal Rd, Orange Beach, AL",
-      "source": "https://gulfmusiclive.com/all-events/?event=14847",
-      "with": "Dusty French, Andy Lyle Hall"
+      "source": "https://gulfmusiclive.com/all-events/?event=20020"
     },
     {
       "kind": "free",
-      "band": "Jesse Duncan",
-      "venue": "Perdido Beach Resort",
-      "town": "Orange Beach",
-      "when": "Tue Dec 15 · 6 PM",
-      "start": "2026-12-15T18:00",
-      "end": "2026-12-15T21:00",
-      "address": "27200 Perdido Beach Blvd, Orange Beach, AL 36561",
-      "source": "https://gulfmusiclive.com/all-events/?event=19668"
-    },
-    {
-      "kind": "free",
-      "band": "Smokey Otis Duo",
-      "venue": "Papa Rocco's",
+      "band": "Jim Pennell",
+      "venue": "Big Beach Brewing Company",
       "town": "Gulf Shores",
-      "when": "Tue Dec 15 · 6 PM",
-      "start": "2026-12-15T18:00",
-      "end": "2026-12-15T21:00",
-      "address": "W 6th Ave, Gulf Shores, AL",
-      "source": "https://gulfmusiclive.com/all-events/?event=18922"
-    },
-    {
-      "kind": "free",
-      "band": "Lisa Christian",
-      "venue": "The Galway Irish Public House",
-      "town": "Gulf Shores",
-      "when": "Tue Dec 15 · 6 PM",
-      "start": "2026-12-15T18:00",
-      "end": "2026-12-15T21:00",
-      "address": "E 2nd St, Gulf Shores, AL",
-      "source": "https://gulfmusiclive.com/all-events/?event=19636"
-    },
-    {
-      "kind": "free",
-      "band": "Davo",
-      "venue": "The Cove Bar and Grill",
-      "town": "Gulf Shores",
-      "when": "Tue Dec 15 · 7 PM",
-      "start": "2026-12-15T19:00",
-      "end": "2026-12-15T20:00",
-      "address": "Cove Ave, Gulf Shores, AL",
-      "source": "https://gulfmusiclive.com/all-events/?event=8708"
-    },
-    {
-      "kind": "free",
-      "band": "Dusty French & Aaron Stapler",
-      "venue": "Tiki & Raw Bar by Barometer",
-      "town": "Orange Beach",
-      "when": "Wed Dec 16 · 2 PM",
-      "start": "2026-12-16T14:00",
-      "end": "2026-12-16T17:00",
-      "address": "Canal Rd, Orange Beach, AL",
-      "source": "https://gulfmusiclive.com/all-events/?event=19723"
-    },
-    {
-      "kind": "free",
-      "band": "Jesse Branham",
-      "venue": "Icehouse Tap Room",
-      "town": "Gulf Shores",
-      "when": "Wed Dec 16 · 3 PM",
-      "start": "2026-12-16T15:00",
-      "end": "2026-12-16T18:00",
-      "address": "Windmill Ridge Rd, Gulf Shores, AL",
-      "source": "https://gulfmusiclive.com/all-events/?event=19247"
-    },
-    {
-      "kind": "free",
-      "band": "Brent Burns",
-      "venue": "LuLu's Gulf Shores",
-      "town": "Gulf Shores",
-      "when": "Thu Dec 17 · 4 PM",
-      "start": "2026-12-17T16:00",
-      "end": "2026-12-17T20:00",
-      "address": "200 E 25th Ave, Gulf Shores, AL 36542",
-      "source": "https://lulusfunfoodmusic.com/event/brent-burns/2026-12-17/"
-    },
-    {
-      "kind": "free",
-      "band": "Mike Estep and John Keuler",
-      "venue": "LuLu's Gulf Shores",
-      "town": "Gulf Shores",
-      "when": "Sun Dec 20 · 1 PM",
-      "start": "2026-12-20T13:00",
-      "end": "2026-12-20T17:00",
-      "address": "200 E 25th Ave, Gulf Shores, AL 36542",
-      "source": "https://lulusfunfoodmusic.com/event/mike-estep-and-john-keuler-gulf-shores-2/2026-12-20/"
-    },
-    {
-      "kind": "free",
-      "band": "Jesse Duncan",
-      "venue": "Perdido Beach Resort",
-      "town": "Orange Beach",
-      "when": "Tue Dec 22 · 6 PM",
-      "start": "2026-12-22T18:00",
-      "end": "2026-12-22T21:00",
-      "address": "27200 Perdido Beach Blvd, Orange Beach, AL 36561",
-      "source": "https://gulfmusiclive.com/all-events/?event=19668"
-    },
-    {
-      "kind": "free",
-      "band": "Jesse Branham",
-      "venue": "Icehouse Tap Room",
-      "town": "Gulf Shores",
-      "when": "Wed Dec 23 · 3 PM",
-      "start": "2026-12-23T15:00",
-      "end": "2026-12-23T18:00",
-      "address": "Windmill Ridge Rd, Gulf Shores, AL",
-      "source": "https://gulfmusiclive.com/all-events/?event=19247"
-    },
-    {
-      "kind": "free",
-      "band": "The Jeri Duo",
-      "venue": "LuLu's Gulf Shores",
-      "town": "Gulf Shores",
-      "when": "Sat Dec 26 · 4 PM",
-      "start": "2026-12-26T16:00",
+      "when": "Sat Dec 26 · 5 PM",
+      "start": "2026-12-26T17:00",
       "end": "2026-12-26T20:00",
-      "address": "200 E 25th Ave, Gulf Shores, AL 36542",
-      "source": "https://lulusfunfoodmusic.com/event/the-jeri-duo-gulf-shores/2026-12-26/"
+      "address": "E 24th Ave, Gulf Shores, AL",
+      "source": "https://gulfmusiclive.com/all-events/?event=6933"
+    },
+    {
+      "kind": "free",
+      "band": "Riley Lynn",
+      "venue": "Pink Pony Pub",
+      "town": "Gulf Shores",
+      "when": "Sat Dec 26 · 6 PM",
+      "start": "2026-12-26T18:00",
+      "end": "2026-12-26T21:00",
+      "address": "E Gulf Pl, Gulf Shores, AL",
+      "source": "https://gulfmusiclive.com/all-events/?event=19719"
+    },
+    {
+      "kind": "free",
+      "band": "Zoe Burdette",
+      "venue": "Tacky Jacks Gulf Shores",
+      "town": "Gulf Shores",
+      "when": "Sun Dec 27 · 5 PM",
+      "start": "2026-12-27T17:00",
+      "end": "2026-12-27T20:00",
+      "address": "E 24th Ave, Gulf Shores, AL",
+      "source": "https://gulfmusiclive.com/all-events/?event=16741"
     },
     {
       "kind": "free",
@@ -144,7 +77,7 @@
       "start": "2026-12-29T18:00",
       "end": "2026-12-29T21:00",
       "address": "E 2nd St, Gulf Shores, AL",
-      "source": "https://gulfmusiclive.com/all-events/?event=19636"
+      "source": "https://gulfmusiclive.com/all-events/?event=19638"
     },
     {
       "kind": "free",
@@ -155,8 +88,19 @@
       "start": "2026-12-31T10:30",
       "end": "2026-12-31T14:30",
       "address": "200 E 25th Ave, Gulf Shores, AL 36542",
-      "source": "https://lulusfunfoodmusic.com/events-gulfshores/",
+      "source": "https://lulusfunfoodmusic.com/event/chitlin-switch-noon-years-eve-gulf-shores/",
       "tag": "Noon Year's Eve"
+    },
+    {
+      "kind": "free",
+      "band": "Troi Atkinson",
+      "venue": "Big Beach Brewing Company",
+      "town": "Gulf Shores",
+      "when": "Thu Dec 31 · 5 PM",
+      "start": "2026-12-31T17:00",
+      "end": "2026-12-31T20:00",
+      "address": "E 24th Ave, Gulf Shores, AL",
+      "source": "https://gulfmusiclive.com/all-events/?event=11141"
     },
     {
       "kind": "free",
@@ -165,11 +109,66 @@
       "town": "Orange Beach",
       "when": "Thu Dec 31 · 5 PM",
       "start": "2026-12-31T17:00",
-      "end": "2026-12-31T23:59",
+      "end": "2027-01-01T00:00",
       "address": "23101 Canal Rd, Orange Beach, AL 36561",
       "source": "https://alwharf.com/news/winter-at-the-wharf-2026",
       "tag": "Reelin' in the New Year",
-      "details": "New Year's Eve party on Main Street, Marlin Circle and Palms Plaza, 5 PM to midnight, with a marlin drop and fireworks at midnight."
+      "details": "Main Street, Marlin Circle and Palms Plaza; marlin drop and fireworks."
+    },
+    {
+      "kind": "free",
+      "band": "Dalton Bush Band",
+      "venue": "Tiki & Raw Bar by Barometer",
+      "town": "Orange Beach",
+      "when": "Fri Jan 1 · 6 PM",
+      "start": "2027-01-01T18:00",
+      "end": "2027-01-01T21:00",
+      "address": "Canal Rd, Orange Beach, AL",
+      "source": "https://gulfmusiclive.com/all-events/?event=20037"
+    },
+    {
+      "kind": "free",
+      "band": "Gringo Fife",
+      "venue": "Pink Pony Pub",
+      "town": "Gulf Shores",
+      "when": "Sat Jan 2 · 6 PM",
+      "start": "2027-01-02T18:00",
+      "end": "2027-01-02T22:00",
+      "address": "E Gulf Pl, Gulf Shores, AL",
+      "source": "https://gulfmusiclive.com/all-events/?event=5627"
+    },
+    {
+      "kind": "free",
+      "band": "Tim Roberts",
+      "venue": "Cobalt",
+      "town": "Orange Beach",
+      "when": "Sun Jan 3 · 10:30 AM",
+      "start": "2027-01-03T10:30",
+      "end": "2027-01-03T13:30",
+      "address": "Perdido Beach Blvd, Orange Beach, AL",
+      "source": "https://gulfmusiclive.com/all-events/?event=731"
+    },
+    {
+      "kind": "free",
+      "band": "Veronica Jean Trio",
+      "venue": "Big Beach Brewing Company",
+      "town": "Gulf Shores",
+      "when": "Thu Jan 7 · 12 PM",
+      "start": "2027-01-07T12:00",
+      "end": "2027-01-07T15:00",
+      "address": "E 24th Ave, Gulf Shores, AL",
+      "source": "https://gulfmusiclive.com/all-events/?event=5936"
+    },
+    {
+      "kind": "free",
+      "band": "Smokey Otis Band",
+      "venue": "Big Beach Brewing Company",
+      "town": "Gulf Shores",
+      "when": "Fri Jan 8 · 12 PM",
+      "start": "2027-01-08T12:00",
+      "end": "2027-01-08T17:00",
+      "address": "E 24th Ave, Gulf Shores, AL",
+      "source": "https://gulfmusiclive.com/all-events/?event=6123"
     }
   ]
 }
