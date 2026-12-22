@@ -4,7 +4,7 @@
  "days": 180,
  "counts": {
   "hard-rock": 7,
-  "beau-rivage": 24,
+  "beau-rivage": 25,
   "ip": 12,
   "golden-nugget": 0,
   "boomtown": 0,
@@ -19,14 +19,14 @@
    "venue": "Beau Rivage Theatre",
    "start_date": "2026-12-22",
    "end_date": "2026-12-22",
-   "time": "2 PM",
-   "start": "2026-12-22T14:00",
+   "time": "7 PM",
+   "start": "2026-12-22T19:00",
    "genre": "Dance",
    "price_from": null,
-   "img": "https://s1.ticketm.net/dam/e/541/6a14cfe5-0ede-4048-bdac-bca81ac37541_SOURCE",
-   "tickets": "https://www.ticketmaster.com/christmas-in-the-air-biloxi-mississippi-12-22-2026/event/1B0064C9028EB104",
-   "source": "https://www.ticketmaster.com/christmas-in-the-air-biloxi-mississippi-12-22-2026/event/1B0064C9028EB104",
-   "tm_id": "G5viZ_G0eNl77"
+   "img": "https://s1.ticketm.net/dam/e/69a/961f9fbe-cfdd-4147-88ce-494b9476d69a_SOURCE",
+   "tickets": "https://www.ticketmaster.com/christmas-in-the-air-biloxi-mississippi-12-22-2026/event/1B0064C90289B0E8",
+   "source": "https://www.ticketmaster.com/christmas-in-the-air-biloxi-mississippi-12-22-2026/event/1B0064C90289B0E8",
+   "tm_id": "G5viZ_G0exhdI"
   },
   {
    "casino": "beau-rivage",
@@ -699,6 +699,22 @@
    "tickets": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-19-2027/event/1B006588BB43DE6B",
    "source": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-19-2027/event/1B006588BB43DE6B",
    "tm_id": "G5viZ_bxD8Wyl"
+  },
+  {
+   "casino": "beau-rivage",
+   "kind": "Show",
+   "event": "The Wizard of Oz",
+   "venue": "Beau Rivage Theatre",
+   "start_date": "2027-06-20",
+   "end_date": "2027-06-20",
+   "time": "2 PM",
+   "start": "2027-06-20T14:00",
+   "genre": "Theatre",
+   "price_from": null,
+   "img": "https://s1.ticketm.net/dam/e/cba/f390b5b8-76f4-4dd2-a411-ced602fc2cba_SOURCE",
+   "tickets": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-20-2027/event/1B006588BB4EDE7D",
+   "source": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-20-2027/event/1B006588BB4EDE7D",
+   "tm_id": "G5viZ_bxDKcyW"
   }
  ]
 }
