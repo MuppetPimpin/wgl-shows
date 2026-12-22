@@ -1,7 +1,7 @@
 {
  "casino": "hard-rock",
  "name": "Hard Rock Hotel & Casino Biloxi",
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "offers": [
   {
    "kind": "Drawing",
@@ -13,7 +13,7 @@
    "end_date": "2027-01-02",
    "url": "https://www.hrhcbiloxi.com/promotions.aspx",
    "source": "https://www.hrhcbiloxi.com/promotions.aspx",
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   },
   {
    "kind": "Drawing",
@@ -25,19 +25,19 @@
    "end_date": "2027-01-01",
    "url": "https://www.hrhcbiloxi.com/promotions.aspx",
    "source": "https://www.hrhcbiloxi.com/promotions.aspx",
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   },
   {
    "kind": "Promotion",
-   "title": "Fortune Palace Baccarat Hot Seat",
+   "title": "$15,000 Fortune Palace Baccarat Hot Seat",
    "detail": "Ten winners get $500 in Lucky Bet Vouchers, valid 24 hours. 9–11 PM.",
-   "who": "Encore members playing Baccarat in Fortune Palace",
+   "who": "Encore members actively playing Baccarat in Fortune Palace",
    "days": "",
    "start_date": "2026-12-27",
    "end_date": "2026-12-27",
    "url": "https://www.hrhcbiloxi.com/promotions.aspx",
    "source": "https://www.hrhcbiloxi.com/promotions.aspx",
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   },
   {
    "kind": "Free Play",
@@ -49,7 +49,7 @@
    "end_date": "",
    "url": "https://www.hrhcbiloxi.com/promotions.aspx",
    "source": "https://www.hrhcbiloxi.com/promotions.aspx",
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   },
   {
    "kind": "Hotel",
@@ -61,35 +61,145 @@
    "end_date": "",
    "url": "https://www.hrhcbiloxi.com/promotions.aspx",
    "source": "https://www.hrhcbiloxi.com/promotions.aspx",
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
   },
   {
    "kind": "Dining",
-   "title": "Bets & Beverages",
-   "detail": "A free drink with every $25-or-higher bet at Bally Bet Sportsbook & Bar, up to 3 coupons a day.",
-   "who": "Sportsbook guests 21+",
-   "days": "",
+   "title": "Baccarat Noodle Bowl",
+   "detail": "A free Noodle Bowl from Macau Kitchen for guests playing Baccarat in Fortune Palace. Official rules at Player Services.",
+   "who": "Baccarat players in Fortune Palace",
+   "days": "Thursday–Monday",
    "start_date": "",
    "end_date": "",
    "url": "https://www.hrhcbiloxi.com/promotions.aspx",
    "source": "https://www.hrhcbiloxi.com/promotions.aspx",
-   "checked": "2026-12-21"
+   "checked": "2026-12-22"
+  },
+  {
+   "kind": "Hotel",
+   "title": "Dine In. Rock Out!",
+   "detail": "Royal Tower room with a $50 Hard Rock Cafe credit, a pair of drumsticks and a 25% off Rock Shop coupon. Full non-refundable prepayment at booking; credits have no cash value and do not apply to merchandise or alcohol.",
+   "who": "Everyone (21+ to reserve or check in)",
+   "days": "",
+   "start_date": "",
+   "end_date": "",
+   "url": "https://www.hrhcbiloxi.com/offers.aspx",
+   "source": "https://www.hrhcbiloxi.com/offers.aspx",
+   "checked": "2026-12-22"
+  },
+  {
+   "kind": "Hotel",
+   "title": "Toast & Jam",
+   "detail": "Premium room, two drinks at Center Bar, $50 food credit, Sound of Your Stay amenity and 2 PM late checkout. Book at least 24 hours before arrival.",
+   "who": "Everyone",
+   "days": "",
+   "start_date": "",
+   "end_date": "",
+   "url": "https://www.hrhcbiloxi.com/offers.aspx",
+   "source": "https://www.hrhcbiloxi.com/offers.aspx",
+   "checked": "2026-12-22"
+  },
+  {
+   "kind": "Hotel",
+   "title": "The Rock Star Experience",
+   "detail": "Premium room, $100 spa credit, $100 dining credit, two drinks at Center Bar and 2 PM late checkout. Book at least 48 hours before arrival; spa reservations booked separately.",
+   "who": "Everyone",
+   "days": "",
+   "start_date": "",
+   "end_date": "",
+   "url": "https://www.hrhcbiloxi.com/offers.aspx",
+   "source": "https://www.hrhcbiloxi.com/offers.aspx",
+   "checked": "2026-12-22"
+  },
+  {
+   "kind": "Hotel",
+   "title": "Retune Package",
+   "detail": "Premium room, $100 for the Spa or Salon, a spa amenity valued at $40, 25% off Rock Spa retail, $50 dining credit and 2 PM late checkout. Book 48 hours before arrival; no refunds or changes after that cutoff.",
+   "who": "Everyone",
+   "days": "",
+   "start_date": "",
+   "end_date": "",
+   "url": "https://www.hrhcbiloxi.com/offers.aspx",
+   "source": "https://www.hrhcbiloxi.com/offers.aspx",
+   "checked": "2026-12-22"
   }
  ],
  "rewards": {
   "name": "Encore Club",
-  "join": "",
+  "join": "Enrollment is open to guests 21 or older (see Player Services).",
   "new_member": "Play $300 On Us: $10 Xtra Credit at sign-up plus up to $300 back in Xtra Credit on first-day slot losses (see promotions page).",
-  "how_it_works": "",
+  "how_it_works": "Members earn tier points toward tiered membership levels. Tier discounts on online room booking are listed on the promotions page.",
   "tiers": [
    "Platinum",
    "Double Platinum",
    "Hall of Fame"
   ],
   "url": "https://www.hrhcbiloxi.com/player-services.aspx",
-  "source": "https://www.hrhcbiloxi.com/promotions.aspx",
-  "checked": "2026-12-21"
+  "source": "https://www.hrhcbiloxi.com/player-services.aspx",
+  "checked": "2026-12-22"
  },
- "dining": [],
- "highlights": []
+ "dining": [
+  {
+   "name": "Half Shell Oyster House",
+   "type": "Seafood",
+   "note": "Hours listed: Mon–Thu 4–10 PM",
+   "url": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
+   "source": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
+   "checked": "2026-12-22"
+  },
+  {
+   "name": "Ruth's Chris Steak House",
+   "type": "Steakhouse",
+   "note": "Hours listed: Mon–Thu 4–10 PM",
+   "url": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
+   "source": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
+   "checked": "2026-12-22"
+  },
+  {
+   "name": "Hard Rock Cafe",
+   "type": "American",
+   "note": "Hours listed: Sun–Thu 7 AM–12 AM",
+   "url": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
+   "source": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
+   "checked": "2026-12-22"
+  },
+  {
+   "name": "Macau Kitchen",
+   "type": "Asian",
+   "note": "Hours listed: Thu and Mon 4–10 PM",
+   "url": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
+   "source": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
+   "checked": "2026-12-22"
+  },
+  {
+   "name": "Sugar Factory",
+   "type": "Cafe and sweets",
+   "note": "Hours listed: Mon–Thu 11 AM–2 AM",
+   "url": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
+   "source": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
+   "checked": "2026-12-22"
+  }
+ ],
+ "highlights": [
+  {
+   "fact": "479 rooms and suites",
+   "source": "https://www.hrhcbiloxi.com/amenities.aspx",
+   "checked": "2026-12-22"
+  },
+  {
+   "fact": "60,000-gallon outdoor pool with swim-up bar and three hot tubs",
+   "source": "https://www.hrhcbiloxi.com/amenities.aspx",
+   "checked": "2026-12-22"
+  },
+  {
+   "fact": "Rock Spa with Aveda Salon",
+   "source": "https://www.hrhcbiloxi.com/amenities.aspx",
+   "checked": "2026-12-22"
+  },
+  {
+   "fact": "50,000-square-foot casino at 777 Beach Blvd., overlooking the Gulf",
+   "source": "https://www.hrhcbiloxi.com/amenities.aspx",
+   "checked": "2026-12-22"
+  }
+ ]
 }
