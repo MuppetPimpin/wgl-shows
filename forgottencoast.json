@@ -1,29 +1,29 @@
 {
   "_readme": "What's Good Local weekly show feed for the Forgotten Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-23",
   "shows": [
     {
       "kind": "free",
-      "band": "Brian Bowen, John Sutton & Bo Spring",
-      "venue": "Apalachicola Yacht Club",
-      "town": "Apalachicola",
-      "when": "Thu Dec 17 · 6 PM",
-      "start": "2026-12-17T18:00",
-      "end": "2026-12-17T21:00",
-      "address": "170 Water St, Apalachicola, FL 32320",
-      "tag": "Songwriters in the round",
-      "source": "https://allevents.in/apalachicola/songwriters-in-the-round-brian-bowen-john-sutton-and-bo-spring/200030953430554"
+      "band": "Leana Carter",
+      "venue": "Cone Heads 8020",
+      "town": "Port St. Joe",
+      "when": "Tue Dec 29 · 5:30 PM",
+      "start": "2026-12-29T17:30",
+      "end": "2026-12-29T20:30",
+      "address": "8020 Cape San Blas Rd, Port St. Joe, FL 32456",
+      "source": "https://allevents.in/port-saint-joe/leana-carter-at-cone-heads/200031216108942"
     },
     {
       "kind": "free",
-      "band": "Jason Byrd Trio",
-      "venue": "High Five Dive Bar",
-      "town": "Apalachicola",
-      "when": "Sat Dec 19 · 7 PM",
-      "start": "2026-12-19T19:00",
-      "end": "2026-12-19T22:00",
-      "address": "15 Avenue F, Apalachicola, FL 32320",
-      "source": "https://allevents.in/apalachicola/jason-byrd/200030884092253"
+      "band": "Venture",
+      "venue": "Taproot",
+      "town": "Port St. Joe",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2027-01-01T00:00",
+      "address": "212 Monument Ave, Port St. Joe, FL 32456",
+      "source": "https://allevents.in/port-saint-joe/venture-rocks-the-new-year/200031203485612",
+      "tag": "New Year's Eve"
     },
     {
       "kind": "free",
@@ -34,9 +34,37 @@
       "start": "2026-12-31T21:00",
       "end": "2027-01-01T00:15",
       "address": "170 Water St, Apalachicola, FL 32320",
+      "source": "https://allevents.in/apalachicola/nye-party-ft-billy-rigsby-band-ayc/200031186851008",
       "tag": "New Year's Eve party",
-      "details": "Doors 4 PM; happy hour 4–6 PM.",
-      "source": "https://allevents.in/apalachicola/nye-party-ft-billy-rigsby-band-ayc/200031186851008"
+      "details": "Party starts at 4 PM; band plays 9 PM to 12:15 AM."
+    },
+    {
+      "kind": "concert",
+      "band": "Rat Pack Now",
+      "venue": "Historic Port Theatre",
+      "town": "Port St. Joe",
+      "when": "Sat Jan 2 · 8 PM",
+      "start": "2027-01-02T20:00",
+      "end": "2027-01-02T23:00",
+      "address": "314 Reid Ave, Port St. Joe, FL 32456",
+      "source": "https://allevents.in/port-saint-joe/rat-pack-now/200031309704214",
+      "tickets": "https://allevents.in/port-saint-joe/rat-pack-now/200031309704214",
+      "tag": "Sinatra, Martin and Davis tribute",
+      "details": "Doors 7:30 PM. General admission $40, preferred seating $75."
+    },
+    {
+      "kind": "concert",
+      "band": "Dina Kasman",
+      "venue": "Trinity Episcopal Church",
+      "town": "Apalachicola",
+      "when": "Sun Jan 10 · 4 PM",
+      "start": "2027-01-10T16:00",
+      "end": "2027-01-10T18:00",
+      "address": "79 6th St, Apalachicola, FL 32320",
+      "source": "https://allevents.in/apalachicola/dina-kasman/100002005574643748",
+      "tickets": "https://allevents.in/apalachicola/dina-kasman/100002005574643748",
+      "tag": "Classical piano",
+      "details": "General admission $23."
     }
   ]
 }

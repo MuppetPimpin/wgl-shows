@@ -1,77 +1,26 @@
 {
   "_readme": "What's Good Local weekly show feed for Fort Myers Beach & Sanibel. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-16",
+  "updated": "2026-12-23",
   "shows": [
     {
-      "kind": "concert",
-      "band": "Gulf Coast Jazz Collective",
-      "venue": "Music & Arts Community Center (MACC)",
-      "town": "Fort Myers",
-      "when": "Thu Dec 17 · 7 PM",
-      "start": "2026-12-17T19:00",
-      "end": "2026-12-17T22:00",
-      "address": "10091 McGregor Blvd, Fort Myers, FL 33919",
-      "source": "https://gulfcoastsymphony.org/concert/gulf-coast-jazz-collective-christmas-2026/",
-      "tickets": "https://gulfcoastsymphony.org/concert/gulf-coast-jazz-collective-christmas-2026/",
-      "tag": "A Charlie Brown Christmas & Holiday Classics",
-      "details": "Listed as almost sold out."
+      "kind": "free",
+      "band": "Briz and Lady",
+      "venue": "Margaritaville Beach Resort (License to Chill)",
+      "town": "Fort Myers Beach",
+      "when": "Thu Dec 24 · 5 PM",
+      "start": "2026-12-24T17:00",
+      "end": "2026-12-24T20:00",
+      "address": "251 Crescent St, Fort Myers Beach, FL 33931",
+      "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule"
     },
     {
       "kind": "free",
       "band": "TC and the Troublemakers",
       "venue": "Margaritaville Beach Resort (License to Chill Sunset Terrace)",
       "town": "Fort Myers Beach",
-      "when": "Fri Dec 18 · 7 PM",
-      "start": "2026-12-18T19:00",
-      "end": "2026-12-18T22:00",
-      "address": "251 Crescent St, Fort Myers Beach, FL 33931",
-      "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule"
-    },
-    {
-      "kind": "free",
-      "band": "Crossfire Creek",
-      "venue": "Margaritaville Beach Resort",
-      "town": "Fort Myers Beach",
-      "when": "Sat Dec 19 · 7 PM",
-      "start": "2026-12-19T19:00",
-      "end": "2026-12-19T22:00",
-      "address": "251 Crescent St, Fort Myers Beach, FL 33931",
-      "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule"
-    },
-    {
-      "kind": "concert",
-      "band": "Mark Sanders",
-      "venue": "Music & Arts Community Center (MACC)",
-      "town": "Fort Myers",
-      "when": "Sat Dec 19 · 7:30 PM",
-      "start": "2026-12-19T19:30",
-      "end": "2026-12-19T22:30",
-      "address": "10091 McGregor Blvd, Fort Myers, FL 33919",
-      "source": "https://gulfcoastsymphony.org/concert/mark-sanders-the-wonder-of-christmas/",
-      "tickets": "https://my.gulfcoastsymphony.org/2300",
-      "tag": "The Wonder of Christmas"
-    },
-    {
-      "kind": "free",
-      "band": "The Echo",
-      "venue": "Bayside Park",
-      "town": "Fort Myers Beach",
-      "when": "Sun Dec 20 · 4 PM",
-      "start": "2026-12-20T16:00",
-      "end": "2026-12-20T19:00",
-      "address": "4795 Estero Blvd, Fort Myers Beach, FL 33931",
-      "source": "https://www.fortmyersbeach.org/events/bayside-concert-series/",
-      "free": true,
-      "tag": "Bayside Concert Series"
-    },
-    {
-      "kind": "free",
-      "band": "Chris Taggart",
-      "venue": "Margaritaville Beach Resort (License to Chill)",
-      "town": "Fort Myers Beach",
-      "when": "Tue Dec 22 · 5 PM",
-      "start": "2026-12-22T17:00",
-      "end": "2026-12-22T20:00",
+      "when": "Fri Dec 25 · 7 PM",
+      "start": "2026-12-25T19:00",
+      "end": "2026-12-25T22:00",
       "address": "251 Crescent St, Fort Myers Beach, FL 33931",
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule"
     },
@@ -83,8 +32,7 @@
       "when": "Sat Dec 26 · 1 PM",
       "start": "2026-12-26T13:00",
       "end": "2026-12-26T17:00",
-      "address": "1668 I Street, Fort Myers Beach, FL 33931",
-      "source": "https://thebeachbarfmb.com/music/live-music-at-the-beach-bar-with-matt-lee-crew-3/"
+      "source": "https://thebeachbarfmb.com/livemusic/category/live-music/"
     },
     {
       "kind": "free",
@@ -94,10 +42,18 @@
       "when": "Sun Dec 27 · 4 PM",
       "start": "2026-12-27T16:00",
       "end": "2026-12-27T19:00",
-      "address": "4795 Estero Blvd, Fort Myers Beach, FL 33931",
       "source": "https://www.fortmyersbeach.org/events/bayside-concert-series/",
-      "free": true,
-      "tag": "Bayside Concert Series"
+      "tag": "Bayside Park Concert Series"
+    },
+    {
+      "kind": "free",
+      "band": "Laurie Star and Salty Waters",
+      "venue": "The Beach Bar",
+      "town": "Fort Myers Beach",
+      "when": "Tue Dec 29 · 1 PM",
+      "start": "2026-12-29T13:00",
+      "end": "2026-12-29T17:00",
+      "source": "https://thebeachbarfmb.com/livemusic/category/live-music/"
     },
     {
       "kind": "free",
@@ -107,8 +63,7 @@
       "when": "Fri Jan 1 · 1 PM",
       "start": "2027-01-01T13:00",
       "end": "2027-01-01T17:00",
-      "address": "1668 I Street, Fort Myers Beach, FL 33931",
-      "source": "https://thebeachbarfmb.com/music/live-music-at-the-beach-bar-with-the-tommy-z-band/"
+      "source": "https://thebeachbarfmb.com/livemusic/category/live-music/"
     },
     {
       "kind": "free",
@@ -118,8 +73,7 @@
       "when": "Sat Jan 2 · 1 PM",
       "start": "2027-01-02T13:00",
       "end": "2027-01-02T17:00",
-      "address": "1668 I Street, Fort Myers Beach, FL 33931",
-      "source": "https://thebeachbarfmb.com/music/live-music-at-the-beach-bar-with-the-pitbull-blues-band-biscuit-miller/"
+      "source": "https://thebeachbarfmb.com/livemusic/category/live-music/"
     },
     {
       "kind": "free",
@@ -129,6 +83,28 @@
       "when": "Sat Jan 2 · 7 PM",
       "start": "2027-01-02T19:00",
       "end": "2027-01-02T22:00",
+      "address": "251 Crescent St, Fort Myers Beach, FL 33931",
+      "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule"
+    },
+    {
+      "kind": "free",
+      "band": "Dirty Work",
+      "venue": "Bayside Park",
+      "town": "Fort Myers Beach",
+      "when": "Sun Jan 3 · 4 PM",
+      "start": "2027-01-03T16:00",
+      "end": "2027-01-03T19:00",
+      "source": "https://www.fortmyersbeach.org/events/bayside-concert-series/",
+      "tag": "Bayside Park Concert Series"
+    },
+    {
+      "kind": "free",
+      "band": "Monallo",
+      "venue": "Margaritaville Beach Resort (License to Chill Theatre)",
+      "town": "Fort Myers Beach",
+      "when": "Fri Jan 8 · 7 PM",
+      "start": "2027-01-08T19:00",
+      "end": "2027-01-08T22:00",
       "address": "251 Crescent St, Fort Myers Beach, FL 33931",
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule"
     }
