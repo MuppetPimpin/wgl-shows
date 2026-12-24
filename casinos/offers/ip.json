@@ -1,18 +1,36 @@
 {
  "casino": "ip",
  "name": "IP Casino Resort Spa",
- "updated": "",
- "offers": [],
+ "updated": "2026-12-24",
+ "offers": [
+  {"kind": "Free Play", "title": "New Member Exclusive", "detail": "Join Boyd Rewards and Play $300 on Us: up to $300 in Boyd Play reimbursed on tracked losses on your first day in the program, awarded over two redemption periods. Boyd Play is not redeemable for cash. New card sign-ups need a valid email address and must opt in to email.", "who": "New members", "days": "", "start_date": "", "end_date": "", "url": "https://ipbiloxi.boydgaming.com/explore/offers/msr-and-central-new-members", "source": "https://ipbiloxi.boydgaming.com/explore/offers/msr-and-central-new-members", "checked": "2026-12-24"},
+  {"kind": "Promotion", "title": "Birthday Bonus", "detail": "Earn 25 Tier Credits in one day during the month of your birthday and receive a birthday t-shirt or $15 Food Credit. Voucher must be printed the same day the Tier Credits are earned. Not valid on special holiday menus or pricing.", "who": "All members", "days": "Birthday month", "start_date": "", "end_date": "", "url": "https://ipbiloxi.boydgaming.com/explore/offers/birthday-bonus", "source": "https://ipbiloxi.boydgaming.com/explore/offers/birthday-bonus", "checked": "2026-12-24"},
+  {"kind": "Promotion", "title": "Double Promotion Days (Poker Room)", "detail": "Double the chance to win in the IP Poker Room, 11:00 AM to 2:00 AM. Must be 21 or older, a Boyd Rewards member, show a valid government-issued ID (no digital IDs) and be seated in a live Jackpot-eligible game.", "who": "All members", "days": "Mondays through Thursdays", "start_date": "", "end_date": "", "url": "https://ipbiloxi.boydgaming.com/explore/offers/double-promotion-days", "source": "https://ipbiloxi.boydgaming.com/explore/offers/double-promotion-days", "checked": "2026-12-24"},
+  {"kind": "Promotion", "title": "Earn Boyd Points Playing Live Poker", "detail": "All tiers earn 1,000 Boyd Points per hour playing live poker. See the Poker Room or Boyd Rewards for complete rules.", "who": "All members", "days": "", "start_date": "", "end_date": "", "url": "https://ipbiloxi.boydgaming.com/explore/offers/ip-poker-room-points", "source": "https://ipbiloxi.boydgaming.com/explore/offers/ip-poker-room-points", "checked": "2026-12-24"},
+  {"kind": "Hotel", "title": "10% Off for AAA, Seniors, Active/Retired Military & First Responders", "detail": "10% off prevailing room rates. Active Military ID required at check-in for the military discount. Blackout dates may apply.", "who": "AAA members, seniors, active/retired military and first responders", "days": "", "start_date": "", "end_date": "", "url": "https://ipbiloxi.boydgaming.com/explore/offers/military-room-discount", "source": "https://ipbiloxi.boydgaming.com/explore/offers/military-room-discount", "checked": "2026-12-24"},
+  {"kind": "Drawing", "title": "$120,000 Vault's Fortune Sweepstakes", "detail": "Two grand finale cash winners of $25,000 each; preliminary drawings of up to $10,000 per hour in Boyd Play & Cash, hourly 6:00pm to 10:00pm at Insomnia Stage on Saturdays from January 9 to February 27, with the Grand Finale drawing at 10:30pm February 27. One entry per 50 Tier Credits; 5X entries Wednesdays and Thursdays and 10X entries Sundays from Jan 3 to Feb 25; Friday kiosk bonus entries by tier 10:00am to 10:00pm. Entry period 4:00am Jan 1 to 9:30pm Feb 27, 2027. Must be present to win.", "who": "All members", "days": "", "start_date": "2027-01-01", "end_date": "2027-02-27", "url": "https://ipbiloxi.boydgaming.com/explore/offers/ip-120k-vaults-fortune-sweepstakes", "source": "https://ipbiloxi.boydgaming.com/explore/offers/ip-120k-vaults-fortune-sweepstakes", "checked": "2026-12-24"}
+ ],
  "rewards": {
-  "name": "",
-  "join": "",
-  "new_member": "",
-  "how_it_works": "",
-  "tiers": [],
-  "url": "",
-  "source": "",
-  "checked": ""
+  "name": "Boyd Rewards",
+  "join": "Free and open to anyone 21 or older with a valid state or government-issued photo ID.",
+  "new_member": "Play $300 on Us: up to $300 in Boyd Play reimbursed on tracked losses on your first day in the program, awarded over two redemption periods.",
+  "how_it_works": "Members earn Tier Credits towards better rewards by playing. Members who book hotel stays online get a Best Rate discount based on qualified play.",
+  "tiers": ["Ruby", "Sapphire", "Emerald", "Onyx", "Titanium"],
+  "url": "https://rewards.boydgaming.com/register",
+  "source": "https://ipbiloxi.boydgaming.com/explore/offers/msr-and-central-new-members",
+  "checked": "2026-12-24"
  },
- "dining": [],
- "highlights": []
+ "dining": [
+  {"name": "thirty-two", "type": "steakhouse", "note": "USDA Prime steak and seafood on the 32nd floor of the Hotel Tower; closed Monday and Tuesday.", "url": "https://ipbiloxi.boydgaming.com/dine/thirty-two-ip", "source": "https://ipbiloxi.boydgaming.com/dine/thirty-two-ip", "checked": "2026-12-24"},
+  {"name": "tien", "type": "Pan-Asian", "note": "Teppanyaki, sushi and shabu shabu; open Friday through Tuesday, 5:00pm to 10:00pm.", "url": "https://ipbiloxi.boydgaming.com/dine/tien", "source": "https://ipbiloxi.boydgaming.com/dine/tien", "checked": "2026-12-24"},
+  {"name": "Bayview Café", "type": "cafe", "note": "In the Main Lobby; open from 7:00am daily.", "url": "https://ipbiloxi.boydgaming.com/dine/bayview-cafe", "source": "https://ipbiloxi.boydgaming.com/dine/bayview-cafe", "checked": "2026-12-24"},
+  {"name": "The IP Sportsbar", "type": "sports bar", "note": "Casual American; bar open until 1am Friday and Saturday.", "url": "https://ipbiloxi.boydgaming.com/dine/the-ip-sportsbar", "source": "https://ipbiloxi.boydgaming.com/dine/the-ip-sportsbar", "checked": "2026-12-24"},
+  {"name": "Quench", "type": "poolside", "note": "Open seasonally, 10:00am to 6:00pm; hotel guests only.", "url": "https://ipbiloxi.boydgaming.com/dine/quench", "source": "https://ipbiloxi.boydgaming.com/dine/quench", "checked": "2026-12-24"}
+ ],
+ "highlights": [
+  {"fact": "32-story hotel tower on the Back Bay of Biloxi with more than 1,000 rooms and suites; AAA Four Diamond award winner.", "source": "https://ipbiloxi.boydgaming.com/stay", "checked": "2026-12-24"},
+  {"fact": "70,000-square-foot casino with more than 1,100 slots, 45 table games and a 10-table non-smoking poker room.", "source": "https://ipbiloxi.boydgaming.com/play", "checked": "2026-12-24"},
+  {"fact": "Senses Spa & Salon is open daily 9:00am to 6:00pm; day passes are $75 per person for guests over 18.", "source": "https://ipbiloxi.boydgaming.com/spa", "checked": "2026-12-24"},
+  {"fact": "Seasonal resort pool with a beach-type entrance and private cabanas; resort fee is $20.33 per night, tax included.", "source": "https://ipbiloxi.boydgaming.com/stay/resort-amenities", "checked": "2026-12-24"}
+ ]
 }
