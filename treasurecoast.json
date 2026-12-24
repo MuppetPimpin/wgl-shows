@@ -1,57 +1,32 @@
 {
   "_readme": "What's Good Local weekly show feed for the Treasure Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-24",
   "shows": [
     {
       "kind": "free",
-      "band": "Kevin McLoughlin Band",
-      "venue": "Terra Fermata",
-      "town": "Stuart",
-      "when": "Thu Dec 17 · 7 PM",
-      "start": "2026-12-17T19:00",
-      "end": "2026-12-17T22:00",
-      "tag": "Terra Thursday Jam",
-      "details": "No cover. Doors 6 PM. 21+.",
-      "source": "https://terrafermata.com/event/469962/terra-thursday-jam-with-feature-kevin-mcloughlin-band",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Vern Daysel & The Burning Breeze",
-      "with": "The Jack Shealy Band",
-      "venue": "Terra Fermata",
-      "town": "Stuart",
-      "when": "Fri Dec 18 · 7 PM",
-      "start": "2026-12-18T19:00",
-      "end": "2026-12-18T22:00",
-      "details": "$15 advance, $20 at the door. Doors 6 PM. 21+.",
-      "source": "https://terrafermata.com/event/469418/vern-daysel-the-burning-breeze-with-opener-the-jack-shealy-band",
-      "tickets": "https://terrafermata.com/event/469418/vern-daysel-the-burning-breeze-with-opener-the-jack-shealy-band"
-    },
-    {
-      "kind": "free",
-      "band": "Stones Clones",
-      "venue": "Rock'n Riverwalk (Riverwalk Stage)",
-      "town": "Stuart",
-      "when": "Sun Dec 20 · 1 PM",
-      "start": "2026-12-20T13:00",
-      "end": "2026-12-20T16:00",
-      "tag": "Rolling Stones tribute",
-      "address": "49 SW Seminole St, Stuart, FL 34994",
-      "source": "https://www.rocknriverwalk.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt-dzfx3-l5k8w"
-    },
-    {
-      "kind": "free",
       "band": "Sounds of Seattle (grunge tribute)",
-      "with": "Leo Lee Band",
       "venue": "Terra Fermata",
       "town": "Stuart",
       "when": "Sat Dec 26 · 7 PM",
       "start": "2026-12-26T19:00",
       "end": "2026-12-26T22:00",
+      "with": "Leo Lee Band",
       "details": "Tickets $10. Doors 6 PM. 21+.",
-      "source": "https://terrafermata.com/event/468770/sounds-of-seattle-grunge-tribute-leo-lee-band-opening",
-      "tickets": "https://terrafermata.com/event/468770/sounds-of-seattle-grunge-tribute-leo-lee-band-opening"
+      "tickets": "https://www.terrafermata.com/event/468770/sounds-of-seattle-grunge-tribute-leo-lee-band-opening",
+      "source": "https://www.terrafermata.com/event/468770/sounds-of-seattle-grunge-tribute-leo-lee-band-opening"
+    },
+    {
+      "kind": "concert",
+      "band": "Pure Zeppelin",
+      "venue": "Lyric Theatre",
+      "town": "Stuart",
+      "when": "Sat Dec 26 · 7:30 PM",
+      "start": "2026-12-26T19:30",
+      "end": "2026-12-26T22:30",
+      "tag": "Led Zeppelin tribute",
+      "address": "59 SW Flagler Ave, Stuart, FL 34994",
+      "tickets": "https://www.lyrictheatre.com/show/11990-x-radio-fm-presents-pure-zeppelin",
+      "source": "https://www.lyrictheatre.com/show/11990-x-radio-fm-presents-pure-zeppelin"
     },
     {
       "kind": "free",
@@ -67,6 +42,20 @@
     },
     {
       "kind": "free",
+      "band": "StonyFools",
+      "venue": "Terra Fermata",
+      "town": "Stuart",
+      "when": "Thu Dec 31 · 7:30 PM",
+      "start": "2026-12-31T19:30",
+      "end": "2026-12-31T23:45",
+      "with": "Up With It",
+      "tag": "New Year's Eve",
+      "details": "$10 advance plus $2 fee, $20 at the door. Doors 6:30 PM. 21+.",
+      "tickets": "https://www.terrafermata.com/event/470207/stonyfools-up-with-it-new-years-eve",
+      "source": "https://www.terrafermata.com/event/470207/stonyfools-up-with-it-new-years-eve"
+    },
+    {
+      "kind": "free",
       "band": "Donna the Buffalo",
       "venue": "Terra Fermata",
       "town": "Stuart",
@@ -74,8 +63,126 @@
       "start": "2027-01-01T19:00",
       "end": "2027-01-01T22:00",
       "details": "$25 advance, $35 at the door. Doors 6 PM.",
-      "source": "https://terrafermata.com/event/468755/donna-the-buffalo",
-      "tickets": "https://terrafermata.com/event/468755/donna-the-buffalo"
+      "tickets": "https://www.terrafermata.com/event/468755/donna-the-buffalo",
+      "source": "https://www.terrafermata.com/event/468755/donna-the-buffalo"
+    },
+    {
+      "kind": "free",
+      "band": "Hurricane Hawk & the Invaders",
+      "venue": "Rock'n Riverwalk (Riverwalk Stage)",
+      "town": "Stuart",
+      "when": "Sun Jan 3 · 1 PM",
+      "start": "2027-01-03T13:00",
+      "end": "2027-01-03T16:00",
+      "tag": "Blues rock",
+      "source": "https://www.rocknriverwalk.com/event-calendar/2026/12/11/hurricane-hawk-amp-the-invaders"
+    },
+    {
+      "kind": "free",
+      "band": "Spiral Light",
+      "venue": "Terra Fermata",
+      "town": "Stuart",
+      "when": "Sun Jan 3 · 6 PM",
+      "start": "2027-01-03T18:00",
+      "end": "2027-01-03T21:00",
+      "tag": "Grateful Dead night",
+      "details": "$10 advance, $15 at the door. Doors 5 PM.",
+      "tickets": "https://www.terrafermata.com/event/468760/spiral-light-grateful-dead-night",
+      "source": "https://www.terrafermata.com/event/468760/spiral-light-grateful-dead-night"
+    },
+    {
+      "kind": "free",
+      "band": "Pepperland",
+      "venue": "Riverside Theatre (The Loop)",
+      "town": "Vero Beach",
+      "when": "Thu Jan 7 · 5:30 PM",
+      "start": "2027-01-07T17:30",
+      "end": "2027-01-07T20:30",
+      "tag": "Beatles tribute",
+      "address": "3250 Riverside Park Dr, Vero Beach, FL 32963",
+      "source": "https://www.riversidetheatre.com/loop-music-calendar"
+    },
+    {
+      "kind": "free",
+      "band": "Kacy Lolita",
+      "venue": "Riverside Theatre (The Loop)",
+      "town": "Vero Beach",
+      "when": "Fri Jan 8 · 5:30 PM",
+      "start": "2027-01-08T17:30",
+      "end": "2027-01-08T20:30",
+      "address": "3250 Riverside Park Dr, Vero Beach, FL 32963",
+      "source": "https://www.riversidetheatre.com/loop-music-calendar"
+    },
+    {
+      "kind": "free",
+      "band": "St. Johns Wood",
+      "venue": "Riverside Theatre (The Loop)",
+      "town": "Vero Beach",
+      "when": "Sat Jan 9 · 5:30 PM",
+      "start": "2027-01-09T17:30",
+      "end": "2027-01-09T20:30",
+      "tag": "'60s and '70s British Invasion",
+      "address": "3250 Riverside Park Dr, Vero Beach, FL 32963",
+      "source": "https://www.riversidetheatre.com/loop-music-calendar"
+    },
+    {
+      "kind": "concert",
+      "band": "Leo Kottke",
+      "venue": "Lyric Theatre",
+      "town": "Stuart",
+      "when": "Sat Jan 9 · 7 PM",
+      "start": "2027-01-09T19:00",
+      "end": "2027-01-09T22:00",
+      "address": "59 SW Flagler Ave, Stuart, FL 34994",
+      "tickets": "https://www.lyrictheatre.com/show/11860-leo-kottke",
+      "source": "https://www.lyrictheatre.com/show/11860-leo-kottke"
+    },
+    {
+      "kind": "free",
+      "band": "Alita & the Boyz",
+      "venue": "Rock'n Riverwalk (Riverwalk Stage)",
+      "town": "Stuart",
+      "when": "Sun Jan 10 · 1 PM",
+      "start": "2027-01-10T13:00",
+      "end": "2027-01-10T16:00",
+      "source": "https://www.rocknriverwalk.com/event-calendar/2026/12/11/hurricane-hawk-amp-the-invaders-aeelm"
+    },
+    {
+      "kind": "concert",
+      "band": "The Kingston Trio",
+      "venue": "Lyric Theatre",
+      "town": "Stuart",
+      "when": "Mon Jan 11 · 7 PM",
+      "start": "2027-01-11T19:00",
+      "end": "2027-01-11T22:00",
+      "address": "59 SW Flagler Ave, Stuart, FL 34994",
+      "tickets": "https://www.lyrictheatre.com/show/11862-the-kingston-trio",
+      "source": "https://www.lyrictheatre.com/show/11862-the-kingston-trio"
+    },
+    {
+      "kind": "concert",
+      "band": "Ricky Skaggs & Kentucky Thunder",
+      "venue": "Lyric Theatre",
+      "town": "Stuart",
+      "when": "Thu Jan 14 · 4 PM & 7 PM",
+      "start": "2027-01-14T16:00",
+      "end": "2027-01-14T22:00",
+      "details": "Two shows, 4 PM and 7 PM.",
+      "address": "59 SW Flagler Ave, Stuart, FL 34994",
+      "tickets": "https://www.lyrictheatre.com/show/11929-ricky-skaggs-kentucky-thunder",
+      "source": "https://www.lyrictheatre.com/show/11929-ricky-skaggs-kentucky-thunder"
+    },
+    {
+      "kind": "free",
+      "band": "Teletonics",
+      "venue": "Riverside Theatre (The Loop)",
+      "town": "Vero Beach",
+      "when": "Thu Jan 14 · 5:30 PM",
+      "start": "2027-01-14T17:30",
+      "end": "2027-01-14T20:30",
+      "tag": "Blues, country, rock and roll",
+      "address": "3250 Riverside Park Dr, Vero Beach, FL 32963",
+      "source": "https://www.riversidetheatre.com/loop-music-calendar"
     }
   ]
 }

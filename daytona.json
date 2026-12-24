@@ -1,61 +1,19 @@
 {
   "_readme": "What's Good Local weekly show feed for Daytona Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-24",
   "shows": [
     {
       "kind": "free",
-      "band": "5 Time Shag",
-      "venue": "Main Street Station",
-      "town": "Daytona Beach",
-      "when": "Thu Dec 17 · 8 PM",
-      "start": "2026-12-17T20:00",
-      "end": "2026-12-17T23:00",
-      "address": "316 Main St, Daytona Beach, FL 32118",
-      "source": "https://mainstreetlive.com/upcoming-events/"
-    },
-    {
-      "kind": "free",
-      "band": "Harlequin Band",
-      "venue": "Hard Rock Hotel Daytona Beach (Sessions)",
-      "town": "Daytona Beach",
-      "when": "Fri Dec 18 · 8 PM",
-      "start": "2026-12-18T20:00",
-      "end": "2026-12-18T23:00",
-      "address": "918 N Atlantic Ave, Daytona Beach, FL 32118",
-      "source": "https://hotel.hardrock.com/daytona-beach/calendar-of-events.aspx?date=12/18/2026&display=event&eventid=2583101"
-    },
-    {
-      "kind": "free",
-      "band": "Gun Shy",
-      "venue": "Main Street Station",
-      "town": "Daytona Beach",
-      "when": "Sat Dec 19 · 8 PM",
-      "start": "2026-12-19T20:00",
-      "end": "2026-12-20T00:00",
-      "address": "316 Main St, Daytona Beach, FL 32118",
-      "source": "https://mainstreetlive.com/upcoming-events/"
-    },
-    {
-      "kind": "free",
-      "band": "Just Peachy Duo",
-      "venue": "Hard Rock Hotel Daytona Beach (Sessions)",
+      "band": "Just Peachy",
+      "venue": "Hard Rock Hotel Daytona Beach",
       "town": "Daytona Beach",
       "when": "Thu Dec 24 · 7 PM",
       "start": "2026-12-24T19:00",
       "end": "2026-12-24T22:00",
       "address": "918 N Atlantic Ave, Daytona Beach, FL 32118",
-      "source": "https://hotel.hardrock.com/daytona-beach/calendar-of-events.aspx?date=12/24/2026&display=event&eventid=2316476"
-    },
-    {
-      "kind": "free",
-      "band": "Maygen Navarro Trio",
-      "venue": "Hard Rock Hotel Daytona Beach (Sessions)",
-      "town": "Daytona Beach",
-      "when": "Fri Dec 25 · 8 PM",
-      "start": "2026-12-25T20:00",
-      "end": "2026-12-25T23:00",
-      "address": "918 N Atlantic Ave, Daytona Beach, FL 32118",
-      "source": "https://hotel.hardrock.com/daytona-beach/calendar-of-events.aspx?date=12/25/2026&display=event&eventid=2583105"
+      "source": "https://allevents.in/daytona%20beach",
+      "tag": "Christmas Eve",
+      "details": "Acoustic duo."
     },
     {
       "kind": "free",
@@ -69,33 +27,20 @@
       "address": "179 S Beach St, Daytona Beach, FL 32114",
       "source": "https://allevents.in/daytona-beach/santas-riverfront-rager/100002005717773854",
       "tag": "Santa's Riverfront Rager",
-      "details": "Free general admission; RSVP requested.",
+      "details": "Free general admission.",
       "free": true
     },
     {
       "kind": "free",
-      "band": "Naughty Naughty Band",
-      "venue": "Main Street Station",
+      "band": "Esh x Schief Band",
+      "venue": "The Roof",
       "town": "Daytona Beach",
-      "when": "Sat Dec 26 · 8 PM",
-      "start": "2026-12-26T20:00",
-      "end": "2026-12-27T00:00",
-      "address": "316 Main St, Daytona Beach, FL 32118",
-      "source": "https://mainstreetlive.com/upcoming-events/"
-    },
-    {
-      "kind": "free",
-      "band": "Papa Wheelee",
-      "venue": "Main Street Station",
-      "town": "Daytona Beach",
-      "when": "Thu Dec 31 · 4 PM",
-      "start": "2026-12-31T16:00",
-      "end": "2027-01-01T01:00",
-      "address": "316 Main St, Daytona Beach, FL 32118",
-      "source": "https://www.eventbrite.com/e/new-years-eve-neon-party-at-main-street-station-tickets-1988608313999",
-      "tag": "New Year's Eve Neon Party",
-      "details": "Party starts 4 PM; band set time not posted. Free general entry; VIP $100. Midnight ball drop and fireworks. 21+ to drink.",
-      "free": true
+      "when": "Thu Dec 31 · 7 PM",
+      "start": "2026-12-31T19:00",
+      "end": "2026-12-31T21:00",
+      "address": "1200 Main St, Daytona Beach, FL 32118",
+      "source": "https://allevents.in/daytona%20beach",
+      "tag": "New Year's Eve"
     },
     {
       "kind": "concert",
@@ -105,10 +50,36 @@
       "when": "Thu Dec 31 · 7 PM",
       "start": "2026-12-31T19:00",
       "end": "2026-12-31T22:00",
-      "address": "701 Main St, Daytona Beach, FL 32118",
+      "address": "Main St, Daytona Beach, FL",
       "source": "https://allevents.in/daytona-beach/new-years-eve-with-crashrocket-at-the-bank-on-main-street-in-daytona/200031176260823",
       "tag": "New Year's Eve",
       "details": "General admission $25 with champagne toast; VIP $100."
+    },
+    {
+      "kind": "concert",
+      "band": "The Sammy Rose Band",
+      "with": "DJ Devante",
+      "venue": "Daytona Grande Oceanfront Resort",
+      "town": "Daytona Beach",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2027-01-01T01:00",
+      "address": "422 N Atlantic Ave, Daytona Beach, FL 32118",
+      "source": "https://www.daytonabeach.com/event/daytona-grande-new-years-eve-party/54460/",
+      "tag": "New Year's Eve party",
+      "details": "Tickets $206.52 including fees, sold on Eventbrite."
+    },
+    {
+      "kind": "free",
+      "band": "The Wildcard Band",
+      "venue": "Sportsman's Den",
+      "town": "Daytona Beach",
+      "when": "Thu Dec 31 · 10 PM",
+      "start": "2026-12-31T22:00",
+      "end": "2027-01-01T02:55",
+      "address": "1184 N Nova Rd, Daytona Beach, FL",
+      "source": "https://allevents.in/daytona%20beach",
+      "tag": "New Year's Eve"
     }
   ]
 }
