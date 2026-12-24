@@ -1,28 +1,28 @@
 {
   "_readme": "What's Good Local weekly deals feed for Oʻahu. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-10",
+  "updated": "2026-12-24",
   "deals": [
     {
       "category": "Food",
       "name": "100 Sails Restaurant & Bar",
-      "deal": "Happy hour bites nightly 4-6 PM: $10 pinsa flatbreads, $13 chicken wings, $13 seared ahi, $8 garlic fries",
-      "details": "Happy hour is served at the bar top only, nightly 4 to 6 PM, at the Prince Waikiki.",
+      "deal": "Happy hour nightly 4-6 PM at the bar top",
+      "details": "Happy hour is served at the bar top only, nightly 4 to 6 PM, at the Prince Waikiki. The happy hour menu is linked from the restaurant page.",
       "town": "Waikīkī",
       "location": "Waikīkī · Prince Waikiki, 100 Holomoana St",
       "days": "Daily",
       "hours": "4-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.princewaikiki.com/content/uploads/2026/12/100-Sails-Happy-Hour_112126_PI.pdf",
-      "checked": "2026-12-10",
-      "link": "https://www.princewaikiki.com/dine/100-sails/",
+      "source": "https://www.princewaikiki.com/dine/100-sails/",
+      "checked": "2026-12-24",
+      "link": "https://www.princewaikiki.com/content/uploads/2026/12/100-Sails-Happy-Hour_112126_PI.pdf",
       "phone": ""
     },
     {
       "category": "Food",
       "name": "Bali Oceanfront",
       "deal": "$69 three-course prix fixe dinner, 5-6 PM; kids 12 and under eat free with a paying adult",
-      "details": "First Seating Dinner Special at the Hilton Hawaiian Village restaurant for diners seated between 5 and 6 PM. Kids 12 and under eat free with a paying adult.",
+      "details": "First Seating Dinner Special at the Hilton Hawaiian Village restaurant for diners seated between 5 and 6 PM. Kids 12 and under eat free with a paying adult (one kid's meal per adult entrée, dine-in only). Dinner moves to Tuesday through Saturday starting Jan 5, 2027.",
       "town": "Waikīkī",
       "location": "Waikīkī · Hilton Hawaiian Village, Rainbow Tower, 2005 Kalia Rd",
       "days": "Daily",
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://hiltonhawaiianvillage.com/dine/bali-oceanfront/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.heavenly-waikiki.com/happyhour",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 923-1100"
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mahinaandsuns.com/our-menu/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 924-5810"
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mahinaandsuns.com/our-menu/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 924-5810"
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://monkeypodkitchen.com/menus/Waikiki-Menu-Dinner.pdf",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": ""
     },
@@ -102,7 +102,7 @@
       "category": "Food",
       "name": "The Capital Grille Waikīkī",
       "deal": "Early Bird Tomahawk for Two, $189, daily 4-6 PM",
-      "details": "32 oz. tomahawk ribeye with two starters, two accompaniments and a shared dessert. Dining room only, for a limited time while supplies last; excludes beverages, tax, gratuity and holidays.",
+      "details": "32 oz. tomahawk ribeye with two starters, two accompaniments and a shared dessert. Dining room only, for a limited time while supplies last; excludes beverages, tax, gratuity, holidays, special events and parties.",
       "town": "Waikīkī",
       "location": "Waikīkī · Lilia Waikiki, 2380 Kuhio Ave, Space 105",
       "days": "Daily",
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://thecapitalgrillehawaii.com/wp-content/uploads/2026/11/TCGH_October2026_Tomahawk_Dinnerfor2_Menu_8.5x11_NoCropMarks_FINAL.pdf",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "https://thecapitalgrillehawaii.com/",
       "phone": "(808) 762-0020"
     },
@@ -126,9 +126,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://charthousewaikiki.com/menus/happy-hour-waikiki-menu/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "808-941-6669"
+    },
+    {
+      "category": "Drinks",
+      "name": "Kona Brewing Co. Hawaiʻi Kai Pub",
+      "deal": "Brewsday Tuesday: all-day happy hour, $2 off pints plus a special menu",
+      "details": "Weekly special at the Koko Marina pub. Not available on holidays.",
+      "town": "Honolulu",
+      "location": "Hawaiʻi Kai · Koko Marina, 7192 Kalanianaʻole Hwy",
+      "days": "Tue",
+      "hours": "All day",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://konabrewinghawaii.com/locations/hawaii-kai",
+      "checked": "2026-12-24",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Drinks",
@@ -142,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mbcrestaurants.com/kailua/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 518-2739"
     },
@@ -158,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mbcrestaurants.com/waikiki/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 843-2739"
     },
@@ -174,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mbcrestaurants.com/waikiki/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 843-2739"
     },
@@ -190,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://monkeypodkitchen.com/menus/Ko-Olina-Menu-Dinner.pdf",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": ""
     },
@@ -206,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ruthschris.com/happy-hour/hi/waikiki-restaurant/7361",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 440-7910"
     },
@@ -222,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://skywaikiki.com/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "808-900-4240"
     },
@@ -237,8 +253,8 @@
       "hours": "4-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://thecapitalgrillehawaii.com/wp-content/uploads/2026/09/HI_HH_0926-1.pdf",
-      "checked": "2026-12-10",
+      "source": "https://thecapitalgrillehawaii.com/wp-content/uploads/2026/12/HI_HH_1226.pdf",
+      "checked": "2026-12-24",
       "link": "https://thecapitalgrillehawaii.com/",
       "phone": "(808) 762-0020"
     },
@@ -254,46 +270,14 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.tikis.com/news/late-night-happy-hour-in-waikiki-tikis-grill-bar",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "https://www.tikis.com/menus/happyhour",
       "phone": "808-923-8454"
     },
     {
-      "category": "Drinks",
-      "name": "TR Fire Grill",
-      "deal": "$4 Kirin Ichiban draft, $6 Fire Grill mai tai, $5 cabernet, $10 tacos and wings, 3-6 PM",
-      "details": "Happy hour menu also lists $8 margaritas and $13 shrimp cocktail.",
-      "town": "Waikīkī",
-      "location": "Waikīkī · 2330 Kuhio Ave",
-      "days": "",
-      "hours": "3-6 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://trfiregrill.com/fg-menu_happy-hour",
-      "checked": "2026-12-10",
-      "link": "",
-      "phone": "808-744-3300"
-    },
-    {
-      "category": "Adventures",
-      "name": "CLIMB Works Keana Farms",
-      "deal": "25% off zipline gift certificates through Dec 22",
-      "details": "Gift certificates are delivered by email, never expire, and are good for tours starting January 11, 2027.",
-      "town": "Kahuku",
-      "location": "North Shore · Keana Farms",
-      "days": "",
-      "hours": "",
-      "valid_through": "2026-12-22",
-      "featured": false,
-      "source": "https://climbworks.com/oahu",
-      "checked": "2026-12-10",
-      "link": "",
-      "phone": "(808) 200-7906"
-    },
-    {
       "category": "Adventures",
       "name": "Hawaii Nautical",
-      "deal": "Save 25% on West Oʻahu snorkel and sunset sails with promo code SAVE25 (adults from $99.95)",
+      "deal": "Save 25% on West Oʻahu snorkel and sunset sails with promo code SAVE25 (adults $99.95, children $69.95)",
       "details": "The SAVE25 code is listed on the West Oʻahu Heritage Snorkel Sail and Signature Sunset Sail, which depart Waiʻanae Boat Harbor, Dock C.",
       "town": "Waiʻanae",
       "location": "West Oʻahu · Waiʻanae Boat Harbor, Dock C",
@@ -302,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://hawaiinautical.com/oahu/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": ""
     },
@@ -318,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://hawaiisharkencounters.com/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 351-9373"
     },
@@ -334,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kailuabeachadventures.com/promotions",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "808-262-2555"
     },
@@ -350,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kailuabeachadventures.com/promotions",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "808-262-2555"
     },
@@ -366,23 +350,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://koolinaoceanadventures.com/specials/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 396-2068"
     },
     {
       "category": "Adventures",
       "name": "Ko Olina Ocean Adventures",
-      "deal": "Buy two adult tickets, get a third free; book and sail Dec 1-17 with code GIFTADVENTURE",
-      "details": "Holiday offer for tours booked and sailed December 1 to 17, 2026. Reserve by phone or online with the code.",
+      "deal": "10% off any January sail with code WHALEHELLO",
+      "details": "January whale-season offer, subject to availability and booking terms. Whale sightings are not guaranteed.",
       "town": "Ko ʻOlina",
       "location": "Ko ʻOlina · 92-100 Waipahe Pl, Kapolei",
       "days": "",
       "hours": "",
-      "valid_through": "2026-12-17",
+      "valid_through": "2027-01-31",
       "featured": false,
       "source": "https://koolinaoceanadventures.com/specials/",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 396-2068"
     },
@@ -398,10 +382,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://starofhonolulu.com/kamaaina-military-specials",
-      "checked": "2026-12-10",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "808-983-7748"
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "name": "TR Fire Grill",
+      "note": "last-known: happy hour 3-6 PM with $4 Kirin Ichiban draft, $6 Fire Grill mai tai, $5 cabernet, $10 tacos and wings (source https://trfiregrill.com/fg-menu_happy-hour). trfiregrill.com happy hour menu would not load on 2026-12-24; re-confirm."
+    }
+  ]
 }

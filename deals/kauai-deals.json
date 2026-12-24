@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Kauaʻi. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-24",
   "deals": [
     {
       "category": "Food",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.dukeskauai.com/menus/aloha-hour/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 246-9599"
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://jotwo.com/specials",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 212-1627"
     },
@@ -38,7 +38,7 @@
       "category": "Food",
       "name": "Kalapaki Joe's Poipu",
       "deal": "Taco Tuesday: $1 street tacos, 3-6 PM",
-      "details": "Tuesday street tacos are $1 each from 3 to 6 PM, three minimum and six maximum per person, with a two-drink minimum and no takeout.",
+      "details": "Tuesday chicken or steak street tacos are $1 each from 3 to 6 PM, three minimum and six maximum per person, with a two-drink minimum (no alcohol purchase required) and no takeout.",
       "town": "Poʻipū",
       "location": "Poʻipū",
       "days": "Tue",
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kalapakijoes.com/wp-content/uploads/2025/12/KalapakiJoes_Menu.pdf",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 742-6366"
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lavasonpoipubeach.com/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 742-1661"
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kilohanakauai.com/mahiko-lounge-happy-hour-menu",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://oasiskauai.com/?page_id=8584",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 822-9332"
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pacostacoskauai.com/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "808-822-9944"
     },
@@ -126,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.timberskauai.com/eat-drink/hualanis/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": ""
     },
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.koakea.com/experience/event-calendar/kala-kai-happy-hour/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 742-4288"
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kalapakijoes.com/wp-content/uploads/2025/12/KalapakiJoes_Menu.pdf",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 742-6366"
     },
@@ -174,25 +174,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kalypsokauai.com/happy-hour/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 826-9700"
-    },
-    {
-      "category": "Drinks",
-      "name": "Keoki's Paradise",
-      "deal": "Aloha Hour daily, 3-5 PM and 9:30-10:30 PM",
-      "details": "Aloha Hour runs daily from 3 to 5 PM and 9:30 to 10:30 PM with pupu, tropical drink, wine by the glass and draft beer specials.",
-      "town": "Poʻipū",
-      "location": "Poʻipū Shopping Village · 2360 Kiahuna Plantation Dr, Koloa",
-      "days": "Daily",
-      "hours": "3-5 PM, 9:30-10:30 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.keokisparadise.com/event/aloha-hour/all/",
-      "checked": "2026-12-17",
-      "link": "",
-      "phone": ""
     },
     {
       "category": "Drinks",
@@ -206,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lavalavabeachclub.com/kauai/menus",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 241-5282"
     },
@@ -222,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://lavasonpoipubeach.com/drink/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 742-1661"
     },
@@ -238,23 +222,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kilohanakauai.com/mahiko-lounge-happy-hour-menu",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
       "name": "Merriman's Kauai",
-      "deal": "$6 craft beer, $8 well drinks, $10 house wine, $13 mai tai, 4-5 PM",
-      "details": "Happy hour at the bar from 4 to 5 PM, with $3 off Merriman's craft cocktails and bar bites such as $6 truffle fries.",
+      "deal": "Light happy hour at the main bar, 4-5 PM",
+      "details": "Merriman's Kauaʻi lists a light happy hour from 4 to 5 PM at the main bar with a limited menu. Reservations are not accepted for happy hour.",
       "town": "Poʻipū",
       "location": "Kukuiʻula · 2829 Ala Kalanikaumaka #42, Koloa",
       "days": "",
       "hours": "4-5 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.merrimanshawaii.com/poipu/happy-hour/",
-      "checked": "2026-12-17",
+      "source": "https://www.merrimanshawaii.com/faqs/",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 742-8385"
     },
@@ -270,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pacostacoskauai.com/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "808-822-9944"
     },
@@ -286,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.koakea.com/experience/event-calendar/red-salt-pau-hana-happy-hour/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 742-4288"
     },
@@ -302,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.outrigger.com/hawaii/kauai/outrigger-kauai-beach-resort-spa/activities/resort-guide",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": ""
     },
@@ -318,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thenui.com/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 826-6277"
     },
@@ -334,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tikiiniki.com/happy-hour",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 431-4242"
     },
@@ -350,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://bluedolphinkauai.com/tours/south-shore-sunset-tour/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "808-335-5553"
     },
@@ -366,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kauaiseatours.com/airport/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": ""
     },
@@ -382,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kiputours.com/specials/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "808-246-9288"
     },
@@ -398,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://princevilleranch.com/adventures/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(808) 855-0064"
     },
@@ -414,10 +398,32 @@
       "valid_through": "",
       "featured": false,
       "source": "https://safarihelicopters.com/kauai-helicopter-tours/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "(800) 326-3356"
+    },
+    {
+      "category": "Adventures",
+      "name": "Smith's Tropical Paradise",
+      "deal": "$150 adult luau tickets through Dec 31 (regular $170)",
+      "details": "Smith's Family Garden Luau adult tickets are $150 through December 31, 2026, then $170. Juniors 7-13 are $45, children 3-6 are $35 and children under 3 are free.",
+      "town": "Wailua",
+      "location": "Wailua Marina State Park",
+      "days": "",
+      "hours": "",
+      "valid_through": "2026-12-31",
+      "featured": false,
+      "source": "https://www.smithskauai.com/garden-luau/buy-tickets-smiths-kauai-luau/",
+      "checked": "2026-12-24",
+      "link": "",
+      "phone": "808-821-6895"
     }
   ],
-  "pending": []
+  "pending": [
+    {
+      "name": "Keoki's Paradise",
+      "note": "last-known: Aloha Hour daily 3-5 PM and 9:30-10:30 PM (pupu, tropical drink, wine and draft beer specials). The event page still states it but is dated 2018 and shows no upcoming dates; the bar menu page would not load. Confirm on a current Keoki's page.",
+      "source": "https://www.keokisparadise.com/event/aloha-hour/all/"
+    }
+  ]
 }

@@ -1,39 +1,7 @@
 {
   "_readme": "What's Good Local weekly deals feed for Guanacaste, Costa Rica. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-24",
   "deals": [
-    {
-      "category": "Food",
-      "name": "The Wave Bar",
-      "deal": "Taco Thursday: chicken, shrimp or mahi-mahi tacos",
-      "details": "Weekly Thursday taco special; any taco can be upgraded to a cheesy gordita. The page does not list prices.",
-      "town": "Playas del Coco",
-      "location": "Playas del Coco · Centro Comercial Pacifico",
-      "days": "Thu",
-      "hours": "From 12 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.thewavebarcr.com/event-details/taco-thursday-2026-12-31-12-00",
-      "checked": "2026-12-17",
-      "link": "",
-      "phone": "+506 8449 6886"
-    },
-    {
-      "category": "Food",
-      "name": "The Wave Bar",
-      "deal": "Weekend Special: buy 20 wings, get a free pitcher of Imperial",
-      "details": "Available all Saturdays and Sundays. The page does not list hours for the special.",
-      "town": "Playas del Coco",
-      "location": "Playas del Coco · Centro Comercial Pacifico",
-      "days": "Sat-Sun",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.thewavebarcr.com/event-details/weekend-special-sat-sun-5",
-      "checked": "2026-12-17",
-      "link": "",
-      "phone": "+506 8449 6886"
-    },
     {
       "category": "Food",
       "name": "Tortuga Bar",
@@ -46,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tortugabarcr.com/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 4082-3869"
     },
@@ -61,8 +29,8 @@
       "hours": "4-7 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://witchsrocksurfcamp.com/el-vaquero-brewpub/",
-      "checked": "2026-12-17",
+      "source": "https://www.witchsrocksurfcamp.com/eat-drink",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 7250 8754"
     },
@@ -78,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tabutamarindo.com/en",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 2237-1439"
     },
@@ -94,23 +62,39 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thewavebarcr.com/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 8449 6886"
     },
     {
       "category": "Drinks",
+      "name": "Tortuga Bar",
+      "deal": "Daily deal: Caribbean rum premium cocktail ₡4,800",
+      "details": "Listed among the beachfront bar's daily deals; open daily 12 to 11 PM.",
+      "town": "Playas del Coco",
+      "location": "Playas del Coco · On the beach near downtown",
+      "days": "Daily",
+      "hours": "12-11 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://tortugabarcr.com/",
+      "checked": "2026-12-24",
+      "link": "",
+      "phone": "+506 4082-3869"
+    },
+    {
+      "category": "Drinks",
       "name": "Zarpe Lounge",
       "deal": "Happy hour Tue-Fri 4-7 PM and Sat 5-7 PM",
-      "details": "Happy hour hours as posted by the lounge. The page does not list the drink specials or prices.",
+      "details": "Happy hour hours as posted in the lounge's Happy Hours section; closed Sunday and Monday. The page text does not list the drink specials or prices.",
       "town": "Playas del Coco",
       "location": "Playas del Coco · Pueblito Sur #13",
       "days": "Tue-Sat",
       "hours": "Tue-Fri 4-7 PM; Sat 5-7 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.zarpelounge.com/",
-      "checked": "2026-12-17",
+      "source": "https://www.zarpelounge.com/menu",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 6022-7287"
     },
@@ -125,8 +109,8 @@
       "hours": "11 AM-7 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://zilounge.com/",
-      "checked": "2026-12-17",
+      "source": "https://zilounge.com/weekly-flyers",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 8888 3939"
     },
@@ -142,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://zilounge.com/weekly-flyers",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 8888 3939"
     },
@@ -158,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://atvtamarindo.com/sunset-cruise/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 8514 4707"
     },
@@ -174,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://atvtamarindo.com/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 8514 4707"
     },
@@ -190,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://atvtamarindo.com/zipline-tours/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 8514 4707"
     },
@@ -206,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://coyotesportfishing.com/trips",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 8363-3509"
     },
@@ -222,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://coyotesportfishing.com/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 8363-3509"
     },
@@ -230,15 +214,15 @@
       "category": "Adventures",
       "name": "Iguana Surf",
       "deal": "50% off board rentals with any booked surf lesson",
-      "details": "Guests who book a lesson get half off board rentals for the rest of their stay. Group lessons are $60 per person plus tax.",
+      "details": "Guests who take a lesson with Iguana Surf get 50% off all surfboard rentals for the rest of their vacation.",
       "town": "Tamarindo",
       "location": "Tamarindo · On the beach below Iguana Surf Boutique Hotel",
       "days": "Daily",
       "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://iguanasurf.net/tamarindo-surf-lessons/",
-      "checked": "2026-12-17",
+      "source": "https://iguanasurf.net/tamarindo-surfboard-rentals/",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 8800-7873"
     },
@@ -254,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pacificcoastdivecenter.com/tour/snorkel-tour/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 2654 6175"
     },
@@ -262,7 +246,7 @@
       "category": "Adventures",
       "name": "Tamarindo Surf & Tours",
       "deal": "Surf lesson packs: 3 lessons $210, 4 lessons $260, 5 lessons $300 (plus tax)",
-      "details": "Multi-lesson packages priced below the $80 private lesson rate, plus tax; board, leash and rash guard included, and the 5-lesson pack adds a photo session on the final lesson.",
+      "details": "Multi-lesson packages ($70, $65 and $60 per lesson) compared with the $90 private lesson rate, plus tax; board, leash and rash guard included, and the 5-lesson pack adds professional photos on the final lesson.",
       "town": "Tamarindo",
       "location": "Tamarindo · Tamarindo Main Beach",
       "days": "",
@@ -270,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tamarindosurfandtours.com/surf-school-lessons/",
-      "checked": "2026-12-17",
+      "checked": "2026-12-24",
       "link": "",
       "phone": "+506 7270-4791"
     }
@@ -278,7 +262,15 @@
   "pending": [
     {
       "name": "The Wave Bar",
-      "note": "last-known: Tower Tuesday, 20% off beer towers (homepage https://www.thewavebarcr.com/). On 2026-12-17 the bar's own event list showed the same 20% off beer towers as 'Tower Thursday' (dated Dec 17 listing), so the day conflicts. Confirm the current day before relisting."
+      "note": "last-known: 20% off beer towers. On 2026-12-24 the bar's homepage (https://www.thewavebarcr.com/) lists it as 'Tower Tuesday', but the event list (stored Dec 17) showed 'Tower Thursday' on Dec 17. Day still conflicts; confirm before relisting."
+    },
+    {
+      "name": "The Wave Bar",
+      "note": "last-known: Taco Thursday (chicken, shrimp or mahi-mahi tacos, from 12 PM). On 2026-12-24 the dated event page could not be loaded and the bar's homepage and event list no longer show Taco Thursday. Confirm before relisting. Previous source: https://www.thewavebarcr.com/event-details/taco-thursday-2026-12-31-12-00"
+    },
+    {
+      "name": "The Wave Bar",
+      "note": "last-known: Weekend Special, buy 20 wings get a free pitcher of Imperial, Sat-Sun. On 2026-12-24 the source event page could not be loaded; the homepage names a Sat-Sun 'Weekend Special' without details, and the event list (stored Dec 17) showed the wing deal for Sat Dec 19. Confirm on a current page before relisting. Previous source: https://www.thewavebarcr.com/event-details/weekend-special-sat-sun-5"
     }
   ]
 }
