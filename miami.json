@@ -1,112 +1,20 @@
 {
   "_readme": "What's Good Local weekly show feed for Miami & Miami Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-17",
+  "updated": "2026-12-24",
   "shows": [
     {
       "kind": "free",
-      "band": "Rubixx",
-      "venue": "InterContinental Miami, Picante Terrace",
-      "town": "Miami",
-      "when": "Thu Dec 17 · 7 PM",
-      "start": "2026-12-17T19:00",
-      "end": "2026-12-17T21:00",
-      "address": "100 Chopin Plaza, Miami, FL 33131",
-      "source": "https://www.miamiandbeaches.com/event/icon-live-rock-the-holidays-with-rubixx/43267",
+      "band": "Donald Chan",
+      "venue": "The Betsy Hotel, The Piano Bar",
+      "town": "Miami Beach",
+      "when": "Thu Dec 24 · 6 PM",
+      "start": "2026-12-24T18:00",
+      "end": "2026-12-24T23:00",
+      "address": "1440 Ocean Drive, Miami Beach, FL 33139",
+      "source": "https://www.miamiandbeaches.com/event/jazz-at-the-betsy-donald-chan/44548",
       "free": true,
-      "tag": "Icon Live: Rock the Holidays",
-      "details": "Free with advance RSVP. '80s new wave, pop and holiday songs."
-    },
-    {
-      "kind": "free",
-      "band": "Mr. Pauer & Friends",
-      "venue": "Miami Beach Bandshell",
-      "town": "Miami Beach",
-      "when": "Thu Dec 17 · 8 PM",
-      "start": "2026-12-17T20:00",
-      "end": "2026-12-17T23:00",
-      "address": "7275 Collins Ave, Miami Beach, FL 33141",
-      "source": "https://www.miamiandbeaches.com/event/north-beach-social-mr-pauer-and-friends/41882",
-      "free": true,
-      "tag": "North Beach Social",
-      "details": "Doors 7 PM. Free with RSVP."
-    },
-    {
-      "kind": "free",
-      "band": "The French Horn Collective",
-      "venue": "Euclid Folly, Lincoln Road",
-      "town": "Miami Beach",
-      "when": "Sat Dec 19 · 7 PM",
-      "start": "2026-12-19T19:00",
-      "end": "2026-12-19T21:00",
-      "address": "660 Lincoln Road, Miami Beach, FL 33139",
-      "source": "https://www.miamiandbeaches.com/event/the-french-horn-collective-live-on-lincoln-road/44298",
-      "free": true
-    },
-    {
-      "kind": "concert",
-      "band": "Matisyahu",
-      "venue": "Miami Beach Bandshell",
-      "town": "Miami Beach",
-      "when": "Sat Dec 19 · 7:30 PM",
-      "start": "2026-12-19T19:30",
-      "end": "2026-12-19T22:30",
-      "address": "7275 Collins Ave, Miami Beach, FL 33141",
-      "source": "https://www.miamiandbeaches.com/event/matisyahu/43284",
-      "tag": "Festival of Light tour",
-      "details": "Tickets from $61.12."
-    },
-    {
-      "kind": "free",
-      "band": "New World Symphony: Sounds of the Season (WALLCAST)",
-      "venue": "SoundScape Park",
-      "town": "Miami Beach",
-      "when": "Sat Dec 19 · 7:30 PM",
-      "start": "2026-12-19T19:30",
-      "end": "2026-12-19T22:30",
-      "address": "400 17th St, Miami Beach, FL 33139",
-      "source": "https://www.miamiandbeaches.com/event/wallcast-concert-sounds-of-the-season/41847",
-      "free": true,
-      "details": "Free outdoor projection of the live concert at the New World Center. No ticket required."
-    },
-    {
-      "kind": "free",
-      "band": "New World Symphony Fellows",
-      "venue": "Euclid Folly, Lincoln Road",
-      "town": "Miami Beach",
-      "when": "Sun Dec 20 · 6 PM",
-      "start": "2026-12-20T18:00",
-      "end": "2026-12-20T20:00",
-      "address": "660 Lincoln Road, Miami Beach, FL 33139",
-      "source": "https://www.miamiandbeaches.com/event/sounds-of-the-season-with-new-world-symphony-fellows/44297",
-      "free": true,
-      "tag": "Sounds of the Season",
-      "details": "Holiday chamber music. No tickets required."
-    },
-    {
-      "kind": "free",
-      "band": "Miami Beach Classical Music Festival Orchestra",
-      "venue": "Lummus Park",
-      "town": "Miami Beach",
-      "when": "Sun Dec 20 · 6 PM",
-      "start": "2026-12-20T18:00",
-      "end": "2026-12-20T21:00",
-      "address": "Ocean Drive between 13th and 14th Streets, Miami Beach, FL 33139",
-      "source": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/",
-      "tag": "Miami Beach Holiday Festival of Lights",
-      "details": "Live orchestra with projection mapping. Performances at 6 PM and 7:30 PM on Dec 19 and Dec 20."
-    },
-    {
-      "kind": "free",
-      "band": "Johnny Dread",
-      "venue": "ZeyZey (Zaku Stage)",
-      "town": "Miami",
-      "when": "Wed Dec 23 · 7 PM",
-      "start": "2026-12-23T19:00",
-      "end": "2026-12-23T22:00",
-      "address": "353 NE 61st St, Miami, FL 33137",
-      "source": "https://www.miamiandbeaches.com/event/johnny-dread/44364",
-      "free": true,
-      "details": "Free with RSVP."
+      "tag": "Jazz at The Betsy",
+      "details": "Solo piano. No cover or minimum."
     },
     {
       "kind": "free",
@@ -120,7 +28,7 @@
       "source": "https://www.miamiandbeaches.com/event/overture-to-overtown-jazz-legacy-series-lenard-rutledge-duo/44283",
       "free": true,
       "tag": "Overture to Overtown Jazz Legacy Series",
-      "details": "No cover or minimum."
+      "details": "Vocalist LeNard Rutledge with pianist Jaui Schneider. No cover or minimum."
     },
     {
       "kind": "free",
@@ -129,10 +37,11 @@
       "town": "Miami Beach",
       "when": "Sun Dec 27 · 5 PM",
       "start": "2026-12-27T17:00",
-      "end": "2026-12-27T20:00",
+      "end": "2026-12-27T19:30",
       "address": "Ocean Drive between 14th Street and 14th Place, Miami Beach, FL 33139",
       "source": "https://www.miamiandbeaches.com/event/rambling-string-band/44074",
       "free": true,
+      "tag": "Ocean Drive Promenade Series",
       "details": "On the lawn along Ocean Drive. Moves indoors to The Betsy Hotel if it rains."
     },
     {
@@ -144,11 +53,25 @@
       "when": "Thu Dec 31 · 8 PM",
       "start": "2026-12-31T20:00",
       "end": "2027-01-01T00:00",
-      "address": "21st Street and the beach, Miami Beach, FL 33140",
-      "source": "https://events.miamibeachfl.gov/event/orchestra-miamis-new-years-eve-celebration",
+      "address": "2100 Collins Ave, Miami Beach, FL 33139",
+      "source": "https://www.miamiandbeaches.com/event/orchestra-miamis-2026-nye-celebration/44243",
       "free": true,
       "tag": "New Year's Eve celebration",
-      "details": "String quartet at 8 PM, full orchestra at 10 PM, fireworks at midnight. On the sand between 21st and 22nd Streets. Upgraded seating available for a fee."
+      "details": "String quartet at 8 PM, full orchestra with AfroBeta at 10 PM, fireworks at midnight. On the sand at 21st Street. Free general admission; paid priority and VIP seating available."
+    },
+    {
+      "kind": "free",
+      "band": "Leslie Cartaya",
+      "venue": "Ball & Chain",
+      "town": "Miami",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2027-01-01T02:00",
+      "address": "1513 SW 8th St, Miami, FL 33135",
+      "source": "https://www.salsavida.com/event/florida/miami/new-years-eve-at-ball-and-chain-2026/",
+      "free": true,
+      "tag": "New Year's Eve party",
+      "details": "Live salsa, with DJ Danis LaClave and DJ Mandy. Free general admission with RSVP; VIP packages available. 21+ after 8 PM."
     },
     {
       "kind": "concert",
@@ -160,8 +83,9 @@
       "end": "2027-01-01T00:30",
       "address": "7275 Collins Ave, Miami Beach, FL 33141",
       "source": "https://miamibeachbandshell.com/event/lettuce/",
+      "tickets": "https://wl.eventim.us/event/lettuce/698649?afflky=MiamiBeachBandshell",
       "tag": "New Year's Eve, night one of two",
-      "details": "Doors 8 PM."
+      "details": "Doors 8 PM. Tickets through Eventim."
     },
     {
       "kind": "free",
@@ -173,7 +97,21 @@
       "end": "2027-01-01T19:30",
       "address": "12th Street and Ocean Drive, Miami Beach, FL 33139",
       "source": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/",
-      "tag": "New Year's Day Celebration"
+      "tag": "New Year's Day Celebration",
+      "details": "Outdoor concert in the City's OnStage! series."
+    },
+    {
+      "kind": "concert",
+      "band": "Lettuce",
+      "venue": "Miami Beach Bandshell",
+      "town": "Miami Beach",
+      "when": "Fri Jan 1 · 8:15 PM",
+      "start": "2027-01-01T20:15",
+      "end": "2027-01-01T23:15",
+      "address": "7275 Collins Ave, Miami Beach, FL 33141",
+      "source": "https://miamibeachbandshell.com/event/lettuce-2",
+      "tag": "Night two of two",
+      "details": "Doors 7 PM. Tickets through Eventim."
     },
     {
       "kind": "concert",
@@ -187,6 +125,30 @@
       "source": "https://www.miamiandbeaches.com/event/live-on-the-plaza-smooth-jazz-syndicate/42819",
       "tag": "Live on the Plaza",
       "details": "Tickets from $29.25."
+    },
+    {
+      "kind": "concert",
+      "band": "The California Honeydrops",
+      "venue": "Miami Beach Bandshell",
+      "town": "Miami Beach",
+      "when": "Fri Jan 8 · 7 PM",
+      "start": "2027-01-08T19:00",
+      "end": "2027-01-08T22:00",
+      "address": "7275 Collins Ave, Miami Beach, FL 33141",
+      "source": "https://miamibeachbandshell.com/event/the-california-honeydrops/",
+      "details": "Doors 6 PM. Tickets through Eventbrite."
+    },
+    {
+      "kind": "concert",
+      "band": "Shakedown Citi",
+      "venue": "Miami Beach Bandshell",
+      "town": "Miami Beach",
+      "when": "Sat Jan 9 · 7 PM",
+      "start": "2027-01-09T19:00",
+      "end": "2027-01-09T22:00",
+      "address": "7275 Collins Ave, Miami Beach, FL 33141",
+      "source": "https://miamibeachbandshell.com/event/shakedown-citi/",
+      "details": "Grateful Dead repertoire. Doors 6 PM. Tickets through Eventim."
     }
   ]
 }
