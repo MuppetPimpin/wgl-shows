@@ -1,18 +1,37 @@
 {
  "casino": "boomtown",
  "name": "Boomtown Casino Biloxi",
- "updated": "",
- "offers": [],
+ "updated": "2026-12-25",
+ "offers": [
+  {"kind": "Tournament", "title": "Sit & Win Slot Tournament", "detail": "Runs Saturday 10 AM to Friday 8 PM; play once per day to beat the Money Man score (100 points earns a round). Top 25 share $2,500 PENN Slot Play at the Friday 8:30 PM drawing. Finale Saturday, December 26: top 50 share $10,000 PENN Slot Play.", "who": "All members", "days": "Daily", "start_date": "", "end_date": "2026-12-26", "url": "https://www.boomtownbiloxi.com/casino/promotions", "source": "https://www.boomtownbiloxi.com/casino/promotions", "checked": "2026-12-25"},
+  {"kind": "Drawing", "title": "Countdown Drawings Finale", "detail": "Finale drawing December 31 at 11 PM for PENN Slot Play. Earn 1 entry per 10 points; entries multiplied by tier (Play 2x up to Owners Club 10x).", "who": "All members", "days": "", "start_date": "2026-11-08", "end_date": "2026-12-31", "url": "https://www.boomtownbiloxi.com/casino/promotions", "source": "https://www.boomtownbiloxi.com/casino/promotions", "checked": "2026-12-25"},
+  {"kind": "Free Play", "title": "$2,000 Instant Reveal Game", "detail": "Tuesdays, 9 AM to midnight. Earn 30 points to play the kiosk game for up to $2,000 PENN Slot Play. Free PENN Play membership required.", "who": "All members", "days": "Tuesdays", "start_date": "", "end_date": "", "url": "https://www.boomtownbiloxi.com/casino/promotions", "source": "https://www.boomtownbiloxi.com/casino/promotions", "checked": "2026-12-25"},
+  {"kind": "Promotion", "title": "Up to 100x PENN Cash Multiplier", "detail": "Mondays, 9 AM to midnight. Play at any PENN Play kiosk for a 2X to 100X PENN Cash multiplier. Excludes holidays.", "who": "All members", "days": "Mondays", "start_date": "", "end_date": "", "url": "https://www.boomtownbiloxi.com/casino/promotions", "source": "https://www.boomtownbiloxi.com/casino/promotions", "checked": "2026-12-25"},
+  {"kind": "Promotion", "title": "PENN Heroes Mondays", "detail": "Mondays, 9 AM to midnight. Earn 30 points to play the PENN Heroes kiosk game.", "who": "PENN Heroes members", "days": "Mondays", "start_date": "", "end_date": "", "url": "https://www.boomtownbiloxi.com/casino/promotions", "source": "https://www.boomtownbiloxi.com/casino/promotions", "checked": "2026-12-25"},
+  {"kind": "Promotion", "title": "Mystery Multiplier", "detail": "Tuesdays, 2 PM to 8 PM. Activate in the PENN Play app to multiply PENN Cash; multiplier limit 5,000. Allow 7 days to update.", "who": "All members", "days": "Tuesdays", "start_date": "", "end_date": "", "url": "https://www.boomtownbiloxi.com/casino/promotions", "source": "https://www.boomtownbiloxi.com/casino/promotions", "checked": "2026-12-25"},
+  {"kind": "Dining", "title": "Buffet Bucks", "detail": "Fridays and Saturdays, 11 AM to 8 PM; earn Monday to Wednesday, redeem Thursday to Sunday. 200 points: 50% off one Biloxi Bay Buffet lunch; 400: one free lunch; 800: two free lunches; 1,250: one free Crab Feast; 2,500: two free Crab Feasts. Limit 2 free Crab Feasts per guest per promotional period.", "who": "All members", "days": "Fridays and Saturdays", "start_date": "", "end_date": "", "url": "https://www.boomtownbiloxi.com/casino/promotions", "source": "https://www.boomtownbiloxi.com/casino/promotions", "checked": "2026-12-25"},
+  {"kind": "Dining", "title": "Sweet Stakes at BAYkery", "detail": "Wednesday to Sunday during BAYkery hours. Tier points convert to BAYkery Bucks, from $5 for 100 points up to $40 for 500 points. Limit 1 prize per day per guest.", "who": "All members", "days": "Wednesdays to Sundays", "start_date": "", "end_date": "", "url": "https://www.boomtownbiloxi.com/casino/promotions", "source": "https://www.boomtownbiloxi.com/casino/promotions", "checked": "2026-12-25"},
+  {"kind": "Dining", "title": "Early Bird BAYkery", "detail": "Sundays and Wednesdays, 6:30 AM to 11 AM. 25 tier points: small PJ's Coffee; 50: breakfast pastry; 75: breakfast pastry and coffee.", "who": "PENN Play members 50+", "days": "Sundays and Wednesdays", "start_date": "", "end_date": "", "url": "https://www.boomtownbiloxi.com/casino/promotions", "source": "https://www.boomtownbiloxi.com/casino/promotions", "checked": "2026-12-25"}
+ ],
  "rewards": {
-  "name": "",
-  "join": "",
-  "new_member": "",
-  "how_it_works": "",
-  "tiers": [],
-  "url": "",
-  "source": "",
-  "checked": ""
+  "name": "PENN Play",
+  "join": "Free; register for a PENN Play account online.",
+  "new_member": "New PENN Play members who also register for the PENN Play app get a $25 dining credit (participating outlets vary by property).",
+  "how_it_works": "Members earn tier points on play, which count toward kiosk games, drawings and dining rewards; PENN Cash can be redeemed on the PENN Marketplace ($1 PENN Cash = $1).",
+  "tiers": ["Play", "Advantage", "Preferred", "Elite", "Owners Club"],
+  "url": "https://www.pennentertainment.com/rewards",
+  "source": "https://www.boomtownbiloxi.com/",
+  "checked": "2026-12-25"
  },
- "dining": [],
- "highlights": []
+ "dining": [
+  {"name": "Biloxi Bay Buffet", "type": "buffet", "note": "All-day Crab Feast (all-you-can-eat snow crab) Saturdays and Sundays from 11 AM, $49.99.", "url": "https://www.boomtownbiloxi.com/dining/biloxi-bay-buffet", "source": "https://www.boomtownbiloxi.com/dining/biloxi-bay-buffet", "checked": "2026-12-25"},
+  {"name": "BT Grill", "type": "grill (burgers, pizza, wings)", "note": "Open daily from 11 AM; until 1 AM Fridays and Saturdays.", "url": "https://www.boomtownbiloxi.com/dining/bt-grill", "source": "https://www.boomtownbiloxi.com/dining/bt-grill", "checked": "2026-12-25"},
+  {"name": "Pho Boy Asian Fusion", "type": "Asian fusion", "note": "Open Friday and Saturday 11 AM to 10 PM, Sunday 11 AM to 8 PM.", "url": "https://www.boomtownbiloxi.com/dining/pho-boy-asian-fusion", "source": "https://www.boomtownbiloxi.com/dining/pho-boy-asian-fusion", "checked": "2026-12-25"},
+  {"name": "BAYkery", "type": "bakery and coffee shop", "note": "Serves PJ's Coffee; open Wednesday to Sunday from 7:30 AM, closed Monday and Tuesday.", "url": "https://www.boomtownbiloxi.com/dining/baykery", "source": "https://www.boomtownbiloxi.com/dining/baykery", "checked": "2026-12-25"}
+ ],
+ "highlights": [
+  {"fact": "Located at 676 Bayview Avenue on Back Bay Biloxi.", "source": "https://www.boomtownbiloxi.com/visit", "checked": "2026-12-25"},
+  {"fact": "RV park across the street with 50 pull-through and back-up spots, all with electrical and water hookups.", "source": "https://www.boomtownbiloxi.com/visit", "checked": "2026-12-25"},
+  {"fact": "Casino has table games, EZ Play, slots and video poker, and a sportsbook.", "source": "https://www.boomtownbiloxi.com/visit", "checked": "2026-12-25"}
+ ]
 }
