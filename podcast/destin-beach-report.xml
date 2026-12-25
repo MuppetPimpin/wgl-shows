@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>Destin Beach Report by What&#x27;s Good Local</title>
+  <link>https://whatsgoodlocal.com/destin-beach-report/</link>
+  <atom:link href="https://cdn.jsdelivr.net/gh/MuppetPimpin/wgl-shows@main/podcast/destin-beach-report.xml" rel="self" type="application/rss+xml"/>
+  <itunes:new-feed-url>https://cdn.jsdelivr.net/gh/MuppetPimpin/wgl-shows@main/podcast/destin-beach-report.xml</itunes:new-feed-url>
+  <language>en-us</language>
+  <copyright>What's Good Local</copyright>
+  <description>The Destin beach report every morning in about a minute from What&#x27;s Good Local: rip current risk, surf height, Gulf water temperature, wind and tides, from National Weather Service data. Voiced by Mariana Costello, WGL-TV&#x27;s AI weather host. Stations and local sites are welcome to carry it with credit: https://whatsgoodlocal.com/destin-beach-report/for-stations/</description>
+  <itunes:summary>The Destin beach report every morning in about a minute from What&#x27;s Good Local: rip current risk, surf height, Gulf water temperature, wind and tides, from National Weather Service data. Voiced by Mariana Costello, WGL-TV&#x27;s AI weather host. Stations and local sites are welcome to carry it with credit: https://whatsgoodlocal.com/destin-beach-report/for-stations/</itunes:summary>
+  <itunes:author>What's Good Local · WGL-TV</itunes:author>
+  <itunes:owner><itunes:name>What's Good Local</itunes:name><itunes:email>beachsafety@whatsgoodlocal.com</itunes:email></itunes:owner>
+  <itunes:image href="https://wgl-img.b-cdn.net/podcast/destin-beach-report-art.jpg"/>
+  <image><url>https://wgl-img.b-cdn.net/podcast/destin-beach-report-art.jpg</url><title>Destin Beach Report by What&#x27;s Good Local</title><link>https://whatsgoodlocal.com/destin-beach-report/</link></image>
+  <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <podcast:locked>yes</podcast:locked>
+  <item>
+    <title>Destin Beach Report · Fri, Dec 25</title>
+    <description>This is your Destin beach report, from What&#x27;s Good Local.
+
+The rip current risk is low today. Rip currents can still form, especially near jetties and piers. Waves are running one to two feet, and the Gulf is in the upper fifties.
+
+On the sand, look for a high near forty-nine, with north winds up to ten miles an hour, and little to no rain. The next low tide at East Pass is ten eleven in the morning. Sunset is at four fifty-one.
+
+Destin has no beach flags posted right now, so check our beach page for current conditions before heading into the water, and follow local beach safety officials.
+
+Beach report by What&#x27;s Good Local: https://whatsgoodlocal.com/destin-beach-report/</description>
+    <itunes:summary>This is your Destin beach report, from What&#x27;s Good Local.
+
+The rip current risk is low today. Rip currents can still form, especially near jetties and piers. Waves are running one to two feet, and the Gulf is in the upper fifties.
+
+On the sand, look for a high near forty-nine, with north winds up to ten miles an hour, and little to no rain. The next low tide at East Pass is ten eleven in the morning. Sunset is at four fifty-one.
+
+Destin has no beach flags posted right now, so check our beach page for current conditions before heading into the water, and follow local beach safety officials.
+
+Beach report by What&#x27;s Good Local: https://whatsgoodlocal.com/destin-beach-report/</itunes:summary>
+    <link>https://whatsgoodlocal.com/destin-beach-report/</link>
+    <guid isPermaLink="false">9e663056-1402-505a-a050-2c4637a5c0cc</guid>
+    <pubDate>Fri, 25 Dec 2026 07:15:00 -0600</pubDate>
+    <enclosure url="https://wgl-img.b-cdn.net/weather/destin-beach-report/destin-beach-report-2026-12-25-0715.mp3" length="1315881" type="audio/mpeg"/>
+    <itunes:duration>41</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Destin Beach Report · Thu, Dec 24</title>
+    <description>This is your Destin beach report, from What&#x27;s Good Local.
+
+The rip current risk is high today. Dangerous rip currents are likely, so stay out of the surf. Waves are running three to five feet, and the Gulf is in the lower sixties. The National Weather Service has a High Surf Advisory out for our coast.
+
+On the sand, look for a high near forty-nine, with northwest winds up to fifteen miles an hour, and a fifty-six percent chance of rain. The next low tide at East Pass is nine twenty-one in the morning. Sunset is at four fifty-one.
+
+Destin has no beach flags posted right now, so check our beach page for current conditions before heading into the water, and follow local beach safety officials.
+
+Beach report by What&#x27;s Good Local: https://whatsgoodlocal.com/destin-beach-report/</description>
+    <itunes:summary>This is your Destin beach report, from What&#x27;s Good Local.
+
+The rip current risk is high today. Dangerous rip currents are likely, so stay out of the surf. Waves are running three to five feet, and the Gulf is in the lower sixties. The National Weather Service has a High Surf Advisory out for our coast.
+
+On the sand, look for a high near forty-nine, with northwest winds up to fifteen miles an hour, and a fifty-six percent chance of rain. The next low tide at East Pass is nine twenty-one in the morning. Sunset is at four fifty-one.
+
+Destin has no beach flags posted right now, so check our beach page for current conditions before heading into the water, and follow local beach safety officials.
+
+Beach report by What&#x27;s Good Local: https://whatsgoodlocal.com/destin-beach-report/</itunes:summary>
+    <link>https://whatsgoodlocal.com/destin-beach-report/</link>
+    <guid isPermaLink="false">eb3e2da3-a16c-5be6-be55-5df8ef19e161</guid>
+    <pubDate>Thu, 24 Dec 2026 07:02:00 -0600</pubDate>
+    <enclosure url="https://wgl-img.b-cdn.net/weather/destin-beach-report/destin-beach-report-2026-12-24-0702.mp3" length="1337615" type="audio/mpeg"/>
+    <itunes:duration>41</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Destin Beach Report · Wed, Dec 23</title>
+    <description>This is your Destin beach report, from What&#x27;s Good Local.
+
+The rip current risk is high today. Dangerous rip currents are likely, so stay out of the surf. Waves are running four to six feet, and the Gulf is in the lower sixties. The National Weather Service has a High Surf Advisory out for our coast.
+
+On the sand, look for a high near seventy-two, with southwest winds up to twenty miles an hour, and a ninety-seven percent chance of rain. The next high tide at East Pass is nine forty-three in the evening.
+
+Destin has no beach flags posted right now, so check our beach page for current conditions before heading into the water, and follow local beach safety officials.
+
+Beach report by What&#x27;s Good Local: https://whatsgoodlocal.com/destin-beach-report/</description>
+    <itunes:summary>This is your Destin beach report, from What&#x27;s Good Local.
+
+The rip current risk is high today. Dangerous rip currents are likely, so stay out of the surf. Waves are running four to six feet, and the Gulf is in the lower sixties. The National Weather Service has a High Surf Advisory out for our coast.
+
+On the sand, look for a high near seventy-two, with southwest winds up to twenty miles an hour, and a ninety-seven percent chance of rain. The next high tide at East Pass is nine forty-three in the evening.
+
+Destin has no beach flags posted right now, so check our beach page for current conditions before heading into the water, and follow local beach safety officials.
+
+Beach report by What&#x27;s Good Local: https://whatsgoodlocal.com/destin-beach-report/</itunes:summary>
+    <link>https://whatsgoodlocal.com/destin-beach-report/</link>
+    <guid isPermaLink="false">20b212d5-afd7-5d2f-a270-9c2ce73351a5</guid>
+    <pubDate>Wed, 23 Dec 2026 17:57:00 -0600</pubDate>
+    <enclosure url="https://wgl-img.b-cdn.net/weather/destin-beach-report/destin-beach-report-2026-12-23-1757.mp3" length="1284952" type="audio/mpeg"/>
+    <itunes:duration>40</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>

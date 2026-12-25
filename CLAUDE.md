@@ -71,6 +71,9 @@ The `casino-bus/` folder is a separate feed (daily casino bus trips, built autom
 Action from the Casino Trips sheet) with its own notes in `casino-bus/CLAUDE.md`. No scheduled task
 touches it.
 
+The `alexa/` and `podcast/` folders are the Alexa, Apple Podcasts and Spotify weather feeds, published automatically by
+`.github/workflows/alexa-feed.yml`. No scheduled task touches them, and their addresses must never change.
+
 ## The one rule: no source, no listing
 
 Every show needs a `source`: an https link to a venue calendar, the band's own show page, an event

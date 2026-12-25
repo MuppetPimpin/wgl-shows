@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>Destin Beach Weather with Mariana Costello</title>
+  <link>https://whatsgoodlocal.com/destin-beach-weather/</link>
+  <atom:link href="https://cdn.jsdelivr.net/gh/MuppetPimpin/wgl-shows@main/podcast/destin-beach-weather.xml" rel="self" type="application/rss+xml"/>
+  <itunes:new-feed-url>https://cdn.jsdelivr.net/gh/MuppetPimpin/wgl-shows@main/podcast/destin-beach-weather.xml</itunes:new-feed-url>
+  <language>en-us</language>
+  <copyright>What's Good Local</copyright>
+  <description>The Destin beach forecast every morning in about a minute, read by Mariana Costello, WGL-TV&#x27;s AI weather host: conditions right now, wind, weather alerts, the weekend and the 7-day, from National Weather Service data. A second short episode follows with the beach report: rip current risk, surf, water temperature and tides. Full hourly forecast at https://whatsgoodlocal.com/destin-beach-weather/</description>
+  <itunes:summary>The Destin beach forecast every morning in about a minute, read by Mariana Costello, WGL-TV&#x27;s AI weather host: conditions right now, wind, weather alerts, the weekend and the 7-day, from National Weather Service data. A second short episode follows with the beach report: rip current risk, surf, water temperature and tides. Full hourly forecast at https://whatsgoodlocal.com/destin-beach-weather/</itunes:summary>
+  <itunes:author>What's Good Local · WGL-TV</itunes:author>
+  <itunes:owner><itunes:name>What's Good Local</itunes:name><itunes:email>beachsafety@whatsgoodlocal.com</itunes:email></itunes:owner>
+  <itunes:image href="https://wgl-img.b-cdn.net/podcast/destin-beach-weather-art.jpg"/>
+  <image><url>https://wgl-img.b-cdn.net/podcast/destin-beach-weather-art.jpg</url><title>Destin Beach Weather with Mariana Costello</title><link>https://whatsgoodlocal.com/destin-beach-weather/</link></image>
+  <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
+  <itunes:explicit>false</itunes:explicit>
+  <itunes:type>episodic</itunes:type>
+  <podcast:locked>yes</podcast:locked>
+  <item>
+    <title>Destin Beach Report · Fri, Dec 25</title>
+    <description>This is your Destin beach report, from What&#x27;s Good Local.
+
+The rip current risk is low today. Rip currents can still form, especially near jetties and piers. Waves are running one to two feet, and the Gulf is in the upper fifties.
+
+On the sand, look for a high near forty-nine, with north winds up to ten miles an hour, and little to no rain. The next low tide at East Pass is ten eleven in the morning. Sunset is at four fifty-one.
+
+Destin has no beach flags posted right now, so check our beach page for current conditions before heading into the water, and follow local beach safety officials.</description>
+    <itunes:summary>This is your Destin beach report, from What&#x27;s Good Local.
+
+The rip current risk is low today. Rip currents can still form, especially near jetties and piers. Waves are running one to two feet, and the Gulf is in the upper fifties.
+
+On the sand, look for a high near forty-nine, with north winds up to ten miles an hour, and little to no rain. The next low tide at East Pass is ten eleven in the morning. Sunset is at four fifty-one.
+
+Destin has no beach flags posted right now, so check our beach page for current conditions before heading into the water, and follow local beach safety officials.</itunes:summary>
+    <link>https://whatsgoodlocal.com/destin-beach-weather/</link>
+    <guid isPermaLink="false">9e663056-1402-505a-a050-2c4637a5c0cc</guid>
+    <pubDate>Fri, 25 Dec 2026 07:15:00 -0600</pubDate>
+    <enclosure url="https://wgl-img.b-cdn.net/weather/destin-beach-report/destin-beach-report-2026-12-25-0715.mp3" length="1315881" type="audio/mpeg"/>
+    <itunes:duration>41</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Destin Beach Weather · Fri, Dec 25</title>
+    <description>Right now in Destin, it&#x27;s thirty-seven degrees with clear. Expect north winds ten miles an hour.
+
+Looking ahead to the weekend. Saturday, sunny, with a high near fifty-six and a twenty-four percent chance of rain. Sunday, a chance of rain showers then sunny, with a high near sixty-three and a fifty percent chance of rain.
+
+Here is your seven day forecast. After today, the warmest day is Sunday, with a high near sixty-three, and it&#x27;s also the best chance of rain, at fifty percent. Nights drop into the forties.</description>
+    <itunes:summary>Right now in Destin, it&#x27;s thirty-seven degrees with clear. Expect north winds ten miles an hour.
+
+Looking ahead to the weekend. Saturday, sunny, with a high near fifty-six and a twenty-four percent chance of rain. Sunday, a chance of rain showers then sunny, with a high near sixty-three and a fifty percent chance of rain.
+
+Here is your seven day forecast. After today, the warmest day is Sunday, with a high near sixty-three, and it&#x27;s also the best chance of rain, at fifty percent. Nights drop into the forties.</itunes:summary>
+    <link>https://whatsgoodlocal.com/destin-beach-weather/</link>
+    <guid isPermaLink="false">3bd95125-aedd-51ef-b2d0-2aac8fd0f96b</guid>
+    <pubDate>Fri, 25 Dec 2026 06:02:00 -0600</pubDate>
+    <enclosure url="https://wgl-img.b-cdn.net/weather/destin-beach-weather/destin-beach-weather-2026-12-25-0602.mp3" length="1232289" type="audio/mpeg"/>
+    <itunes:duration>38</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Destin Beach Report · Thu, Dec 24</title>
+    <description>This is your Destin beach report, from What&#x27;s Good Local.
+
+The rip current risk is high today. Dangerous rip currents are likely, so stay out of the surf. Waves are running three to five feet, and the Gulf is in the lower sixties. The National Weather Service has a High Surf Advisory out for our coast.
+
+On the sand, look for a high near forty-nine, with northwest winds up to fifteen miles an hour, and a fifty-six percent chance of rain. The next low tide at East Pass is nine twenty-one in the morning. Sunset is at four fifty-one.
+
+Destin has no beach flags posted right now, so check our beach page for current conditions before heading into the water, and follow local beach safety officials.</description>
+    <itunes:summary>This is your Destin beach report, from What&#x27;s Good Local.
+
+The rip current risk is high today. Dangerous rip currents are likely, so stay out of the surf. Waves are running three to five feet, and the Gulf is in the lower sixties. The National Weather Service has a High Surf Advisory out for our coast.
+
+On the sand, look for a high near forty-nine, with northwest winds up to fifteen miles an hour, and a fifty-six percent chance of rain. The next low tide at East Pass is nine twenty-one in the morning. Sunset is at four fifty-one.
+
+Destin has no beach flags posted right now, so check our beach page for current conditions before heading into the water, and follow local beach safety officials.</itunes:summary>
+    <link>https://whatsgoodlocal.com/destin-beach-weather/</link>
+    <guid isPermaLink="false">eb3e2da3-a16c-5be6-be55-5df8ef19e161</guid>
+    <pubDate>Thu, 24 Dec 2026 07:02:00 -0600</pubDate>
+    <enclosure url="https://wgl-img.b-cdn.net/weather/destin-beach-report/destin-beach-report-2026-12-24-0702.mp3" length="1337615" type="audio/mpeg"/>
+    <itunes:duration>41</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Destin Beach Weather · Thu, Dec 24</title>
+    <description>Right now in Destin, it&#x27;s fifty-three degrees with cloudy. Expect northwest winds fifteen miles an hour. There&#x27;s a fifty-six percent chance of rain today. The National Weather Service has a High Surf Advisory and a Rip Current Statement out for the coast. Check our beach page for current conditions before heading into the water.
+
+Looking ahead to the weekend. Saturday, sunny, with a high near fifty-five and a nineteen percent chance of rain. Sunday, rain showers likely, with a high near sixty-two and a fifty-nine percent chance of rain.
+
+Here is your seven day forecast. After today, the warmest day is Sunday, with a high near sixty-two, and it&#x27;s also the best chance of rain, at fifty-nine percent. Nights drop into the forties.</description>
+    <itunes:summary>Right now in Destin, it&#x27;s fifty-three degrees with cloudy. Expect northwest winds fifteen miles an hour. There&#x27;s a fifty-six percent chance of rain today. The National Weather Service has a High Surf Advisory and a Rip Current Statement out for the coast. Check our beach page for current conditions before heading into the water.
+
+Looking ahead to the weekend. Saturday, sunny, with a high near fifty-five and a nineteen percent chance of rain. Sunday, rain showers likely, with a high near sixty-two and a fifty-nine percent chance of rain.
+
+Here is your seven day forecast. After today, the warmest day is Sunday, with a high near sixty-two, and it&#x27;s also the best chance of rain, at fifty-nine percent. Nights drop into the forties.</itunes:summary>
+    <link>https://whatsgoodlocal.com/destin-beach-weather/</link>
+    <guid isPermaLink="false">c9a228d2-c84e-5b2e-86d7-8986b98af76a</guid>
+    <pubDate>Thu, 24 Dec 2026 06:01:00 -0600</pubDate>
+    <enclosure url="https://wgl-img.b-cdn.net/weather/destin-beach-weather/destin-beach-weather-2026-12-24-0601.mp3" length="1667803" type="audio/mpeg"/>
+    <itunes:duration>52</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Destin Beach Report · Wed, Dec 23</title>
+    <description>This is your Destin beach report, from What&#x27;s Good Local.
+
+The rip current risk is high today. Dangerous rip currents are likely, so stay out of the surf. Waves are running four to six feet, and the Gulf is in the lower sixties. The National Weather Service has a High Surf Advisory out for our coast.
+
+On the sand, look for a high near seventy-two, with southwest winds up to twenty miles an hour, and a ninety-seven percent chance of rain. The next high tide at East Pass is nine forty-three in the evening.
+
+Destin has no beach flags posted right now, so check our beach page for current conditions before heading into the water, and follow local beach safety officials.</description>
+    <itunes:summary>This is your Destin beach report, from What&#x27;s Good Local.
+
+The rip current risk is high today. Dangerous rip currents are likely, so stay out of the surf. Waves are running four to six feet, and the Gulf is in the lower sixties. The National Weather Service has a High Surf Advisory out for our coast.
+
+On the sand, look for a high near seventy-two, with southwest winds up to twenty miles an hour, and a ninety-seven percent chance of rain. The next high tide at East Pass is nine forty-three in the evening.
+
+Destin has no beach flags posted right now, so check our beach page for current conditions before heading into the water, and follow local beach safety officials.</itunes:summary>
+    <link>https://whatsgoodlocal.com/destin-beach-weather/</link>
+    <guid isPermaLink="false">20b212d5-afd7-5d2f-a270-9c2ce73351a5</guid>
+    <pubDate>Wed, 23 Dec 2026 17:57:00 -0600</pubDate>
+    <enclosure url="https://wgl-img.b-cdn.net/weather/destin-beach-report/destin-beach-report-2026-12-23-1757.mp3" length="1284952" type="audio/mpeg"/>
+    <itunes:duration>40</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Destin Beach Weather · Wed, Dec 23</title>
+    <description>Right now in Destin, it&#x27;s seventy degrees with showers and thunderstorms. Expect southwest winds twenty miles an hour. There&#x27;s a ninety-seven percent chance of thunderstorms today. The National Weather Service has a Flood Watch, a High Surf Advisory and a Rip Current Statement out for the coast. Check our beach page for current conditions before heading into the water.
+
+Looking ahead to the weekend. Saturday, sunny, with a high near fifty-five and a twenty-one percent chance of rain. Sunday, rain showers likely, with a high near sixty-one and a fifty-eight percent chance of rain.
+
+Here is your seven day forecast. After today, the warmest day is Sunday, with a high near sixty-one, and it&#x27;s also the best chance of rain, at fifty-eight percent. Nights drop into the thirties.</description>
+    <itunes:summary>Right now in Destin, it&#x27;s seventy degrees with showers and thunderstorms. Expect southwest winds twenty miles an hour. There&#x27;s a ninety-seven percent chance of thunderstorms today. The National Weather Service has a Flood Watch, a High Surf Advisory and a Rip Current Statement out for the coast. Check our beach page for current conditions before heading into the water.
+
+Looking ahead to the weekend. Saturday, sunny, with a high near fifty-five and a twenty-one percent chance of rain. Sunday, rain showers likely, with a high near sixty-one and a fifty-eight percent chance of rain.
+
+Here is your seven day forecast. After today, the warmest day is Sunday, with a high near sixty-one, and it&#x27;s also the best chance of rain, at fifty-eight percent. Nights drop into the thirties.</itunes:summary>
+    <link>https://whatsgoodlocal.com/destin-beach-weather/</link>
+    <guid isPermaLink="false">eaee075d-fde7-5304-b9ea-cddafca0670c</guid>
+    <pubDate>Wed, 23 Dec 2026 17:18:00 -0600</pubDate>
+    <enclosure url="https://wgl-img.b-cdn.net/weather/destin-beach-weather/destin-beach-weather-2026-12-23-1718.mp3" length="1701240" type="audio/mpeg"/>
+    <itunes:duration>53</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
+    <title>Destin Beach Weather · Tue, Dec 22</title>
+    <description>Right now in Destin, it&#x27;s sixty-six degrees with rain and fog. Expect southeast winds fifteen to twenty miles an hour. The National Weather Service has a Flood Advisory, a High Surf Advisory and a Rip Current Statement out for the coast, so check the beach flag before you swim.
+
+Looking ahead to the weekend. Saturday, sunny, with a high near fifty-eight and a fifteen percent chance of rain. Sunday, a slight chance of rain showers, with a high near sixty-one and a twenty percent chance of rain.
+
+Here is your seven day forecast. The warmest day is Wednesday, with a high near seventy-two, and it&#x27;s also the best chance of rain, at one hundred percent. Nights drop into the thirties.</description>
+    <itunes:summary>Right now in Destin, it&#x27;s sixty-six degrees with rain and fog. Expect southeast winds fifteen to twenty miles an hour. The National Weather Service has a Flood Advisory, a High Surf Advisory and a Rip Current Statement out for the coast, so check the beach flag before you swim.
+
+Looking ahead to the weekend. Saturday, sunny, with a high near fifty-eight and a fifteen percent chance of rain. Sunday, a slight chance of rain showers, with a high near sixty-one and a twenty percent chance of rain.
+
+Here is your seven day forecast. The warmest day is Wednesday, with a high near seventy-two, and it&#x27;s also the best chance of rain, at one hundred percent. Nights drop into the thirties.</itunes:summary>
+    <link>https://whatsgoodlocal.com/destin-beach-weather/</link>
+    <guid isPermaLink="false">a24a8f6b-08b6-584a-b76d-ce9b0a477428</guid>
+    <pubDate>Tue, 22 Dec 2026 22:11:00 -0600</pubDate>
+    <enclosure url="https://wgl-img.b-cdn.net/weather/destin-beach-weather/destin-beach-weather-2026-12-22-2211.mp3" length="1795698" type="audio/mpeg"/>
+    <itunes:duration>56</itunes:duration>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+  </item>
+</channel>
+</rss>
