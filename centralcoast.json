@@ -1,59 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Central Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-25",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Up+Adam's Jingle Jam",
-      "venue": "SLO Brew Rock (The Rock SLO)",
-      "town": "San Luis Obispo",
-      "when": "Fri Dec 18 · 7 PM",
-      "start": "2026-12-18T19:00",
-      "end": "2026-12-18T22:00",
-      "address": "855 Aerovista Place, San Luis Obispo, CA 93401",
-      "source": "https://www.my805tix.com/e/jinglejam-27",
-      "with": "Damon Castillo Band, Dan Curcio, Josh Rosenblum, Michael Venia, Kenny Taylor",
-      "details": "Benefit concert with local singer-songwriters. Doors 6:30 PM."
-    },
-    {
-      "kind": "concert",
-      "band": "Who's Bad: The Ultimate Michael Jackson Experience",
-      "venue": "Fremont Theater",
-      "town": "San Luis Obispo",
-      "when": "Fri Dec 18 · 8 PM",
-      "start": "2026-12-18T20:00",
-      "end": "2026-12-18T23:00",
-      "address": "1035 Monterey St, San Luis Obispo, CA 93401",
-      "source": "https://fremontslo.com/events/whos-bad-the-ultimate-michael-jackson-experience/",
-      "details": "Michael Jackson tribute. Doors 7 PM. All ages, general admission."
-    },
-    {
-      "kind": "free",
-      "band": "The Mother Corn Shuckers",
-      "with": "Rose's Pawn Shop",
-      "venue": "The Siren",
-      "town": "Morro Bay",
-      "when": "Sat Dec 19 · 7 PM",
-      "start": "2026-12-19T19:00",
-      "end": "2026-12-19T22:30",
-      "address": "900 Main St, Morro Bay, CA 93442",
-      "source": "https://thesirenmorrobay.com/event/mother-corn-shuckers/",
-      "tickets": "https://www.tixr.com/groups/thesiren/events/merry-shuckin-xmas-w-the-mother-corn-shuckers-rose-s-pawn-shop-211270",
-      "details": "Annual Christmas party. $15–$18. 21+."
-    },
-    {
-      "kind": "concert",
-      "band": "The English Beat",
-      "with": "Mr. Rabbit (DJ set)",
-      "venue": "Fremont Theater",
-      "town": "San Luis Obispo",
-      "when": "Sat Dec 19 · 8 PM",
-      "start": "2026-12-19T20:00",
-      "end": "2026-12-19T23:00",
-      "address": "1035 Monterey St, San Luis Obispo, CA 93401",
-      "source": "https://fremontslo.com/events/the-english-beat/",
-      "details": "Doors 7 PM. All ages."
-    },
     {
       "kind": "free",
       "band": "Noach Tangeras Band",
@@ -64,21 +12,23 @@
       "end": "2026-12-26T17:00",
       "address": "900 Main St, Morro Bay, CA 93442",
       "source": "https://thesirenmorrobay.com/event/bill-worrell-w-cody-blackbird-band/",
-      "details": "Afternoon show. 21+.",
+      "tag": "Afternoon show",
+      "details": "Free show. Seating first come, first served. 21+.",
       "free": true
     },
     {
       "kind": "concert",
-      "band": "The Molly Ringwald Project",
-      "venue": "The Siren",
-      "town": "Morro Bay",
-      "when": "Thu Dec 31 · 7:30 PM",
-      "start": "2026-12-31T19:30",
-      "end": "2027-01-01T01:00",
-      "address": "900 Main St, Morro Bay, CA 93442",
-      "source": "https://thesirenmorrobay.com/event/molly-ringwald-project-80s-party-band/",
-      "tickets": "https://www.tixr.com/groups/thesiren/events/molly-ringwald-project-s-new-year-s-eve-party-214057",
-      "details": "80s New Year's Eve party. $40–$50. 21+."
+      "band": "The Sweet Spots",
+      "venue": "Libertine Brewing Company",
+      "town": "San Luis Obispo",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2026-12-31T23:00",
+      "address": "1234 Broad St, San Luis Obispo, CA 93401",
+      "source": "https://www.my805tix.com/e/new-years-eve-at-libertine",
+      "tickets": "https://www.my805tix.com/e/new-years-eve-at-libertine",
+      "tag": "New Year's Eve",
+      "details": "$40 includes entry, champagne bar and small bites buffet; $10 cover without. 21+."
     },
     {
       "kind": "concert",
@@ -90,8 +40,9 @@
       "end": "2027-01-01T02:00",
       "address": "855 Aerovista Place, San Luis Obispo, CA 93401",
       "source": "https://www.my805tix.com/e/nye2027",
+      "tickets": "https://www.my805tix.com/e/nye2027",
       "tag": "NYE 2027: Electric Shakedown",
-      "details": "New Year's Eve party. Doors 8 PM. $80–$125, includes 3 drink tickets. 21+."
+      "details": "New Year's Eve party with house music rooms. Doors 8 PM. $80–$125, includes 3 drink tickets. 21+."
     },
     {
       "kind": "free",
@@ -118,6 +69,59 @@
       "address": "855 Aerovista Place, San Luis Obispo, CA 93401",
       "source": "https://www.my805tix.com/e/lemon-twigs",
       "details": "Presented by (((folkYEAH!))). Doors 8 PM. $33 advance, $40 at the door. All ages."
+    },
+    {
+      "kind": "concert",
+      "band": "Brass Mash",
+      "venue": "Rod & Hammer Rock (SLO Brew)",
+      "town": "San Luis Obispo",
+      "when": "Fri Jan 8 · 7 PM",
+      "start": "2027-01-08T19:00",
+      "end": "2027-01-08T22:00",
+      "address": "855 Aerovista Place, San Luis Obispo, CA 93401",
+      "source": "https://www.my805tix.com/e/27ffjan",
+      "tickets": "https://www.my805tix.com/e/27ffjan",
+      "tag": "First Friday",
+      "details": "All-horn band playing rock and pop covers. Reservations from 6 PM. $22, students $12, under 12 free. All ages."
+    },
+    {
+      "kind": "free",
+      "band": "Jamie Pennelly",
+      "venue": "Linnaea's Cafe",
+      "town": "San Luis Obispo",
+      "when": "Sat Jan 9 · 6 PM",
+      "start": "2027-01-09T18:00",
+      "end": "2027-01-09T20:00",
+      "address": "1110 Garden St, San Luis Obispo, CA 93401",
+      "source": "https://www.my805tix.com/e/8years",
+      "tag": "8 Years in SLO",
+      "details": "Original rock, soul and R&B with Nick Chaves and Domingo Aguilar. Garden Stage; $10 donation encouraged."
+    },
+    {
+      "kind": "free",
+      "band": "Legends Classic Rock Band",
+      "venue": "The Siren",
+      "town": "Morro Bay",
+      "when": "Sat Jan 9 · 7:30 PM",
+      "start": "2027-01-09T19:30",
+      "end": "2027-01-09T22:30",
+      "address": "900 Main St, Morro Bay, CA 93442",
+      "source": "https://thesirenmorrobay.com/event/the-legends-rock-n-roll-revue/",
+      "details": "80s rock and classic rock covers. Free show. 21+.",
+      "free": true
+    },
+    {
+      "kind": "concert",
+      "band": "Ana Popović",
+      "venue": "The Siren",
+      "town": "Morro Bay",
+      "when": "Thu Jan 14 · 6:30 PM",
+      "start": "2027-01-14T18:30",
+      "end": "2027-01-14T21:00",
+      "address": "900 Main St, Morro Bay, CA 93442",
+      "source": "https://thesirenmorrobay.com/event/ana-popovic/",
+      "tickets": "https://tickets.goodmedicinepresents.com/e/ana-popovic",
+      "details": "Blues guitarist and singer. Doors 6:30 PM. $32–$35. 21+."
     }
   ]
 }

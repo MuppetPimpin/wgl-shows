@@ -1,125 +1,20 @@
 {
   "_readme": "What's Good Local weekly show feed for Santa Barbara. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-25",
   "shows": [
     {
       "kind": "free",
-      "band": "Beau James Wilding & Food for the Wyrm",
-      "venue": "brewLAB",
-      "town": "Carpinteria",
-      "when": "Fri Dec 18 · 6 PM",
-      "start": "2026-12-18T18:00",
-      "end": "2026-12-18T21:00",
-      "address": "4191 Carpinteria Ave #8, Carpinteria, CA 93013",
-      "source": "https://www.independent.com/events/beau-james-wilding-food-for-the-wyrm-live-at-the-lab",
-      "free": true,
-      "details": "Free."
-    },
-    {
-      "kind": "free",
-      "band": "Jason Campbell & The Drive",
-      "venue": "Carr Winery Barrel Room",
+      "band": "Raven & Goose",
+      "venue": "Carrillo Recreation Center Ballroom",
       "town": "Santa Barbara",
-      "when": "Fri Dec 18 · 7 PM",
-      "start": "2026-12-18T19:00",
-      "end": "2026-12-18T21:00",
-      "address": "414 N Salsipuedes St, Santa Barbara, CA 93103",
-      "source": "https://santabarbaraca.com/events/barrel-room-sessions-jason-campbell-the-drive/",
-      "tag": "Barrel Room Sessions",
-      "details": "Free admission. 21+.",
+      "when": "Fri Dec 25 · 6 PM",
+      "start": "2026-12-25T18:00",
+      "end": "2026-12-25T21:00",
+      "address": "100 E Carrillo St, Santa Barbara, CA 93101",
+      "source": "https://www.independent.com/events/free-annual-christmas-day-contra-dance-with-raven-goose",
+      "tag": "Christmas Day contra dance",
+      "details": "Live band for a contra dance with caller Cheryl Graubart. Beginner lesson 5:45 PM. Free.",
       "free": true
-    },
-    {
-      "kind": "concert",
-      "band": "Bob Reynolds Quartet",
-      "venue": "The Grand On State",
-      "town": "Santa Barbara",
-      "when": "Fri Dec 18 · 7 PM",
-      "start": "2026-12-18T19:00",
-      "end": "2026-12-18T21:30",
-      "address": "1218 State St, Santa Barbara, CA 93101",
-      "source": "https://www.independent.com/events/bob-reynolds-snarky-puppy-quartet",
-      "tickets": "https://www.thegrandonstate.com/events",
-      "details": "With Janek Gwizdala, Ruslan Sirota and Gene Coye. $59–$119."
-    },
-    {
-      "kind": "free",
-      "band": "Jared Nels",
-      "venue": "The House of Beau",
-      "town": "Santa Barbara",
-      "when": "Fri Dec 18 · 8 PM",
-      "start": "2026-12-18T20:00",
-      "end": "2026-12-18T22:00",
-      "address": "1129A State St, Santa Barbara, CA 93101",
-      "source": "https://www.independent.com/events/jared-nels-returns-to-the-house-of-beau",
-      "details": "Free. 21+.",
-      "free": true
-    },
-    {
-      "kind": "concert",
-      "band": "Sinatra Christmas",
-      "venue": "Hilton Santa Barbara Beachfront Resort",
-      "town": "Santa Barbara",
-      "when": "Sat Dec 19 · 7 PM",
-      "start": "2026-12-19T19:00",
-      "end": "2026-12-19T22:00",
-      "address": "633 E Cabrillo Blvd, Santa Barbara, CA 93103",
-      "source": "https://www.independent.com/events/very-merry-sinatra-christmas-tribute",
-      "tickets": "https://feverup.com/m/502259",
-      "details": "Outdoor Frank Sinatra holiday tribute in Plaza del Sol. $40–$70."
-    },
-    {
-      "kind": "free",
-      "band": "Brian Kinsella Band",
-      "venue": "The House of Beau",
-      "town": "Santa Barbara",
-      "when": "Sat Dec 19 · 8 PM",
-      "start": "2026-12-19T20:00",
-      "end": "2026-12-19T22:00",
-      "address": "1129A State St, Santa Barbara, CA 93101",
-      "source": "https://www.independent.com/events/brian-kinsella-band-live-at-the-house-of-beau",
-      "details": "Free. 21+.",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Summercamp, Cory Sipper and Flapping",
-      "venue": "Roy",
-      "town": "Santa Barbara",
-      "when": "Sun Dec 20 · 7 PM",
-      "start": "2026-12-20T19:00",
-      "end": "2026-12-20T22:00",
-      "address": "7 W Carrillo St, Santa Barbara, CA 93101",
-      "source": "https://www.independent.com/events/pop-up-at-roy-summercamp-sean-and-tim-acoustic-cory-sipper-flapping-flapping-and",
-      "details": "Free.",
-      "free": true
-    },
-    {
-      "kind": "concert",
-      "band": "Mendeleyev & Pocket Fox",
-      "venue": "SOhO Restaurant & Music Club",
-      "town": "Santa Barbara",
-      "when": "Tue Dec 22 · 7 PM",
-      "start": "2026-12-22T19:00",
-      "end": "2026-12-22T22:00",
-      "address": "1221 State St, Suite 205, Santa Barbara, CA 93101",
-      "source": "https://tickets.sohosb.com/e/mendeleyev-pocket-fox",
-      "tickets": "https://tickets.sohosb.com/e/mendeleyev-pocket-fox/tickets",
-      "tag": "Holiday show",
-      "details": "Doors 6 PM. All ages."
-    },
-    {
-      "kind": "concert",
-      "band": "An Irish Christmas",
-      "venue": "Lobero Theatre",
-      "town": "Santa Barbara",
-      "when": "Tue Dec 22 · 7:30 PM",
-      "start": "2026-12-22T19:30",
-      "end": "2026-12-22T22:30",
-      "address": "33 E Canon Perdido St, Santa Barbara, CA 93101",
-      "source": "https://www.lobero.org/events/an-irish-christmas-2026/",
-      "tickets": "https://www.lobero.org/events/an-irish-christmas-2026/",
-      "details": "Irish music, dance and storytelling."
     },
     {
       "kind": "concert",
@@ -147,7 +42,21 @@
       "source": "https://tickets.sohosb.com/e/whatever-forever-new-years-eve-soho-music-club-sb",
       "tickets": "https://tickets.sohosb.com/e/whatever-forever-new-years-eve-soho-music-club-sb/tickets",
       "tag": "New Year's Eve Time Warp",
-      "details": "Dinner jazz set 7:45 PM, dance set 9:45 PM. GA doors 9 PM. 21+."
+      "details": "Dinner set 7:45 PM, dance set 9:45 PM. GA doors 9 PM. 21+."
+    },
+    {
+      "kind": "concert",
+      "band": "Matt Fetbrandt",
+      "venue": "The Red Piano",
+      "town": "Santa Barbara",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2026-12-31T23:00",
+      "address": "519 State St, Santa Barbara, CA 93101",
+      "source": "https://theredpiano.com/new-years-eve",
+      "tickets": "https://theredpiano.com/new-years-eve",
+      "tag": "New Year's Eve",
+      "details": "Doors 7 PM. Midnight champagne toast and balloon drop. 21+."
     },
     {
       "kind": "concert",
@@ -159,8 +68,8 @@
       "end": "2026-12-31T22:00",
       "address": "1214 State St, Santa Barbara, CA 93101",
       "source": "https://thesymphony.org/concerts-events/orchestra-concerts/new-years-eve-2027-with-the-symphony/",
-      "tickets": "https://ticketing.granadasb.org/21752",
-      "tag": "New Year's Eve with The Symphony"
+      "tag": "New Year's Eve with The Symphony",
+      "details": "Disco program with guest conductor Sean Mayes. Tickets from $35."
     },
     {
       "kind": "concert",
@@ -172,7 +81,6 @@
       "end": "2027-01-01T00:45",
       "address": "1218 State St, Santa Barbara, CA 93101",
       "source": "https://www.independent.com/events/late-new-years-eve-at-the-grand",
-      "tickets": "https://www.thegrandonstate.com/events",
       "tag": "Late New Year's Eve",
       "details": "$75–$115."
     },
@@ -199,9 +107,59 @@
       "end": "2027-01-07T21:30",
       "address": "1218 State St, Santa Barbara, CA 93101",
       "source": "https://www.independent.com/events/lois-mahalia-at-the-grand-first-thursday",
-      "tickets": "https://www.thegrandonstate.com/events",
       "tag": "First Thursday jazz",
       "details": "$39–$49."
+    },
+    {
+      "kind": "free",
+      "band": "Brittany and the B-Sides",
+      "venue": "Validation Ale",
+      "town": "Santa Barbara",
+      "when": "Fri Jan 8 · 6:30 PM",
+      "start": "2027-01-08T18:30",
+      "end": "2027-01-08T21:30",
+      "address": "102 E Yanonali St, Santa Barbara, CA 93101",
+      "source": "https://www.validationale.com/events",
+      "tag": "Funk Zone"
+    },
+    {
+      "kind": "concert",
+      "band": "Big Bad Voodoo Daddy",
+      "venue": "Lobero Theatre",
+      "town": "Santa Barbara",
+      "when": "Fri Jan 8 · 7:30 PM",
+      "start": "2027-01-08T19:30",
+      "end": "2027-01-08T22:30",
+      "address": "33 E Canon Perdido St, Santa Barbara, CA 93101",
+      "source": "https://www.independent.com/posts/big-bad-voodoo-daddy-brings-swing-back-to-the-lobero",
+      "tickets": "https://www.lobero.org/events/big-bad-voodoo-daddy-2/",
+      "tag": "Lobero LIVE"
+    },
+    {
+      "kind": "concert",
+      "band": "Area 51",
+      "venue": "SOhO Restaurant & Music Club",
+      "town": "Santa Barbara",
+      "when": "Sat Jan 9 · 8:15 PM",
+      "start": "2027-01-09T20:15",
+      "end": "2027-01-09T23:15",
+      "address": "1221 State St, Suite 205, Santa Barbara, CA 93101",
+      "source": "https://tickets.sohosb.com/e/funk-it-up-with-area-56",
+      "tickets": "https://tickets.sohosb.com/e/funk-it-up-with-area-56/tickets",
+      "tag": "Funk It Up",
+      "details": "Doors and dinner 7 PM. 21+."
+    },
+    {
+      "kind": "concert",
+      "band": "Django Cats",
+      "venue": "The Grand On State",
+      "town": "Santa Barbara",
+      "when": "Thu Jan 14 · 7 PM",
+      "start": "2027-01-14T19:00",
+      "end": "2027-01-14T21:30",
+      "address": "1218 State St, Santa Barbara, CA 93101",
+      "source": "https://www.independent.com/events/django-cats-at-the-grand",
+      "details": "Gypsy jazz with Craig Sharmat, Brian Mann and Kim Collins. $37–$45."
     }
   ]
 }
