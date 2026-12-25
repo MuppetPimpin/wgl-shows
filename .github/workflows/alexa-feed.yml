@@ -1,0 +1,43 @@
+name: Alexa weather feed
+# Dec 25, 2026 · Publishes the Alexa Flash Briefing feed at
+#   https://cdn.jsdelivr.net/gh/MuppetPimpin/wgl-shows@main/alexa/destin-beach-weather.json
+# Why here: the web host's visitor check answers about half of automated requests with an HTML page, which Alexa can't read.
+# Source: the daily weather job (wgl-beachsmart-pages, bake-weather-video.yml) saves today's feed to Bunny under a dated name.
+# Three tries a day; a run with nothing new changes nothing.
+on:
+  schedule:
+    - cron: '41 12 * * *'
+    - cron: '41 14 * * *'
+    - cron: '41 17 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: alexa-feed
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - name: Get today's feed
+        run: |
+          D=$(TZ=America/Chicago date +%F)
+          curl -fsS --retry 3 "https://wgl-img.b-cdn.net/weather/destin-beach-weather/alexa-$D.json" -o new.json || { echo "::notice::No feed for $D yet"; exit 0; }
+          python3 - <<'PY'
+          import json
+          a = json.load(open('new.json'))
+          assert len(a) == 1 and a[0]['streamUrl'].startswith('https://'), 'unexpected feed'
+          json.dump(a, open('alexa/destin-beach-weather.json', 'w'), indent=1, ensure_ascii=False)
+          PY
+      - name: Publish and refresh the CDN
+        run: |
+          rm -f new.json
+          git config user.name "WGL Alexa feed"; git config user.email "claude@whatsgoodlocal.com"
+          git add alexa
+          if ! git diff --cached --quiet; then
+            git commit -qm "Alexa weather feed: $(TZ=America/Chicago date '+%b %-d')"
+            ok=; for i in 1 2 3; do git pull -q --rebase origin main && git push -q origin HEAD:main && ok=1 && break; sleep 5; done
+            [ -n "$ok" ] || { echo "::error::Could not push the feed"; exit 1; }
+            sleep 10
+          fi
+          curl -fsS --retry 3 "https://purge.jsdelivr.net/gh/${GITHUB_REPOSITORY}@main/alexa/destin-beach-weather.json" | head -c 300
