@@ -1,6 +1,6 @@
 {
  "_readme": "Ticketmaster events at the casinos WGL covers. Built daily by .github/workflows/casino-tm.yml (casinos/tm_build.py). Do not edit by hand.",
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "days": 180,
  "counts": {
   "hard-rock": 8,
@@ -12,22 +12,6 @@
  },
  "errors": [],
  "events": [
-  {
-   "casino": "beau-rivage",
-   "kind": "Show",
-   "event": "Christmas In The Air",
-   "venue": "Beau Rivage Theatre",
-   "start_date": "2026-12-24",
-   "end_date": "2026-12-24",
-   "time": "7 PM",
-   "start": "2026-12-24T19:00",
-   "genre": "Dance",
-   "price_from": null,
-   "img": "https://s1.ticketm.net/dam/e/75a/00fc8789-5442-43bd-8b65-32c0c31af75a_SOURCE",
-   "tickets": "https://www.ticketmaster.com/christmas-in-the-air-biloxi-mississippi-12-24-2026/event/1B0064C9029DB13A",
-   "source": "https://www.ticketmaster.com/christmas-in-the-air-biloxi-mississippi-12-24-2026/event/1B0064C9029DB13A",
-   "tm_id": "G5viZ_G0eEh7B"
-  },
   {
    "casino": "beau-rivage",
    "kind": "Show",
@@ -699,6 +683,22 @@
    "tickets": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-20-2027/event/1B006588BB4EDE7D",
    "source": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-20-2027/event/1B006588BB4EDE7D",
    "tm_id": "G5viZ_bxDKcyW"
+  },
+  {
+   "casino": "beau-rivage",
+   "kind": "Show",
+   "event": "The Wizard of Oz",
+   "venue": "Beau Rivage Theatre",
+   "start_date": "2027-06-22",
+   "end_date": "2027-06-22",
+   "time": "7 PM",
+   "start": "2027-06-22T19:00",
+   "genre": "Theatre",
+   "price_from": null,
+   "img": "https://s1.ticketm.net/dam/e/4cf/55b9f45f-49e2-4e0b-9979-5e47d829c4cf_SOURCE",
+   "tickets": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-22-2027/event/1B006588BB53DE88",
+   "source": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-22-2027/event/1B006588BB53DE88",
+   "tm_id": "G5viZ_bxDfWBF"
   }
  ]
 }
