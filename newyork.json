@@ -1,89 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for New York City & Long Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "shows": [
-    {
-      "kind": "concert",
-      "band": "Dos Santos",
-      "venue": "Public Records",
-      "town": "Brooklyn",
-      "when": "Sat Dec 19 · 7 PM",
-      "start": "2026-12-19T19:00",
-      "end": "2026-12-19T22:00",
-      "address": "233 Butler St, Brooklyn, NY 11217",
-      "source": "https://publicrecords.nyc/event-location/sound-room/",
-      "details": "Sound Room. Tickets via DICE."
-    },
-    {
-      "kind": "free",
-      "band": "Matt Brady & Friends",
-      "venue": "Freddy's Bar",
-      "town": "Brooklyn",
-      "when": "Sat Dec 19 · 8 PM",
-      "start": "2026-12-19T20:00",
-      "end": "2026-12-19T22:45",
-      "address": "627 5th Ave, Brooklyn, NY 11215",
-      "source": "https://www.freddysbar.com/events/a-very-freddys-christmas-show-with-matt-brady-friends-4th-annual",
-      "tag": "A Very Freddy's Christmas Show"
-    },
-    {
-      "kind": "free",
-      "band": "Erik Deutsch Band",
-      "venue": "Bar LunÀtico",
-      "town": "Brooklyn",
-      "when": "Sat Dec 19 · 9 PM",
-      "start": "2026-12-19T21:00",
-      "end": "2026-12-19T23:30",
-      "address": "486 Halsey St, Brooklyn, NY 11233",
-      "source": "https://www.barlunatico.com/music",
-      "details": "Sets at 9 and 10:15 PM. $10 cash suggested donation."
-    },
-    {
-      "kind": "free",
-      "band": "Pete Malinverni Trio",
-      "with": "Ben Allison, Aaron Seeber",
-      "venue": "Ornithology Jazz Club",
-      "town": "Brooklyn",
-      "when": "Sun Dec 20 · 6:30 PM",
-      "start": "2026-12-20T18:30",
-      "end": "2026-12-20T20:30",
-      "source": "https://ornithologyjazzclub.com/brooklyn-ornithology-jazz-club-events"
-    },
-    {
-      "kind": "free",
-      "band": "Phillip Santos Quartet",
-      "with": "Neta Raanan, Steve Cardenas, Evan Palmer",
-      "venue": "Ornithology Jazz Club",
-      "town": "Brooklyn",
-      "when": "Mon Dec 21 · 6:30 PM",
-      "start": "2026-12-21T18:30",
-      "end": "2026-12-21T20:30",
-      "source": "https://ornithologyjazzclub.com/brooklyn-ornithology-jazz-club-events"
-    },
-    {
-      "kind": "free",
-      "band": "Rabbit Ambush",
-      "venue": "Pete's Candy Store",
-      "town": "Brooklyn",
-      "when": "Tue Dec 22 · 8:30 PM",
-      "start": "2026-12-22T20:30",
-      "end": "2026-12-22T23:30",
-      "address": "709 Lorimer St, Brooklyn, NY 11211",
-      "source": "https://www.petescandystore.com/calendar",
-      "details": "21+. $10 suggested donation."
-    },
-    {
-      "kind": "free",
-      "band": "Fred Thomas",
-      "venue": "Freddy's Bar",
-      "town": "Brooklyn",
-      "when": "Fri Dec 25 · 8 PM",
-      "start": "2026-12-25T20:00",
-      "end": "2026-12-25T22:00",
-      "address": "627 5th Ave, Brooklyn, NY 11215",
-      "source": "https://www.freddysbar.com/events/a-celebration-of-james-browns-legacy-featuring-fred-thomas-a-freddys-christmas-special",
-      "tag": "James Brown tribute"
-    },
     {
       "kind": "free",
       "band": "Penny, Inoculated City & Friends",
@@ -91,9 +9,10 @@
       "town": "Brooklyn",
       "when": "Sat Dec 26 · 8 PM",
       "start": "2026-12-26T20:00",
-      "end": "2026-12-26T23:00",
+      "end": "2026-12-26T23:59",
       "address": "627 5th Ave, Brooklyn, NY 11215",
-      "source": "https://www.freddysbar.com/events"
+      "source": "https://www.freddysbar.com/events",
+      "details": "Punk bill with two guest bands."
     },
     {
       "kind": "free",
@@ -109,6 +28,18 @@
     },
     {
       "kind": "free",
+      "band": "Eagle Colt Combo",
+      "venue": "Freddy's Bar",
+      "town": "Brooklyn",
+      "when": "Sun Dec 27 · 5 PM",
+      "start": "2026-12-27T17:00",
+      "end": "2026-12-27T19:30",
+      "address": "627 5th Ave, Brooklyn, NY 11215",
+      "source": "https://www.freddysbar.com/events",
+      "tag": "Fourth Sunday house jazz band, front room"
+    },
+    {
+      "kind": "free",
       "band": "AMBALEMA",
       "venue": "Pete's Candy Store",
       "town": "Brooklyn",
@@ -121,38 +52,59 @@
     },
     {
       "kind": "free",
-      "band": "UŽUPIS",
+      "band": "Peter Bernstein",
+      "venue": "Ornithology Jazz Club",
+      "town": "Brooklyn",
+      "when": "Tue Dec 29 · 6:30 PM",
+      "start": "2026-12-29T18:30",
+      "end": "2026-12-29T20:30",
+      "source": "https://ornithologyjazzclub.com/brooklyn-ornithology-jazz-club-events",
+      "tag": "Solo guitar"
+    },
+    {
+      "kind": "free",
+      "band": "Earbones",
       "venue": "Bar LunÀtico",
       "town": "Brooklyn",
-      "when": "Tue Dec 29 · 9 PM",
-      "start": "2026-12-29T21:00",
-      "end": "2026-12-29T23:30",
+      "when": "Wed Dec 30 · 9 PM",
+      "start": "2026-12-30T21:00",
+      "end": "2026-12-30T23:30",
       "address": "486 Halsey St, Brooklyn, NY 11233",
       "source": "https://www.barlunatico.com/music",
-      "with": "Kenny Wollesen, Dalius Naujo, William Shore",
-      "details": "$10 cash suggested donation."
+      "details": "Brazilian forró. Sets at 9 and 10:15 PM. $10 cash suggested donation."
+    },
+    {
+      "kind": "free",
+      "band": "Brooklyn Circle",
+      "with": "Stacy Dillard, Diallo House, Ismail Lawal",
+      "venue": "Ornithology Jazz Club",
+      "town": "Brooklyn",
+      "when": "Wed Dec 30 · 9 PM",
+      "start": "2026-12-30T21:00",
+      "end": "2026-12-31T00:00",
+      "source": "https://ornithologyjazzclub.com/brooklyn-ornithology-jazz-club-events"
     },
     {
       "kind": "concert",
       "band": "Saha Gnawa",
       "venue": "Bar LunÀtico",
       "town": "Brooklyn",
-      "when": "Thu Dec 31 · 8:30 PM",
-      "start": "2026-12-31T20:30",
-      "end": "2026-12-31T23:30",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2026-12-31T22:30",
       "address": "486 Halsey St, Brooklyn, NY 11233",
       "source": "https://www.barlunatico.com/music",
       "tag": "New Year's Eve",
-      "details": "New Year's Eve early show; doors 7 PM. $35 food and drink minimum. Late show sold out."
+      "details": "Advance tickets sold out; the venue expects a few walk-up tickets. Doors 7 PM, $35 food and drink minimum. Second show at 11 PM."
     },
     {
       "kind": "free",
-      "band": "Danny Hanrahan",
+      "band": "Rookie Mistake",
       "venue": "Pete's Candy Store",
       "town": "Brooklyn",
-      "when": "Fri Jan 1 · 9 PM",
-      "start": "2027-01-01T21:00",
-      "end": "2027-01-02T00:00",
+      "when": "Sun Jan 3 · 9:30 PM",
+      "start": "2027-01-03T21:30",
+      "end": "2027-01-04T00:30",
       "address": "709 Lorimer St, Brooklyn, NY 11211",
       "source": "https://www.petescandystore.com/calendar",
       "details": "21+. $10 suggested donation."
@@ -171,14 +123,50 @@
     },
     {
       "kind": "free",
+      "band": "Squirrels From Hell",
+      "venue": "Pete's Candy Store",
+      "town": "Brooklyn",
+      "when": "Sat Jan 9 · 8 PM",
+      "start": "2027-01-09T20:00",
+      "end": "2027-01-09T23:00",
+      "address": "709 Lorimer St, Brooklyn, NY 11211",
+      "source": "https://www.petescandystore.com/calendar",
+      "details": "21+. $10 suggested donation."
+    },
+    {
+      "kind": "free",
       "band": "Nose",
       "venue": "Freddy's Bar",
       "town": "Brooklyn",
       "when": "Sat Jan 9 · 10 PM",
       "start": "2027-01-09T22:00",
-      "end": "2027-01-10T01:00",
+      "end": "2027-01-09T22:45",
       "address": "627 5th Ave, Brooklyn, NY 11215",
-      "source": "https://www.freddysbar.com/events"
+      "source": "https://www.freddysbar.com/events",
+      "tag": "Indie rock"
+    },
+    {
+      "kind": "free",
+      "band": "Aleksi Heinola Quartet",
+      "with": "Peter Bernstein, Tyler Henderson, Caleb Tobocman",
+      "venue": "Ornithology Jazz Club",
+      "town": "Brooklyn",
+      "when": "Sun Jan 10 · 6:30 PM",
+      "start": "2027-01-10T18:30",
+      "end": "2027-01-10T20:30",
+      "source": "https://ornithologyjazzclub.com/brooklyn-ornithology-jazz-club-events"
+    },
+    {
+      "kind": "free",
+      "band": "ASTRLPLNE",
+      "venue": "Freddy's Bar",
+      "town": "Brooklyn",
+      "when": "Sat Jan 16 · 8 PM",
+      "start": "2027-01-16T20:00",
+      "end": "2027-01-16T20:45",
+      "address": "627 5th Ave, Brooklyn, NY 11215",
+      "source": "https://www.freddysbar.com/events",
+      "tag": "Dream rock"
     }
   ]
 }
