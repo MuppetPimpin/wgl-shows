@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Fort Lauderdale. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://bonnethouse.org/hours-admission/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://nsuartmuseum.org/event",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://parks.pompanobeachfl.gov/fisher-family-pier/pier-information",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "954-532-9724"
     },
@@ -62,15 +62,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://seaxp.com/?p=2775",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
     {
       "category": "Adventures",
       "name": "Water Taxi",
-      "deal": "$25 evening pass after 5 PM (vs $38 adult all-route fare)",
-      "details": "Unlimited hop-on, hop-off rides after 5 PM; a Pompano Beach-only evening pass is $15. All-day passes are $38 adult and $18 for ages 5-11; under 5 ride free. Boats run daily 10 AM-10 PM.",
+      "deal": "$26 evening pass after 5 PM (vs $40 adult all-route fare)",
+      "details": "Unlimited hop-on, hop-off rides after 5 PM; a Pompano Beach-only evening pass is $15. All-route passes are $40 adult and $20 for ages 5-11; under 5 ride free. Boats run daily 10 AM-10 PM.",
       "town": "Fort Lauderdale",
       "location": "Fort Lauderdale · stops along the New River and Intracoastal",
       "days": "Daily",
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://watertaxi.com/frequently-asked-questions",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "954-467-6677"
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.arubabeachcafe.com/whats-going-on/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://eatbaresco.com/happy-hour-pompano-beach/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -126,23 +126,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://casasensei.com/happenings/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
       "name": "El Camino",
-      "deal": "Late-night happy hour: $6 margaritas, $4 drafts, $5 spirits, $3 tacos, daily 12-2 AM",
-      "details": "Mezcal and tequila are 50% off and wines are half off during late-night happy hour.",
+      "deal": "Happy hour: $6 margaritas, $4 drafts, $3 tacos and half-off wines, daily 4-7 PM",
+      "details": "Early happy hour at the Las Olas location, served in select dining areas. The late-night happy hour is listed at other El Camino locations, not Fort Lauderdale.",
       "town": "Fort Lauderdale",
       "location": "Fort Lauderdale · 817 E Las Olas Blvd",
       "days": "Daily",
-      "hours": "12-2 AM",
+      "hours": "4-7 PM",
       "valid_through": "",
       "featured": false,
       "source": "https://elcaminoftlauderdale.com/late-night-happy-hour/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.flanigans.net/specials",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -174,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.galuppis.com/restaurant-specials/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -190,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://maikai.com/faqs/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -206,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ocean-prime.com/locations-menus/fort-lauderdale/frequently-asked-questions/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -222,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.shooterswaterfront.com/events/happy-hour",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -238,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tap42.com/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -254,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://trulucks.com/locations/fort-lauderdale-florida/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -270,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.arubabeachcafe.com/whats-going-on/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -286,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://eatbaresco.com/happy-hour-pompano-beach/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -302,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.flanigans.net/specials",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -318,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.galuppis.com/restaurant-specials/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -334,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kaluzrestaurant.com/kaluz-fort-lauderdale/ftl-happy-hour/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "954-772-2209"
     },
@@ -350,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.roccostacos.com/news-item/happy-hour-fort-lauderdale-las-olas/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -366,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.shooterswaterfront.com/events/happy-hour",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -382,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tap42.com/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "954-463-4900"
     },
@@ -398,7 +398,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://trulucks.com/locations/fort-lauderdale-florida/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     }

@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Florida Keys. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.dangercharters.com/pricing-specials/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "(305) 304-7999"
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.dangercharters.com/pricing-specials/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "(305) 304-7999"
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.trolleytours.com/key-west/tickets",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rainbowreef.com/key-largo-diving-package-specials/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "1-800-457-4354"
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://keywestsebago.com/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sunsetwatersports.info/specials/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sunsetwatersports.info/specials/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -126,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://theaterofthesea.com/attractions/general-admission/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "305-664-2431"
     },
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://theaterofthesea.com/attractions/discounts-coupons/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "305-664-2431"
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://conchrepublicseafood.com/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "305-294-4403"
     },
@@ -174,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://firstflightkw.com/happy-hour",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -190,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://hogheavenbarandgrill.com/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -206,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://santiagosbodega.com/faqs",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -222,23 +222,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.skippersdockside.com/happy-hour",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
       "name": "Sol by the Sea at Playa Largo Resort",
-      "deal": "$10 happy hour cocktails and $11 appetizers, daily 3-5 PM",
-      "details": "Happy hour menu includes sangria and spritz cocktails, smoked mahi dip, jerk wings and peel-and-eat shrimp. A 20% service charge is added.",
+      "deal": "Island Time: $10 cocktails and $6 pandebono rolls, daily 3-4 PM",
+      "details": "Island Time cocktails include Sol sangria and spritz by the sea. A 20% service charge is added.",
       "town": "Key Largo",
       "location": "Key Largo · 97450 Overseas Hwy",
       "days": "Daily",
-      "hours": "3-5 PM",
+      "hours": "3-4 PM",
       "valid_through": "",
       "featured": false,
       "source": "https://www.solbythesea.com/menu/happy-hour/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -254,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sundownerskeylargo.com/key-largo-milemarker104-bayside-sundowners-key-largo-happy-hour",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "(305) 831-9899"
     },
@@ -270,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.islamoradaresortcollection.com/amara-cay-resort/restaurants/tiki-bar",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -286,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://alonzosoysterbar.com/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -302,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://danteskeywest.com/wp-content/uploads/2024/04/Happy-Hour.pdf",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "https://danteskeywest.com/",
       "phone": ""
     },
@@ -318,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.halfshellrawbar.com/menu/happy-hour/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "(305) 294-7496"
     },
@@ -334,23 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://islandfishco.com/mexican-sunday/",
-      "checked": "2026-12-19",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Food",
-      "name": "Mangoes",
-      "deal": "$12 happy hour appetizers and 3 tacos for $13, 4-6 PM",
-      "details": "Happy hour also includes $9 specialty cocktails, $7 well drinks and wines, and $5 draft and domestic bottled beer. Dine-in only.",
-      "town": "Key West",
-      "location": "Key West · 700 Duval St",
-      "days": "",
-      "hours": "4-6 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://mangoeskeywest.com/images/mangoes_happyhourmenu_v1.pdf",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -366,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.islamoradaresortcollection.com/amara-cay-resort/restaurants/reelcatch",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "305-664-0073"
     },
@@ -382,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sswreck.com/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "305-517-6484"
     },
@@ -398,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.turtlekraals.com/key-west-happy-hour",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     }
@@ -451,6 +435,10 @@
     {
       "name": "The Boat House (Key West)",
       "note": "last-known: half-off small plates, daily 4-6:30 PM."
+    },
+    {
+      "name": "Mangoes (Key West)",
+      "note": "last-known (confirmed 2026-12-19): $12 happy hour appetizers and 3 tacos for $13, 4-6 PM, plus $9 specialty cocktails, $7 well drinks and wines, $5 drafts; dine-in only. Source https://mangoeskeywest.com/images/mangoes_happyhourmenu_v1.pdf. Site showed a bot-verification page and could not be read on 2026-12-26; re-confirm and move back."
     }
   ]
 }
