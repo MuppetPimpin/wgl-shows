@@ -1,18 +1,39 @@
 {
  "casino": "golden-nugget",
  "name": "Golden Nugget Biloxi",
- "updated": "",
- "offers": [],
+ "updated": "2026-12-26",
+ "offers": [
+  {"kind": "Drawing", "title": "$60,000 Moonlit Magic Drawing Series", "detail": "Drawings Saturdays, December 26 and January 2, 7P-10P. Earn entries starting December 1: 20 tier credits on slots, 50 tier credits on table games. 3x entries all day Fridays, December 25 and January 1. Activate entries by earning 1 entry after 6P on drawing day.", "who": "All members", "days": "", "start_date": "2026-12-01", "end_date": "2027-01-02", "url": "https://www.goldennugget.com/biloxi/casino/promotions-events/moonlitmagicdrawingseries/", "source": "https://www.goldennugget.com/biloxi/casino/promotions-events/moonlitmagicdrawingseries/", "checked": "2026-12-26"},
+  {"kind": "Drawing", "title": "Baccarat Hot Seat Drawing", "detail": "Friday and Saturday, January 8 and 9, 8P-10P. Grand prize $1,000 Free Play. Must be actively playing baccarat with player's card during the drawing to be eligible.", "who": "All members", "days": "", "start_date": "2027-01-08", "end_date": "2027-01-09", "url": "https://www.goldennugget.com/biloxi/casino/promotions-events/baccarat_hot_seat_drawing/", "source": "https://www.goldennugget.com/biloxi/casino/promotions-events/baccarat_hot_seat_drawing/", "checked": "2026-12-26"},
+  {"kind": "Drawing", "title": "Up To $40,000 Bright Beginnings Drawing", "detail": "Saturday, January 16, 7P-10P. 30 winners of up to $2,000 Free Play and a $5,000 Free Play grand prize; Elites get 2x on all prizes. Earn entries starting January 1: 20 tier credits on slots, 50 tier credits on table games. Activate entries by earning 1 entry after 6P on drawing day.", "who": "All members", "days": "", "start_date": "2027-01-01", "end_date": "2027-01-16", "url": "https://www.goldennugget.com/biloxi/casino/promotions-events/bright_beginnings_drawing/", "source": "https://www.goldennugget.com/biloxi/casino/promotions-events/bright_beginnings_drawing/", "checked": "2026-12-26"},
+  {"kind": "Promotion", "title": "All Tier Premiere", "detail": "4x tier credits Fridays, January 22 and 29; 3x tier credits Saturdays, January 23 and 30; 2x tier credits Sundays, January 24 and 31.", "who": "All members", "days": "", "start_date": "2027-01-22", "end_date": "2027-01-31", "url": "https://www.goldennugget.com/biloxi/casino/promotions-events/all_tier_premiere/", "source": "https://www.goldennugget.com/biloxi/casino/promotions-events/all_tier_premiere/", "checked": "2026-12-26"},
+  {"kind": "Drawing", "title": "Sunset Stakes Hot Seat Drawing", "detail": "Saturday, January 30, 7P-10P. 20 slot players win $200 Free Play and 20 table players win $200 Promo Chips; one slot player wins $2,000 Free Play and one table games player wins $2,000 Promo Chips. 3x prize bonus for Elites, 2x for Chairman. Must be actively playing a slot machine or table with Player's Card during the drawing.", "who": "All members", "days": "", "start_date": "2027-01-30", "end_date": "2027-01-30", "url": "https://www.goldennugget.com/biloxi/casino/promotions-events/sunset_stakes_hot_seat_drawing/", "source": "https://www.goldennugget.com/biloxi/casino/promotions-events/sunset_stakes_hot_seat_drawing/", "checked": "2026-12-26"},
+  {"kind": "Drawing", "title": "Jester Jubilee Wheel Drawings", "detail": "Saturday, February 6, 7P-10P: spin the wheel for up to $3,000 Free Play; grand prize winner gets 2 attempts. 4x entries all day Friday, February 5. Earn entries starting February 1: 20 tier credits on slots, 50 tier credits on table games. Activate entries by earning 1 entry after 6P on drawing day.", "who": "All members", "days": "", "start_date": "2027-02-01", "end_date": "2027-02-06", "url": "https://www.goldennugget.com/biloxi/casino/promotions-events/jester_jubilee_wheel_drawings/", "source": "https://www.goldennugget.com/biloxi/casino/promotions-events/jester_jubilee_wheel_drawings/", "checked": "2026-12-26"},
+  {"kind": "Drawing", "title": "$70,000 Ace The Table Drawing Series", "detail": "Table games drawings Saturdays, February 20, March 27 and April 24, 7P-10P. 21 win up to $2,500 Free Bets; grand prize finale up to $10,000 cash. Earn entries starting February 1 for 50 tier credits on table games; 3x entries every Friday starting February 5. Activate entries by earning 1 entry after 6P on drawing day.", "who": "All members", "days": "", "start_date": "2027-02-01", "end_date": "2027-04-24", "url": "https://www.goldennugget.com/biloxi/casino/promotions-events/ace_the_table/", "source": "https://www.goldennugget.com/biloxi/casino/promotions-events/ace_the_table/", "checked": "2026-12-26"},
+  {"kind": "Free Play", "title": "U-Spin", "detail": "12P-7P. Slot players earn 100 Tier Credits for each U-Spin game, up to three times each week, to win up to $2,000 Free Play. Video poker excluded.", "who": "All members", "days": "Sundays and Thursdays", "start_date": "", "end_date": "", "url": "https://www.goldennugget.com/biloxi/casino/promotions-events/uspin_2025/", "source": "https://www.goldennugget.com/biloxi/casino/promotions-events/uspin_2025/", "checked": "2026-12-26"},
+  {"kind": "Free Play", "title": "24K New Members", "detail": "New members enrolling for a free 24K Select Club membership may earn up to $1,000 Free Play on the day they enroll, based on points earned: 25 points $10, 50 points $10, 250 points $30, 750 points $100, 5,000 points $850. Must be 21 or older. Subject to change or cancellation.", "who": "New members", "days": "", "start_date": "", "end_date": "", "url": "https://www.goldennugget.com/biloxi/casino/promotions-events/24k-new-members/", "source": "https://www.goldennugget.com/biloxi/casino/promotions-events/24k-new-members/", "checked": "2026-12-26"}
+ ],
  "rewards": {
-  "name": "",
-  "join": "",
-  "new_member": "",
-  "how_it_works": "",
-  "tiers": [],
-  "url": "",
-  "source": "",
-  "checked": ""
+  "name": "24K Select Club",
+  "join": "Free. Sign up at Player Services; must be 21 or older with current government-issued photo ID.",
+  "new_member": "New members enrolling for a free 24K Select Club membership may earn up to $1,000 Free Play on the day that you enroll.",
+  "how_it_works": "Playing slots and table games with your card earns Tier Credits, Select Rewards (Comps) and Slot Points. Comps can be redeemed for food, retail and hotel rooms; Slot Points (slots and video poker only) are redeemable for free play.",
+  "tiers": ["24 Karat", "Premier", "Chairman", "Elite"],
+  "url": "https://www.goldennugget.com/biloxi/casino/24k-select-club/",
+  "source": "https://www.goldennugget.com/biloxi/casino/24k-select-club/",
+  "checked": "2026-12-26"
  },
- "dining": [],
- "highlights": []
+ "dining": [
+  {"name": "Morton's The Steakhouse", "type": "steakhouse", "note": "Dine-in Sunday-Thursday 5pm-9pm, Friday-Saturday 5pm-10pm.", "url": "https://www.goldennugget.com/biloxi/restaurants/mortons-the-steakhouse/", "source": "https://www.goldennugget.com/biloxi/restaurants/mortons-the-steakhouse/", "checked": "2026-12-26"},
+  {"name": "Michael Patrick's", "type": "sports bar", "note": "Sports Cafe dine-in Monday-Thursday 8am-9pm, Friday-Saturday 8am-11pm, Sunday 8am-10pm.", "url": "https://www.goldennugget.com/biloxi/restaurants/michael-patricks/", "source": "https://www.goldennugget.com/biloxi/restaurants/michael-patricks/", "checked": "2026-12-26"},
+  {"name": "Bubba Gump Shrimp Co.", "type": "seafood", "note": "", "url": "https://www.goldennugget.com/biloxi/restaurants/bubba-gump-shrimp-company/", "source": "https://www.goldennugget.com/biloxi/restaurants/", "checked": "2026-12-26"},
+  {"name": "Lillie's Asian Cuisine", "type": "Asian", "note": "", "url": "https://www.goldennugget.com/biloxi/restaurants/lillies-asian-cuisine/", "source": "https://www.goldennugget.com/biloxi/restaurants/", "checked": "2026-12-26"},
+  {"name": "Saltgrass Steak House", "type": "steakhouse", "note": "", "url": "https://www.goldennugget.com/biloxi/restaurants/saltgrass-steak-house/", "source": "https://www.goldennugget.com/biloxi/restaurants/", "checked": "2026-12-26"}
+ ],
+ "highlights": [
+  {"fact": "Located at 151 Beach Boulevard, Biloxi; Gulfport-Biloxi International Airport is about 30 minutes away.", "source": "https://www.goldennugget.com/biloxi/frequently-asked-questions/", "checked": "2026-12-26"},
+  {"fact": "Hotel check-in is at 4 pm daily; guests must be 21 or older to check in.", "source": "https://www.goldennugget.com/biloxi/frequently-asked-questions/", "checked": "2026-12-26"},
+  {"fact": "Spa & Salon and a 24-hour fitness center for hotel guests; the H2O Pool + Bar is closed for the season.", "source": "https://www.goldennugget.com/biloxi/frequently-asked-questions/", "checked": "2026-12-26"},
+  {"fact": "The casino points guests to seven area golf courses.", "source": "https://www.goldennugget.com/biloxi/amenities/", "checked": "2026-12-26"}
+ ]
 }
