@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Treasure Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://hsmc-fl.com/ticketing/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "772-225-1961"
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.floridaocean.org/coastal-center",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://heathcotebotanicalgardens.org/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "772-464-4672"
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.navysealmuseum.org/visit",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.martin.fl.us/SSGC/sailfish-18-course",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "772-320-4653"
     },
@@ -110,31 +110,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://vbmuseum.org/visit",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
-      "name": "2nd Street Bistro",
-      "deal": "$3 domestic beers, $4 imports, $5 house wine, well and frozen cocktails, daily 2-6 PM and 9 PM-close",
-      "details": "Everyday happy hour 2-6 PM and late-night happy hour 9 PM to close, with happy hour food specials.",
-      "town": "Fort Pierce",
-      "location": "Downtown · 122 N 2nd St",
-      "days": "Daily",
-      "hours": "2-6 PM, 9 PM-close",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://2ndstreetbistro.com/wp-content/uploads/2025/08/HAPPY-HOUR.pdf",
-      "checked": "2026-12-12",
-      "link": "https://2ndstreetbistro.com/",
-      "phone": "772-293-9191"
-    },
-    {
-      "category": "Drinks",
       "name": "Chive Restaurant & Bar",
       "deal": "All-day happy hour: $4.99 margaritas, $5.99 Tito's and Captain Morgan, $2.99 Busch Light drafts",
-      "details": "Happy hour runs all day, every day, with $8.99 bar appetizers. Frozen smoothies are buy one, get one free daily 2-4 PM. Specials are dine-in only.",
+      "details": "Happy hour runs all day, every day, with $8.99 bar appetizers. Frozen smoothies are buy one, get one free daily 2-4 PM.",
       "town": "Vero Beach",
       "location": "Miracle Mile · 390 21st St #104",
       "days": "Daily",
@@ -142,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chiveverobeach.com/specials2",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "772-999-5452"
     },
@@ -174,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.costadeste.com/verobeach_restaurants/happy-hour/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "772-562-9919"
     },
@@ -190,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://freshcatchstuart.com/happy-hour",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "772-286-6711"
     },
@@ -206,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mulligansbeachhouse.com/wp-content/uploads/2026/12/Vero-Drink-Menu-12-26.pdf",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "https://www.mulligansbeachhouse.com/vero-beach/",
       "phone": ""
     },
@@ -222,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://oceanrepublicbrewing.com/happy-hour-menu/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "772-600-5596"
     },
@@ -259,10 +243,26 @@
       "phone": "772-210-2876"
     },
     {
+      "category": "Drinks",
+      "name": "The Black Marlin",
+      "deal": "Half off well drinks and house wine, plus select draft beer specials, daily 4-6 PM",
+      "details": "Daily happy hour, Monday to Sunday, dine-in only.",
+      "town": "Stuart",
+      "location": "Downtown · 53 W Osceola St",
+      "days": "Daily",
+      "hours": "4-6 PM",
+      "source": "https://theblackmarlin.net/menus/happy-hour/",
+      "checked": "2026-12-26",
+      "phone": "772-286-3126",
+      "valid_through": "",
+      "featured": false,
+      "link": ""
+    },
+    {
       "category": "Food",
       "name": "Chive Restaurant & Bar",
       "deal": "Kids eat free Mondays, 4 PM-close, with an adult entrée",
-      "details": "One kids meal free with purchase of an adult entrée. Dine-in only.",
+      "details": "One kids meal free with purchase of an adult entrée.",
       "town": "Vero Beach",
       "location": "Miracle Mile · 390 21st St #104",
       "days": "Mon",
@@ -270,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chiveverobeach.com/specials2",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "772-999-5452"
     },
@@ -278,7 +278,7 @@
       "category": "Food",
       "name": "Chive Restaurant & Bar",
       "deal": "Taco Tuesday $3.49 tacos; Wing Wednesday 75-cent wings; Thursday $10 smashburger with fries",
-      "details": "All 4-7 PM, dine-in only. Taco price requires a drink purchase, limit 6 per person; Wednesday and Thursday also have $12 domestic draft pitchers.",
+      "details": "All 4-7 PM. Taco price (ground beef or chicken) requires a drink purchase, limit 6 per person; Wednesday and Thursday also have $12 domestic draft pitchers.",
       "town": "Vero Beach",
       "location": "Miracle Mile · 390 21st St #104",
       "days": "Tue-Thu",
@@ -286,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.chiveverobeach.com/specials2",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "772-999-5452"
     },
@@ -302,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.costadeste.com/verobeach_restaurants/happy-hour/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "772-562-9919"
     },
@@ -318,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://freshcatchstuart.com/happy-hour",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "772-286-6711"
     },
@@ -334,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mulligansbeachhouse.com/wp-content/uploads/2026/12/Vero-Drink-Menu-12-26.pdf",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "https://www.mulligansbeachhouse.com/vero-beach/",
       "phone": ""
     },
@@ -350,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://oceanrepublicbrewing.com/happy-hour-menu/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "772-600-5596"
     },
@@ -369,6 +369,22 @@
       "checked": "2026-12-19",
       "link": "",
       "phone": "772-210-2876"
+    },
+    {
+      "category": "Food",
+      "name": "The Black Marlin",
+      "deal": "$10 and $12 happy hour appetizers, daily 4-6 PM",
+      "details": "$10 choices include bruschetta, chicken fingers, fried calamari and grilled portabella caprese; $12 choices include Bam Bam shrimp, conch cakes, mussels and smoked fish spread. Dine-in only.",
+      "town": "Stuart",
+      "location": "Downtown · 53 W Osceola St",
+      "days": "Daily",
+      "hours": "4-6 PM",
+      "source": "https://theblackmarlin.net/menus/happy-hour/",
+      "checked": "2026-12-26",
+      "phone": "772-286-3126",
+      "valid_through": "",
+      "featured": false,
+      "link": ""
     },
     {
       "category": "Food",
@@ -414,79 +430,83 @@
       "valid_through": "",
       "featured": false,
       "source": "https://themagicoyster.com/menus/happy-hour/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "772-877-3139"
     }
   ],
   "pending": [
     {
+      "name": "2nd Street Bistro (Fort Pierce)",
+      "note": "Pulled from deals 2026-12-26: last confirmed 2026-12-12 ($3 domestic beers, $4 imports, $5 house wine, well and frozen cocktails, daily 2-6 PM and 9 PM-close; source https://2ndstreetbistro.com/wp-content/uploads/2025/08/HAPPY-HOUR.pdf). The site served a bot-check page on 2026-12-26, so it could not be re-checked within 14 days. Re-add once the PDF can be read."
+    },
+    {
       "name": "Stuart Boathouse (Stuart)",
-      "note": "last-known: happy hour Mon-Fri 2-6 PM at the bar, $3 beer, $5 house wine and cocktails (treasurecoast.com guide). stuartboathouse.com returned 403. Confirm + find source. Site still blocked 2026-12-12. Still no own-site source found 2026-12-19."
+      "note": "last-known: happy hour Mon-Fri 2-6 PM at the bar, $3 beer, $5 house wine and cocktails (treasurecoast.com guide). stuartboathouse.com returned 403. Confirm + find source. Site still blocked 2026-12-12. Still no own-site source found 2026-12-19. Site returned 403 on 2026-12-26."
     },
     {
       "name": "Sailor's Return (Stuart)",
-      "note": "last-known: happy hour 3:30-6 PM bar only, $4 domestic beer, $7 house wine (treasurecoast.com guide). sailorsreturn.com blocked by bot check. Confirm + find source. Site still blocked 2026-12-12. Still no own-site source found 2026-12-19."
+      "note": "last-known: happy hour 3:30-6 PM bar only, $4 domestic beer, $7 house wine (treasurecoast.com guide). sailorsreturn.com blocked by bot check. Confirm + find source. Site still blocked 2026-12-12. Still no own-site source found 2026-12-19. Site returned 403 on 2026-12-26."
     },
     {
       "name": "Hudson's on the River (Stuart)",
-      "note": "last-known: happy hour 2-6 PM, $4 beer, $5 house wine, 50% off appetizers (treasurecoast.com guide). No own site found. Confirm + find source. Still no own-site source found 2026-12-19."
-    },
-    {
-      "name": "Black Marlin (Stuart)",
-      "note": "last-known: happy hour daily 4-6 PM, half-off house wine and beer (treasurecoast.com guide). No own site found. Confirm + find source. Still no own-site source found 2026-12-19."
+      "note": "last-known: happy hour 2-6 PM, $4 beer, $5 house wine, 50% off appetizers (treasurecoast.com guide). No own site found. Confirm + find source. Still no own-site source found 2026-12-19. Still no own-site source found 2026-12-26."
     },
     {
       "name": "Manatee Island Bar & Grill (Fort Pierce)",
-      "note": "last-known: happy hour Mon-Fri 3-6 PM, $3.50 domestic bottles, $9 appetizers (treasurecoast.com guide). manateeislandbarandgrill.com returned 403. Confirm + find source. Site still blocked 2026-12-12. Still no own-site source found 2026-12-19."
+      "note": "last-known: happy hour Mon-Fri 3-6 PM, $3.50 domestic bottles, $9 appetizers (treasurecoast.com guide). manateeislandbarandgrill.com returned 403. Confirm + find source. Site still blocked 2026-12-12. Still no own-site source found 2026-12-19. Site returned 403 on 2026-12-26."
     },
     {
       "name": "Thirsty Turtle Seagrill (Fort Pierce)",
-      "note": "last-known: happy hour daily 2-7 PM, $6 dozen steamed clams, $3.25 drafts (treasurecoast.com guide). No own site found. Confirm + find source. Still no own-site source found 2026-12-19."
+      "note": "last-known: happy hour daily 2-7 PM, $6 dozen steamed clams, $3.25 drafts (treasurecoast.com guide). No own site found. Confirm + find source. Still no own-site source found 2026-12-19. Still no own-site source found 2026-12-26."
     },
     {
       "name": "Cobb's Landing (Fort Pierce)",
-      "note": "last-known: happy hour daily 4-7 PM with nightly specials (treasurecoast.com guide). No own site found. Confirm + find source. Still no own-site source found 2026-12-19."
+      "note": "last-known: happy hour daily 4-7 PM with nightly specials (treasurecoast.com guide). No own site found. Confirm + find source. Still no own-site source found 2026-12-19. Still no own-site source found 2026-12-26."
     },
     {
       "name": "Tako Tiki (Jensen Beach)",
-      "note": "last-known: 2-for-1 beer, wine, cocktails and frozen drinks daily 3-7 PM (treasurecoast.com guide). No own site found. Confirm + find source. Still no own-site source found 2026-12-19."
+      "note": "last-known: 2-for-1 beer, wine, cocktails and frozen drinks daily 3-7 PM (treasurecoast.com guide). No own site found. Confirm + find source. Still no own-site source found 2026-12-19. Still no own-site source found 2026-12-26."
     },
     {
       "name": "Port Barna (Jensen Beach)",
-      "note": "last-known: happy hour daily 3-6 PM, half-price beers, $4.50 wine (treasurecoast.com guide). portbarna.com loads no readable text. Confirm + find source. Still no own-site source found 2026-12-19."
+      "note": "last-known: happy hour daily 3-6 PM, half-price beers, $4.50 wine (treasurecoast.com guide). portbarna.com loads no readable text. Confirm + find source. Still no own-site source found 2026-12-19. Site returned 403 on 2026-12-26."
     },
     {
       "name": "Miller's Ale House (Jensen Beach)",
-      "note": "last-known: happy hour Mon-Thu 3-6 PM, Fri 3-5 PM, drinks $3-$6 (treasurecoast.com guide). Own location pages list no prices or hours. Confirm + find source. Still no own-site source found 2026-12-19."
+      "note": "last-known: happy hour Mon-Thu 3-6 PM, Fri 3-5 PM, drinks $3-$6 (treasurecoast.com guide). Own location pages list no prices or hours. Confirm + find source. Still no own-site source found 2026-12-19. Still no own-site source found 2026-12-26."
     },
     {
       "name": "Kyle G's (Jensen Beach)",
-      "note": "last-known: daily happy hour and wine Tuesday specials (mentioned on The Lucie's dining page). No own site found. Confirm + find source. Still no own-site source found 2026-12-19."
+      "note": "last-known: daily happy hour and wine Tuesday specials (mentioned on The Lucie's dining page). No own site found. Confirm + find source. Still no own-site source found 2026-12-19. Still only mentioned on The Lucie's page 2026-12-26."
     },
     {
       "name": "Waldo's Restaurant (Vero Beach)",
-      "note": "last-known: happy hour daily 4-7 PM with drink specials (treasurecoast.com guide). Site blocked by bot check. Confirm + find source. Site still blocked 2026-12-12. Still no own-site source found 2026-12-19."
+      "note": "last-known: happy hour daily 4-7 PM with drink specials (treasurecoast.com guide). Site blocked by bot check. Confirm + find source. Site still blocked 2026-12-12. Still no own-site source found 2026-12-19. Site did not respond on 2026-12-26."
     },
     {
       "name": "Fishack (Vero Beach)",
-      "note": "last-known: buy one drink, get a second for $1, daily 4-6 PM (treasurecoast.com guide). fishackverobeach.com mentions weekly specials but no details. Confirm + find source. Still no own-site source found 2026-12-19."
+      "note": "last-known: buy one drink, get a second for $1, daily 4-6 PM (treasurecoast.com guide). fishackverobeach.com mentions weekly specials but no details. Confirm + find source. Still no own-site source found 2026-12-19. Homepage still mentions weekly specials with no details (2026-12-26)."
     },
     {
       "name": "McKee Botanical Garden",
-      "note": "last-known: $5 admission for Indian River County residents with ID on Community Days. mckeegarden.org/visit-us/ and the Community Day page still list October 17 & 18, February 20 & 21, April 17 & 18 with no year (checked 2026-12-19). Confirm the 2027 dates."
+      "note": "last-known: $5 admission for Indian River County residents with ID on Community Days weekends. mckeegarden.org/visit-us/ (checked 2026-12-26) lists October 17 & 18, February 20 & 21, April 17 & 18 with no year as part of the garden's Centennial. Confirm the 2027 dates are stated before listing."
     },
     {
       "name": "Drift Kitchen & Bar (Jensen Beach)",
-      "note": "Confirmed on own page 2026-12-19 (Daily happy hour 3-6 PM; source https://www.opalcollection.com/hutchinson-shores/restaurants/drift/) but no prices listed; trimmed for category balance. Re-add if prices are posted or a slot opens."
+      "note": "Confirmed on own page 2026-12-19 and again 2026-12-26 (Daily happy hour 3-6 PM; source https://www.opalcollection.com/hutchinson-shores/restaurants/drift/) but no prices listed; trimmed for category balance. Re-add if prices are posted or a slot opens."
     },
     {
       "name": "Riverside Cafe (Vero Beach)",
-      "note": "Confirmed on own page 2026-12-19 (Daily happy hour 4-7 PM; source https://www.riversidecafe.com/) but no prices listed; trimmed for category balance. Re-add if prices are posted or a slot opens."
+      "note": "Confirmed on own page 2026-12-19 and again 2026-12-26 (Daily happy hour 4-7 PM; source https://www.riversidecafe.com/) but no prices listed; trimmed for category balance. Re-add if prices are posted or a slot opens."
     },
     {
       "name": "The Lucie (Jensen Beach)",
-      "note": "Confirmed on own page 2026-12-19 (Happy hour at the Poolside Tiki Bar, daily 1-4 PM; source https://www.opalcollection.com/lucie/?p=89) but no prices listed; trimmed for category balance. Re-add if prices are posted or a slot opens."
+      "note": "Confirmed on own page 2026-12-19 and again 2026-12-26 (Happy hour at the Poolside Tiki Bar, daily 1-4 PM; source https://www.opalcollection.com/lucie/?p=89) but no prices listed; trimmed for category balance. Re-add if prices are posted or a slot opens."
+    },
+    {
+      "name": "Sailfish Sands Restaurant & Bar (Stuart)",
+      "note": "Confirmed on own page 2026-12-26 ($12.99 lunch specials with fries and a fountain drink, Mon-Fri 11 AM-3 PM; kids under 12 eat free Tuesdays with a regular menu item; source https://martin.fl.us/SSGC/sailfish-sands-clubhouse) but held back to keep the file near 25 deals. Add when a slot opens."
     }
   ]
 }

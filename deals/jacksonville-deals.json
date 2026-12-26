@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Jacksonville Beach & Amelia Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ameliamuseum.org/events/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ameliamuseum.org/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beachesmuseum.org/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "904-241-5657"
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.jacksonvillebeach.org/Facilities/Facility/Details/Jacksonville-Beach-Fishing-Pier-13",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thompsonsurfschool.com/jacksonville-beach-surf-lessons-beginners-intermediate-advanced-levels/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -110,25 +110,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.cafekaribo.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "904-277-5269"
-    },
-    {
-      "category": "Drinks",
-      "name": "Cantina Louie",
-      "deal": "$4.99 Margarita Louie on Mondays",
-      "details": "Monday daily special at the Florida locations. Other nights list $6.99 to $7.99 drink specials.",
-      "town": "Atlantic Beach",
-      "location": "725 Atlantic Blvd",
-      "days": "Mon",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://cantinalouie.com/florida-specials",
-      "checked": "2026-12-12",
-      "link": "",
-      "phone": "904-372-0123"
     },
     {
       "category": "Drinks",
@@ -142,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ameliaislanddavids.com/happy-hour-menu",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "904-310-6049"
     },
@@ -158,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://josephspizza.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "904-270-1122"
     },
@@ -174,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lemonbarjax.com/menu",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "904-372-0487"
     },
@@ -190,9 +174,41 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lemonbarjax.com/menu",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "904-372-0487"
+    },
+    {
+      "category": "Drinks",
+      "name": "Lynch's Irish Pub",
+      "deal": "Half-off martinis on Wednesdays, 3-9 PM",
+      "details": "Every Wednesday, 3 to 9 PM.",
+      "town": "Jacksonville Beach",
+      "location": "514 1st St N",
+      "days": "Wed",
+      "hours": "3-9 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.lynchsirishpub.com/tacos",
+      "checked": "2026-12-26",
+      "link": "",
+      "phone": "904-249-5181"
+    },
+    {
+      "category": "Drinks",
+      "name": "Ocean 60",
+      "deal": "Half-price martinis and $5 house wine, Mon-Sat 5-7:30 PM",
+      "details": "Happy hour 5 to 7:30 PM, including Saturday; dinner is served Monday to Saturday from 5 PM. Wednesday is Ladies Night with half-price martinis and $5 house wine all evening for ladies.",
+      "town": "Atlantic Beach",
+      "location": "60 Ocean Blvd",
+      "days": "Mon-Sat",
+      "hours": "5-7:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.ocean60.com/events.html",
+      "checked": "2026-12-26",
+      "link": "",
+      "phone": "904-247-0060"
     },
     {
       "category": "Drinks",
@@ -206,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sandbarameliaisland.com/weekly-specials-at-sandbar-amelia-island/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -222,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beechstgrill.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "904-432-8836"
     },
@@ -238,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beechstgrill.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "904-432-8836"
     },
@@ -254,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beechstgrill.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "904-432-8836"
     },
@@ -270,25 +286,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.theprincipalsofficebar.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "https://irp.cdn-website.com/d83067ee/files/uploaded/menu_2.pdf",
       "phone": "904-310-6264"
     },
     {
       "category": "Food",
-      "name": "Cantina Louie",
-      "deal": "$3.49 tacos on Tuesdays",
-      "details": "Tuesday daily special at the Florida locations, which also lists $6.99 specialty drinks and $8.99 premium drinks.",
-      "town": "Atlantic Beach",
-      "location": "725 Atlantic Blvd",
-      "days": "Tue",
+      "name": "European Street Cafe",
+      "deal": "Kids eat free on Mondays",
+      "details": "Kids 12 and under get a free meal and juice box with the purchase of an entree and beverage from the regular menu.",
+      "town": "Jacksonville Beach",
+      "location": "992 Beach Blvd",
+      "days": "Mon",
       "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://cantinalouie.com/florida-specials",
-      "checked": "2026-12-12",
+      "source": "https://www.europeanstreet.com/",
+      "checked": "2026-12-26",
       "link": "",
-      "phone": "904-372-0123"
+      "phone": "904-249-3001"
     },
     {
       "category": "Food",
@@ -302,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://josephspizza.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "904-270-1122"
     },
@@ -318,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://josephspizza.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "904-270-1122"
     },
@@ -334,9 +350,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lemonbarjax.com/menu",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "904-372-0487"
+    },
+    {
+      "category": "Food",
+      "name": "Lynch's Irish Pub",
+      "deal": "Taco Tuesday: $3 tacos and $6 Milagro tequila cocktails",
+      "details": "Every Tuesday. The taco menu also lists $4 chips and salsa and $5 Milagro and Mexican candy shots.",
+      "town": "Jacksonville Beach",
+      "location": "514 1st St N",
+      "days": "Tue",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.lynchsirishpub.com/tacos",
+      "checked": "2026-12-26",
+      "link": "",
+      "phone": "904-249-5181"
     },
     {
       "category": "Food",
@@ -350,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sandbarameliaisland.com/weekly-specials-at-sandbar-amelia-island/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -366,7 +398,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sandbarameliaisland.com/weekly-specials-at-sandbar-amelia-island/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -382,7 +414,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sandbarameliaisland.com/weekly-specials-at-sandbar-amelia-island/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -398,7 +430,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.beechstgrill.com/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": "904-432-8836"
     },
@@ -414,7 +446,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://wickedbao.com/happy-hour/",
-      "checked": "2026-12-12",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     }
@@ -422,63 +454,67 @@
   "pending": [
     {
       "name": "TacoLu (Jacksonville Beach)",
-      "note": "last-known: happy hour Tue-Fri 2-7 PM, Sat-Sun 10 AM-2 PM (Visit Jacksonville listing). Own site could not be read (403 Dec 12; not reachable Dec 19). Confirm + find source."
+      "note": "last-known: happy hour Tue-Fri 2-7 PM, Sat-Sun 10 AM-2 PM (Visit Jacksonville listing). Own site returned 403 Dec 12 and Dec 26; not reachable Dec 19. Confirm + find source."
     },
     {
       "name": "Salty Pelican Bar & Grill (Fernandina Beach)",
-      "note": "last-known: weekday happy hour Mon-Fri 3-5 PM, $1 off draft, bottled beer, liquor and wine by the glass (Amelia Island Hotels guide). Own site (thesaltypelicanamelia.com) still states no happy hour (Dec 12). Confirm + find source."
+      "note": "last-known: weekday happy hour Mon-Fri 3-5 PM, $1 off draft, bottled beer, liquor and wine by the glass (Amelia Island Hotels guide). Own site (thesaltypelicanamelia.com) still states no happy hour (Dec 26). Confirm + find source."
     },
     {
       "name": "Ragtime Tavern (Atlantic Beach)",
-      "note": "last-known: happy hour Mon-Fri 4-6 PM, no offers stated. As of Dec 5, ragtimetavern.com shows unrelated content (domain no longer the restaurant's); do not use it. Find the restaurant's current site."
+      "note": "last-known: happy hour Mon-Fri 4-6 PM, no offers stated. As of Dec 5, ragtimetavern.com shows unrelated content (domain no longer the restaurant's); do not use it. Find the restaurant's current site. Not rechecked Dec 26."
     },
     {
       "name": "Coop 303 (Atlantic Beach)",
-      "note": "last-known: own site lists happy hour Mon-Thu 4-6 PM (also shown as Mon-Fri) and late happy hour Mon-Fri 8:30 PM-close; no offers stated (Dec 12). Own site not reachable Dec 19. Confirm + find source."
-    },
-    {
-      "name": "European Street Cafe (Jacksonville Beach)",
-      "note": "last-known: 22 oz pilsner or 2-for-1 draft happy hour (Visit Jacksonville). Own site still points to its loyalty app for daily specials (Dec 12). Confirm + find source."
+      "note": "last-known: own site lists happy hour Mon-Fri 4-6 PM (also shown as Mon-Thu) and late happy hour Mon-Fri 8:30 PM-close, but states no offers (Dec 26). Confirm specific offers + find source."
     },
     {
       "name": "Poe's Tavern (Atlantic Beach)",
-      "note": "last-known: none. Own site returns 403 to automated reads (Dec 12). Confirm current deal + find source."
+      "note": "last-known: none. Own site returns 403 to automated reads (Dec 12, Dec 26). Confirm current deal + find source."
     },
     {
       "name": "Culhane's Irish Pub (Atlantic Beach)",
-      "note": "last-known: none. Own site returns 403 to automated reads (Dec 12). Confirm current deal + find source."
+      "note": "last-known: none. Own site returns 403 to automated reads (Dec 12, Dec 26). Confirm current deal + find source."
     },
     {
       "name": "Flying Iguana (Neptune Beach)",
-      "note": "last-known: none. Own site returns 403 to automated reads (Dec 12). Confirm current deal + find source."
+      "note": "last-known: none. Own site returned 403 Dec 12 and timed out Dec 26. Confirm current deal + find source."
     },
     {
       "name": "Salt Life Food Shack (Jacksonville Beach)",
-      "note": "last-known: none. Own site could not be read (403 Dec 12; not reachable Dec 19). Confirm current deal + find source."
+      "note": "last-known: none. Own site returned 403 Dec 12 and Dec 26; not reachable Dec 19. Confirm current deal + find source."
     },
     {
       "name": "Kelly Seahorse Ranch / Amelia Island Horseback Riding",
-      "note": "last-known: beach trail rides; no discount stated as of Dec 5; own site not reachable Dec 12 or Dec 19. Confirm any standing offer + find source."
+      "note": "last-known: beach trail rides; no discount stated as of Dec 5; own site not reachable Dec 12, Dec 19 or Dec 26. Confirm any standing offer + find source."
     },
     {
       "name": "Amelia River Cruises",
-      "note": "last-known: no tour discount stated on the homepage (Dec 12; site offers a newsletter for discounts). Own site not reachable Dec 19 (Groupon lists the operator; lead only). Check for a standing tour discount + find source."
+      "note": "last-known: homepage states no tour discount (Dec 26; site offers a newsletter for discounts). Groupon lists the operator; lead only. Check for a standing tour discount + find source."
     },
     {
       "name": "Fernandina Beach Golf Club",
-      "note": "last-known: site lists no twilight or specific rate (Dec 5). Dec 19: only third-party rate pages found (GolfPass, Greenskeeper); leads only. Confirm on the club's own site."
+      "note": "last-known: club homepage lists no twilight or specific rate (Dec 26). Only third-party rate pages found (GolfPass, Greenskeeper); leads only. Confirm on the club's own site."
     },
     {
       "name": "The Patio at 5th and Ash (Fernandina Beach)",
-      "note": "lead (Amelia Island Hotels guide): daily 3-6 PM half-price beer and wine. Own site says 'daily happy hour specials' but states no offers (Dec 5); 5thandash.com timed out Dec 12. Confirm + find source."
+      "note": "lead (Amelia Island Hotels guide): daily 3-6 PM half-price beer and wine. Own site said 'daily happy hour specials' but stated no offers (Dec 5); 5thandash.com timed out Dec 12 and Dec 26. Confirm + find source."
     },
     {
       "name": "Tides Pool Bar & Grill at Courtyard Amelia Island",
-      "note": "lead (Amelia Island Hotels guide): daily 5-7 PM, $8 Tito's cocktails, $30 buckets, $8 appetizers. Marriott dining page returns 403 to automated reads (Dec 5). Confirm + find source."
+      "note": "lead (Amelia Island Hotels guide): daily 5-7 PM, $8 Tito's cocktails, $30 buckets, $8 appetizers. Marriott dining page returned 403 (Dec 5) and 404 (Dec 26). Confirm + find source."
     },
     {
       "name": "Burlingame (Fernandina Beach)",
-      "note": "Dated special (25% off wine bottles, Tue Dec 15) expired and was removed Dec 19. Specials page (burlingamerestaurant.com/fernandina-beach-burlingame-happy-hours-specials) could not be read Dec 19. Check for a current recurring special."
+      "note": "Specials page (burlingamerestaurant.com/fernandina-beach-burlingame-happy-hours-specials) read Dec 26: it lists only a one-date special (25% off all wine bottles, Tue Dec 29, 5:30-10:30 PM), not a recurring one. Check for a recurring weekly special."
+    },
+    {
+      "name": "Cantina Louie (Atlantic Beach)",
+      "note": "last-listed: $4.99 Margarita Louie on Mondays (source https://cantinalouie.com/florida-specials, last checked 2026-12-12). Dec 26: specials page sits behind a bot-verification screen and could not be read; moved here instead of going stale. Re-confirm on the specials page."
+    },
+    {
+      "name": "Cantina Louie (Atlantic Beach)",
+      "note": "last-listed: $3.49 tacos on Tuesdays (source https://cantinalouie.com/florida-specials, last checked 2026-12-12). Dec 26: specials page sits behind a bot-verification screen and could not be read; moved here instead of going stale. Re-confirm on the specials page."
     }
   ]
 }

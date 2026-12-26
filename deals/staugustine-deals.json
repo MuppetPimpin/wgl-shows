@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for St. Augustine. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-19",
+  "updated": "2026-12-26",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.nps.gov/foma/planyourvisit/fees.htm",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "https://www.nps.gov/thingstodo/ferry-to-fort-matanzas.htm",
       "phone": ""
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.trolleytours.com/st-augustine/hometown-pass",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -62,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ripleys.com/attractions/ripleys-believe-it-or-not-st-augustine/faq",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -78,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ripleys.com/attractions/ripleys-red-train-tours-st-augustine/faq",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -94,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ripleys.com/attractions/ripleys-red-train-tours-st-augustine/faq",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -110,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://alligatorfarm.com/tickets-info/ticket-pricing",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -126,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://staugustinedistillery.com/self-guided-tours",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.staugustinelighthouse.org/visit/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -158,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://villazorayda.com/admission/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -174,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.aquagrill.net/menu/happy-hour/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -190,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://beachesatvilano.com/optimamedia/products/P_28229/91b1bc33-ab2d-4000-9c43-12131fed9999.pdf",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "https://beachesatvilano.com/specials",
       "phone": ""
     },
@@ -206,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://iceplantbar.com/menu/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -222,7 +222,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kingfishgrill.com/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "Kingfish Grill",
+      "deal": "BOGO Bloody Marys and mimosas at Sunday brunch, 11:30 AM-3 PM",
+      "details": "Sunday brunch runs 11:30 AM to 3 PM. The restaurant is closed Tuesdays.",
+      "town": "St. Augustine",
+      "location": "504 W Geoffrey St",
+      "days": "Sun",
+      "hours": "11:30 AM-3 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://kingfishgrill.com/",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -238,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mojobbq.com/mojo-bbq-old-city/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -254,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://pizzalleyschiantiroom.com/wp-content/uploads/2025/02/Drink-Selection.pdf",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -270,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tacolibrestaugustine.com/optimamedia/products/P_24856/5c99eb92-0b7b-4efa-b57d-24ef30b25d6d.pdf",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -318,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thereefstaugustine.com/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -334,25 +350,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.aquagrill.net/menu/happy-hour/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
-    },
-    {
-      "category": "Food",
-      "name": "Harry's Seafood Bar & Grille",
-      "deal": "Free $30 bonus gift card with every $100 in gift cards bought, through Dec 24",
-      "details": "Holiday gift card offer runs November 1 to December 24. Gift cards are not valid on the day of purchase.",
-      "town": "St. Augustine",
-      "location": "46 Avenida Menendez",
-      "days": "",
-      "hours": "",
-      "valid_through": "2026-12-24",
-      "featured": false,
-      "source": "https://hookedonharrys.com/location/st-augustine/",
-      "checked": "2026-12-19",
-      "link": "",
-      "phone": "(904) 824-7765"
     },
     {
       "category": "Food",
@@ -366,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kingfishgrill.com/early-bird-specials/",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -382,7 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.mulliganspvbpub.com/menu",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -398,7 +398,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tacolibrestaugustine.com/optimamedia/products/P_24856/5c99eb92-0b7b-4efa-b57d-24ef30b25d6d.pdf",
-      "checked": "2026-12-19",
+      "checked": "2026-12-26",
       "link": "",
       "phone": ""
     },
@@ -422,19 +422,19 @@
   "pending": [
     {
       "name": "Cap's on the Water",
-      "note": "capsonthewater.com events and menus pages checked 2026-11-24: no happy hour or specials listed. Hours Mon-Fri 4 PM-close, Sat-Sun 11:30 AM-close. Homepage fetch blocked."
+      "note": "capsonthewater.com homepage rechecked 2026-12-26: no happy hour or specials listed. Hours Mon-Fri 4 PM-close, Sat-Sun 11:30 AM-close."
     },
     {
       "name": "Salt Life Food Shack",
-      "note": "saltlifefoodshack.com blocked (403) 2026-12-19 (also failed 12-12, 12-05). Confirm a current deal."
+      "note": "saltlifefoodshack.com blocked (403) 2026-12-26 (also failed 12-19, 12-12, 12-05). Confirm a current deal."
     },
     {
       "name": "Milltop Tavern",
-      "note": "milltoptavern.com/daily-specials (rechecked 2026-12-12) lists specials items only, no prices/days/happy hour."
+      "note": "milltoptavern.com/daily-specials (rechecked 2026-12-26) lists specials items only, no prices/days/happy hour."
     },
     {
       "name": "Boat Drinks",
-      "note": "boatdrinksbar.com blocked (403) 2026-12-19 (also failed 12-12, 12-05, 11-28, 11-24). Confirm happy hour terms."
+      "note": "boatdrinksbar.com blocked (403) 2026-12-26 (also failed 12-19, 12-12, 12-05, 11-28, 11-24). Confirm happy hour terms."
     },
     {
       "name": "Shaughnessy's Sports Grill",
@@ -446,7 +446,7 @@
     },
     {
       "name": "1912 Ocean Bar & Rooftop",
-      "note": "1912oceanbarandrooftop.com/menu/happy-hour/ (rechecked 2026-12-12): happy hour Mon-Fri 4-7 PM, 2nd-floor restaurant bar only; the linked Winter 2025 PDF has no readable prices. Confirm terms."
+      "note": "1912oceanbarandrooftop.com/menu/happy-hour/ (rechecked 2026-12-26): happy hour Mon-Fri 4-7 PM, 2nd-floor restaurant bar only; no prices stated on the page. Confirm terms."
     },
     {
       "name": "The Tides Oyster Co. & Grill",
@@ -454,19 +454,19 @@
     },
     {
       "name": "Valley Smoke BBQ",
-      "note": "valleysmoke.com/happy-hour/ (rechecked 2026-12-19) lists $5 house single mix drink, $4 Yuengling draft, $4 Bud Light/Miller Lite, $5 Windstorm wines but still no happy hour days or times. Confirm hours before listing."
+      "note": "valleysmoke.com/happy-hour/ did not respond 2026-12-26. Last read 2026-12-19: $5 house single mix drink, $4 Yuengling draft, $4 Bud Light/Miller Lite, $5 Windstorm wines, but no happy hour days or times. Confirm hours before listing."
     },
     {
       "name": "Crabby's Beachside",
-      "note": "crabbysbeachside.com (rechecked 2026-12-12) says only 'daily Happy Hour drink specials' with no days, hours or prices (361 A1A Beach Blvd). Confirm terms."
+      "note": "crabbysbeachside.com (rechecked 2026-12-26) still says only 'daily Happy Hour drink specials' with no days, hours or prices (361 A1A Beach Blvd). Confirm terms."
     },
     {
       "name": "St. Augustine Pirate & Treasure Museum",
-      "note": "thepiratemuseum.com/visit (rechecked 2026-12-12) still says 'Purchase tickets online and save!' but states no walk-up price or savings amount. Confirm the saving."
+      "note": "thepiratemuseum.com/visit (rechecked 2026-12-26) still says 'Purchase tickets online and save!' but states no walk-up price or savings amount. Confirm the saving."
     },
     {
       "name": "Fountain of Youth Archaeological Park",
-      "note": "fountainofyouthflorida.com/visit/ (rechecked 2026-12-12) offers discounts to adult active-duty military with ID and AAA cardholders but states no amounts; St. Johns County resident rates are hidden in the page code, not shown. Adults $22.95, seniors 60+ $20.95. Confirm discount amount."
+      "note": "fountainofyouthflorida.com/visit/ (rechecked 2026-12-26) offers discounts to adult active-duty military with ID and AAA cardholders but states no amounts; St. Johns County resident rates are still inside an HTML comment, not shown on the page. Adults $22.95, seniors 60+ $20.95. Confirm discount amount."
     },
     {
       "name": "St. Augustine City Walks",
@@ -474,17 +474,21 @@
     },
     {
       "name": "NINETEEN at TPC Sawgrass",
-      "note": "tpc.com/sawgrass/dining (2026-12-05) states happy hour Mon-Fri 4:30-6:30 PM; April 2026 bar menu PDF marks select beers and spirits half-price but doesn't name the venue. Confirm current terms."
+      "note": "tpc.com/sawgrass/dining (rechecked 2026-12-26) states happy hour Mon-Fri 4:30-6:30 PM but no prices; April 2026 bar menu PDF marks select beers and spirits half-price but doesn't name the venue. Confirm current terms."
     },
     {
       "name": "San Sebastian Winery",
-      "note": "sansebastianwinery.com meta description says 'complimentary tours and wine tasting seven days a week' (Mon-Sat 10 AM-6 PM, Sun 11 AM-6 PM per maphours.php), but visible page text doesn't say free. Confirm before listing."
+      "note": "sansebastianwinery.com (rechecked 2026-12-26): visible page text still doesn't say tours and tastings are free (only the meta description does). Confirm before listing."
     },
     {
       "name": "Mellow Mushroom",
-      "note": "Anastasia Island location page mellowmushroom.com/locations/fl/saint-augustine/410-anastasia-blvd still returns 404 (rechecked 2026-12-19); no replacement page found. Only the Murabella/World Golf Village location (5330 FL-16, outside this area) has a live page. Last listed: $3 mimosas Sat-Sun 11 AM-2 PM, $5 well liquor Fri 8 PM-close, daily happy hour 3-6 PM, $3.50 kids meals Wed. Confirm the Anastasia location is still open.",
+      "note": "Anastasia Island location page mellowmushroom.com/locations/fl/saint-augustine/410-anastasia-blvd still returns 404 (rechecked 2026-12-26); no replacement page found. Only the Murabella/World Golf Village location (5330 FL-16, outside this area) has a live page. Last listed: $3 mimosas Sat-Sun 11 AM-2 PM, $5 well liquor Fri 8 PM-close, daily happy hour 3-6 PM, $3.50 kids meals Wed. Confirm the Anastasia location is still open.",
       "pending_reason": "source link broken (404)",
       "pulled": "2026-12-12"
+    },
+    {
+      "name": "Harry's Seafood Bar & Grille",
+      "note": "Holiday gift card bonus ($30 bonus card per $100) ended 2026-12-24 and was removed 2026-12-26; hookedonharrys.com/location/st-augustine/ now lists only the Harry's Rewards loyalty program, no current deal. Check for a new standing deal."
     }
   ]
 }
