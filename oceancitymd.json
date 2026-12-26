@@ -1,39 +1,17 @@
 {
   "_readme": "What's Good Local weekly show feed for Ocean City, MD. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-18",
+  "updated": "2026-12-25",
   "shows": [
     {
       "kind": "free",
-      "band": "Rockoholics",
+      "band": "Dave Sherman",
       "venue": "Bourbon Street on the Beach",
       "town": "Ocean City",
-      "when": "Fri Dec 18 · 8 PM",
-      "start": "2026-12-18T20:00",
-      "end": "2026-12-18T23:00",
+      "when": "Sat Dec 26 · 4 PM",
+      "start": "2026-12-26T16:00",
+      "end": "2026-12-26T19:00",
       "address": "116 Somerset St, Ocean City, MD 21842",
-      "source": "https://tockify.com/bourbon.street.on.the.beach/detail/490/1797642000000"
-    },
-    {
-      "kind": "free",
-      "band": "Stealing Savanah",
-      "venue": "Seacrets",
-      "town": "Ocean City",
-      "when": "Fri Dec 18 · 10 PM",
-      "start": "2026-12-18T22:00",
-      "end": "2026-12-19T01:50",
-      "address": "117 49th St, Ocean City, MD 21842",
-      "source": "https://seacrets.com/calendar/"
-    },
-    {
-      "kind": "free",
-      "band": "Hot Sauce",
-      "venue": "Bourbon Street on the Beach",
-      "town": "Ocean City",
-      "when": "Sun Dec 20 · 5 PM",
-      "start": "2026-12-20T17:00",
-      "end": "2026-12-20T20:00",
-      "address": "116 Somerset St, Ocean City, MD 21842",
-      "source": "https://tockify.com/bourbon.street.on.the.beach/detail/492/1797804000000"
+      "source": "https://tockify.com/bourbon.street.on.the.beach/detail/514/1798318800000"
     },
     {
       "kind": "free",
@@ -44,7 +22,8 @@
       "start": "2026-12-26T17:00",
       "end": "2026-12-26T21:00",
       "address": "117 49th St, Ocean City, MD 21842",
-      "source": "https://seacrets.com/calendar/"
+      "source": "https://seacrets.com/event/pistol-whipped/2026-12-26/",
+      "details": "Tiki Stage"
     },
     {
       "kind": "free",
@@ -55,7 +34,19 @@
       "start": "2026-12-26T17:30",
       "end": "2026-12-26T21:30",
       "address": "201 60th St, Ocean City, MD 21842",
-      "source": "https://www.fagers.com/entertainment"
+      "source": "https://www.fagers.com/entertainment",
+      "details": "On the deck"
+    },
+    {
+      "kind": "free",
+      "band": "On the Edge",
+      "venue": "Bourbon Street on the Beach",
+      "town": "Ocean City",
+      "when": "Sun Dec 27 · 5 PM",
+      "start": "2026-12-27T17:00",
+      "end": "2026-12-27T21:00",
+      "address": "116 Somerset St, Ocean City, MD 21842",
+      "source": "https://tockify.com/bourbon.street.on.the.beach/detail/495/1798408800000"
     },
     {
       "kind": "free",
@@ -77,7 +68,8 @@
       "start": "2026-12-31T15:00",
       "end": "2026-12-31T18:00",
       "address": "116 Somerset St, Ocean City, MD 21842",
-      "source": "https://tockify.com/bourbon.street.on.the.beach/detail/497/1798747200000"
+      "source": "https://tockify.com/bourbon.street.on.the.beach/detail/497/1798747200000",
+      "details": "Happy hour set, open to everyone 3-6 PM; ticketed event after 6 PM."
     },
     {
       "kind": "free",
@@ -88,8 +80,9 @@
       "start": "2026-12-31T21:00",
       "end": "2027-01-01T01:00",
       "address": "117 49th St, Ocean City, MD 21842",
-      "source": "https://seacrets.com/calendar/",
-      "tag": "New Year's Eve"
+      "source": "https://seacrets.com/event/radio-stranger-4/2026-12-31/",
+      "tag": "New Year's Eve",
+      "details": "Tiki Stage"
     },
     {
       "kind": "free",
@@ -112,18 +105,9 @@
       "start": "2027-01-01T16:30",
       "end": "2027-01-01T20:30",
       "address": "201 60th St, Ocean City, MD 21842",
-      "source": "https://www.fagers.com/entertainment"
-    },
-    {
-      "kind": "free",
-      "band": "Shredded Cheddar",
-      "venue": "Seacrets",
-      "town": "Ocean City",
-      "when": "Sat Jan 2 · 5 PM",
-      "start": "2027-01-02T17:00",
-      "end": "2027-01-02T21:00",
-      "address": "117 49th St, Ocean City, MD 21842",
-      "source": "https://seacrets.com/calendar/"
+      "source": "https://www.fagers.com/entertainment",
+      "tag": "New Year's Day",
+      "details": "On the deck"
     },
     {
       "kind": "free",
@@ -134,18 +118,45 @@
       "start": "2027-01-02T17:00",
       "end": "2027-01-02T21:00",
       "address": "201 60th St, Ocean City, MD 21842",
-      "source": "https://www.fagers.com/entertainment"
+      "source": "https://www.fagers.com/entertainment",
+      "details": "On the deck"
     },
     {
       "kind": "free",
-      "band": "Tranzfusion",
+      "band": "Barry & the Bashers",
       "venue": "Bourbon Street on the Beach",
       "town": "Ocean City",
-      "when": "Sat Jan 2 · 7 PM",
-      "start": "2027-01-02T19:00",
-      "end": "2027-01-02T23:00",
+      "when": "Sun Jan 3 · 5 PM",
+      "start": "2027-01-03T17:00",
+      "end": "2027-01-03T20:00",
       "address": "116 Somerset St, Ocean City, MD 21842",
-      "source": "https://tockify.com/bourbon.street.on.the.beach/detail/502/1798934400000"
+      "source": "https://tockify.com/bourbon.street.on.the.beach/detail/507/1799013600000",
+      "tag": "Closing party",
+      "details": "Last night before the venue's winter break."
+    },
+    {
+      "kind": "free",
+      "band": "Opposite Directions",
+      "venue": "Seacrets",
+      "town": "Ocean City",
+      "when": "Thu Jan 7 · 5 PM",
+      "start": "2027-01-07T17:00",
+      "end": "2027-01-07T21:00",
+      "address": "117 49th St, Ocean City, MD 21842",
+      "source": "https://seacrets.com/event/opposite-directions-3/2027-01-07/",
+      "details": "Acoustic rock duo. Tiki Stage."
+    },
+    {
+      "kind": "free",
+      "band": "Full Circle Duo",
+      "venue": "Seacrets",
+      "town": "Ocean City",
+      "when": "Fri Jan 15 · 6 PM",
+      "start": "2027-01-15T18:00",
+      "end": "2027-01-15T22:00",
+      "address": "117 49th St, Ocean City, MD 21842",
+      "source": "https://seacrets.com/event/full-circle-duo/2027-01-15/",
+      "details": "Tiki Stage"
     }
   ]
 }
