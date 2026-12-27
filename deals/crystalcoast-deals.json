@@ -1,12 +1,28 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Crystal Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "deals": [
+    {
+      "category": "Adventures",
+      "name": "Beaufort Historic Site",
+      "deal": "Free to visit the site; guided Historic Buildings Tour $15 adults, $6 ages 6-12, 5 and under free",
+      "details": "The site is free and open year-round; entering the historic buildings requires a tour ticket. Winter tours (Dec-Mar) run Monday through Saturday at 10:30 AM and 2 PM.",
+      "town": "Beaufort",
+      "location": "130 Turner Street",
+      "days": "Mon-Sat",
+      "hours": "Tours 10:30 AM & 2 PM (winter)",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://beauforthistoricsite.org/visit/tour/",
+      "checked": "2026-12-27",
+      "link": "https://beauforthistoricsite.org/visit/tour/",
+      "phone": "252-728-5225"
+    },
     {
       "category": "Adventures",
       "name": "Beaufort Hotel Ice Skating",
       "deal": "$10 outdoor ice skating, skate rental included",
-      "details": "45-minute sessions start at the top of each hour. Season runs November 27 through February 15; children under 12 skate with an adult.",
+      "details": "45-minute sessions start at the top of each hour. Season runs November 27 through February 15; holiday hours 10 AM-10 PM on New Year's Eve, New Year's Day and Valentine's Day. Children under 12 skate with an adult.",
       "town": "Beaufort",
       "location": "Beaufort Hotel",
       "days": "Fri-Sun (plus holidays)",
@@ -14,7 +30,7 @@
       "valid_through": "2027-02-15",
       "featured": false,
       "source": "https://www.beauforthotelnc.com/vacation-on-ice",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "(252) 728-3000"
     },
@@ -30,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ncparks.gov/state-parks/fort-macon-state-park",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "252-726-3775"
     },
@@ -46,15 +62,15 @@
       "valid_through": "",
       "featured": false,
       "source": "https://islandferryadventures.com/rates/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "https://islandferryadventures.com/rates/",
       "phone": "(252) 728-4129"
     },
     {
       "category": "Adventures",
       "name": "North Carolina Aquarium at Pine Knoll Shores",
-      "deal": "Seniors and military $14 (adults $15); NC EBT discount for up to 4; AZA members 50% off",
-      "details": "NC EBT cardholders get a discounted ticket for themselves and up to three more people. AZA reciprocal members get 50% off for two named adults and up to two children with card and photo ID.",
+      "deal": "Seniors and military $14 (adults $15); NC EBT discount for up to 4; AZA members up to 50% off",
+      "details": "NC EBT cardholders get a discounted ticket for themselves and up to three more people. AZA reciprocal members get up to 50% off for two named adults and up to two children with a current card and photo ID. Closed Thanksgiving and Christmas Day.",
       "town": "Pine Knoll Shores",
       "location": "",
       "days": "Daily",
@@ -62,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.ncaquariums.com/tickets-pks",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "https://www.ncaquariums.com/tickets-pks",
       "phone": ""
     },
@@ -78,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://ncmaritimemuseumbeaufort.com/about/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -100,22 +116,6 @@
     },
     {
       "category": "Drinks",
-      "name": "Aqua (Wine Lovers Night)",
-      "deal": "33% off all bottles of wine, Friday nights",
-      "details": "Wine Lovers Night every Friday: all bottles of wine 33% off. Open Tuesday through Saturday from 5:30 PM.",
-      "town": "Beaufort",
-      "location": "114 Middle Lane",
-      "days": "Fri",
-      "hours": "From 5:30 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://aquaexperience.com/bar/",
-      "checked": "2026-12-20",
-      "link": "",
-      "phone": "252-728-7777"
-    },
-    {
-      "category": "Drinks",
       "name": "Rainbowl Café",
       "deal": "Juice Happy Hour: half-off juices, Mon-Sat 3-5 PM",
       "details": "Half-off fresh-pressed juices from 3 to 5 PM, Monday through Saturday. Open Monday through Saturday, 11 AM to 8 PM.",
@@ -126,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.rainbowlcafe.com/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -134,7 +134,7 @@
       "category": "Food",
       "name": "Caribsea Restaurant",
       "deal": "$10 sushi rolls + kids eat free with an adult entree, Wednesdays",
-      "details": "Wednesday night sushi with $10 rolls, 5-9 PM. Kids 10 and under eat free from the kids menu with the purchase of one adult entree, one child per adult. Closed Christmas Day.",
+      "details": "Wednesday night sushi with $10 rolls, 5-9 PM. Kids 10 and under eat free from the kids menu with the purchase of one adult entree, one child per adult. Closed January 1; dinner resumes January 2.",
       "town": "Emerald Isle",
       "location": "8921 Crew Drive",
       "days": "Wed",
@@ -142,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://caribsearestaurant.com/events/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "https://caribsearestaurant.com/menu/",
       "phone": ""
     },
@@ -158,7 +158,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://caribsearestaurant.com/events/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
+      "link": "https://caribsearestaurant.com/menu/",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Caribsea Restaurant (Prix Fixe)",
+      "deal": "3-course prix fixe dinner, $59 per person, Mon & Tue",
+      "details": "Pre-fixe three-course dinner Monday and Tuesday, 5 to 9 PM.",
+      "town": "Emerald Isle",
+      "location": "8921 Crew Drive",
+      "days": "Mon-Tue",
+      "hours": "5-9 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://caribsearestaurant.com/events/month/2026-12/",
+      "checked": "2026-12-27",
       "link": "https://caribsearestaurant.com/menu/",
       "phone": ""
     },
@@ -166,7 +182,7 @@
       "category": "Food",
       "name": "Crystal Coast Restaurant Week",
       "deal": "3-course prix fixe dinners, $25-$50, Feb 23-Mar 2, 2027",
-      "details": "Participating restaurants offer prix fixe menus with a 3-course minimum for dinner; prices do not include tax, beverages or gratuity. Menus post about two weeks before the event.",
+      "details": "Participating restaurants offer dinner prix fixe menus with a 3-course minimum; prices do not include tax, beverages or gratuity. The 2027 dates are posted on the event's home page; menus post about two weeks before.",
       "town": "Crystal Coast",
       "location": "Participating restaurants",
       "days": "Feb 23-Mar 2, 2027",
@@ -174,7 +190,7 @@
       "valid_through": "2027-03-02",
       "featured": false,
       "source": "https://www.crystalcoastrestaurantweek.com/eat",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "https://www.crystalcoastrestaurantweek.com",
       "phone": ""
     },
@@ -190,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://gaffersemeraldisle.com/events/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "https://gaffersemeraldisle.com/events/",
       "phone": "252-764-0074"
     },
@@ -206,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.islandgrillenc.com/contact/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "https://www.islandgrillenc.com/",
       "phone": "252.240.0000"
     },
@@ -222,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.sharkshacknc.com/localheromeals",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "252-269-9941"
     }
@@ -230,19 +246,19 @@
   "pending": [
     {
       "name": "Aqua (Beaufort) - tapas",
-      "note": "Re-checked 2026-12-20: aquaexperience.com home and /bar/ list no tapas special. Confirm current tapas days and terms."
+      "note": "Re-checked 2026-12-27: aquaexperience.com/bar/ lists no tapas special; home page unreadable. Confirm current tapas days and terms."
     },
     {
       "name": "Circa 81 (Morehead City)",
-      "note": "Holiday '$120 gift card for $100' promo not re-verified: no circa81.com page found in search 2026-12-06, 2026-12-13 or 2026-12-20 (only OpenTable/aggregator listings). Re-verify on the business's own page; add a valid_through date if confirmed."
+      "note": "Holiday '$120 gift card for $100' promo not re-verified: no circa81.com page found in search 2026-12-06 through 2026-12-27. Re-verify on the business's own page; add a valid_through date if confirmed."
     },
     {
       "name": "Amos Mosquito's (Atlantic Beach)",
-      "note": "Lead (atlanticbeachnc.org guide): Wednesday Locals Night, 25% off adult dine-in entrees. amosmosquitos.com event pages (checked 2026-12-20) list 'Locals Night (4:45-8:30 PM)' but state no discount terms. Confirm terms on amosmosquitos.com."
+      "note": "Lead (atlanticbeachnc.org guide): Wednesday Locals Night, 25% off adult dine-in entrees. amosmosquitos.com Locals Night event pages (re-checked 2026-12-27) state hours 4:45-8:30 PM but no discount terms. Confirm terms on amosmosquitos.com."
     },
     {
       "name": "Caribsea Restaurant (Emerald Isle)",
-      "note": "Lead (emeraldislenc.co guide): 15% off for active and retired military. Not found on caribsearestaurant.com events page (2026-12-20). Torpedo Lounge closed until March 2027."
+      "note": "Lead (emeraldislenc.co guide): 15% off for active and retired military. Not on caribsearestaurant.com events page (re-checked 2026-12-27). Torpedo Lounge closed until March 2027."
     },
     {
       "name": "Full Moon Oyster Bar (Atlantic Beach)",
@@ -250,15 +266,15 @@
     },
     {
       "name": "Ruddy Duck Tavern (Morehead City)",
-      "note": "ruddyducktavern.com/drinkmenu could not be fetched 2026-12-20 (site robots.txt unreachable); /Specials showed only headings as of 2026-12-13. Confirm happy hour days/hours/prices."
+      "note": "ruddyducktavern.com shows spam/unrelated pages in search results (2026-12-27); /drinkmenu unreadable 2026-12-20. Confirm happy hour on a working official page."
     },
     {
       "name": "Shark's Den Sports Bar & Grill (Emerald Isle)",
-      "note": "sharksdensportsbar.com home read 2026-12-20: weekly specials and a Tuesday cocktail mentioned with no prices or days. Confirm on the site."
+      "note": "sharksdensportsbar.com home re-read 2026-12-27: sliders special 'while supplies last' and a 'Tuesday treat' cocktail, no prices or terms. Confirm on the site."
     },
     {
       "name": "Surf's Up Grill & Bar (Emerald Isle)",
-      "note": "surfsupemeraldisle.com/specials (2026-12-20) shows Mon-Sun drink specials only as images with no alt text; no prices or hours in text. Confirm specifics in text."
+      "note": "surfsupemeraldisle.com/specials and /drinks (2026-12-27): drink specials shown only as images; no prices or hours in text. Confirm specifics in text."
     },
     {
       "name": "Tackle Box Tavern (Atlantic Beach)",
@@ -270,7 +286,7 @@
     },
     {
       "name": "Moonrakers (Beaufort)",
-      "note": "moonrakersbeaufort.com (2026-12-13) lists Monday Sushi Night and Thursday Seafood Boil as seasonal ('call ahead'), no prices. Confirm if running and pricing."
+      "note": "moonrakersbeaufort.com (re-checked 2026-12-27) lists Monday Sushi Night and Thursday Seafood Boil as seasonal ('call ahead'), no prices. Confirm if running and pricing."
     },
     {
       "name": "Tight Lines Pub & Brewing (Morehead City)",
@@ -314,7 +330,23 @@
     },
     {
       "name": "Beaufort Grocery Co. (Beaufort)",
-      "note": "Lead 2026-12-20: own site is beaufortgrocery.com (per visitbeaufortnc.com); daily seafood specials mentioned with no details. Check the site for a priced deal."
+      "note": "beaufortgrocery.com home (2026-12-27): 'daily seafood specials' with no prices; closed Tue-Wed. Check menus for a priced deal."
+    },
+    {
+      "name": "Aqua (Beaufort) - Wine Lovers Night",
+      "note": "Removed from deals 2026-12-27: aquaexperience.com/bar/ no longer states Wine Lovers Night (33% off bottles, Fridays). Re-confirm on the business's own page."
+    },
+    {
+      "name": "Jack's on the Waterfront (Morehead City)",
+      "note": "Lead 2026-12-27: jacksonthewaterfront.com has a /specials page but it shows no text specials (images only). Confirm a priced happy hour or special."
+    },
+    {
+      "name": "RuckerJohns (Emerald Isle)",
+      "note": "ruckerjohnsemeraldisle.com/daily-specials posts one-day specials (dated 2026-12-26), no standing deal or happy hour. List only if a recurring deal appears."
+    },
+    {
+      "name": "Social Q Smokehouse (Morehead City)",
+      "note": "socialqsmokehouse.com (2026-12-27): specials posted on social media, no prices on site. Look for a standing priced deal."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Outer Banks. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kittyhawk.com/adventures/kayak-tours/offseason-kayak-tours",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "877-359-8447"
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kittyhawk.com/adventures/hang-gliding/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "https://kittyhawk.com/adventures/kayak-tours",
       "phone": "877-359-8447"
     },
@@ -46,7 +46,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kittyhawk.com/groups/military",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "877-359-8447"
     },
@@ -62,23 +62,55 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kittyhawk.com/twiddy",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "877-359-8447"
     },
     {
       "category": "Adventures",
+      "name": "Kitty Hawk Kites",
+      "deal": "Local residents: 50% off a beginner hang gliding lesson",
+      "details": "For holders of a valid government-issued ID from Dare, Currituck or Hyde County. Book by calling 1-877-FLY-THIS.",
+      "town": "Nags Head",
+      "location": "Kitty Hawk Kites (Jockey's Ridge)",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.kittyhawk.com/locals/",
+      "checked": "2026-12-27",
+      "link": "",
+      "phone": "877-359-8447"
+    },
+    {
+      "category": "Adventures",
+      "name": "North Carolina Aquarium on Roanoke Island",
+      "deal": "$14 admission for seniors 62+ and military (adults $15)",
+      "details": "Children 3-12 are $13; ages 2 and under are free. Open daily 9 AM-5 PM, gates close 4:30 PM; closed Thanksgiving and Christmas.",
+      "town": "Manteo",
+      "location": "374 Airport Rd, Manteo",
+      "days": "Daily",
+      "hours": "9 AM-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.ncaquariums.com/roanoke-things-to-know",
+      "checked": "2026-12-27",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
       "name": "Roanoke Island Festival Park",
-      "deal": "25% off admission for groups of 10 or more",
-      "details": "Group rate of $11.25 ages 13 and up and $9.75 ages 3-12 for 10 or more visitors paying together. Park open Tuesday-Saturday 9 AM-5 PM (last tickets 4:30 PM) through December 31; the boardwalk is closed for replacement.",
+      "deal": "Group rate for 10 or more: $11.25 ages 13 and up, $9.75 ages 3-12",
+      "details": "Discounted rate for groups of 10 or more paying together (regular admission $15 adult, $13 youth); book by phone or the group tour form. Park open Tuesday-Saturday 9 AM-5 PM (last tickets 4:30 PM) through December 31; the boardwalk is closed for replacement.",
       "town": "Manteo",
       "location": "1 Festival Park, Manteo",
       "days": "Tue-Sat",
       "hours": "9 AM-5 PM",
       "valid_through": "2026-12-31",
       "featured": false,
-      "source": "https://www.roanokeisland.com/education/group-tours",
-      "checked": "2026-12-20",
+      "source": "https://www.roanokeisland.com/tours-programs/group-tours",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "252-423-5200"
     },
@@ -94,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://chilli-peppers.com/specials/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -110,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://jollyrogerobx.com/daily-lunch-specials/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "252-441-6530"
     },
@@ -126,7 +158,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://captaingeorges.com",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Food",
+      "name": "Captain George's Seafood Restaurant",
+      "deal": "Winter Feast: $46.99 buffet all of January",
+      "details": "The all-you-can-eat seafood buffet is $46.99 from January 1 to January 31, 2027 (otherwise listed at $51.99).",
+      "town": "Kill Devil Hills",
+      "location": "Mile Post 8.5, 705 S. Croatan Hwy",
+      "days": "",
+      "hours": "",
+      "valid_through": "2027-01-31",
+      "featured": false,
+      "source": "https://captaingeorges.com",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -142,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://chilli-peppers.com/specials/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -158,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://chilli-peppers.com/specials/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -174,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hurricanemosbeachsidebarandgrill.com/copy-of-lunch-menu-1",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -190,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.jackbrownsjoint.com/locations/kill-devil-hills/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -206,7 +254,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://jollyrogerobx.com/daily-lunch-specials/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
+      "link": "",
+      "phone": "252-441-6530"
+    },
+    {
+      "category": "Food",
+      "name": "Jolly Roger Restaurant & Bar",
+      "deal": "Friday dinner special: 10 oz. prime rib, $18.99",
+      "details": "Listed with the restaurant's weekly specials, which also include weekday lunch specials from $12.99.",
+      "town": "Kill Devil Hills",
+      "location": "Kill Devil Hills",
+      "days": "Fri",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://jollyrogerobx.com/daily-lunch-specials/",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "252-441-6530"
     },
@@ -230,15 +294,15 @@
       "category": "Food",
       "name": "Outer Banks Brewing Station",
       "deal": "Happy hour 3-6 PM: $2 oysters, $7 smash burger, $1 wings",
-      "details": "Half-shell or steamed oysters $2 each and garlic-butter grilled or Rockefeller oysters $3 each (3 minimum per style), $7 smash burger and $1 wings (4 minimum). Happy hour dates are posted on the brewery's calendar (Dec 22, 23, 26, 29, 30, 31 and Jan 1-2).",
+      "details": "Half-shell or steamed oysters $2 each and garlic-butter grilled or Rockefeller oysters $3 each (3 minimum per style), $7 smash burger and $1 wings (4 minimum). Happy hour dates are posted on the brewery's calendar (Dec 29-31, Jan 1-2 and Jan 5-9).",
       "town": "Kill Devil Hills",
       "location": "Kill Devil Hills",
       "days": "See calendar",
       "hours": "3-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.obbrewing.com/events/happy-hour-2026-12-22-15-00",
-      "checked": "2026-12-20",
+      "source": "https://www.obbrewing.com/events/happy-hour-2026-12-29-15-00",
+      "checked": "2026-12-27",
       "link": "https://www.obbrewing.com/obx-event-calendar",
       "phone": ""
     }
@@ -266,7 +330,7 @@
     },
     {
       "name": "Black Pelican (Kitty Hawk)",
-      "note": "Own daily-specials page rechecked 2026-12-20: rotating lunch specials (Dec 20: $8.99 Blue Plate meatloaf until 3 PM, $3 Voodoo Ranger Hard Charged Tea) but no standing happy hour or weekly deal. Find a standing deal."
+      "note": "Own daily-specials page rechecked 2026-12-20: rotating lunch specials (Dec 20: $8.99 Blue Plate meatloaf until 3 PM, $3 Voodoo Ranger Hard Charged Tea) but no standing happy hour or weekly deal. Find a standing deal. Rechecked 2026-12-27: Dec 27 lunch specials only ($8.99 Blue Plate meatloaf, $3 Bud Light can); still no standing deal."
     },
     {
       "name": "Sandbar & Grille (Kill Devil Hills)",
@@ -305,16 +369,12 @@
       "note": "Own page wildhorsetour.com/book-horse-tour 2026-12-13: closed, reopens March 9, 2027. Off-season rates $69 adult/$49 child (Mar 9-May 30, Sep 6-Nov 27); '$5 Friday Discounts' with no terms. Recheck in March 2027."
     },
     {
-      "name": "Captain George's Seafood Restaurant (Winter Feast)",
-      "note": "Own homepage rechecked 2026-12-13: Winter Feast buffet $46.99 for Jan 1-31, 2027. Add in January with valid_through 2027-01-31 if still stated."
-    },
-    {
       "name": "North Carolina Aquarium on Roanoke Island (Manteo)",
-      "note": "Own info page mentions military, NC EBT and AZA reciprocal discounts with matching ID, but no amounts. Confirm amounts before listing."
+      "note": "Military/senior $14 rate now listed in deals (2026-12-27). EBT reduced admission ($3 adults, $2 ages 3-12, up to 4 per card) is stated only in a Nov 2017 aquarium news release; not on the current things-to-know page. Confirm on a current page before listing."
     },
     {
       "name": "Tortugas' Lie (Nags Head)",
-      "note": "Own homepage 2026-12-20: closed until Dec 22; hours 11:30 AM-9 PM, closed Sundays; no recurring deals listed. Recheck after reopening."
+      "note": "Own homepage 2026-12-27: hours 11:30 AM-9 PM, closed Dec 24-25; no recurring deals listed."
     },
     {
       "name": "Uncle Ike's Sandbar & Grill (Corolla)",
