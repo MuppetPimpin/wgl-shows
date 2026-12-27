@@ -1,20 +1,20 @@
 {
   "_readme": "What's Good Local weekly deals feed for Chicago Lakefront. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-20",
+  "updated": "2026-12-27",
   "deals": [
     {
       "category": "Adventures",
       "name": "Adler Planetarium",
-      "deal": "Free for Illinois residents Wednesday evenings 4-10 PM",
-      "details": "Proof of Illinois residency required; tickets must be bought online in advance.",
+      "deal": "$5 off all admission passes for City of Chicago residents",
+      "details": "Enter your ZIP code as the promo code at online checkout; proof of residency required. Open Fri-Mon 9 AM-4 PM and Wed 4-10 PM.",
       "town": "Chicago",
       "location": "Museum Campus · 1300 S DuSable Lake Shore Dr",
-      "days": "Wed",
-      "hours": "4-10 PM",
+      "days": "",
+      "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://adlerplanetarium.org/?p=91859",
-      "checked": "2026-12-20",
+      "source": "https://www.adlerplanetarium.org/tickets/",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -30,23 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.artic.edu/visit",
-      "checked": "2026-12-20",
-      "link": "",
-      "phone": ""
-    },
-    {
-      "category": "Adventures",
-      "name": "Chicago Architecture Center River Cruise",
-      "deal": "Add Chicago Architecture Center admission for $5 (regular $15) with a river cruise ticket",
-      "details": "Cruise season extended through Dec 20 with Friday to Sunday departures; add Center admission as an extra at checkout.",
-      "town": "Chicago",
-      "location": "Loop · 111 E Wacker Dr",
-      "days": "Fri-Sun",
-      "hours": "",
-      "valid_through": "2026-12-20",
-      "featured": false,
-      "source": "https://www.architecture.org/city-tours/river-cruise",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -62,7 +46,7 @@
       "valid_through": "2027-02-27",
       "featured": false,
       "source": "https://www.chicagohistory.org/visit-us/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -78,7 +62,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://dusablemuseum.org/visitor/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -86,15 +70,15 @@
       "category": "Adventures",
       "name": "Field Museum",
       "deal": "Free general admission for Illinois residents on Wednesdays",
-      "details": "Illinois Free Wednesdays, 9 AM to 5 PM, last entry 4 PM. Proof of Illinois residency required; reservations strongly recommended.",
+      "details": "Illinois Free Wednesdays run Dec 30, 2026 to Apr 28, 2027, 9 AM to 5 PM, last entry 4 PM. Proof of Illinois residency required; advance reservations available online.",
       "town": "Chicago",
       "location": "Museum Campus · 1400 S DuSable Lake Shore Dr",
       "days": "Wed",
       "hours": "9 AM-5 PM",
-      "valid_through": "",
+      "valid_through": "2027-04-28",
       "featured": false,
       "source": "https://www.fieldmuseum.org/our-events/free-wednesdays",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -110,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.griffinmsi.org/visit",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -126,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mcachicago.org/Visit",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -142,7 +126,7 @@
       "valid_through": "2027-03-03",
       "featured": false,
       "source": "https://naturemuseum.org/plan-your-visit/illinois-resident-free-days",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -158,25 +142,9 @@
       "valid_through": "",
       "featured": false,
       "source": "https://driehausmuseum.org/visit/plan-your-visit",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
-    },
-    {
-      "category": "Adventures",
-      "name": "Shedd Aquarium",
-      "deal": "Free admission for Illinois residents on select days Jan 4-28 and Feb 2-11, 2027",
-      "details": "Free hours include all exhibits. Proof of Illinois residency required; online reservations carry a $5 fee per order, or book free by phone.",
-      "town": "Chicago",
-      "location": "Museum Campus · 1200 S DuSable Lake Shore Dr",
-      "days": "Jan 4-8, Jan 11-19, Jan 26-28; Feb 2-4, Feb 11",
-      "hours": "",
-      "valid_through": "2027-02-11",
-      "featured": false,
-      "source": "https://www.sheddaquarium.org/plan-a-visit/illinois-resident-free-days",
-      "checked": "2026-12-20",
-      "link": "",
-      "phone": "312-939-2438"
     },
     {
       "category": "Drinks",
@@ -189,8 +157,8 @@
       "hours": "3-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.beatrixrestaurants.com/?p=452",
-      "checked": "2026-12-20",
+      "source": "https://www.beatrixrestaurants.com/happenings/cheers-to-happy-hour-3/",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -205,26 +173,10 @@
       "hours": "4-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.lettuce.com/?p=255",
-      "checked": "2026-12-20",
+      "source": "https://www.lettuce.com/restaurants/cafe-ba-ba-reeba/",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "(773) 935-5000"
-    },
-    {
-      "category": "Drinks",
-      "name": "il Porcellino",
-      "deal": "$8 Negronis and wines, $6 Peroni, bites from $3, Mon-Fri 4-6 PM",
-      "details": "Happy hour at the bar only.",
-      "town": "Chicago",
-      "location": "River North · 59 W Hubbard St",
-      "days": "Mon-Fri",
-      "hours": "4-6 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://lettuce.com/?p=567",
-      "checked": "2026-12-20",
-      "link": "",
-      "phone": "(312) 595-0800"
     },
     {
       "category": "Drinks",
@@ -238,9 +190,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lettuce.com/restaurants/lil-ba-ba-reeba/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "312-985-6909"
+    },
+    {
+      "category": "Drinks",
+      "name": "Petterino's",
+      "deal": "10% off the bar bill with a same-day theater ticket",
+      "details": "Show a theater ticket for the same day at the bar. Happy hour also runs Mon-Fri 2-5 PM and 8 PM to close in the bar area and on the patio.",
+      "town": "Chicago",
+      "location": "Loop",
+      "days": "Daily",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.petterinos.com/happenings",
+      "checked": "2026-12-27",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Drinks",
@@ -253,8 +221,8 @@
       "hours": "8-10 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.lettuce.com/?p=623",
-      "checked": "2026-12-20",
+      "source": "https://www.lettuce.com/restaurants/r-j-grunts-chicago/",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "773-929-5363"
     },
@@ -269,8 +237,8 @@
       "hours": "3-5 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.shawscrabhouse.com/?p=805",
-      "checked": "2026-12-20",
+      "source": "https://www.shawscrabhouse.com/events/happy-hour/",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -286,39 +254,71 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lettuce.com/blog/happy-hour-deals-near-you/",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
-      "name": "Weather Mark Tavern",
-      "deal": "$25 bottomless mimosas with food purchase at weekend brunch, Sat-Sun 10 AM-3 PM",
-      "details": "Weekend brunch Saturday and Sunday.",
+      "name": "Virtue Restaurant",
+      "deal": "$10 wines and cocktails, bar bites $7-$13, Tue-Fri 4-5:30 PM",
+      "details": "Available only at the bar; seating is by the host, with a waitlist once the bar is full.",
       "town": "Chicago",
-      "location": "South Loop · 1503 S Michigan Ave",
-      "days": "Sat-Sun",
-      "hours": "10 AM-3 PM",
+      "location": "Hyde Park",
+      "days": "Tue-Fri",
+      "hours": "4-5:30 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://weathermarktavern.com",
-      "checked": "2026-12-20",
+      "source": "https://virtuerestaurant.getbento.com/menus/",
+      "checked": "2026-12-27",
       "link": "",
-      "phone": "312-588-0230"
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "il Porcellino",
+      "deal": "$8 Negronis and wines, $6 Peroni, bites from $3, Mon-Fri 4-6 PM",
+      "details": "Happy hour at the bar only.",
+      "town": "Chicago",
+      "location": "River North · 59 W Hubbard St",
+      "days": "Mon-Fri",
+      "hours": "4-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.lettuce.com/restaurants/il-porcellino/",
+      "checked": "2026-12-27",
+      "link": "",
+      "phone": "(312) 595-0800"
+    },
+    {
+      "category": "Food",
+      "name": "Drew's on Halsted",
+      "deal": "$19 Drew's Burger, fries and beer on Wednesdays, 6-9:30 PM",
+      "details": "Wednesday special also lists $10 pizza and $5 beers. Weekday happy hour Mon-Fri 4-6 PM with $9 appetizers, beer, wine and house cocktails.",
+      "town": "Chicago",
+      "location": "Lakeview East · 3201 N Halsted St",
+      "days": "Wed",
+      "hours": "6-9:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.drewsonhalsted.com/chicago-lakeview-drews-on-halsted-happy-hours-specials",
+      "checked": "2026-12-27",
+      "link": "",
+      "phone": "773-244-9191"
     },
     {
       "category": "Food",
       "name": "Hawksmoor Chicago",
-      "deal": "$2 oysters and $12 cocktails, daily 5-6 PM",
-      "details": "Happy hour every day; no reservations needed.",
+      "deal": "$30 steak frites, $21 Powerhouse Burger, cocktails $12 or less, daily 4-6 PM",
+      "details": "Happy hour every day, 4 to 6 PM.",
       "town": "Chicago",
-      "location": "River North",
+      "location": "River North · 500 N LaSalle Dr",
       "days": "Daily",
-      "hours": "5-6 PM",
+      "hours": "4-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://thehawksmoor.com/us/?p=5208",
-      "checked": "2026-12-20",
+      "source": "https://thehawksmoor.com/us/locations/chicago/happy-hour/",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -334,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://hugosfrogbar.com/?p=22",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "(312) 640-0999"
     },
@@ -342,15 +342,15 @@
       "category": "Food",
       "name": "Joe's Seafood, Prime Steak & Stone Crab",
       "deal": "Half-price oysters on the half shell, Mon-Fri 2-5 PM",
-      "details": "Weekday happy hour also includes wines by the glass and classic cocktails.",
+      "details": "Weekday happy hour also includes wines by the glass, classic cocktails and cocktail hour bites for $10. Dine-in only in the bar and lounge, first come, first served.",
       "town": "Chicago",
-      "location": "River North",
+      "location": "River North · 60 E Grand Ave",
       "days": "Mon-Fri",
       "hours": "2-5 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.joes.net/chicago/whats-crackin/",
-      "checked": "2026-12-20",
+      "source": "https://www.joes.net/chicago/events/weekday-happy-hour",
+      "checked": "2026-12-27",
       "link": "",
       "phone": ""
     },
@@ -365,10 +365,26 @@
       "hours": "Sun-Thu 5-6 PM; Fri-Sat 4:30-5:30 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.lettuce.com/?p=1076",
-      "checked": "2026-12-20",
+      "source": "https://www.lettuce.com/blog/happy-hour-deals-near-you/",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "312-642-8450"
+    },
+    {
+      "category": "Food",
+      "name": "Port & Park",
+      "deal": "8 for $8: happy hour bites, classic cocktails, draft flights and wine, Wed-Sun 4-6:30 PM",
+      "details": "Eight food items at $8 each, plus $8 classic cocktails, three-pour draft flights and featured wines. In-house only.",
+      "town": "Chicago",
+      "location": "Lakeview · 4000 N Southport Ave",
+      "days": "Wed-Sun",
+      "hours": "4-6:30 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.portandparkchicago.com/menus/happy-hour",
+      "checked": "2026-12-27",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Food",
@@ -382,23 +398,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.lettuce.com/restaurants/ramen-san",
-      "checked": "2026-12-20",
+      "checked": "2026-12-27",
       "link": "",
       "phone": "773-248-3000"
     },
     {
       "category": "Food",
       "name": "Tallboy Taco",
-      "deal": "$3 tacos on Sundays, dine-in",
-      "details": "Dine-in only on Sundays. Daily happy hour 3 to 5 PM with $5 margaritas and $5 nachitos.",
+      "deal": "$3 tacos every Sunday",
+      "details": "Daily happy hour 3 to 5 PM with $5 Tallboy Margaritas, $39 margarita pitchers (minimum 2 guests) and $5 Nachitos.",
       "town": "Chicago",
       "location": "Streeterville · 676 N St. Clair St",
       "days": "Sun",
       "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.lettuce.com/?p=575",
-      "checked": "2026-12-20",
+      "source": "https://www.lettuce.com/restaurants/tallboy-taco/",
+      "checked": "2026-12-27",
       "link": "https://www.tallboytaco.com/events/happy-hour/",
       "phone": ""
     }
@@ -406,43 +422,35 @@
   "pending": [
     {
       "name": "Corcoran's (Old Town)",
-      "note": "happy hour Mon-Fri 3-6 PM; no prices on page. Own page still not found or readable on 2026-12-20."
+      "note": "happy hour Mon-Fri 3-6 PM; no prices on page. Site (corcoranschicago.com) did not respond on 2026-12-27."
     },
     {
       "name": "Duke of Perth (Lakeview)",
-      "note": "last-known: all-you-can-eat fish and chips. Site returns 403. Own page still not found or readable on 2026-12-20."
+      "note": "last-known: all-you-can-eat fish and chips. Site (dukeofperth.com) did not respond on 2026-12-27."
     },
     {
       "name": "Benchmark (Old Town)",
-      "note": "last-known: $5 drafts and half-off wine (listing site). Site would not load. Own page still not found or readable on 2026-12-20."
+      "note": "last-known: $5 drafts and half-off wine (listing site). Site returns 403; not readable on 2026-12-27."
     },
     {
       "name": "Burke's Public House",
-      "note": "Own site (burkespublichouse.com) could not be read this week; last-known: $5.50 drafts, whiskey shots, wine and cocktails plus half-off appetizers, Tue-Thu 4-6 PM. Own page still not found or readable on 2026-12-20."
-    },
-    {
-      "name": "Petterino's",
-      "note": "Own happenings page (petterinos.com/happenings) could not be read; last-known: 10% off bar bill with same-day theater ticket. Own page still not found or readable on 2026-12-20."
-    },
-    {
-      "name": "Port & Park",
-      "note": "Own happy hour page (portandparkchicago.com/menus/happy-hour) could not be read; last-known: $5 draft, $7 wines, $8 cocktails, $8 bites, Wed-Sun 4-6:30 PM. Own page still not found or readable on 2026-12-20."
-    },
-    {
-      "name": "Virtue Restaurant",
-      "note": "Own site (virtuerestaurant.getbento.com) loaded with no happy hour listed; happy hour menu page could not be read. Last-known: $10 wines and cocktails, bar bites, Tue-Fri 4-5:30 PM, bar only. Own page still not found or readable on 2026-12-20."
-    },
-    {
-      "name": "Drew's on Halsted",
-      "note": "Own specials page (drewsonhalsted.com) could not be read; last-known: $19 burger, fries and beer, Wed 6-9:30 PM. Own page still not found or readable on 2026-12-20."
+      "note": "Own site (burkespublichouse.com) loads but its home, drinks and events pages list no happy hour on 2026-12-27. Last-known: $5.50 drafts, whiskey shots, wine and cocktails plus half-off appetizers, Tue-Thu 4-6 PM."
     },
     {
       "name": "Broken English Taco Pub (Loop)",
-      "note": "Own specials page (tacopub.com/specials) could not be read; last-known: $3 tacos all day Thursdays at 75 E Lake St. Own page still not found or readable on 2026-12-20."
+      "note": "Own specials page (tacopub.com/specials) returns 403 on 2026-12-27; last-known: $3 tacos all day Thursdays at 75 E Lake St."
     },
     {
       "name": "Uvae Kitchen & Wine Bar",
-      "note": "Own specials page (uvaechicago.com) could not be read; Toast menu shows no specials. Last-known: $2 oysters, $2 shrimp, $5 cava, Tue-Fri 5-6:30 PM, Sat-Sun 3-6:30 PM. Own page still not found or readable on 2026-12-20."
+      "note": "Own site (uvaechicago.com) mentions a daily happy hour but gives no prices or hours on 2026-12-27. Last-known: $2 oysters, $2 shrimp, $5 cava, Tue-Fri 5-6:30 PM, Sat-Sun 3-6:30 PM."
+    },
+    {
+      "name": "Shedd Aquarium",
+      "note": "Source page (sheddaquarium.org/plan-a-visit/illinois-resident-free-days) returned 403 on 2026-12-27. Last-known (checked 2026-12-20): free admission for Illinois residents Jan 4-8, Jan 11-19, Jan 26-28, Feb 2-4, Feb 11, 2027; proof of residency required; $5 online reservation fee per order or book free by phone 312-939-2438."
+    },
+    {
+      "name": "Weather Mark Tavern",
+      "note": "Source page (weathermarktavern.com) returned 403 on 2026-12-27. Last-known (checked 2026-12-20): $25 bottomless mimosas with food purchase at weekend brunch, Sat-Sun 10 AM-3 PM, 1503 S Michigan Ave."
     }
   ]
 }
