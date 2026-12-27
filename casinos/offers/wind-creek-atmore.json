@@ -1,18 +1,117 @@
 {
  "casino": "wind-creek-atmore",
  "name": "Wind Creek Casino & Hotel Atmore",
- "updated": "",
- "offers": [],
+ "updated": "2026-12-27",
+ "offers": [
+  {
+   "kind": "Dining",
+   "title": "FIRE Steakhouse Sunday Prime Rib",
+   "detail": "Prime Rib 67: 12 oz. prime rib, creamed spinach, roasted baked potato, Yorkshire pudding and au jus. Dine-in only.",
+   "who": "Everyone",
+   "days": "Sundays",
+   "start_date": "",
+   "end_date": "2026-12-27",
+   "url": "https://windcreek.com/atmore/dining/fire-steakhouse",
+   "source": "https://windcreek.com/atmore/dining/fire-steakhouse",
+   "checked": "2026-12-27"
+  },
+  {
+   "kind": "Dining",
+   "title": "FIRE Steakhouse Wednesday Surf & Turf",
+   "detail": "Surf & Turf 55: 7 oz. Manhattan, jumbo shrimp, asparagus, sweet potato casserole and homemade steak sauce. Dine-in only.",
+   "who": "Everyone",
+   "days": "Wednesdays",
+   "start_date": "",
+   "end_date": "2026-12-30",
+   "url": "https://windcreek.com/atmore/dining/fire-steakhouse",
+   "source": "https://windcreek.com/atmore/dining/fire-steakhouse",
+   "checked": "2026-12-27"
+  },
+  {
+   "kind": "Drawing",
+   "title": "Spinnin' 7's in 2027",
+   "detail": "Share of over $100,000 and a new Genesis G70. One electronic entry per 250 tier-points earned Dec. 1 to Jan. 2 (10X entries on Fridays in December at Wind Creek Atmore). Printed entries Dec. 31 to Jan. 1, one per 227 tier-points each day. Hourly drawings for $277 free play start at 5 PM Jan. 2; grand prize drawing ($5,700 cash and a Genesis G70) at 9 PM Jan. 2. Must be 21 or older.",
+   "who": "All members",
+   "days": "",
+   "start_date": "2026-12-01",
+   "end_date": "2027-01-02",
+   "url": "https://windcreek.com/atmore/promotions/2026/december/spinnin-7s-in-2027",
+   "source": "https://windcreek.com/atmore/promotions/2026/december/spinnin-7s-in-2027",
+   "checked": "2026-12-27"
+  },
+  {
+   "kind": "Hotel",
+   "title": "Getaway Package",
+   "detail": "One night in Deluxe Accommodations, a $100 dining credit (FIRE Steakhouse or Market) and a $120 spa credit. Call 866-946-3360 to book.",
+   "who": "Everyone",
+   "days": "",
+   "start_date": "",
+   "end_date": "",
+   "url": "https://windcreek.com/atmore/resort/hotel-packages",
+   "source": "https://windcreek.com/atmore/resort/hotel-packages",
+   "checked": "2026-12-27"
+  },
+  {
+   "kind": "Hotel",
+   "title": "Escape & Refresh",
+   "detail": "One night in Deluxe Accommodations and a $70 spa credit. Call 866-946-3360 to book.",
+   "who": "Everyone",
+   "days": "",
+   "start_date": "",
+   "end_date": "",
+   "url": "https://windcreek.com/atmore/resort/hotel-packages",
+   "source": "https://windcreek.com/atmore/resort/hotel-packages",
+   "checked": "2026-12-27"
+  }
+ ],
  "rewards": {
-  "name": "",
-  "join": "",
+  "name": "Wind Creek Rewards",
+  "join": "Start an account online, then finalize it at Player Services.",
   "new_member": "",
-  "how_it_works": "",
-  "tiers": [],
-  "url": "",
-  "source": "",
-  "checked": ""
+  "how_it_works": "Members earn Tier-Points and Base-Points: 1 of each per $5 played on slot or electronic bingo machines, with table play and retail spending at Wind Creek outlets also earning points. Base-Points are redeemable for food and beverage or free play.",
+  "tiers": ["Play", "Escape", "Delight", "Fantasy"],
+  "url": "https://windcreek.com/atmore/casino/rewards",
+  "source": "https://windcreek.com/atmore/casino/rewards",
+  "checked": "2026-12-27"
  },
- "dining": [],
- "highlights": []
+ "dining": [
+  {
+   "name": "FIRE Steakhouse",
+   "type": "steakhouse",
+   "note": "Closed Monday and Tuesday; opens 5 PM Wednesday through Saturday and 4 PM Sunday.",
+   "url": "https://windcreek.com/atmore/dining/fire-steakhouse",
+   "source": "https://windcreek.com/atmore/dining/fire-steakhouse",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Market",
+   "type": "multi-restaurant dining (one price)",
+   "note": "Breakfast 7 AM to 10 AM, lunch 11 AM to 3 PM and dinner from 4 PM daily.",
+   "url": "https://windcreek.com/atmore/dining/market",
+   "source": "https://windcreek.com/atmore/dining/market",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "Starbucks",
+   "type": "cafe",
+   "note": "",
+   "url": "https://windcreek.com/atmore/dining/starbucks",
+   "source": "https://windcreek.com/atmore/dining",
+   "checked": "2026-12-27"
+  },
+  {
+   "name": "In-Room Dining",
+   "type": "room service",
+   "note": "",
+   "url": "https://windcreek.com/atmore/resort/in-room-dining",
+   "source": "https://windcreek.com/atmore/dining",
+   "checked": "2026-12-27"
+  }
+ ],
+ "highlights": [
+  {"fact": "The casino describes its hotel as offering 4 Diamond accommodations.", "source": "https://windcreek.com/atmore", "checked": "2026-12-27"},
+  {"fact": "On-site amenities include a spa, an infinity pool, a movie theater, a bowling alley and an arcade.", "source": "https://windcreek.com/atmore", "checked": "2026-12-27"},
+  {"fact": "The property has an RV park.", "source": "https://windcreek.com/atmore", "checked": "2026-12-27"},
+  {"fact": "Located at 303 Poarch Road, Atmore, AL 36502.", "source": "https://windcreek.com/atmore", "checked": "2026-12-27"}
+ ]
 }
