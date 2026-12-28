@@ -1,58 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Maui. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Tarvin Makia",
-      "venue": "The Shops at Wailea",
-      "town": "Wailea",
-      "when": "Wed Dec 23 · 4:30 PM",
-      "start": "2026-12-23T16:30",
-      "end": "2026-12-23T18:00",
-      "address": "3750 Wailea Alanui Dr, Wailea, HI 96753",
-      "source": "https://mauinow.com/2026/12/05/festive-lineup-of-holiday-concerts-santa-photos-and-giveaways-coming-to-the-shops-at-wailea/",
-      "tag": "Mele Kalikimaka Show"
-    },
-    {
-      "kind": "concert",
-      "band": "Jeff Hellmer, Ashton Yarbrough & Nolan Wren",
-      "with": "Lin McEwan, Paul Jackel",
-      "venue": "ProArts Playhouse",
-      "town": "Kīhei",
-      "when": "Wed Dec 23 · 5 PM",
-      "start": "2026-12-23T17:00",
-      "end": "2026-12-23T18:30",
-      "address": "1280 S Kihei Rd, Kihei, HI 96753",
-      "source": "https://www.mauimagazine.net/events/holiday-jazz-2026-12-23-6d27ed12",
-      "tag": "Holiday Jazz",
-      "details": "Music from A Charlie Brown Christmas. General admission $10.60 to $26.50."
-    },
-    {
-      "kind": "concert",
-      "band": "Kanekoa",
-      "venue": "ProArts Playhouse",
-      "town": "Kīhei",
-      "when": "Sat Dec 26 · 7:30 PM",
-      "start": "2026-12-26T19:30",
-      "end": "2026-12-26T21:30",
-      "address": "1280 S Kihei Rd, Kihei, HI 96753",
-      "source": "https://www.mauimagazine.net/events/a-very-kanekoa-after-christmas-2026-12-26-97cde8cd",
-      "tag": "A Very Kanekoa After-Christmas",
-      "details": "Holiday classics and original songs; Kathy Collins appears as Tita. Tickets $37.10 to $63.60."
-    },
-    {
-      "kind": "free",
-      "band": "Island Soul Band",
-      "venue": "Mulligans on the Blue",
-      "town": "Kīhei",
-      "when": "Sun Dec 27 · 5 PM",
-      "start": "2026-12-27T17:00",
-      "end": "2026-12-27T20:00",
-      "address": "100 Kaukahi St, Kihei, HI 96753",
-      "source": "https://mulligansontheblue.com/shows-events/",
-      "details": "$5 cover."
-    },
     {
       "kind": "concert",
       "band": "John Cruz",
@@ -106,6 +55,100 @@
       "details": "Soul, blues, funk and roots. Masks and themed attire invited. General admission $74.20 to $106."
     },
     {
+      "kind": "free",
+      "band": "Willy Wainwright",
+      "venue": "Mulligans on the Blue",
+      "town": "Wailea",
+      "when": "Sat Jan 2 · 7 PM",
+      "start": "2027-01-02T19:00",
+      "end": "2027-01-02T21:00",
+      "address": "100 Kaukahi St, Wailea, HI 96753",
+      "tag": "Violin",
+      "source": "https://mulligansontheblue.com/shows-events/"
+    },
+    {
+      "kind": "free",
+      "band": "Kapena",
+      "venue": "ʻUlu o Lele Marketplace",
+      "town": "Lahaina",
+      "when": "Sat Jan 2 · 7 PM",
+      "start": "2027-01-02T19:00",
+      "end": "2027-01-02T20:30",
+      "address": "900 Front St, Lahaina, HI 96761",
+      "tag": "Kickoff with Kapena",
+      "with": "Wehilei",
+      "details": "Free. Wehilei 5:30-6:30 PM; Kapena 7-8:30 PM. Pop-up market and food vendors.",
+      "source": "https://mauinow.com/2026/12/21/kapena-to-headline-free-jan-2-concert-at-%CA%BBulu-o-lele-marketplace-in-lahaina/",
+      "free": true
+    },
+    {
+      "kind": "concert",
+      "band": "Friends of Maui: Alice Cooper, Sammy Hagar, Mick Fleetwood, Pat Simmons & Duff McKagan",
+      "venue": "Maui Arts & Cultural Center, A&B Amphitheater",
+      "town": "Kahului",
+      "when": "Sat Jan 2 · 7 PM",
+      "start": "2027-01-02T19:00",
+      "end": "2027-01-02T22:00",
+      "address": "1 Cameron Way, Kahului, HI 96732",
+      "with": "Lukas Nelson, Lily Meola, Patrick Simmons Jr., Gretchen Rhodes",
+      "details": "Benefit concert. Tickets $69-$159.",
+      "tickets": "https://tickets.mauiarts.org/main/seats/6887",
+      "source": "https://mauiarts.org/show-details/friends-of-maui-a-benefit-music-event"
+    },
+    {
+      "kind": "free",
+      "band": "Island Soul Band",
+      "venue": "Mulligans on the Blue",
+      "town": "Wailea",
+      "when": "Sun Jan 3 · 5 PM",
+      "start": "2027-01-03T17:00",
+      "end": "2027-01-03T20:00",
+      "address": "100 Kaukahi St, Wailea, HI 96753",
+      "details": "$5 cover.",
+      "source": "https://mulligansontheblue.com/shows-events/"
+    },
+    {
+      "kind": "free",
+      "band": "Akoni Palomino, Tripp Wilson & Kehlemi",
+      "venue": "The Ritz-Carlton Maui, Kapalua (Alaloa Lounge)",
+      "town": "Kapalua",
+      "when": "Wed Jan 6 · 6 PM",
+      "start": "2027-01-06T18:00",
+      "end": "2027-01-06T21:00",
+      "address": "1 Ritz-Carlton Dr, Lahaina, HI 96761",
+      "tag": "Maui Songwriters Festival",
+      "details": "Complimentary; no reservations required.",
+      "source": "https://mauinow.com/2026/10/22/12th-annual-maui-songwriters-festival-returns-to-the-ritz-carlton-maui-kapalua-jan-6-9-2027/"
+    },
+    {
+      "kind": "concert",
+      "band": "Lauren Daigle, Chris DeStefano & Friends",
+      "venue": "The Ritz-Carlton Maui, Kapalua (Beach House Lawn)",
+      "town": "Kapalua",
+      "when": "Fri Jan 8 · 6 PM",
+      "start": "2027-01-08T18:00",
+      "end": "2027-01-08T21:30",
+      "address": "1 Ritz-Carlton Dr, Lahaina, HI 96761",
+      "tag": "Maui Songwriters Festival",
+      "with": "Drake White, Trannie Anderson, Jon Nite, Jimmy Robbins",
+      "details": "Doors 5:15 PM. All ages. Tickets $150-$250.",
+      "source": "https://mauinow.com/2026/10/22/12th-annual-maui-songwriters-festival-returns-to-the-ritz-carlton-maui-kapalua-jan-6-9-2027/"
+    },
+    {
+      "kind": "concert",
+      "band": "Brett Young & The Band Perry",
+      "venue": "The Ritz-Carlton Maui, Kapalua (Aloha Garden Pavilion)",
+      "town": "Kapalua",
+      "when": "Sat Jan 9 · 6:30 PM",
+      "start": "2027-01-09T18:30",
+      "end": "2027-01-09T22:00",
+      "address": "1 Ritz-Carlton Dr, Lahaina, HI 96761",
+      "tag": "Maui Songwriters Festival",
+      "with": "Akoni Palomino, 94Tunez, Kamalani Kawaʻa",
+      "details": "Doors 5:30 PM. All ages. Tickets $150-$250.",
+      "source": "https://mauinow.com/2026/10/22/12th-annual-maui-songwriters-festival-returns-to-the-ritz-carlton-maui-kapalua-jan-6-9-2027/"
+    },
+    {
       "kind": "concert",
       "band": "Maui Pops Orchestra: Modern Broadway",
       "with": "Morgan James, Nicole Parker, Hugh Panaro",
@@ -117,6 +160,18 @@
       "address": "1 Cameron Way, Kahului, HI 96732",
       "source": "https://www.hawaiipublicradio.org/community-calendar/event/maui-pops-orchestra-modern-broadway-07-10-2026-22-28-04",
       "details": "Tickets $37 to $80 including fees, sold by the MACC box office."
+    },
+    {
+      "kind": "free",
+      "band": "Gail Swanson",
+      "venue": "Mulligans on the Blue",
+      "town": "Wailea",
+      "when": "Fri Jan 15 · 6 PM",
+      "start": "2027-01-15T18:00",
+      "end": "2027-01-15T20:00",
+      "address": "100 Kaukahi St, Wailea, HI 96753",
+      "details": "$5 cover.",
+      "source": "https://mulligansontheblue.com/shows-events/"
     }
   ]
 }

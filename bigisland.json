@@ -1,21 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Big Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "shows": [
-    {
-      "kind": "concert",
-      "band": "John Denver Christmas Tribute with Rick Schuler",
-      "venue": "Palace Theater",
-      "town": "Hilo",
-      "when": "Sat Dec 26 · 2 PM",
-      "start": "2026-12-26T14:00",
-      "end": "2026-12-26T16:00",
-      "address": "38 Haili St, Hilo, HI 96720",
-      "source": "https://www.hawaiipublicradio.org/community-calendar/event/john-denver-christmas-palace-theater-26-08-2026-15-26-41",
-      "tag": "Rocky Mountain High Experience",
-      "details": "$48.50 to $68.50.",
-      "tickets": "https://johndenverchristmas.com/"
-    },
     {
       "kind": "concert",
       "band": "John Denver Christmas Tribute with Rick Schuler",

@@ -1,7 +1,68 @@
 {
   "_readme": "What's Good Local weekly show feed for Puerto Rico. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "shows": [
+    {
+      "kind": "free",
+      "band": "Por Fin Llegamos",
+      "venue": "Crab Island Rum Distillery",
+      "town": "Vieques",
+      "when": "Thu Dec 31 · 3 PM",
+      "start": "2026-12-31T15:00",
+      "end": "2026-12-31T18:00",
+      "source": "https://eyboricua.com/donde-despedir-2026-puerto-rico-ano-nuevo-2027/"
+    },
+    {
+      "kind": "concert",
+      "band": "Michael Stuart & Charlie Sepúlveda",
+      "venue": "El Conquistador Resort",
+      "town": "Fajardo",
+      "when": "Thu Dec 31 · 6 PM",
+      "start": "2026-12-31T18:00",
+      "end": "2026-12-31T23:59",
+      "tag": "New Year's Eve",
+      "details": "Party with buffet. Adults $259, ages 6-17 $125, plus taxes and fees.",
+      "source": "https://eyboricua.com/donde-despedir-2026-puerto-rico-ano-nuevo-2027/"
+    },
+    {
+      "kind": "free",
+      "band": "Wisin, El Gran Combo, Milly Quezada & more",
+      "venue": "Popular Plaza, Distrito T-Mobile",
+      "town": "San Juan",
+      "when": "Thu Dec 31 · 7 PM",
+      "start": "2026-12-31T19:00",
+      "end": "2027-01-01T02:00",
+      "tag": "The Sounds of Puerto Rico · New Year's Eve",
+      "with": "Plena Libre, Joseph Fonseca, Juan Vélez, Tito El Bambino, DJ Nelson",
+      "details": "Free entry; capacity is limited.",
+      "source": "https://eyboricua.com/donde-despedir-2026-puerto-rico-ano-nuevo-2027/",
+      "free": true
+    },
+    {
+      "kind": "concert",
+      "band": "Grupo Manía",
+      "venue": "La Concha Resort",
+      "town": "San Juan",
+      "when": "Thu Dec 31 · 7 PM",
+      "start": "2026-12-31T19:00",
+      "end": "2027-01-01T01:00",
+      "tag": "High Voltage · New Year's Eve",
+      "details": "General admission $80 before fees; no assigned seating.",
+      "address": "1077 Ashford Ave, Condado, San Juan, PR",
+      "source": "https://eyboricua.com/donde-despedir-2026-puerto-rico-ano-nuevo-2027/"
+    },
+    {
+      "kind": "free",
+      "band": "Oscarito, Hartatak & Sal Pa’ Fuera",
+      "venue": "Centro de Bellas Artes de Culebra",
+      "town": "Culebra",
+      "when": "Thu Dec 31 · 7 PM",
+      "start": "2026-12-31T19:00",
+      "end": "2027-01-01T01:00",
+      "tag": "New Year's Eve",
+      "details": "Municipal family celebration in the parking lot.",
+      "source": "https://eyboricua.com/donde-despedir-2026-puerto-rico-ano-nuevo-2027/"
+    },
     {
       "kind": "concert",
       "band": "Puerto Rico Symphony Orchestra",
