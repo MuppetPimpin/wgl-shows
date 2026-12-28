@@ -1,45 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Tampa. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Ashley Lux Band",
-      "venue": "Shephard's Tiki Beach",
-      "town": "Clearwater Beach",
-      "when": "Sat Dec 26 · 8 PM",
-      "start": "2026-12-26T20:00",
-      "end": "2026-12-27T00:00",
-      "address": "619 S Gulfview Blvd, Clearwater Beach, FL 33767",
-      "source": "https://tikibeach.uvtix.com/event/uv1505804087dt261226/ashley-lux-band-8p-12a",
-      "url": "https://tikibeach.uvtix.com/",
-      "details": "Tiki Bar stage at Shephard's Beach Resort, 8 PM to midnight."
-    },
-    {
-      "kind": "free",
-      "band": "Women of Rock",
-      "venue": "The Toasted Monkey",
-      "town": "St. Pete Beach",
-      "when": "Sun Dec 27 · 4 PM",
-      "start": "2026-12-27T16:00",
-      "end": "2026-12-27T19:00",
-      "address": "678 75th Ave, St. Pete Beach, FL 33706",
-      "source": "https://events.timely.fun/f48iot43/posterboard;event=78547137;instance=20261227160000?lang=en-US",
-      "url": "https://thetoastedmonkey.com/calendar/"
-    },
-    {
-      "kind": "free",
-      "band": "Brian Caudill Duo",
-      "venue": "Crabby's Beachside Pavilion",
-      "town": "Clearwater Beach",
-      "when": "Sun Dec 27 · 5 PM",
-      "start": "2026-12-27T17:00",
-      "end": "2026-12-27T21:00",
-      "address": "10 Bay Esplanade, Clearwater Beach, FL 33767",
-      "source": "https://crabbysbeachsidepavilion.com/wp-content/uploads/2026/12/CBP-12-2026.jpg",
-      "url": "https://crabbysbeachsidepavilion.com/entertainment/",
-      "details": "Formerly Palm Pavilion. 5 to 9 PM."
-    },
     {
       "kind": "free",
       "band": "Good Luck Kings",
@@ -111,19 +73,6 @@
     },
     {
       "kind": "free",
-      "band": "Josh Fielding",
-      "venue": "Sloppy Joe's on the Beach",
-      "town": "Treasure Island",
-      "when": "Thu Dec 31 · 10 PM",
-      "start": "2026-12-31T22:00",
-      "end": "2027-01-01T01:00",
-      "address": "10650 Gulf Blvd, Treasure Island, FL 33706",
-      "source": "https://www.sloppyjoesonthebeach.com/calendar/",
-      "tag": "New Year's Eve",
-      "details": "10 PM to 1 AM."
-    },
-    {
-      "kind": "free",
       "band": "Nightbreakers",
       "venue": "Shephard's Tiki Beach",
       "town": "Clearwater Beach",
@@ -145,7 +94,7 @@
       "start": "2027-01-02T17:00",
       "end": "2027-01-02T21:00",
       "address": "6200 Gulf Blvd, St. Pete Beach, FL 33706",
-      "source": "https://www.jimmybsbeachbar.com/events/mrs-red/",
+      "source": "https://www.jimmybsbeachbar.com/events/?month=January&year=2027&view=tiles",
       "url": "https://www.jimmybsbeachbar.com/events/",
       "details": "At the Beachcomber Beach Resort. 5 to 9 PM."
     },
@@ -160,19 +109,6 @@
       "address": "678 75th Ave, St. Pete Beach, FL 33706",
       "source": "https://events.timely.fun/f48iot43/posterboard;event=78113480;instance=20270103153000?lang=en-US",
       "url": "https://thetoastedmonkey.com/calendar/"
-    },
-    {
-      "kind": "free",
-      "band": "Paul Anthony Band",
-      "venue": "Jimmy B's Beach Bar",
-      "town": "St. Pete Beach",
-      "when": "Tue Jan 5 · 8:30 PM",
-      "start": "2027-01-05T20:30",
-      "end": "2027-01-06T00:30",
-      "address": "6200 Gulf Blvd, St. Pete Beach, FL 33706",
-      "source": "https://www.jimmybsbeachbar.com/events/the-paul-anthony-band/",
-      "url": "https://www.jimmybsbeachbar.com/events/",
-      "details": "At the Beachcomber Beach Resort. 8:30 PM to 12:30 AM."
     },
     {
       "kind": "free",
@@ -195,10 +131,75 @@
       "start": "2027-01-08T20:00",
       "end": "2027-01-08T23:00",
       "address": "937 Douglas Ave, Dunedin, FL 34698",
-      "source": "https://dunedinbrewery.com/live-music-calendar",
+      "source": "https://dunedinbrewery.com/event/6852169/792673369/joe-marcinek-band-featuring-greg-koerner-mike-garrie-lyndon-thacker",
       "tag": "Snowbird Jamboree",
       "details": "Featuring Greg Koerner, Mike Garrie and Lyndon Thacker. Free.",
+      "free": true,
+      "url": "https://dunedinbrewery.com/live-music-calendar"
+    },
+    {
+      "kind": "free",
+      "band": "Swipe Right",
+      "venue": "Shephard's Tiki Beach",
+      "town": "Clearwater Beach",
+      "when": "Fri Jan 15 · 8 PM",
+      "start": "2027-01-15T20:00",
+      "end": "2027-01-16T00:00",
+      "address": "619 S Gulfview Blvd, Clearwater Beach, FL 33767",
+      "source": "https://tikibeach.uvtix.com/event/uv1505804087dt270115/swipe-right-8pm-12a",
+      "url": "https://tikibeach.uvtix.com/",
+      "details": "Tiki Bar stage at Shephard's Beach Resort, 8 PM to midnight."
+    },
+    {
+      "kind": "free",
+      "band": "Lyndon Thacker's Organ Trio",
+      "venue": "Dunedin Brewery",
+      "town": "Dunedin",
+      "when": "Fri Jan 15 · 8 PM",
+      "start": "2027-01-15T20:00",
+      "end": "2027-01-15T23:00",
+      "address": "937 Douglas Ave, Dunedin, FL 34698",
+      "source": "https://dunedinbrewery.com/event/6853242/792802281/lyndon-thacker-s-organ-trio",
+      "url": "https://dunedinbrewery.com/live-music-calendar",
+      "details": "Hammond B3 trio with Mike Nivens and Tucker Sody. Free.",
       "free": true
+    },
+    {
+      "kind": "free",
+      "band": "The Horny Toads",
+      "venue": "Jimmy B's Beach Bar",
+      "town": "St. Pete Beach",
+      "when": "Sat Jan 16 · 5 PM",
+      "start": "2027-01-16T17:00",
+      "end": "2027-01-16T21:00",
+      "address": "6200 Gulf Blvd, St. Pete Beach, FL 33706",
+      "source": "https://www.jimmybsbeachbar.com/events/?month=January&year=2027&view=tiles",
+      "url": "https://www.jimmybsbeachbar.com/events/",
+      "details": "At the Beachcomber Beach Resort. 5 to 9 PM."
+    },
+    {
+      "kind": "free",
+      "band": "Scream Machine",
+      "venue": "The Toasted Monkey",
+      "town": "St. Pete Beach",
+      "when": "Sat Jan 16 · 7 PM",
+      "start": "2027-01-16T19:00",
+      "end": "2027-01-16T22:00",
+      "address": "678 75th Ave, St. Pete Beach, FL 33706",
+      "source": "https://events.timely.fun/f48iot43/posterboard;event=78113444;instance=20270116190000?lang=en-US",
+      "url": "https://thetoastedmonkey.com/calendar/"
+    },
+    {
+      "kind": "free",
+      "band": "Sonic Nation",
+      "venue": "The Toasted Monkey",
+      "town": "St. Pete Beach",
+      "when": "Sun Jan 17 · 4 PM",
+      "start": "2027-01-17T16:00",
+      "end": "2027-01-17T19:00",
+      "address": "678 75th Ave, St. Pete Beach, FL 33706",
+      "source": "https://events.timely.fun/f48iot43/posterboard;event=78544138;instance=20270117160000?lang=en-US",
+      "url": "https://thetoastedmonkey.com/calendar/"
     }
   ]
 }

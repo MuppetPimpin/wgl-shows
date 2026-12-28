@@ -1,51 +1,41 @@
 {
   "_readme": "What's Good Local weekly show feed for Panama City. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-21",
+  "updated": "2026-12-28",
   "shows": [
     {
-      "kind": "concert",
-      "band": "Weston Hines",
-      "venue": "Privateer catamaran (Live Music Sunset Sail)",
+      "kind": "free",
+      "band": "Corey Hall Trio",
+      "venue": "The Dive",
+      "town": "Panama City",
+      "when": "Mon Dec 28 · 6:30 PM",
+      "start": "2026-12-28T18:30",
+      "end": "2026-12-28T21:30",
+      "address": "1118 Bayview Ave, Panama City, FL 32401",
+      "source": "https://baselocal.com/fl/panama-city/events/",
+      "details": "American roots music."
+    },
+    {
+      "kind": "free",
+      "band": "Mitchell Edwards",
+      "venue": "Triple J Steaks & Seafood",
       "town": "Panama City Beach",
-      "when": "Tue Dec 22 · 3 PM",
-      "start": "2026-12-22T15:00",
-      "end": "2026-12-22T17:00",
-      "address": "4114 Jan Cooley Dr, Panama City Beach, FL 32408",
-      "source": "https://happeningnext.com/event/live-music-sunset-sail-dec-22-eid3a0egh121a",
-      "tag": "Sunset sail with live music"
-    },
-    {
-      "kind": "free",
-      "band": "Stevie Monce",
-      "venue": "Grace O'Malley's Irish Tavern",
-      "town": "Panama City",
-      "when": "Wed Dec 23 · 6 PM",
-      "start": "2026-12-23T18:00",
-      "end": "2026-12-23T20:00",
-      "address": "461 Harrison Ave, Panama City, FL 32401",
-      "source": "https://happeningnext.com/event/stevie-monce-and-his-elves-take-over-grace-o%E2%80%99malley%E2%80%99s-eid3a0ebg8krq"
-    },
-    {
-      "kind": "free",
-      "band": "Matt Seigel",
-      "venue": "Little Village",
-      "town": "Panama City",
-      "when": "Wed Dec 23 · 6 PM",
-      "start": "2026-12-23T18:00",
-      "end": "2026-12-23T21:00",
-      "address": "2808 W 12th St, Panama City, FL 32401",
+      "when": "Tue Dec 29 · 6 PM",
+      "start": "2026-12-29T18:00",
+      "end": "2026-12-29T21:00",
+      "address": "2218 Thomas Dr, Panama City Beach, FL 32408",
       "source": "https://baselocal.com/fl/panama-city/events/"
     },
     {
       "kind": "free",
-      "band": "Lane Maury",
-      "venue": "The Alibi Beach Lounge & Grill",
-      "town": "Panama City Beach",
-      "when": "Wed Dec 23 · 7 PM",
-      "start": "2026-12-23T19:00",
-      "end": "2026-12-23T22:00",
-      "address": "8010 Surf Dr, Panama City Beach, FL 32408",
-      "source": "https://baselocal.com/fl/panama-city/events/"
+      "band": "Michael Johnson",
+      "venue": "Havana Beach Bar & Grill",
+      "town": "Rosemary Beach",
+      "when": "Thu Dec 31 · 5 PM",
+      "start": "2026-12-31T17:00",
+      "end": "2026-12-31T19:00",
+      "address": "63 Main St, Rosemary Beach, FL 32461",
+      "source": "https://sowal.com/south-walton-events/michael-johnson-at-havana-beach-bar-grill-168?date=2026-12-31&time=5%3A00%20PM",
+      "details": "Piano in the main dining room at The Pearl, 5 to 7 PM."
     },
     {
       "kind": "free",
@@ -87,6 +77,18 @@
       "details": "$10. All ages."
     },
     {
+      "kind": "free",
+      "band": "Haley & The Sirens",
+      "venue": "Whiskeys Saloon",
+      "town": "Panama City Beach",
+      "when": "Fri Jan 8 · 9 PM",
+      "start": "2027-01-08T21:00",
+      "end": "2027-01-09T00:00",
+      "address": "17190 Front Beach Rd, Panama City Beach, FL 32413",
+      "source": "https://baselocal.com/fl/panama-city/events/",
+      "details": "Blues, rock, soul and pop."
+    },
+    {
       "kind": "concert",
       "band": "The New 76ers",
       "venue": "Camp Helen State Park, Historic Lodge",
@@ -123,6 +125,33 @@
       "end": "2027-01-09T22:00",
       "address": "1113 Beck Ave, Panama City, FL 32401",
       "source": "https://happeningnext.com/event/sowing-ffo-chillin-ihatesundays-machina-sound-collective-eid3a0ebrcqqe"
+    },
+    {
+      "kind": "free",
+      "band": "Will Thompson Band",
+      "venue": "Panama City Center for the Arts",
+      "town": "Panama City",
+      "when": "Fri Jan 15 · 7 PM",
+      "start": "2027-01-15T19:00",
+      "end": "2027-01-15T22:00",
+      "address": "19 E 4th St, Panama City, FL 32401",
+      "source": "https://baselocal.com/fl/panama-city/events/",
+      "tag": "90s Country Tribute Night"
+    },
+    {
+      "kind": "concert",
+      "band": "Smile Empty Soul",
+      "venue": "The Dive",
+      "town": "Panama City",
+      "when": "Mon Jan 18 · 8 PM",
+      "start": "2027-01-18T20:00",
+      "end": "2027-01-18T23:00",
+      "address": "1118 Bayview Ave, Panama City, FL 32401",
+      "source": "https://www.eventbrite.com/e/smile-empty-soul-doomsday-2027-tour-at-the-dive-tickets-2005823687645",
+      "with": "Sons of Saints, Makes My Blood Dance",
+      "tag": "Doomsday 2027 Tour",
+      "details": "21+.",
+      "tickets": "https://www.eventbrite.com/e/smile-empty-soul-doomsday-2027-tour-at-the-dive-tickets-2005823687645"
     }
   ]
 }
