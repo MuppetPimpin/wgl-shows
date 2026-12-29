@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local casino bus feed: upcoming Good Time Tours trips from Pensacola to Biloxi. Built every morning by .github/workflows/casino-bus.yml from the Casino Trips sheet (Pensacola tab + Other pickups tab); see casino-bus/CLAUDE.md.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "hub": "https://whatsgoodlocal.com/casino-bus-trips/",
   "reserve_phone": "(850) 476-0046 ext. 0",
   "next": {
@@ -152,7 +152,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "Free lunch and $20 free play at Boomtown on Friday morning"
+      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday and Friday morning"
     },
     {
       "date": "2027-01-02",
@@ -312,7 +312,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "Free lunch and $20 free play at Boomtown on Thursday morning"
+      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday and Friday morning"
     },
     {
       "date": "2027-01-08",
@@ -344,7 +344,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "Free lunch and $20 free play at Boomtown on Friday morning"
+      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday and Friday morning"
     },
     {
       "date": "2027-01-10",
@@ -472,7 +472,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "Free lunch and $20 free play at Boomtown on Thursday morning"
+      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday and Friday morning"
     },
     {
       "date": "2027-01-15",
@@ -488,7 +488,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "Free lunch and $20 free play at Boomtown on Friday morning"
+      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday and Friday morning"
     },
     {
       "date": "2027-01-17",
@@ -520,6 +520,22 @@
       "free_buffet": false,
       "pickup": "Navarre",
       "pickup_address": "Winn Dixie, 8674 Navarre Pkwy",
+      "notes": ""
+    },
+    {
+      "date": "2027-01-17",
+      "day": "Sunday",
+      "casino": "Hard Rock",
+      "casino_page": "https://whatsgoodlocal.com/casinos/hard-rock-biloxi/",
+      "departs": "11:00 AM",
+      "start": "2027-01-17T11:00",
+      "leave_casino": "6:30 PM",
+      "returns": "8:30 PM",
+      "fare": "$30",
+      "free_play": "$15",
+      "free_buffet": false,
+      "pickup": "Pensacola",
+      "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
       "notes": ""
     },
     {
@@ -648,7 +664,7 @@
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": "Free lunch and $20 free play at Boomtown on Thursday morning"
+      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday and Friday morning"
     },
     {
       "date": "2027-01-22",
@@ -859,20 +875,52 @@
       "notes": ""
     },
     {
-      "date": "2027-01-30",
-      "day": "Saturday",
+      "date": "2027-02-01",
+      "day": "Monday",
       "casino": "Beau Rivage",
       "casino_page": "https://whatsgoodlocal.com/casinos/beau-rivage-from-florida/",
-      "departs": "1:00 PM",
-      "start": "2027-01-30T13:00",
-      "leave_casino": "8:30 PM",
-      "returns": "10:30 PM",
+      "departs": "9:00 AM",
+      "start": "2027-02-01T09:00",
+      "leave_casino": "4:30 PM",
+      "returns": "6:30 PM",
       "fare": "$30",
       "free_play": "$20",
       "free_buffet": false,
       "pickup": "Pensacola",
       "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
       "notes": ""
+    },
+    {
+      "date": "2027-02-03",
+      "day": "Wednesday",
+      "casino": "IP Casino",
+      "casino_page": "https://whatsgoodlocal.com/casinos/ip-casino-biloxi/",
+      "departs": "9:00 AM",
+      "start": "2027-02-03T09:00",
+      "leave_casino": "4:30 PM",
+      "returns": "6:30 PM",
+      "fare": "$30",
+      "free_play": "$20",
+      "free_buffet": false,
+      "pickup": "Pensacola",
+      "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
+      "notes": ""
+    },
+    {
+      "date": "2027-02-04",
+      "day": "Thursday",
+      "casino": "Boomtown",
+      "casino_page": "https://whatsgoodlocal.com/casinos/boomtown-casino-biloxi/",
+      "departs": "11:00 AM",
+      "start": "2027-02-04T11:00",
+      "leave_casino": "6:30 PM",
+      "returns": "8:30 PM",
+      "fare": "$30",
+      "free_play": "$20",
+      "free_buffet": false,
+      "pickup": "Pensacola",
+      "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
+      "notes": "Free Lunch and $20 Free Play at Boomtown on Thursday and Friday morning"
     }
   ]
 }
