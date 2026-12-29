@@ -1,7 +1,23 @@
 {
   "_readme": "What's Good Local weekly deals feed for Galveston. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "deals": [
+    {
+      "category": "Adventures",
+      "name": "Galveston Island Brewing",
+      "deal": "Free brewery tour every Saturday at 1 PM",
+      "details": "No reservations required. The tap room is family and dog friendly.",
+      "town": "Galveston",
+      "location": "8423 Stewart Rd",
+      "days": "Sat",
+      "hours": "1 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.galvestonislandbrewing.com/events",
+      "checked": "2026-12-29",
+      "link": "",
+      "phone": ""
+    },
     {
       "category": "Adventures",
       "name": "Galveston Island Historic Pleasure Pier",
@@ -14,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.pleasurepier.com/VistorInfo",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "",
       "price_chip": "$2 OFF"
@@ -31,7 +47,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tpwd.texas.gov/state-parks/park-information/passes/texas-parklands-passports",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "https://tpwd.texas.gov/state-parks/galveston-island",
       "phone": "",
       "price_chip": "FREE"
@@ -40,15 +56,15 @@
       "category": "Adventures",
       "name": "Galveston Naval Museum",
       "deal": "Free admission for active duty military with ID",
-      "details": "Children under 5 free. Open daily 9 AM to 5 PM, last ticket at 4 PM; Seawolf Park charges $10 per vehicle for parking.",
+      "details": "Tickets range from $10 to $14; children under 5 free. Seawolf Park charges $10 per vehicle for parking.",
       "town": "Galveston",
       "location": "Pelican Island · 100 Seawolf Pkwy (Seawolf Park)",
-      "days": "Daily",
-      "hours": "9 AM-5 PM",
+      "days": "",
+      "hours": "",
       "valid_through": "",
       "featured": false,
       "source": "https://www.galvestonnavalmuseum.com/faq",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "",
       "price_chip": "FREE"
@@ -65,7 +81,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://galvestonrrmuseum.org/about-us/plan-your-visit/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "",
       "price_chip": "FREE"
@@ -82,7 +98,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.moodygardens.com/attractions/tickets",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "",
       "price_chip": "20% OFF"
@@ -91,7 +107,7 @@
       "category": "Adventures",
       "name": "Ocean Star Offshore Drilling Rig & Museum",
       "deal": "$12 admission for seniors and military with ID; free for ages 6 and under",
-      "details": "Regular admission is $15 adults and $10 youth 7 to 12.",
+      "details": "Regular admission is $15 adults and $10 youth 7 to 12. Open Wednesday to Sunday, 10 AM to 5 PM; tickets until 4 PM.",
       "town": "Galveston",
       "location": "Downtown Strand district",
       "days": "",
@@ -99,27 +115,10 @@
       "valid_through": "",
       "featured": false,
       "source": "https://energyeducation.org/oceanstar/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "409-766-7827",
       "price_chip": "$12"
-    },
-    {
-      "category": "Drinks",
-      "name": "Brew Chachos Tacos",
-      "deal": "Happy hour $1 off wells, house 'ritas and all drafts, Mon-Fri 3-7 PM",
-      "details": "Also $4 mimosas and $5 Bloody Marys and micheladas all day Sunday.",
-      "town": "Galveston",
-      "location": "The Strand · 2110 Strand St",
-      "days": "Mon-Fri",
-      "hours": "3-7 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://brewchachostacos.com/specials",
-      "checked": "2026-12-22",
-      "link": "",
-      "phone": "",
-      "price_chip": "$1 OFF"
     },
     {
       "category": "Drinks",
@@ -133,7 +132,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.brickhousetavernandtap.com/location/brick-house-tavern-and-tap-galveston-tx",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "",
       "price_chip": "$4"
@@ -150,7 +149,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fishermanswharfgalveston.com/event/happy-hour/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -166,10 +165,26 @@
       "valid_through": "",
       "featured": false,
       "source": "https://floatpoolbar.com/happy-hour/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "",
       "price_chip": "$3 WELLS"
+    },
+    {
+      "category": "Drinks",
+      "name": "Galveston Island Brewing",
+      "deal": "$5 pints and $6 wines and ciders, Mon-Thu 2-6 PM",
+      "details": "Happy hour food runs $3 to $15, including soft pretzels, meatballs, sandwiches and specialty pizzas. Tuesdays have $8 six-packs and growler-fill specials.",
+      "town": "Galveston",
+      "location": "8423 Stewart Rd",
+      "days": "Mon-Thu",
+      "hours": "2-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.galvestonislandbrewing.com/events",
+      "checked": "2026-12-29",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Drinks",
@@ -183,7 +198,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.grottorestaurants.com/location/grotto-galveston-tx/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "409-740-8605"
     },
@@ -191,15 +206,15 @@
       "category": "Drinks",
       "name": "Hearsay on the Strand",
       "deal": "$6 cocktails, $5 spirits, $4 house wine, $3 domestic beer, Mon-Fri 3-6 PM",
-      "details": "Weekday happy hour with bites from $3.",
+      "details": "Weekday happy hour with bites from $3, as listed on Hearsay's main site.",
       "town": "Galveston",
       "location": "The Strand · 2410 Strand St",
       "days": "Mon-Fri",
       "hours": "3-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://hearsaygastrolounge.com/wp-content/uploads/2025/02/02.14.2025_New-Happy-Hour-Menu_On-The-Strand-1.pdf",
-      "checked": "2026-12-22",
+      "source": "https://hearsaygastrolounge.com/",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "409-539-5914"
     },
@@ -215,7 +230,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.landrysseafoodhouse.com/location/landrys-seafood-galveston/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -231,7 +246,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.saltgrass.com/location/saltgrass-galveston/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "",
       "price_chip": "$3 BEER"
@@ -248,7 +263,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://sharkshackbeachbarandgrill.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "",
       "price_chip": "$1 OFF"
@@ -256,8 +271,8 @@
     {
       "category": "Drinks",
       "name": "Shucks Tavern & Oyster Bar",
-      "deal": "Happy hour Tue-Fri 4-7 PM with bites from $5 and nightly drink specials",
-      "details": "Bites include fried pickles, shrimp, fish and Thai lobster tacos, mussels and a campechana and ceviche duo. Drink specials vary by night (margarita and lemon drop martini Tue-Wed; $1 off select beer and wine and $2 off wells Thu-Fri).",
+      "deal": "Happy hour Tue-Fri 4-7 PM with bites $5-$14 and $7.25 nightly cocktails",
+      "details": "Bites include fried pickles, shrimp, fish and Thai lobster tacos, mussels and a campechana and ceviche duo. Nightly $7.25 cocktail (margarita Tue, lemon drop martini Wed, old fashioned Thu, Shucks 75 Fri), plus $6 select white and red wine, $1 off beer and $2 off wells.",
       "town": "Galveston",
       "location": "Downtown · 414 21st St",
       "days": "Tue-Fri",
@@ -265,7 +280,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.shucksgalveston.com/_files/ugd/14225e_974d65c301b146a19391a14abe73d776.pdf",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "https://www.shucksgalveston.com/",
       "phone": "(409) 444-1700"
     },
@@ -281,7 +296,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.williegs.com/location/willie-gs-galveston/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "409-762-3030"
     },
@@ -297,26 +312,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://yagascafe.com/happy-hour-2/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
     {
       "category": "Food",
-      "name": "Brew Chachos Tacos",
-      "deal": "Taco Tuesday: 3 crispy beef tacos + Mexican beer $10 all day",
-      "details": "From 7 PM to close on Tuesdays, any two single tacos are $9 (tacos over $6.25 excluded).",
+      "name": "BLVD. Seafood",
+      "deal": "$8 shareables at the bar during happy hour, Mon-Fri 3-7 PM",
+      "details": "Shareables include campechana, smoked salmon crostini and shrimp kisses. Happy hour drinks: $4 bottled beer, $5 draft beer and well cocktails, $6 call cocktails and select wines, signature drinks from $7.",
       "town": "Galveston",
-      "location": "The Strand · 2110 Strand St",
-      "days": "Tue",
-      "hours": "All day",
+      "location": "Seawall · 28th & Seawall",
+      "days": "Mon-Fri",
+      "hours": "3-7 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://brewchachostacos.com/specials",
-      "checked": "2026-12-22",
+      "source": "https://blvdseafood.com/bar-menu/",
+      "checked": "2026-12-29",
       "link": "",
-      "phone": "",
-      "price_chip": "$10"
+      "phone": "409-762-2583"
     },
     {
       "category": "Food",
@@ -330,7 +344,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fishtalesgalveston.com/menu/happy-hour/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "(409) 762-8545",
       "price_chip": "$7"
@@ -347,7 +361,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://floatpoolbar.com/happy-hour/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "",
       "price_chip": "$20"
@@ -364,7 +378,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.landrysseafoodhouse.com/location/landrys-seafood-galveston/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "",
       "price_chip": "$32"
@@ -381,7 +395,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mariosseawall.com/happy-hour-menu",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "(409) 763-1693",
       "price_chip": "$6"
@@ -390,7 +404,7 @@
       "category": "Food",
       "name": "Sky Bar Steak & Sushi",
       "deal": "Sushi and rolls $2-$2.25 a piece during happy hour, Mon-Thu 5-10 PM",
-      "details": "Happy hour also runs Friday 5-11 PM and Saturday 9-11 PM, with $5 wells, $5 house wine and $5 martinis on Thursdays.",
+      "details": "Happy hour also runs Friday 5-11 PM and Saturday 9-11 PM, with $5 well drinks and house wines; $5 martinis on Thursdays.",
       "town": "Galveston",
       "location": "Downtown · 2105 Postoffice St",
       "days": "Mon-Sat",
@@ -398,7 +412,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://skybargalveston.com/happy-hour-menu",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "",
       "price_chip": "$2 SUSHI"
@@ -415,7 +429,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tequilarockkitchen.com/menu/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "https://www.tequilarockkitchen.com/",
       "phone": "(409) 295-4041"
     },
@@ -431,7 +445,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.thespotrestaurants.com/locations-menus/thespot/thespot-happy-hour/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "https://www.thespotrestaurants.com/locations-menus/thespot/",
       "phone": "(409) 621-5237"
     },
@@ -447,7 +461,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://yagascafe.com/happy-hour-2/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     }
@@ -455,51 +469,59 @@
   "pending": [
     {
       "name": "Queen's Court Skating Rink (Hendley Green)",
-      "note": "queenscourtskate.com could not be loaded 2026-12-15 or 2026-12-22 (no page from the business found). last confirmed 2026-12-01: Tuesdays one child 17 or younger skates free with each paid adult; seasonal rink at 2028 Strand St, open through 2027-01-08. Re-confirm; drop after 2027-01-08."
+      "note": "queenscourtskate.com could not be loaded 2026-12-15, 2026-12-22 or 2026-12-29 (no page from the business found). last confirmed 2026-12-01: Tuesdays one child 17 or younger skates free with each paid adult; seasonal rink at 2028 Strand St, open through 2027-01-08. Re-confirm; drop after 2027-01-08."
     },
     {
       "name": "Taquilo's Tex-Mex Cantina",
-      "note": "taquilos.com/happy-hour-menu (checked 2026-12-22) confirms happy hour Mon-Fri 11 AM-7 PM (margaritas, domestic bottled beer, wells, appetizers) but lists no prices. Confirm prices."
+      "note": "taquilos.com/happy-hour-menu (checked 2026-12-29) confirms happy hour Mon-Fri 11 AM-7 PM (margaritas, domestic bottled beer, wells; appetizers at the bar only) but lists no prices. Confirm prices."
     },
     {
       "name": "Lucky Lounge",
-      "note": "luckyloungegalveston.com could not be reached (checked 2026-12-15). last-known: $7 martinis Mondays, $2 frozen short margaritas Tuesdays (Galveston.com happy hour list, 2019). Confirm current deal + find source. Not rechecked 2026-12-22."
+      "note": "luckyloungegalveston.com could not be reached (checked 2026-12-15 and 2026-12-29). last-known: $7 martinis Mondays, $2 frozen short margaritas Tuesdays (Galveston.com happy hour list, 2019). Confirm current deal + find source."
     },
     {
       "name": "Daiquiri Time Out (DTO)",
-      "note": "dtogalveston.com (checked 2026-12-15) still shows happy hour all day Monday and Tue-Fri 4-7 PM with no prices. Confirm prices. Not rechecked 2026-12-22."
+      "note": "dtogalveston.com (checked 2026-12-29) still shows happy hour all day Monday and Tue-Fri 4-7 PM with no prices. Confirm prices."
     },
     {
       "name": "Island Time Beach Bar & Grill",
-      "note": "islandtime.bar (checked 2026-12-15) still says happy hour daily 12-7 PM with no prices. Confirm terms. Not rechecked 2026-12-22."
+      "note": "islandtime.bar (checked 2026-12-29) still says happy hour daily 12-7 PM with no prices. Confirm terms."
     },
     {
       "name": "Cooper's Landing",
-      "note": "cooperslandingtx.com/specials (checked 2026-12-15): happy hour Mon-Thu 4-6 PM with 'drink specials' and food specials, and Wine Down Wednesdays 'reduced prices', but no prices stated. Confirm prices. Not rechecked 2026-12-22."
+      "note": "cooperslandingtx.com/specials (checked 2026-12-29): happy hour Mon-Thu 4-6 PM with 'drink specials' and food specials, Wine Down Wednesdays 'reduced prices', and Thursday Steak Night 4-9 PM at 'reduced rates', but no prices stated. Confirm prices."
     },
     {
       "name": "Hubcap Grill Galveston",
-      "note": "hubcapgrill.com (checked 2026-12-15) shows no Galveston specials or happy hour terms. Confirm current deal. Not rechecked 2026-12-22."
+      "note": "hubcapgrill.com (checked 2026-12-15) shows no Galveston specials or happy hour terms. Confirm current deal. Not rechecked 2026-12-29."
     },
     {
       "name": "Artist Boat",
-      "note": "last-known: 20% off Eco-Art Kayak Adventure (Visit Galveston Savings Pass). No offer found on Artist Boat's own site (checked 2026-12-15). Confirm current deal + find source. Not rechecked 2026-12-22."
+      "note": "last-known: 20% off Eco-Art Kayak Adventure (Visit Galveston Savings Pass). No offer found on Artist Boat's own site (checked 2026-12-15). Confirm current deal + find source. Not rechecked 2026-12-29."
     },
     {
       "name": "Historic Galveston Ghost Tours",
-      "note": "last-known: $5 off any ticket with a promo code (Visit Galveston Savings Pass). Only Groupon/reseller listings found (checked 2026-12-15). Confirm current deal + find source. Not rechecked 2026-12-22."
+      "note": "last-known: $5 off any ticket with a promo code (Visit Galveston Savings Pass). Only Groupon/reseller listings found (checked 2026-12-15). Confirm current deal + find source. Not rechecked 2026-12-29."
     },
     {
       "name": "Galveston Sea Ventures",
-      "note": "galvestonseaventures.com (checked 2026-12-15) lists trip prices only, no discount. last-known: 10% off fishing or boat tours (Visit Galveston Savings Pass). Confirm current deal + find source. Not rechecked 2026-12-22."
+      "note": "galvestonseaventures.com (checked 2026-12-15) lists trip prices only, no discount. last-known: 10% off fishing or boat tours (Visit Galveston Savings Pass). Confirm current deal + find source. Not rechecked 2026-12-29."
     },
     {
       "name": "Little Daddy's Gumbo Bar",
-      "note": "littledaddysgumbobar.com/galveston-happy-hour (checked 2026-12-22) lists happy hour drinks and appetizers with no prices, and gives both Mon-Fri 3-7 PM and weekdays 3-10 PM. Confirm terms."
+      "note": "littledaddysgumbobar.com/galveston-happy-hour (checked 2026-12-29) lists happy hour drinks and appetizers with no prices, and gives both Mon-Fri 3-7 PM and weekdays 3-10 PM. Confirm terms."
     },
     {
       "name": "Yaga's Cafe (happy hour)",
-      "note": "yagascafe.com/happy-hour-2 (checked 2026-12-22) says happy hour Mon-Fri 4-7 PM; prices are only in a menu image that could not be read this week (2026-12-15 reading: $5 quesadillas, boneless wings and nachos, $6 flauta bites, bar only). Held back for variety (Yaga's already has two deals)."
+      "note": "yagascafe.com/happy-hour-2 (checked 2026-12-29) says happy hour Mon-Fri 4-7 PM; prices are only in a menu image that could not be read (2026-12-15 reading: $5 quesadillas, boneless wings and nachos, $6 flauta bites, bar only). Held back for variety (Yaga's already has two deals)."
+    },
+    {
+      "name": "Brew Chachos Tacos",
+      "note": "brewchachostacos.com/specials could not be read on 2026-12-29 (connection reset). last-known (Drinks, checked 2026-12-22): Happy hour $1 off wells, house 'ritas and all drafts, Mon-Fri 3-7 PM (Also $4 mimosas and $5 Bloody Marys and micheladas all day Sunday.). Re-confirm on the business's own page."
+    },
+    {
+      "name": "Brew Chachos Tacos (Taco Tuesday)",
+      "note": "brewchachostacos.com/specials could not be read on 2026-12-29 (connection reset). last-known (Food, checked 2026-12-22): Taco Tuesday: 3 crispy beef tacos + Mexican beer $10 all day (From 7 PM to close on Tuesdays, any two single tacos are $9 (tacos over $6.25 excluded).). Re-confirm on the business's own page."
     }
   ]
 }

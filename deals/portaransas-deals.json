@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for Port Aransas & Mustang Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.fishermanswharfporta.com/boats/jetty-boat/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -30,7 +30,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://islandboycharters.com/port_aransas_bay_fishing_guide_charters_rates_services.html",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -46,7 +46,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://tpwd.texas.gov/state-parks/mustang-island",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "Padre Island National Seashore",
+      "deal": "$10 one-day vehicle entrance pass; visitors 15 and under on foot or bike need no pass",
+      "details": "The standard private vehicle pass is $25 and covers seven days; the one-day pass expires at midnight and is not valid for camping. Passes are sold at the entrance station and Malaquite Visitor Center.",
+      "town": "North Padre Island",
+      "location": "Park Road 22, south of Corpus Christi",
+      "days": "Daily",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.nps.gov/pais/planyourvisit/fees.htm",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -62,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://utmsi.utexas.edu/visit/port-aransas/patton-center/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -78,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.portaransas.org/plan/transportation/ferry/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -94,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://portaransasmuseum.org/visit-the-museum/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "(361) 749-3800"
     },
@@ -110,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://cityofportaransas.org/departments/parks-and-recreation/nature-preserve/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -126,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://utmsi.utexas.edu/visit/port-aransas/wetlands-education-center/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -142,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.berniesporta.com/bernies-bar",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "(361) 749-4440"
     },
@@ -158,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://castawaysporta.com/menu-drinks/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -174,7 +190,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://castawaysporta.com/menu-drinks/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -190,8 +206,40 @@
       "valid_through": "",
       "featured": false,
       "source": "https://grumblesseafoodco.com/specials-menu/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "HT Seafood Company (Padre Island)",
+      "deal": "$3 domestic drafts, house wines, well drinks and frozen drinks, Mon-Fri 3-7 PM",
+      "details": "Weekday happy hour at the Padre Island location, per its drink menu. A $10 small bites menu is also listed for happy hour.",
+      "town": "North Padre Island",
+      "location": "14254 S Padre Island Dr, Corpus Christi",
+      "days": "Mon-Fri",
+      "hours": "3-7 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://img1.wsimg.com/blobby/go/2c5d939c-83ab-4f94-baf0-be5d54c23fdb/Hometown%20Padre%20Island%20Drink%20Menu-fedf0dc.pdf",
+      "checked": "2026-12-29",
+      "link": "https://htseafoodcompany.com/padre-location",
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "HT Seafood Company (Padre Island)",
+      "deal": "$5 Texas spirits all day on Tuesdays",
+      "details": "Tuesday special listed on the Padre Island location's drink menu.",
+      "town": "North Padre Island",
+      "location": "14254 S Padre Island Dr, Corpus Christi",
+      "days": "Tue",
+      "hours": "All day",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://img1.wsimg.com/blobby/go/2c5d939c-83ab-4f94-baf0-be5d54c23fdb/Hometown%20Padre%20Island%20Drink%20Menu-fedf0dc.pdf",
+      "checked": "2026-12-29",
+      "link": "https://htseafoodcompany.com/padre-location",
       "phone": ""
     },
     {
@@ -206,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://castawaysporta.com/menu-drinks/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -222,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://htseafoodcompany.com/padre-location",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -238,7 +286,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://htseafoodcompany.com/padre-location",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -254,7 +302,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kodysrestaurant.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "(361) 749-8226"
     },
@@ -270,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kodysrestaurant.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "(361) 749-8226"
     },
@@ -286,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.kodysrestaurant.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "(361) 749-8226"
     },
@@ -302,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.portapizzeria.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "361-749-5226"
     }
@@ -310,59 +358,55 @@
   "pending": [
     {
       "name": "Bierhaus PortA",
-      "note": "bierhausporta.com/custom/page/specials ('Daily Specials & Happy Hour') still fails to load; homepage lists no happy hour or specials terms (checked 2026-12-22). Confirm terms."
+      "note": "bierhausporta.com/custom/page/specials now returns 'Not Found'; homepage lists menu prices but no happy hour or specials terms (checked 2026-12-29). Confirm terms."
     },
     {
       "name": "Bernie's Beach House (weeknight specials)",
-      "note": "Homepage says drink specials Monday, Tuesday and Wednesday nights and free pool all day Tuesdays, with no prices for the weeknight specials; the bar page lists none (checked 2026-12-22). Confirm terms."
+      "note": "Homepage says drink specials Monday, Tuesday and Wednesday nights and free pool all day and night Tuesdays, with no prices for the weeknight specials; the bar page lists none (checked 2026-12-29). Confirm terms."
     },
     {
       "name": "Kody's Restaurant (Prime Rib Thursdays)",
-      "note": "Homepage lists 'Prime Rib Night' Thursdays from 5 PM until they run out, with no price or discount (checked 2026-12-22). Confirm terms."
+      "note": "Homepage lists 'Prime Rib Night' Thursdays from 5 PM until they run out, with no price or discount (checked 2026-12-29). Confirm terms."
     },
     {
       "name": "Doc's Seafood & Steaks (North Padre Island)",
-      "note": "Visit Corpus Christi lists rotating daily specials (margarita nights, Wednesday wine); docsseafoodandsteaks.com homepage and /menu/ show no specials or happy hour terms; /sunday-brunch/ failed to load (checked 2026-12-22). Confirm terms."
-    },
-    {
-      "name": "HT Seafood Company (Padre Island) happy hour drinks",
-      "note": "htseafoodcompany.com/padre-location states 'Happy Hour Specials Mon-Fri 3p-7p'; prices are in the 'Padre Drink Menu and Happy Hour Specials' PDF linked from /our-menus, which could not be read (checked 2026-12-22). Confirm prices."
+      "note": "Visit Corpus Christi lists rotating daily specials (margarita nights, Wednesday wine); docsseafoodandsteaks.com homepage and /sunday-brunch/ show no specials or happy hour terms (checked 2026-12-29). Confirm terms."
     },
     {
       "name": "Beach Bums Sports Bar",
-      "note": "A local blog mentions $2 Margarita Monday promos, sourced to Facebook; no business website found (checked 2026-12-01; not re-checked 2026-12-22). Confirm terms."
+      "note": "A local blog mentions $2 Margarita Monday promos, sourced to Facebook; no business website found (checked 2026-12-01; not re-checked 2026-12-29). Confirm terms."
     },
     {
       "name": "Ridley's (North Padre Island)",
-      "note": "Visit Corpus Christi and The Bend Magazine list a daily happy hour (3-6 PM / 2-5 PM); ridleysontheisland.com lists hours 7 AM-3 PM and no happy hour terms (checked 2026-12-22). Confirm terms."
+      "note": "Visit Corpus Christi and The Bend Magazine list a daily happy hour (3-6 PM / 2-5 PM); ridleysontheisland.com previously listed hours 7 AM-3 PM and no happy hour terms; the site returned 'Too Many Requests' (checked 2026-12-29). Confirm terms."
     },
     {
       "name": "Padre Island Burger Company (North Padre Island)",
-      "note": "padreislandburgercompany.com/dailyspecials says specials change regularly with no posted days or prices; Visit Corpus Christi mentions Wednesday house wine and seltzer specials; cocktails page lists none (checked 2026-12-22). Confirm terms."
+      "note": "padreislandburgercompany.com/dailyspecials says specials change regularly with no posted days or prices; Visit Corpus Christi mentions Wednesday house wine and seltzer specials (checked 2026-12-29). Confirm terms."
     },
     {
       "name": "Moby Dick's",
-      "note": "mobydicksporta.com mentions a happy hour and lunch specials with no terms; menu page shows menus only as images (checked 2026-12-22). Confirm terms."
+      "note": "mobydicksporta.com mentions a happy hour and lunch specials with no terms; homepage text shows no terms and menus are images only (checked 2026-12-29). Confirm terms."
     },
     {
       "name": "North Padre Island happy hours: Brewster Street Icehouse (island location) / Costa Sur Wok & Ceviche Bar / Sunset Island / HardKnocks Sports Grill",
-      "note": "Leads from Visit Corpus Christi's happy hour list (e.g., Costa Sur Tue-Sat 2-6 PM; Brewster Street weekday 3-7 PM); no official business page found that states terms (checked 2026-12-22). Find official pages."
+      "note": "Leads from Visit Corpus Christi's happy hour list (e.g., Costa Sur Tue-Sat 2-6 PM; Brewster Street weekday 3-7 PM); no official business page found that states terms (checked 2026-12-22; not re-checked 2026-12-29). Find official pages."
     },
     {
       "name": "Come and Take It Sport Fishing",
-      "note": "catsportfishing.com/rates mentions a 10% discount for combat veterans only in the page's meta description, not in the visible page text (checked 2026-12-22). Confirm on the visible page."
+      "note": "catsportfishing.com/rates previously mentioned a 10% discount for combat veterans only in the page's meta description; the page returned a bot-verification screen (checked 2026-12-29). Confirm on the visible page."
     },
     {
       "name": "Fisherman's Wharf (dolphin watch / bay fishing)",
-      "note": "fishermanswharfporta.com dolphin watch and bay fishing pages list no prices or discounts; pricing is on FareHarbor or by phone (checked 2026-12-22)."
+      "note": "fishermanswharfporta.com dolphin watch and bay fishing pages list no prices or discounts; pricing is on FareHarbor or by phone (checked 2026-12-22; not re-checked 2026-12-29)."
     },
     {
       "name": "Fins Grill & Icehouse / Tortuga's Saltwater Grill / Lelo's Island Bar",
-      "note": "No official site found for Fins or Tortuga's; lelosbar.com home and menu pages list no specials (checked 2026-12-15; not re-checked 2026-12-22). Check for happy hour pages."
+      "note": "No official site found for Fins or Tortuga's (Tortuga's has a Toast ordering page only); lelosbar.com returned a bot-check screen (checked 2026-12-29). Check for happy hour pages."
     },
     {
       "name": "Shorty's Place / Stingrays / Salty Dog / Treasure Island / Sip Yard / Roosevelt's / The Gaff / Woody's / Port A Brewing",
-      "note": "Sites read where available; none list happy hour or drink specials (checked 2026-12-15; not re-checked 2026-12-22). Visit Port Aransas page for Roosevelt's mentions 'daily specials' with no terms (checked 2026-12-22)."
+      "note": "Sites read where available; none list happy hour or drink specials (checked 2026-12-15). Roosevelt's homepage mentions weekly chef specials with no terms (checked 2026-12-29); Trout Street Bar & Grill homepage lists no specials (checked 2026-12-29)."
     }
   ]
 }
