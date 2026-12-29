@@ -1,43 +1,31 @@
 {
  "casino": "hard-rock",
  "name": "Hard Rock Hotel & Casino Biloxi",
- "updated": "2026-12-22",
+ "updated": "2026-12-29",
  "offers": [
   {
    "kind": "Drawing",
    "title": "$500K Rockin Sweepstakes",
-   "detail": "Earn entries at the Rock Box Kiosk. Drawings Saturday Dec 26 and a grand finale Jan 2; 100 winners per drawing win up to $1,000 Xtra Credit, and one midnight Jan 2 winner gets $10,000 cash.",
+   "detail": "Earn entries at the Rock Box Kiosk. Grand finale Saturday, Jan 2, 4 PM–12 AM: 100 winners of up to $1,000 Xtra Credit, 5 winners drawn at 11:30 PM win $1,000 Xtra Credit, and 1 winner drawn at midnight wins $10,000 cash.",
    "who": "All members",
    "days": "",
    "start_date": "2026-11-29",
    "end_date": "2027-01-02",
    "url": "https://www.hrhcbiloxi.com/promotions.aspx",
    "source": "https://www.hrhcbiloxi.com/promotions.aspx",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
   },
   {
    "kind": "Drawing",
    "title": "Electric bike drawing",
-   "detail": "Earn entries while playing; drawing Friday, Jan 1, 5–11 PM at the Gifts & Promotions Lobby Booth. Bonus entries Dec 25 and Dec 31–Jan 1.",
+   "detail": "Earn entries while playing; 27x bonus entries all day Thu, Dec 31 and Fri, Jan 1. Drawing Friday, Jan 1, 5–11 PM at the Gifts & Promotions Lobby Booth; guests must be actively playing to win.",
    "who": "All members",
    "days": "",
    "start_date": "2026-12-01",
    "end_date": "2027-01-01",
    "url": "https://www.hrhcbiloxi.com/promotions.aspx",
    "source": "https://www.hrhcbiloxi.com/promotions.aspx",
-   "checked": "2026-12-22"
-  },
-  {
-   "kind": "Promotion",
-   "title": "$15,000 Fortune Palace Baccarat Hot Seat",
-   "detail": "Ten winners get $500 in Lucky Bet Vouchers, valid 24 hours. 9–11 PM.",
-   "who": "Encore members actively playing Baccarat in Fortune Palace",
-   "days": "",
-   "start_date": "2026-12-27",
-   "end_date": "2026-12-27",
-   "url": "https://www.hrhcbiloxi.com/promotions.aspx",
-   "source": "https://www.hrhcbiloxi.com/promotions.aspx",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
   },
   {
    "kind": "Free Play",
@@ -49,7 +37,7 @@
    "end_date": "",
    "url": "https://www.hrhcbiloxi.com/promotions.aspx",
    "source": "https://www.hrhcbiloxi.com/promotions.aspx",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
   },
   {
    "kind": "Hotel",
@@ -61,7 +49,7 @@
    "end_date": "",
    "url": "https://www.hrhcbiloxi.com/promotions.aspx",
    "source": "https://www.hrhcbiloxi.com/promotions.aspx",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
   },
   {
    "kind": "Dining",
@@ -73,7 +61,7 @@
    "end_date": "",
    "url": "https://www.hrhcbiloxi.com/promotions.aspx",
    "source": "https://www.hrhcbiloxi.com/promotions.aspx",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
   },
   {
    "kind": "Hotel",
@@ -85,7 +73,7 @@
    "end_date": "",
    "url": "https://www.hrhcbiloxi.com/offers.aspx",
    "source": "https://www.hrhcbiloxi.com/offers.aspx",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
   },
   {
    "kind": "Hotel",
@@ -97,7 +85,19 @@
    "end_date": "",
    "url": "https://www.hrhcbiloxi.com/offers.aspx",
    "source": "https://www.hrhcbiloxi.com/offers.aspx",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
+  },
+  {
+   "kind": "Hotel",
+   "title": "Naughty & Nice",
+   "detail": "Luxury room, welcome champagne, access to the sauna, steam room, co-ed hot tub and fitness room, and 2 PM check-out. Book at least 24 hours before arrival.",
+   "who": "Everyone",
+   "days": "",
+   "start_date": "",
+   "end_date": "",
+   "url": "https://www.hrhcbiloxi.com/offers.aspx",
+   "source": "https://www.hrhcbiloxi.com/offers.aspx",
+   "checked": "2026-12-29"
   },
   {
    "kind": "Hotel",
@@ -109,7 +109,7 @@
    "end_date": "",
    "url": "https://www.hrhcbiloxi.com/offers.aspx",
    "source": "https://www.hrhcbiloxi.com/offers.aspx",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
   },
   {
    "kind": "Hotel",
@@ -121,7 +121,7 @@
    "end_date": "",
    "url": "https://www.hrhcbiloxi.com/offers.aspx",
    "source": "https://www.hrhcbiloxi.com/offers.aspx",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
   }
  ],
  "rewards": {
@@ -136,70 +136,70 @@
   ],
   "url": "https://www.hrhcbiloxi.com/player-services.aspx",
   "source": "https://www.hrhcbiloxi.com/player-services.aspx",
-  "checked": "2026-12-22"
+  "checked": "2026-12-29"
  },
  "dining": [
   {
    "name": "Half Shell Oyster House",
    "type": "Seafood",
    "note": "Hours listed: Mon–Thu 4–10 PM",
-   "url": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
-   "source": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
-   "checked": "2026-12-22"
+   "url": "https://www.hrhcbiloxi.com/eat-and-drink.aspx",
+   "source": "https://www.hrhcbiloxi.com/eat-and-drink.aspx",
+   "checked": "2026-12-29"
   },
   {
    "name": "Ruth's Chris Steak House",
    "type": "Steakhouse",
    "note": "Hours listed: Mon–Thu 4–10 PM",
-   "url": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
-   "source": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
-   "checked": "2026-12-22"
+   "url": "https://www.hrhcbiloxi.com/eat-and-drink.aspx",
+   "source": "https://www.hrhcbiloxi.com/eat-and-drink.aspx",
+   "checked": "2026-12-29"
   },
   {
    "name": "Hard Rock Cafe",
    "type": "American",
    "note": "Hours listed: Sun–Thu 7 AM–12 AM",
-   "url": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
-   "source": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
-   "checked": "2026-12-22"
+   "url": "https://www.hrhcbiloxi.com/eat-and-drink.aspx",
+   "source": "https://www.hrhcbiloxi.com/eat-and-drink.aspx",
+   "checked": "2026-12-29"
   },
   {
    "name": "Macau Kitchen",
    "type": "Asian",
-   "note": "Hours listed: Thu and Mon 4–10 PM",
-   "url": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
-   "source": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
-   "checked": "2026-12-22"
+   "note": "Hours listed: Mon and Thu 4–10 PM; closed Tue and Wed",
+   "url": "https://www.hrhcbiloxi.com/eat-and-drink.aspx",
+   "source": "https://www.hrhcbiloxi.com/eat-and-drink.aspx",
+   "checked": "2026-12-29"
   },
   {
    "name": "Sugar Factory",
    "type": "Cafe and sweets",
    "note": "Hours listed: Mon–Thu 11 AM–2 AM",
-   "url": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
-   "source": "https://www.hrhcbiloxi.com/dining-and-restaurants.htm",
-   "checked": "2026-12-22"
+   "url": "https://www.hrhcbiloxi.com/eat-and-drink.aspx",
+   "source": "https://www.hrhcbiloxi.com/eat-and-drink.aspx",
+   "checked": "2026-12-29"
   }
  ],
  "highlights": [
   {
    "fact": "479 rooms and suites",
    "source": "https://www.hrhcbiloxi.com/amenities.aspx",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
   },
   {
    "fact": "60,000-gallon outdoor pool with swim-up bar and three hot tubs",
    "source": "https://www.hrhcbiloxi.com/amenities.aspx",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
   },
   {
    "fact": "Rock Spa with Aveda Salon",
    "source": "https://www.hrhcbiloxi.com/amenities.aspx",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
   },
   {
    "fact": "50,000-square-foot casino at 777 Beach Blvd., overlooking the Gulf",
    "source": "https://www.hrhcbiloxi.com/amenities.aspx",
-   "checked": "2026-12-22"
+   "checked": "2026-12-29"
   }
  ]
 }
