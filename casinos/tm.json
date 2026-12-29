@@ -4,7 +4,7 @@
  "days": 180,
  "counts": {
   "hard-rock": 8,
-  "beau-rivage": 24,
+  "beau-rivage": 25,
   "ip": 12,
   "golden-nugget": 0,
   "boomtown": 0,
@@ -203,6 +203,22 @@
    "tickets": "https://www.ticketmaster.com/world-turning-a-tribute-to-fleetwood-biloxi-mississippi-02-19-2027/event/1B006578E1701DD1",
    "source": "https://www.ticketmaster.com/world-turning-a-tribute-to-fleetwood-biloxi-mississippi-02-19-2027/event/1B006578E1701DD1",
    "tm_id": "G5viZ_9N-jvMo"
+  },
+  {
+   "casino": "beau-rivage",
+   "kind": "Fight",
+   "event": "Island Fights Mma",
+   "venue": "Beau Rivage Theatre",
+   "start_date": "2027-02-20",
+   "end_date": "2027-02-20",
+   "time": "7 PM",
+   "start": "2027-02-20T19:00",
+   "genre": "Martial Arts",
+   "price_from": null,
+   "img": "https://s1.ticketm.net/dam/c/fe1/b0788f1e-2d08-47a7-96c1-c2b8603e8fe1_105371_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "tickets": "https://www.ticketmaster.com/island-fights-mma-biloxi-mississippi-02-20-2027/event/1B006598D7E0B607",
+   "source": "https://www.ticketmaster.com/island-fights-mma-biloxi-mississippi-02-20-2027/event/1B006598D7E0B607",
+   "tm_id": "G5viZ__N9z5b6"
   },
   {
    "casino": "ip",
