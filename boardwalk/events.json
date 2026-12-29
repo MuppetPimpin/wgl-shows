@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local Pensacola Beach Boardwalk events feed (whatsgoodlocal.com/pensacola-beach-boardwalk/). Written by the weekly scheduled task; see boardwalk/CLAUDE.md in github.com/MuppetPimpin/wgl-shows.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "events": [
     {
       "kind": "Holiday",
@@ -14,6 +14,20 @@
       "cost": "Free",
       "featured": true,
       "blurb": "Free fireworks at midnight over the Santa Rosa Sound from the Pensacola Beach Boardwalk.",
+      "source": "https://visitpensacolabeach.com/whats-happening-calendar/"
+    },
+    {
+      "kind": "Family",
+      "emoji": "🎉",
+      "event": "Snowbirds Beach Bash",
+      "venue": "Pensacola Beach Boardwalk",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "time": "2–4 PM",
+      "start": "2027-01-21T14:00",
+      "cost": "$5",
+      "featured": false,
+      "blurb": "Vendors along the Boardwalk, drink specials and a shrimp boil at 3 PM, with proceeds going to the Pensacola Beach Jr. Lifeguard Program.",
       "source": "https://visitpensacolabeach.com/whats-happening-calendar/"
     }
   ]
