@@ -1,12 +1,12 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Clearwater & St. Pete beaches. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "deals": [
     {
       "category": "Adventures",
       "name": "Captain Memo's Pirate Cruise",
       "deal": "2-hour pirate cruise from $39, beer and wine included for 21+",
-      "details": "Adults 21-64 $45 day, $49 evening; seniors $43; ages 3-20 $39; ages 0-2 $13 (tax included). Soft drinks for all, beer and wine for 21+, champagne after 4 PM. Closed Dec 1-17 for maintenance and Dec 24-25.",
+      "details": "Adults 21-64 $45 day, $49 evening; seniors $43; ages 3-20 $39; ages 0-2 $13 (tax included). Beer and wine included for 21+, champagne on cruises after 4 PM.",
       "town": "Clearwater Beach",
       "location": "Clearwater Beach Marina · 25 Causeway Blvd",
       "days": "Daily (seasonal schedule)",
@@ -14,9 +14,41 @@
       "valid_through": "",
       "featured": false,
       "source": "https://captainmemo.com/reservations/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "https://captainmemo.com/reservations/",
       "phone": "727-446-2587"
+    },
+    {
+      "category": "Adventures",
+      "name": "Clearwater Marine Aquarium",
+      "town": "Clearwater",
+      "location": "249 Windward Passage",
+      "source": "https://cmaquarium.org/visit/special-offers-discounts/",
+      "phone": "727-441-1790",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "link": "",
+      "checked": "2026-12-29",
+      "deal": "$2 off general admission when bought online a day ahead",
+      "details": "Buy Early & Save: $2 off general admission on advance tickets bought online at least one day before the visit. Valid only for the selected date; not combinable with other discounts."
+    },
+    {
+      "category": "Adventures",
+      "name": "Clearwater Marine Aquarium",
+      "town": "Clearwater",
+      "location": "249 Windward Passage",
+      "source": "https://cmaquarium.org/visit/special-offers-discounts/",
+      "phone": "727-441-1790",
+      "days": "",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "link": "",
+      "checked": "2026-12-29",
+      "deal": "Free admission on your birthday",
+      "details": "Free admission on your birthday with valid proof of birth date (ID; for children, a school photo ID or birth certificate). One admission per person, redeemed in person at Ticketing."
     },
     {
       "category": "Adventures",
@@ -29,8 +61,8 @@
       "hours": "",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.hubbardsmarina.com/dolphin-watching-cruises",
-      "checked": "2026-12-22",
+      "source": "https://www.hubbardsmarina.com/dolphin-watching-cruise-madeira-beach/",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "727-393-1947"
     },
@@ -46,7 +78,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.hubbardsmarina.com/free-birthday-stuff-tampa-bay-florida/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "727-393-1947"
     },
@@ -62,7 +94,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.littletoot.us/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -78,7 +110,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://shellkeyshuttle.com/shell_key_shuttle.php",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "727-360-1348"
     },
@@ -94,7 +126,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://badfins.com/clearwaterbeachhappyhour/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -110,7 +142,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://caddys.com/caddys-indian-shores-just-extended-happy-hour%F0%9F%8D%B9%E2%98%80%EF%B8%8F/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -126,7 +158,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://caddys.com/menus/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -142,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://caddys.com/new-breakfast-at-caddys-ti-well-cover-your-parking/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -157,8 +189,8 @@
       "hours": "2-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://clearskyrestaurants.com/",
-      "checked": "2026-12-22",
+      "source": "https://clearskyrestaurants.com/cafe/",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -166,7 +198,7 @@
       "category": "Drinks",
       "name": "Clearwater Wine Bar & Bistro",
       "deal": "2-for-1 house wine and sangria, daily 5-7 PM",
-      "details": "Happy hour every day 5 to 7 PM: 2-for-1 house wine and sangria, $2 off wines by the glass, $1 off draft and bottled beer. Open Tuesday to Saturday.",
+      "details": "Happy hour every day 5 to 7 PM: 2-for-1 house wine and sangria, $2 off wines by the glass, $1 off draft and bottled beer.",
       "town": "Clearwater Beach",
       "location": "482 Poinsettia Ave",
       "days": "Daily",
@@ -174,7 +206,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.clearwaterwinebar.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "727-446-8805"
     },
@@ -190,7 +222,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://crabbybills.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -206,7 +238,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://dunedinbrewery.com/dunedin-s-favorite-happy-hour",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "727-736-0606"
     },
@@ -222,7 +254,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.jimmysontheedge.com/happy-hours/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -238,7 +270,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kerapizzatavern.com/lunch-specials/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -254,9 +286,25 @@
       "valid_through": "",
       "featured": false,
       "source": "https://rumfishgrill.com/menu/happy-hour/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "727-329-1428"
+    },
+    {
+      "category": "Drinks",
+      "name": "Sea Dog Brewing Co. (Treasure Island)",
+      "deal": "Happy hour Mon-Fri 3-6 PM",
+      "details": "Sea Dog Brewing's Treasure Island location lists happy hour Monday to Friday, 3 to 6 PM.",
+      "town": "Treasure Island",
+      "location": "Treasure Island",
+      "days": "Mon-Fri",
+      "hours": "3-6 PM",
+      "source": "https://www.seadogbrewing.com/location/treasure-island/",
+      "phone": "",
+      "valid_through": "",
+      "featured": false,
+      "link": "",
+      "checked": "2026-12-29"
     },
     {
       "category": "Drinks",
@@ -270,7 +318,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://wharfpag.com/st-pete-beach-pass-a-grille-the-wharf-restaurant-and-sports-bar-happy-hour",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
@@ -286,7 +334,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.clearwaterwinebar.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "727-446-8805"
     },
@@ -302,7 +350,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.clearwaterwinebar.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "727-446-8805"
     },
@@ -318,7 +366,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.clearwaterwinebar.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "727-446-8805"
     },
@@ -334,39 +382,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://dunedinbrewery.com/dunedin-s-favorite-happy-hour",
-      "checked": "2026-12-22",
-      "link": "",
-      "phone": "727-736-0606"
-    },
-    {
-      "category": "Food",
-      "name": "Dunedin Brewery",
-      "deal": "$2 Americano beef tacos, Tuesdays",
-      "details": "Taco Tuesday: $2 Americano beef tacos, crunchy or soft, no minimum. Pico and sour cream $1 more.",
-      "town": "Dunedin",
-      "location": "937 Douglas Ave",
-      "days": "Tue",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://dunedinbrewery.com/",
-      "checked": "2026-12-22",
-      "link": "",
-      "phone": "727-736-0606"
-    },
-    {
-      "category": "Food",
-      "name": "Dunedin Brewery",
-      "deal": "50% off smashburgers with a pint, Mondays",
-      "details": "Burger Mondays: 50% off smashburgers with the purchase of a pint.",
-      "town": "Dunedin",
-      "location": "937 Douglas Ave",
-      "days": "Mon",
-      "hours": "",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://dunedinbrewery.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "727-736-0606"
     },
@@ -382,7 +398,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.originalhooters.com/locations/tampa-bay/johns-pass/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "727-797-4668"
     },
@@ -398,7 +414,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.originalhooters.com/locations/tampa-bay/johns-pass/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "727-797-4668"
     },
@@ -414,7 +430,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://kerapizzatavern.com/lunch-specials/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     }
@@ -422,67 +438,63 @@
   "pending": [
     {
       "name": "Frenchy's (Clearwater Beach)",
-      "note": "South Beach and Saltwater specials pages list only beer prices with no recurring specials, days or hours (2026-12-08). Confirm current deal + find source."
+      "note": "South Beach and Saltwater specials pages list only beer prices with no recurring specials, days or hours (2026-12-08). Confirm current deal + find source. Re-checked 2026-12-29: Saltwater specials page lists two beer prices only, no days or hours."
     },
     {
       "name": "The Hurricane (Pass-a-Grille)",
-      "note": "site drink and food menus show no happy hour or prices. Confirm current deal + find source. (2026-12-01; not re-checked 2026-12-08)"
+      "note": "site drink and food menus show no happy hour or prices. Confirm current deal + find source. (2026-12-01; not re-checked 2026-12-08) Not re-checked 2026-12-29."
     },
     {
       "name": "Palm Pavilion / Crabby's Beachside Pavilion",
-      "note": "palmpavilion.com redirects to crabbysbeachsidepavilion.com, which could not be fetched (2026-12-08). Confirm current deal + find source."
+      "note": "palmpavilion.com redirects to crabbysbeachsidepavilion.com, which could not be fetched (2026-12-08). Confirm current deal + find source. Re-checked 2026-12-29: crabbysbeachsidepavilion.com home page lists no happy hour or recurring specials."
     },
     {
       "name": "Crabby Bill's (Indian Rocks Beach) daily specials",
-      "note": "crabbybills.com/specials/ lists dated one-off items only (e.g. Wed Dec 23 all-you-can-eat snow crab and fried shrimp $70; Thu Dec 24 Cajun shrimp boil $20); no stated recurring pattern (2026-12-22). Confirm pattern + source."
+      "note": "crabbybills.com/specials/ lists dated one-off items only (e.g. Wed Dec 23 all-you-can-eat snow crab and fried shrimp $70; Thu Dec 24 Cajun shrimp boil $20); no stated recurring pattern (2026-12-22). Confirm pattern + source. Re-checked 2026-12-29: specials page still lists a different dated item each day, no weekly pattern."
     },
     {
       "name": "Hooters (Clearwater Beach)",
-      "note": "hooters.com/locations/40422-clearwater-beach lists only 'daily happy hour specials' with no items, prices or hours (2026-12-15). Confirm + find source. Not re-checked 2026-12-22."
+      "note": "hooters.com/locations/40422-clearwater-beach lists only 'daily happy hour specials' with no items, prices or hours (2026-12-15). Confirm + find source. Not re-checked 2026-12-22. Not re-checked 2026-12-29."
     },
     {
       "name": "Calypso Queen",
-      "note": "calypsoqueen.com redirects to starlitecruises.com, which could not be fetched. Confirm current pricing/discount + find source. (2026-12-01; not re-checked 2026-12-08)"
+      "note": "calypsoqueen.com redirects to starlitecruises.com, which could not be fetched. Confirm current pricing/discount + find source. (2026-12-01; not re-checked 2026-12-08) Not re-checked 2026-12-29."
     },
     {
       "name": "PCI Beach Bar (Postcard Inn, St. Pete Beach)",
-      "note": "last-known (2024 roundup): Mon-Fri 4-7 PM. Yelp lists PCI Beach Bar as closed and Postcard Inn now appears as The Luce (2026-12-15). Confirm it is open + find source; otherwise drop."
+      "note": "last-known (2024 roundup): Mon-Fri 4-7 PM. Yelp lists PCI Beach Bar as closed and Postcard Inn now appears as The Luce (2026-12-15). Confirm it is open + find source; otherwise drop. Not re-checked 2026-12-29."
     },
     {
       "name": "Sirata Beach Resort",
-      "note": "last-known (2024 roundup): daily 4-6 PM, $2 off house cocktails, drafts, wine and apps; sirata.com/restaurants lists none. Confirm + find source. (2026-12-01; not re-checked 2026-12-08)"
+      "note": "last-known (2024 roundup): daily 4-6 PM, $2 off house cocktails, drafts, wine and apps; sirata.com/restaurants lists none. Confirm + find source. (2026-12-01; not re-checked 2026-12-08) Not re-checked 2026-12-29."
     },
     {
       "name": "Mastry's Brewing Co.",
-      "note": "last-known (2024 roundup): weekday drink specials; homepage shows no specials (2026-12-08). Confirm current deal + find source."
+      "note": "last-known (2024 roundup): weekday drink specials; homepage shows no specials (2026-12-08). Confirm current deal + find source. Not re-checked 2026-12-29."
     },
     {
       "name": "82 Degrees (St. Pete Beach)",
-      "note": "last-known (2024 roundup): happy hour daily 3-5 PM. eatat82.com could not be fetched (2026-12-08). Confirm current deal + find source."
+      "note": "last-known (2024 roundup): happy hour daily 3-5 PM. eatat82.com could not be fetched (2026-12-08). Confirm current deal + find source. Not re-checked 2026-12-29."
     },
     {
       "name": "Grand Hacienda (St. Pete Beach)",
-      "note": "grandhaciendarestaurant.com/specials/ lists happy hour Mon-Fri 2-6 PM (BOGO small house margarita, wine or domestic draft), $2.99 Taco Tuesday tacos with a beverage, and weekend endless mimosas 10 AM-2 PM, but does not say which location (2026-12-08). Confirm these apply at St. Pete Beach. Re-checked 2026-12-15: specials page still names no location. Re-checked 2026-12-22: still names no location."
+      "note": "grandhaciendarestaurant.com/specials/ lists happy hour Mon-Fri 2-6 PM (BOGO small house margarita, wine or domestic draft), $2.99 Taco Tuesday tacos with a beverage, and weekend endless mimosas 10 AM-2 PM, but does not say which location (2026-12-08). Confirm these apply at St. Pete Beach. Re-checked 2026-12-15: specials page still names no location. Re-checked 2026-12-22: still names no location. Re-checked 2026-12-29: St. Pete Beach specials page shows only banner images, no readable days, hours or prices."
     },
     {
       "name": "Clearwater Marine Aquarium military and teacher discount",
-      "note": "removed from deals 2026-12-08: the special offers page now lists only Buy Early & Save $2 and free birthday admission. Confirm if the military/teacher rate returns."
-    },
-    {
-      "name": "Sea Dog Brewing Co. (Treasure Island)",
-      "note": "moved from deals 2026-12-15: last-known happy hour Mon-Fri 3-6 PM; seadogbrewing.com Treasure Island page and treasure.seadogbrewing.com could not be read. Confirm + source."
-    },
-    {
-      "name": "Clearwater Marine Aquarium: $2 off general admission when bought online a day ahead",
-      "note": "moved from deals 2026-12-22: last-known '$2 off general admission when bought online a day ahead' (source https://cmaquarium.org/visit/special-offers-discounts/). Page returned 403 this run and could not be read. Confirm + source."
-    },
-    {
-      "name": "Clearwater Marine Aquarium: Free admission on your birthday",
-      "note": "moved from deals 2026-12-22: last-known 'Free admission on your birthday' (source https://cmaquarium.org/visit/special-offers-discounts/). Page returned 403 this run and could not be read. Confirm + source."
+      "note": "removed from deals 2026-12-08: the special offers page now lists only Buy Early & Save $2 and free birthday admission. Confirm if the military/teacher rate returns. Re-checked 2026-12-29: special offers page still lists only Buy Early & Save and free birthday admission."
     },
     {
       "name": "OffSHOR (Hyatt Regency Clearwater Beach)",
-      "note": "moved from deals 2026-12-22: last-known daily happy hour 3-5 PM (source hyatt.com dining page). Page returned 403 this run and could not be read. Confirm + source."
+      "note": "moved from deals 2026-12-22: last-known daily happy hour 3-5 PM (source hyatt.com dining page). Page returned 403 this run and could not be read. Confirm + source. Not re-checked 2026-12-29."
+    },
+    {
+      "name": "Dunedin Brewery: $2 Americano beef tacos, Tuesdays",
+      "note": "moved from deals 2026-12-29: last-known '$2 Americano beef tacos, Tuesdays'. dunedinbrewery.com home and food pages now show this special only as an image (no readable price or terms). Confirm + source."
+    },
+    {
+      "name": "Dunedin Brewery: 50% off smashburgers with a pint, Mondays",
+      "note": "moved from deals 2026-12-29: last-known '50% off smashburgers with a pint, Mondays'. dunedinbrewery.com home and food pages now show this special only as an image (no readable price or terms). Confirm + source."
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local weekly deals feed for the Forgotten Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "deals": [
     {
       "category": "Adventures",
@@ -14,7 +14,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://aquabearadventures.com/trips-rates/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "https://aquabearadventures.com/",
       "phone": "(850) 227-8200"
     },
@@ -30,9 +30,41 @@
       "valid_through": "",
       "featured": false,
       "source": "https://www.captjacksguideservice.com/tours/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "https://www.captjacksguideservice.com/tours/",
       "phone": "(850) 247-8134"
+    },
+    {
+      "category": "Adventures",
+      "name": "Dr. Julian G. Bruce St. George Island State Park",
+      "deal": "$6 per vehicle entry",
+      "details": "Open 8 AM to sunset, 365 days a year.",
+      "town": "St. George Island",
+      "location": "East end of St. George Island",
+      "days": "Daily",
+      "hours": "8 AM-sunset",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://floridastateparks.org/park/st-george-island",
+      "checked": "2026-12-29",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "John Gorrie Museum State Park",
+      "deal": "$2 museum admission; kids 5 and under free",
+      "details": "Open Thursday to Monday, 9 AM to 5 PM; closed Tuesday, Wednesday, Thanksgiving, Christmas and New Year's Day.",
+      "town": "Apalachicola",
+      "location": "Apalachicola",
+      "days": "Thu-Mon",
+      "hours": "9 AM-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.floridastateparks.org/parks-and-trails/john-gorrie-museum-state-park",
+      "checked": "2026-12-29",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Adventures",
@@ -46,9 +78,25 @@
       "valid_through": "2027-02-28",
       "featured": false,
       "source": "https://www.sgislandjourneys.com/rentals/kayak-sup/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "https://www.sgislandjourneys.com/rentals/kayak-sup/",
       "phone": "(850) 927-3259"
+    },
+    {
+      "category": "Adventures",
+      "name": "Orman House Historic State Park",
+      "deal": "$2 house tour admission; kids 5 and under free",
+      "details": "Hourlong guided tours run hourly except noon, Thursday to Monday, 9 AM to 5 PM; closed Tuesday, Wednesday and major holidays.",
+      "town": "Apalachicola",
+      "location": "Apalachicola",
+      "days": "Thu-Mon",
+      "hours": "9 AM-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.floridastateparks.org/parks-and-trails/orman-house-historic-state-park/hours-fees",
+      "checked": "2026-12-29",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Adventures",
@@ -62,15 +110,63 @@
       "valid_through": "",
       "featured": false,
       "source": "https://stgeorgelight.org/visit-us/admission/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
+      "link": "",
+      "phone": ""
+    },
+    {
+      "category": "Adventures",
+      "name": "T.H. Stone Memorial St. Joseph Peninsula State Park",
+      "deal": "$6 per vehicle (up to 8 people); $2 pedestrians and bicyclists",
+      "details": "Open 8 AM to sunset daily. $4 single-occupant vehicle; boat launch $5. The park posted a red tide notice effective Nov. 16, 2026.",
+      "town": "Port St. Joe",
+      "location": "Cape San Blas",
+      "days": "Daily",
+      "hours": "8 AM-sunset",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://floridastateparks.org/parks-and-trails/th-stone-memorial-st-joseph-peninsula-state-park/hours-fees",
+      "checked": "2026-12-29",
       "link": "",
       "phone": ""
     },
     {
       "category": "Drinks",
       "name": "Eastpoint Beer Company",
-      "deal": "Wacky Wednesday: 2-topping pizza + 2 pints $20, 4 PM-close",
-      "details": "Wednesday pizza and pints special from 4 PM to close at the waterfront brewery.",
+      "deal": "Growler Monday: free beer with a growler fill",
+      "details": "Mondays, a free beer with a growler fill.",
+      "town": "Eastpoint",
+      "location": "374 US-98, Eastpoint (across the bridge from St. George Island)",
+      "days": "Mon",
+      "hours": "",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://eastpointbeer.com/menu/",
+      "checked": "2026-12-29",
+      "link": "",
+      "phone": "(850) 370-0776"
+    },
+    {
+      "category": "Drinks",
+      "name": "Eastpoint Beer Company",
+      "deal": "Happy hour Mon-Thu 4-6 PM",
+      "details": "Happy hour Monday to Thursday, 4 to 6 PM, at the waterfront brewery.",
+      "town": "Eastpoint",
+      "location": "374 US-98, Eastpoint (across the bridge from St. George Island)",
+      "days": "Mon-Thu",
+      "hours": "4-6 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://eastpointbeer.com/menu/",
+      "checked": "2026-12-29",
+      "link": "",
+      "phone": "(850) 370-0776"
+    },
+    {
+      "category": "Drinks",
+      "name": "Eastpoint Beer Company",
+      "deal": "Wacky Wednesday: large 2-topping pizza + 2 pints $20, 4 PM-close",
+      "details": "Wednesday pizza and pints special from 4 PM to close, eat-in only.",
       "town": "Eastpoint",
       "location": "374 US-98, Eastpoint (across the bridge from St. George Island)",
       "days": "Wed",
@@ -78,7 +174,7 @@
       "valid_through": "",
       "featured": false,
       "source": "https://eastpointbeer.com/menu/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "https://eastpointbeer.com/events/",
       "phone": "(850) 370-0776"
     },
@@ -94,31 +190,47 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mangomarleys.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "(850) 648-5000"
     },
     {
       "category": "Drinks",
-      "name": "The Tap Room at Owl Café",
-      "deal": "$5 drafts, $6 wells, $7 wine, Mon-Fri 4-6:30 PM",
-      "details": "Happy hour Monday to Friday, 4 to 6:30 PM.",
-      "town": "Apalachicola",
-      "location": "Downtown Apalachicola",
+      "name": "Sand Bar Kitchen + Tavern",
+      "deal": "Happy hour Mon-Fri 3-6 PM",
+      "details": "Happy hour Monday to Friday, 3 to 6 PM.",
+      "town": "St. George Island",
+      "location": "St. George Island",
       "days": "Mon-Fri",
-      "hours": "4-6:30 PM",
+      "hours": "3-6 PM",
       "valid_through": "",
       "featured": false,
-      "source": "https://www.owlcafeflorida.com/tap-room",
-      "checked": "2026-12-22",
+      "source": "https://sandbarsgi.com/OutdoorDining",
+      "checked": "2026-12-29",
       "link": "",
-      "phone": "(850) 270-6259"
+      "phone": ""
+    },
+    {
+      "category": "Drinks",
+      "name": "The Gibson Inn Parlor Bar",
+      "deal": "$5 Forgotten Coast Brewing Co. drafts (reg. $7), Mon-Fri 3-5 PM",
+      "details": "Happy hour Monday to Friday, 3 to 5 PM, in the Parlor Bar at The Gibson Inn.",
+      "town": "Apalachicola",
+      "location": "The Gibson Inn · 51 Avenue C",
+      "days": "Mon-Fri",
+      "hours": "3-5 PM",
+      "valid_through": "",
+      "featured": false,
+      "source": "https://www.gibsoninn.com/parlor-bar",
+      "checked": "2026-12-29",
+      "link": "",
+      "phone": ""
     },
     {
       "category": "Food",
       "name": "Eastpoint Beer Company",
       "deal": "Dockside Deal: 2 cheese slices + soda or water $8",
-      "details": "Listed under specials on the menu: 2 cheese slices with a soda or water for $8, or with a glass of wine or a regular beer for $10.",
+      "details": "Listed under specials on the menu: 2 cheese slices with a soda or water for $8, or with a glass of wine or a regular beer for $10 (premium beer or wine +$2).",
       "town": "Eastpoint",
       "location": "374 US-98, Eastpoint (across the bridge from St. George Island)",
       "days": "",
@@ -126,23 +238,23 @@
       "valid_through": "",
       "featured": false,
       "source": "https://eastpointbeer.com/menu/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "https://eastpointbeer.com/menu/",
       "phone": "(850) 370-0776"
     },
     {
       "category": "Food",
       "name": "Mango Marley's",
-      "deal": "Lunch specials $12.99 with a drink",
-      "details": "Lunch specials are $12.99 and include a drink.",
+      "deal": "Lunch specials $12.99 with a drink, Mon-Fri",
+      "details": "Weekday lunch specials are $12.99 and include a drink.",
       "town": "Mexico Beach",
       "location": "3102 Hwy 98, Mexico Beach",
-      "days": "",
+      "days": "Mon-Fri",
       "hours": "",
       "valid_through": "",
       "featured": false,
       "source": "https://mangomarleys.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "(850) 648-5000"
     },
@@ -158,87 +270,75 @@
       "valid_through": "",
       "featured": false,
       "source": "https://mangomarleys.com/",
-      "checked": "2026-12-22",
+      "checked": "2026-12-29",
       "link": "",
       "phone": "(850) 648-5000"
-    },
-    {
-      "category": "Food",
-      "name": "The Tap Room at Owl Café",
-      "deal": "Happy hour food: $11 duck fries, $11 crab dip, $15 crab cakes, Mon-Fri 4-6:30 PM",
-      "details": "Happy hour food menu Monday to Friday, 4 to 6:30 PM.",
-      "town": "Apalachicola",
-      "location": "Downtown Apalachicola",
-      "days": "Mon-Fri",
-      "hours": "4-6:30 PM",
-      "valid_through": "",
-      "featured": false,
-      "source": "https://www.owlcafeflorida.com/tap-room",
-      "checked": "2026-12-22",
-      "link": "",
-      "phone": "(850) 270-6259"
     }
   ],
   "pending": [
     {
       "name": "Paddy's Raw Bar",
-      "note": "2026-12-22: paddysrawbar.net still lists no happy hour or specials (says drink specials change). Confirm current deal + find source."
+      "note": "2026-12-22: paddysrawbar.net still lists no happy hour or specials (says drink specials change). Confirm current deal + find source. 2026-12-29: not re-confirmed."
     },
     {
       "name": "Half Shell Dockside",
-      "note": "2026-12-22: halfshelldockside.com home mentions weekly specials but lists none; menu page shows regular prices only. Confirm current deal + find source."
+      "note": "2026-12-22: halfshelldockside.com home mentions weekly specials but lists none; menu page shows regular prices only. Confirm current deal + find source. 2026-12-29: not re-confirmed."
     },
     {
       "name": "Up the Creek Raw Bar",
-      "note": "2026-12-22: upthecreekrawbar.com mentions chef's daily specials but lists none in readable text. Confirm current deal + find source."
+      "note": "2026-12-22: upthecreekrawbar.com mentions chef's daily specials but lists none in readable text. Confirm current deal + find source. 2026-12-29: still no specials listed (chef's daily specials pointed out at the counter)."
     },
     {
       "name": "Toucan's",
-      "note": "2026-12-22: toucansmexicobeach.com lists no happy hour or specials. Confirm current deal + find source."
+      "note": "2026-12-22: toucansmexicobeach.com lists no happy hour or specials. Confirm current deal + find source. 2026-12-29: not re-confirmed."
     },
     {
       "name": "Indian Pass Raw Bar",
-      "note": "2026-12-22: indianpassrawbar.com home lists no specials. Confirm current deal + find source."
+      "note": "2026-12-22: indianpassrawbar.com home lists no specials. Confirm current deal + find source. 2026-12-29: indianpassrawbar.com page failed to load."
     },
     {
       "name": "Harry's Bar & Grill",
-      "note": "2026-12-22: still only directory listings found; no own page with times or prices. Confirm current deal + find source."
+      "note": "2026-12-22: still only directory listings found; no own page with times or prices. Confirm current deal + find source. 2026-12-29: not re-confirmed."
     },
     {
       "name": "Crooked River Grill (St. James Bay)",
-      "note": "2026-12-22: new own site stjamesbayrestaurant.com mentions happy hour at the bar and chef-inspired specials but gives no days, times or prices; chamber listing (daily happy hour 2-7 PM, weekly specials) not confirmable on own page. Confirm before listing."
+      "note": "2026-12-22: new own site stjamesbayrestaurant.com mentions happy hour at the bar and chef-inspired specials but gives no days, times or prices; chamber listing (daily happy hour 2-7 PM, weekly specials) not confirmable on own page. Confirm before listing. 2026-12-29: stjamesbayrestaurant.com now redirects to stjamesbay.com/restaurants-in-carrabelle-fl, which could not be read."
     },
     {
       "name": "Apalach Ghost Tour",
-      "note": "2026-12-22: own booking/price page still not found. Confirm current deal + find source."
+      "note": "2026-12-22: own booking/price page still not found. Confirm current deal + find source. 2026-12-29: not re-confirmed."
     },
     {
       "name": "Blue Parrot Oceanfront Cafe",
-      "note": "2026-12-22: blueparrotsgi.com returned almost no readable content; no specials found. Confirm current deal + find source."
+      "note": "2026-12-22: blueparrotsgi.com returned almost no readable content; no specials found. Confirm current deal + find source. 2026-12-29: not re-confirmed."
     },
     {
-      "name": "Mango Mike's / Sand Bar Kitchen + Tavern / Fathom's Steam & Raw Bar",
-      "note": "2026-12-22: Sand Bar's own site found (sandbarsgi.com) with a Specials page, but it loads by script and shows no readable text. Mango Mike's and Fathom's own sites still not found. Confirm current deal + find source."
+      "name": "Mango Mike's / Fathom's Steam & Raw Bar",
+      "note": "2026-12-29: Sand Bar confirmed and moved to deals (happy hour on sandbarsgi.com). Mango Mike's and Fathom's own sites still not found. Confirm current deal + find source."
     },
     {
       "name": "Apalachicola River Cruises (Oyster Outfitters)",
-      "note": "2026-12-22: only chamber and booking-site listings found; own site not reached. Confirm current deal + find source."
-    },
-    {
-      "name": "The Gibson Inn Parlor Bar",
-      "note": "2026-12-22: chamber listing for The Franklin (Gibson Inn) says Happy Hour 3-5 PM, but gibsoninn.com/franklin-cafe-parlor-bar is behind a bot check and the home page gives no times or prices. Confirm on own page before listing."
+      "note": "2026-12-22: only chamber and booking-site listings found; own site not reached. Confirm current deal + find source. 2026-12-29: not re-confirmed."
     },
     {
       "name": "Island Dog Outdoors",
-      "note": "2026-12-22: not rechecked this run (own site said deals are posted on Facebook only). Confirm current deal + find source."
+      "note": "2026-12-22: not rechecked this run (own site said deals are posted on Facebook only). Confirm current deal + find source. 2026-12-29: not re-confirmed."
     },
     {
       "name": "Uptown Raw Bar / The Brick Wall / Shipwreck Raw Bar (Port St. Joe area)",
-      "note": "2026-12-22: uptownrawbarandgrill.com menu page has no readable prices or specials; Brick Wall and Shipwreck sites list none. Recheck for posted specials."
+      "note": "2026-12-22: uptownrawbarandgrill.com menu page has no readable prices or specials; Brick Wall and Shipwreck sites list none. Recheck for posted specials. 2026-12-29: not re-confirmed."
     },
     {
       "name": "The View at St. Joe Bay",
-      "note": "2026-12-22: Apalachicola Bay Chamber listing says rooftop happy hour $2 off sharable plates and drinks, Mon-Fri 4-6 PM ET, plus Thursday ladies night; own site not found. Confirm on own page before listing."
+      "note": "2026-12-22: Apalachicola Bay Chamber listing says rooftop happy hour $2 off sharable plates and drinks, Mon-Fri 4-6 PM ET, plus Thursday ladies night; own site not found. Confirm on own page before listing. 2026-12-29: Yelp lists it as closed; own site still not found. Drop if closure is confirmed."
+    },
+    {
+      "name": "The Tap Room at Owl Café: $5 drafts, $6 wells, $7 wine, Mon-Fri 4-6:30 PM",
+      "note": "moved from deals 2026-12-29: owlcafeflorida.com could not be read this run (robots.txt unreachable). last-known (confirmed 2026-12-22): $5 drafts, $6 wells, $7 wine, Mon-Fri 4-6:30 PM (source https://www.owlcafeflorida.com/tap-room). Re-check and move back."
+    },
+    {
+      "name": "The Tap Room at Owl Café: Happy hour food: $11 duck fries, $11 crab dip, $15 crab cakes, Mon-Fri 4-6:30 PM",
+      "note": "moved from deals 2026-12-29: owlcafeflorida.com could not be read this run (robots.txt unreachable). last-known (confirmed 2026-12-22): Happy hour food: $11 duck fries, $11 crab dip, $15 crab cakes, Mon-Fri 4-6:30 PM (source https://www.owlcafeflorida.com/tap-room). Re-check and move back."
     }
   ]
 }
