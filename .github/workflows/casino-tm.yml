@@ -25,5 +25,6 @@ jobs:
           git config user.email "actions@users.noreply.github.com"
           git add casinos/tm.json
           git commit -m "Casino Ticketmaster feed: $(date -u +%Y-%m-%d)"
-          git push
+          saved=; for i in 1 2 3 4 5; do git pull -q --rebase --autostash origin main && git push -q origin HEAD:main && saved=1 && break; sleep 10; done   # another job may save at the same moment
+          [ -n "$saved" ] || { echo "::error::The save to GitHub did not go through after 5 tries"; exit 1; }
           curl -s https://purge.jsdelivr.net/gh/MuppetPimpin/wgl-shows@main/casinos/tm.json >/dev/null || true
