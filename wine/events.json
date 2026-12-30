@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local wine events feed (whatsgoodlocal.com/wine-tasting/). Written by the weekly scheduled task; see wine/CLAUDE.md in github.com/MuppetPimpin/wgl-shows.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "events": [
     {
       "kind": "Wine walk",
@@ -125,15 +125,15 @@
       "start_date": "2027-04-22",
       "end_date": "2027-04-25",
       "time": "Times vary by event",
-      "start": "2027-04-22T17:00",
-      "cost": "Grand Tasting $150 GA · $200 VIP, plus fees",
+      "start": "",
+      "cost": "See tickets",
       "ages": "",
       "featured": true,
-      "blurb": "Four days of events starting with Winemakers & Shakers at Wine World in Destin, with Grand Tastings at Grand Boulevard on Saturday and Sunday, 1–4 PM.",
+      "blurb": "Four days of wine and food events at Grand Boulevard in Miramar Beach, April 22–25.",
       "tickets": "",
-      "source": "https://www.bigtickets.com/e/sowal-wine/2026",
+      "source": "https://www.bigtickets.com/events/q/usa-all-dates/sandestin-golf-and-beach-resort-online-ticketing-food-and-drink",
       "drive": "",
-      "notes": "All sales final; held rain or shine"
+      "notes": ""
     },
     {
       "kind": "Charity",
