@@ -1,18 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Galveston. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Britney Doyal",
-      "venue": "Island Pier Club",
-      "town": "Galveston",
-      "when": "Mon Dec 28 · 6 PM",
-      "start": "2026-12-28T18:00",
-      "end": "2026-12-28T21:00",
-      "address": "1702 Avenue O, Galveston, TX 77550",
-      "source": "https://happeningnext.com/event/britney-doyal-at-ipc-eid3a0eae63kx"
-    },
     {
       "kind": "concert",
       "band": "Mambo Jazz Kings",
@@ -27,31 +16,18 @@
       "details": "At the Holiday Inn Resort. General admission from $135, VIP seating from $155."
     },
     {
-      "kind": "concert",
-      "band": "Password Band",
-      "venue": "San Luis Resort",
-      "town": "Galveston",
-      "when": "Thu Dec 31 · 7 PM",
-      "start": "2026-12-31T19:00",
-      "end": "2026-12-31T22:00",
-      "address": "5222 Seawall Blvd, Galveston, TX 77551",
-      "source": "https://happeningnext.com/event/new-years-eve-supper-club-at-the-san-luis-resort-eid1ef0l8h5ceqa",
-      "tag": "New Year's Eve Supper Club",
-      "details": "Tickets $325. 21 and up."
-    },
-    {
       "kind": "free",
       "band": "Dem Roots",
-      "with": "DJ Rootsvibah",
+      "with": "Tyson Webb",
       "venue": "Hotel Lucine",
       "town": "Galveston",
-      "when": "Thu Dec 31 · 7 PM",
-      "start": "2026-12-31T19:00",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
       "end": "2027-01-01T00:00",
       "address": "1002 Seawall Blvd, Galveston, TX 77550",
-      "source": "https://happeningnext.com/event/new-years-eve-vip-seating-eid1ef0l9oh119a",
+      "source": "https://happeningnext.com/event/nye-celebration-with-dem-roots-music-eid3a0eevkuoq",
       "tag": "New Year's Eve",
-      "details": "Under the Pergola. Reserved VIP seating sold separately."
+      "details": "Vinyl sets by Robert Kuhn and DNGRZONE from 8 PM."
     },
     {
       "kind": "free",
@@ -68,6 +44,19 @@
     },
     {
       "kind": "free",
+      "band": "India Tigers in Texas",
+      "venue": "O'Malley's",
+      "town": "Galveston",
+      "when": "Thu Dec 31 · 9:30 PM",
+      "start": "2026-12-31T21:30",
+      "end": "2027-01-01T00:30",
+      "source": "https://happeningnext.com/event/india-tigers-in-texas-new-years-eve-bash-at-omalleys-eid3a0eff9ir1",
+      "tag": "New Year's Eve",
+      "details": "Free show. Downtown Galveston.",
+      "free": true
+    },
+    {
+      "kind": "free",
       "band": "Dead Radio",
       "venue": "1877 On The Strand",
       "town": "Galveston",
@@ -77,6 +66,18 @@
       "address": "2411 Strand St, Galveston, TX 77550",
       "source": "https://happeningnext.com/event/new-years-eve-bash-1877-on-the-strand-eid3a0egs6cxe",
       "tag": "New Year's Eve"
+    },
+    {
+      "kind": "free",
+      "band": "Townes Van Zandt Wake",
+      "venue": "Old Quarter Acoustic Cafe",
+      "town": "Galveston",
+      "when": "Fri Jan 1 · 5 PM",
+      "start": "2027-01-01T17:00",
+      "end": "2027-01-01T20:00",
+      "address": "413 20th St, Galveston, TX 77550",
+      "source": "https://happeningnext.com/event/30th-annual-townes-van-zandt-wake-live-at-the-old-quarter-eid3a0ehviiu4",
+      "tag": "30th annual"
     },
     {
       "kind": "free",
@@ -93,59 +94,81 @@
       "free": true
     },
     {
+      "kind": "free",
+      "band": "Kai Derrick",
+      "venue": "Albatross",
+      "town": "Galveston",
+      "when": "Sun Jan 3 · 2:30 PM",
+      "start": "2027-01-03T14:30",
+      "end": "2027-01-03T17:30",
+      "address": "815 21st St, Galveston, TX 77550",
+      "source": "https://happeningnext.com/event/kai-derrick-albatross-eid3a0eiqnr55",
+      "tag": "Sunday patio music",
+      "details": "No cover.",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Matt Cash",
+      "venue": "Island Pier Club",
+      "town": "Galveston",
+      "when": "Mon Jan 4 · 6 PM",
+      "start": "2027-01-04T18:00",
+      "end": "2027-01-04T21:00",
+      "address": "1702 Avenue O, Galveston, TX 77550",
+      "source": "https://happeningnext.com/event/matt-cash-at-ipc-eid3a0eiqnmcu",
+      "tag": "Monday music"
+    },
+    {
       "kind": "concert",
       "band": "Denis O'Donnell",
       "with": "Wil Cope",
       "venue": "Old Quarter Acoustic Cafe",
       "town": "Galveston",
-      "when": "Wed Jan 6 · 8:30 PM",
-      "start": "2027-01-06T20:30",
-      "end": "2027-01-06T23:30",
+      "when": "Wed Jan 6 · 8 PM",
+      "start": "2027-01-06T20:00",
+      "end": "2027-01-06T23:00",
       "address": "413 20th St, Galveston, TX 77550",
-      "source": "https://www.jambase.com/show/denis-odonnell-old-quarter-acoustic-cafe-20270106",
-      "tickets": "https://www.prekindle.com/promo/id/-2852527948950797643",
-      "details": "Tickets from $20."
+      "source": "https://happeningnext.com/event/denis-odonnell-andamp-wil-cope-live-at-the-old-quarter-eid3a0ehxde0j",
+      "tickets": "https://www.prekindle.com/promo/id/-2852527948950797643"
     },
     {
       "kind": "concert",
-      "band": "Perry Perez Quartet",
+      "band": "Tim Grimm",
+      "with": "Gordon McKinney",
       "venue": "Old Quarter Acoustic Cafe",
       "town": "Galveston",
-      "when": "Thu Jan 7 · 8:30 PM",
-      "start": "2027-01-07T20:30",
-      "end": "2027-01-07T23:30",
+      "when": "Fri Jan 8 · 8 PM",
+      "start": "2027-01-08T20:00",
+      "end": "2027-01-08T23:00",
       "address": "413 20th St, Galveston, TX 77550",
-      "source": "https://www.jambase.com/show/perry-perz-old-quarter-acoustic-cafe-20270107",
-      "tickets": "https://www.prekindle.com/promo/id/-2852527948990013705",
-      "tag": "Jazz night",
-      "details": "Tickets from $15."
-    },
-    {
-      "kind": "concert",
-      "band": "Sergio Webb",
-      "with": "Tim Grimm",
-      "venue": "Old Quarter Acoustic Cafe",
-      "town": "Galveston",
-      "when": "Fri Jan 8 · 8:30 PM",
-      "start": "2027-01-08T20:30",
-      "end": "2027-01-08T23:30",
-      "address": "413 20th St, Galveston, TX 77550",
-      "source": "https://www.jambase.com/show/sergio-webb-old-quarter-acoustic-cafe-20270108",
-      "tickets": "https://www.prekindle.com/promo/id/-2852527948989584532",
-      "details": "Tickets from $20."
+      "source": "https://happeningnext.com/event/tim-grimm-w-guest-gordon-mckinney-live-at-the-old-quarter-eid3a0ehxdefc"
     },
     {
       "kind": "concert",
       "band": "Louis Michot",
       "venue": "Old Quarter Acoustic Cafe",
       "town": "Galveston",
-      "when": "Sat Jan 9 · 8:30 PM",
-      "start": "2027-01-09T20:30",
-      "end": "2027-01-09T23:30",
+      "when": "Sat Jan 9 · 8 PM",
+      "start": "2027-01-09T20:00",
+      "end": "2027-01-09T23:00",
       "address": "413 20th St, Galveston, TX 77550",
-      "source": "https://www.jambase.com/show/louis-michot-old-quarter-acoustic-cafe-20270109",
-      "tickets": "https://www.prekindle.com/promo/id/-2852527948988829412",
-      "details": "Tickets from $20."
+      "source": "https://happeningnext.com/event/louis-michot-live-at-the-old-quarter-eid3a0ehxddpp",
+      "tickets": "https://www.prekindle.com/promo/id/-2852527948988829412"
+    },
+    {
+      "kind": "free",
+      "band": "Melissa Jones Auld",
+      "venue": "Albatross",
+      "town": "Galveston",
+      "when": "Sun Jan 10 · 2:30 PM",
+      "start": "2027-01-10T14:30",
+      "end": "2027-01-10T17:30",
+      "address": "815 21st St, Galveston, TX 77550",
+      "source": "https://happeningnext.com/event/melissa-jones-auld-albatross-eid3a0eiqnpvu",
+      "tag": "Sunday patio music",
+      "details": "No cover.",
+      "free": true
     },
     {
       "kind": "concert",
@@ -159,6 +182,17 @@
       "source": "https://www.thegrand.com/shows/galveston-symphony-orchestra-classical-favorites-with-a-wink/",
       "tag": "January Pops: Classical Favorites with a Wink",
       "tickets": "https://www.thegrand.com/shows/galveston-symphony-orchestra-classical-favorites-with-a-wink/"
+    },
+    {
+      "kind": "free",
+      "band": "Ray Bridges",
+      "venue": "Silver Spot Saloon",
+      "town": "Galveston",
+      "when": "Sat Jan 16 · 10 PM",
+      "start": "2027-01-16T22:00",
+      "end": "2027-01-17T01:00",
+      "address": "5202 Avenue S, Galveston, TX 77551",
+      "source": "https://happeningnext.com/event/ray-bridges-live-at-silver-spot-eid3a0ehgxrr9"
     }
   ]
 }

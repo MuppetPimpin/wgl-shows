@@ -1,18 +1,59 @@
 {
   "_readme": "What's Good Local weekly show feed for Port Aransas & Mustang Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "shows": [
     {
       "kind": "free",
-      "band": "Austin Forrest",
-      "venue": "Cinnamon Shore",
+      "band": "Melissa Ann",
+      "venue": "The Gaff",
       "town": "Port Aransas",
-      "when": "Thu Dec 31 · 7 PM",
-      "start": "2026-12-31T19:00",
-      "end": "2026-12-31T22:00",
-      "source": "https://www.cinnamonshore.com/events/new-year-s-eve/114",
+      "when": "Wed Dec 30 · 6 PM",
+      "start": "2026-12-30T18:00",
+      "end": "2026-12-30T21:00",
+      "address": "323 Beach St, Port Aransas, TX 78373",
+      "source": "https://www.portaransas.org/event/melissa-ann-%40-the-gaff/6507/",
+      "details": "No cover.",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Michael Barker",
+      "venue": "The Gaff",
+      "town": "Port Aransas",
+      "when": "Thu Dec 31 · 6 PM",
+      "start": "2026-12-31T18:00",
+      "end": "2026-12-31T21:00",
+      "address": "323 Beach St, Port Aransas, TX 78373",
+      "source": "https://www.portaransas.org/event/michael-barker-%40-the-gaff/6360/",
       "tag": "New Year's Eve",
-      "details": "Beach bonfire and glow party at the water's edge on Cinnamon Shore beach."
+      "details": "No cover.",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Todd Dorn",
+      "venue": "Shorty's Place",
+      "town": "Port Aransas",
+      "when": "Thu Dec 31 · 8:30 PM",
+      "start": "2026-12-31T20:30",
+      "end": "2027-01-01T00:30",
+      "address": "101 Beach St, Port Aransas, TX 78373",
+      "source": "https://www.portaransas.org/event/todd-dorn-country-%40-shortys-place/6517/",
+      "tag": "New Year's Eve"
+    },
+    {
+      "kind": "free",
+      "band": "Unrehearsed & Unashamed",
+      "venue": "Port Aransas Community Theatre",
+      "town": "Port Aransas",
+      "when": "Mon Jan 18 · 6 PM",
+      "start": "2027-01-18T18:00",
+      "end": "2027-01-18T20:00",
+      "address": "2327 State Highway 361, Port Aransas, TX 78373",
+      "source": "https://www.portaransas.org/event/winter-sounds-free-community-concert-series/6451/",
+      "tag": "Winter Sounds concert series",
+      "details": "Free; registration required.",
+      "free": true
     }
   ]
 }

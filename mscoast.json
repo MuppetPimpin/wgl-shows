@@ -1,55 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Mississippi Gulf Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "shows": [
-    {
-      "kind": "concert",
-      "band": "Jovin Webb",
-      "venue": "Ground Zero Blues Club",
-      "town": "Biloxi",
-      "when": "Sat Dec 26 · 7 PM",
-      "start": "2026-12-26T19:00",
-      "end": "2026-12-26T21:00",
-      "address": "814 Howard Ave, Biloxi, MS 39530",
-      "source": "https://www.livenation.com/venue/rZ7HnEZ17j0bK/ground-zero-blues-club-biloxi-events",
-      "tickets": "https://www.ticketweb.com/event/jovin-webb-ground-zero-blues-club-biloxi-tickets/14446344"
-    },
-    {
-      "kind": "free",
-      "band": "No More Maybe Band",
-      "venue": "Flatheads and Bottom Feeders",
-      "town": "Biloxi",
-      "when": "Sat Dec 26 · 7 PM",
-      "start": "2026-12-26T19:00",
-      "end": "2026-12-26T23:00",
-      "address": "8161 Woolmarket Rd, Biloxi, MS 39532",
-      "source": "https://happeningnext.com/event/holiday-blowout-bash-with-the-no-more-maybe-band-eid3a0eg0ico5",
-      "tag": "Holiday Blowout Bash",
-      "drive": "In Woolmarket, north Biloxi."
-    },
-    {
-      "kind": "free",
-      "band": "The Tengu Warriors",
-      "with": "James Biven",
-      "venue": "The Government Street Grocery",
-      "town": "Ocean Springs",
-      "when": "Sat Dec 26 · 8 PM",
-      "start": "2026-12-26T20:00",
-      "end": "2026-12-26T23:00",
-      "address": "1210 Government St, Ocean Springs, MS 39564",
-      "source": "https://happeningnext.com/event/the-tengu-warriors-invade-the-grocery-eid3a0ecc4whw"
-    },
-    {
-      "kind": "free",
-      "band": "Patrick Bowen",
-      "venue": "Hinge Cocktail Lounge (Pearl Hotel)",
-      "town": "Bay St. Louis",
-      "when": "Sat Dec 26 · 8 PM",
-      "start": "2026-12-26T20:00",
-      "end": "2026-12-26T23:00",
-      "address": "104 N Beach Blvd, Bay St. Louis, MS 39520",
-      "source": "https://happeningnext.com/event/live-music-featuring-patrick-bowen-eid3a0e98wbl3"
-    },
     {
       "kind": "free",
       "band": "Charles \"CC\" Carter",
@@ -139,6 +91,30 @@
       "details": "Tickets from about $22. Under 18 must be with a parent."
     },
     {
+      "kind": "free",
+      "band": "Ants on Acid",
+      "with": "Severed in Sleep, Plague Burner, Water Moccasin",
+      "venue": "The Hot Spot Bistro and Lounge",
+      "town": "Gulfport",
+      "when": "Sat Jan 2 · 8 PM",
+      "start": "2027-01-02T20:00",
+      "end": "2027-01-02T23:00",
+      "address": "1948 E Pass Rd, Gulfport, MS 39507",
+      "source": "https://happeningnext.com/event/ants-on-acid-at-the-hot-spot-eid3a0ecxbtx4",
+      "details": "Doors 7 PM, music 8 PM. $10. 18 and up."
+    },
+    {
+      "kind": "free",
+      "band": "Jared Daws & The Dusk Singers",
+      "venue": "Ground Zero Blues Club",
+      "town": "Biloxi",
+      "when": "Fri Jan 8 · 7 PM",
+      "start": "2027-01-08T19:00",
+      "end": "2027-01-08T21:00",
+      "address": "814 Howard Ave, Biloxi, MS 39530",
+      "source": "https://happeningnext.com/event/jared-daws-andamp-the-dusk-singers-eid3fk94l4498"
+    },
+    {
       "kind": "concert",
       "band": "Pine Leaf Boys",
       "with": "Red & The Revelers",
@@ -151,6 +127,31 @@
       "source": "https://happeningnext.com/event/rock-n-roux-eid3a0ec2pt2b",
       "tag": "Rock 'N' Roux",
       "details": "Gumbo and music on the Tin Shed Porch. Pine Leaf Boys 11 AM, Red & The Revelers 1:30 PM. $45 through Jan 1, then $55."
+    },
+    {
+      "kind": "free",
+      "band": "Southern Rust",
+      "with": "Black Market Halos, Black Holler, Exformation",
+      "venue": "The Hot Spot Bistro and Lounge",
+      "town": "Gulfport",
+      "when": "Sat Jan 9 · 8 PM",
+      "start": "2027-01-09T20:00",
+      "end": "2027-01-09T23:00",
+      "address": "1948 E Pass Rd, Gulfport, MS 39507",
+      "source": "https://happeningnext.com/event/mz-mayhem-presents-eid3a0ecxbtcf",
+      "details": "Doors 7 PM, show 8 PM. $15. 18 and up."
+    },
+    {
+      "kind": "free",
+      "band": "Patrick Bowen",
+      "venue": "131 Lameuse",
+      "town": "Biloxi",
+      "when": "Sun Jan 17 · 11 AM",
+      "start": "2027-01-17T11:00",
+      "end": "2027-01-17T14:00",
+      "address": "131 Lameuse St, Biloxi, MS 39530",
+      "source": "https://happeningnext.com/event/patrick-bowen-and-brunch-eid3a0ehl0i1n",
+      "tag": "Brunch music"
     }
   ]
 }

@@ -1,26 +1,15 @@
 {
   "_readme": "What's Good Local weekly show feed for South Padre Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Rock Island",
-      "venue": "Laguna Bob",
-      "town": "South Padre Island",
-      "when": "Wed Dec 23 · 5 PM",
-      "start": "2026-12-23T17:00",
-      "end": "2026-12-23T20:00",
-      "source": "https://spimusicguide.com/schedules/",
-      "details": "With Chuck Comeaux, Tom Johnson and Chris Woods."
-    },
     {
       "kind": "free",
       "band": "Bruce Boudreau",
       "venue": "Louie's Backyard",
       "town": "South Padre Island",
-      "when": "Wed Dec 23 · 6 PM",
-      "start": "2026-12-23T18:00",
-      "end": "2026-12-23T22:00",
+      "when": "Wed Dec 30 · 6 PM",
+      "start": "2026-12-30T18:00",
+      "end": "2026-12-30T22:00",
       "address": "2305 Laguna Blvd, South Padre Island, TX 78597",
       "source": "https://spimusicguide.com/schedules/"
     },
@@ -29,31 +18,10 @@
       "band": "The Sea Wolves",
       "venue": "Lobo Del Mar Cafe",
       "town": "South Padre Island",
-      "when": "Wed Dec 23 · 6 PM",
-      "start": "2026-12-23T18:00",
-      "end": "2026-12-23T21:00",
+      "when": "Wed Dec 30 · 6 PM",
+      "start": "2026-12-30T18:00",
+      "end": "2026-12-30T21:00",
       "address": "204 W Palm St, South Padre Island, TX 78597",
-      "source": "https://spimusicguide.com/schedules/"
-    },
-    {
-      "kind": "free",
-      "band": "Nathan Hubble",
-      "venue": "Tequila Sunset",
-      "town": "South Padre Island",
-      "when": "Wed Dec 23 · 6 PM",
-      "start": "2026-12-23T18:00",
-      "end": "2026-12-23T21:00",
-      "source": "https://spimusicguide.com/schedules/"
-    },
-    {
-      "kind": "free",
-      "band": "Winnie Brave",
-      "venue": "Hopper Haus Bar & Grill",
-      "town": "Port Isabel",
-      "when": "Wed Dec 23 · 6 PM",
-      "start": "2026-12-23T18:00",
-      "end": "2026-12-23T21:00",
-      "address": "418 E Queen Isabella Blvd, Port Isabel, TX 78578",
       "source": "https://spimusicguide.com/schedules/"
     },
     {
@@ -61,71 +29,31 @@
       "band": "Texas Storm Band",
       "venue": "LongBoard Bar & Grill",
       "town": "South Padre Island",
-      "when": "Wed Dec 23 · 6:30 PM",
-      "start": "2026-12-23T18:30",
-      "end": "2026-12-23T22:30",
+      "when": "Wed Dec 30 · 6:30 PM",
+      "start": "2026-12-30T18:30",
+      "end": "2026-12-30T22:30",
       "source": "https://spimusicguide.com/schedules/"
     },
     {
       "kind": "free",
-      "band": "The Furytones",
+      "band": "TheSituation RockBand",
       "venue": "Upper Deck Hotel & Bar",
       "town": "South Padre Island",
-      "when": "Wed Dec 23 · 7 PM",
-      "start": "2026-12-23T19:00",
-      "end": "2026-12-23T22:00",
+      "when": "Wed Dec 30 · 7 PM",
+      "start": "2026-12-30T19:00",
+      "end": "2026-12-30T22:00",
       "source": "https://spimusicguide.com/schedules/"
     },
     {
       "kind": "free",
-      "band": "Rob Gracia Band",
-      "venue": "Clayton's Beach Bar & Grill",
+      "band": "Area Code",
+      "venue": "Isla Grand Beach Resort",
       "town": "South Padre Island",
-      "when": "Thu Dec 24 · 2 PM",
-      "start": "2026-12-24T14:00",
-      "end": "2026-12-24T17:00",
-      "source": "https://spimusicguide.com/schedules/"
-    },
-    {
-      "kind": "free",
-      "band": "Toby Beau",
-      "venue": "LongBoard Bar & Grill",
-      "town": "South Padre Island",
-      "when": "Thu Dec 24 · 6 PM",
-      "start": "2026-12-24T18:00",
-      "end": "2026-12-24T22:00",
-      "source": "https://spimusicguide.com/schedules/"
-    },
-    {
-      "kind": "free",
-      "band": "Just Us",
-      "venue": "Lobo Del Mar Cafe",
-      "town": "South Padre Island",
-      "when": "Thu Dec 24 · 6 PM",
-      "start": "2026-12-24T18:00",
-      "end": "2026-12-24T21:00",
-      "address": "204 W Palm St, South Padre Island, TX 78597",
-      "source": "https://spimusicguide.com/schedules/"
-    },
-    {
-      "kind": "free",
-      "band": "Los Bluzanos",
-      "venue": "Upper Deck Hotel & Bar",
-      "town": "South Padre Island",
-      "when": "Thu Dec 24 · 7 PM",
-      "start": "2026-12-24T19:00",
-      "end": "2026-12-24T22:00",
-      "source": "https://spimusicguide.com/schedules/"
-    },
-    {
-      "kind": "free",
-      "band": "Devilla Acoustic Special",
-      "venue": "Margaritaville Beach Resort",
-      "town": "South Padre Island",
-      "when": "Thu Dec 24 · 7 PM",
-      "start": "2026-12-24T19:00",
-      "end": "2026-12-24T23:00",
-      "source": "https://spimusicguide.com/schedules/"
+      "when": "Wed Dec 30 · 8:30 PM",
+      "start": "2026-12-30T20:30",
+      "end": "2026-12-31T01:30",
+      "source": "https://spimusicguide.com/schedules/",
+      "details": "In the Quarterdeck Bar & Nightclub."
     },
     {
       "kind": "free",
@@ -142,6 +70,18 @@
     },
     {
       "kind": "free",
+      "band": "Texas Dream Band",
+      "venue": "LongBoard Bar & Grill",
+      "town": "South Padre Island",
+      "when": "Thu Dec 31 · 6 PM",
+      "start": "2026-12-31T18:00",
+      "end": "2026-12-31T21:00",
+      "source": "https://spimusicguide.com/upcoming-events-2/",
+      "tag": "New Year's Eve",
+      "details": "Doors 6 PM. Reservations: 956-772-7022."
+    },
+    {
+      "kind": "free",
       "band": "Ivan Sanchez Band",
       "with": "Just Us",
       "venue": "Lobo Del Mar Cafe",
@@ -155,6 +95,51 @@
       "details": "Ivan Sanchez Band 6–9 PM, Just Us 9 PM–midnight."
     },
     {
+      "kind": "concert",
+      "band": "Area Code",
+      "venue": "Isla Grand Beach Resort",
+      "town": "South Padre Island",
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T00:00",
+      "source": "https://spimusicguide.com/upcoming-events-2/",
+      "tag": "New Year's Eve",
+      "details": "Doors 8:45 PM, band 9 PM. Tickets required."
+    },
+    {
+      "kind": "concert",
+      "band": "Jerry Diaz & The Reef",
+      "venue": "Margaritaville Beach Resort",
+      "town": "South Padre Island",
+      "when": "Fri Jan 1 · 6 PM",
+      "start": "2027-01-01T18:00",
+      "end": "2027-01-01T21:00",
+      "source": "https://allevents.in/south-padre-island/2027-friday-jan-1-radio-trop-rock-presents-jerry-diaz-and-the-reef-margaritaville-s-padre/200031314848128",
+      "tag": "Radio Trop Rock",
+      "details": "In the ballroom. Tickets required."
+    },
+    {
+      "kind": "free",
+      "band": "Sunset Roan",
+      "venue": "Hopper Haus Bar & Grill",
+      "town": "Port Isabel",
+      "when": "Sat Jan 2 · 6 PM",
+      "start": "2027-01-02T18:00",
+      "end": "2027-01-02T21:00",
+      "address": "418 E Queen Isabella Blvd, Port Isabel, TX 78578",
+      "source": "https://allevents.in/port-isabel/sunset-roan/200031393458447"
+    },
+    {
+      "kind": "free",
+      "band": "The Whites of Texas",
+      "venue": "Upper Deck Hotel & Bar",
+      "town": "South Padre Island",
+      "when": "Wed Jan 6 · 7 PM",
+      "start": "2027-01-06T19:00",
+      "end": "2027-01-06T22:00",
+      "source": "https://allevents.in/south-padre-island/the-whites-of-texas-live-at-upper-deck-hotel-were-back/200031379564725"
+    },
+    {
       "kind": "free",
       "band": "Doc Wesson and J Michael Laferty",
       "venue": "Hopper Haus Bar & Grill",
@@ -163,7 +148,31 @@
       "start": "2027-01-08T18:00",
       "end": "2027-01-08T21:00",
       "address": "418 E Queen Isabella Blvd, Port Isabel, TX 78578",
-      "source": "https://allevents.in/port-isabel/lms-doc-wesson-and-j-micheal-laferty/200031256459417"
+      "source": "https://allevents.in/port-isabel/lms-doc-wesson-and-j-micheal-laferty/200031256459417",
+      "tag": "Lighthouse Music Series"
+    },
+    {
+      "kind": "free",
+      "band": "Chrome Wheels",
+      "venue": "Hopper Haus Bar & Grill",
+      "town": "Port Isabel",
+      "when": "Wed Jan 13 · 4 PM",
+      "start": "2027-01-13T16:00",
+      "end": "2027-01-13T19:00",
+      "address": "418 E Queen Isabella Blvd, Port Isabel, TX 78578",
+      "source": "https://allevents.in/port-isabel/chrome-wheels/200031393457942"
+    },
+    {
+      "kind": "free",
+      "band": "Bruce Boudreau",
+      "venue": "Louie's Backyard",
+      "town": "South Padre Island",
+      "when": "Mon Jan 18 · 5 PM",
+      "start": "2027-01-18T17:00",
+      "end": "2027-01-18T20:00",
+      "address": "2305 Laguna Blvd, South Padre Island, TX 78597",
+      "source": "https://allevents.in/south-padre-island/bruce-boudreau-live-at-louies-backyard/200031399650253",
+      "details": "Weather permitting."
     }
   ]
 }
