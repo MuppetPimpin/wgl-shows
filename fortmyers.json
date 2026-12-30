@@ -1,79 +1,18 @@
 {
   "_readme": "What's Good Local weekly show feed for Fort Myers Beach & Sanibel. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "shows": [
     {
       "kind": "free",
-      "band": "Briz and Lady",
-      "venue": "Margaritaville Beach Resort (License to Chill)",
+      "band": "One80 Band",
+      "venue": "Margaritaville Beach Resort",
       "town": "Fort Myers Beach",
-      "when": "Thu Dec 24 · 5 PM",
-      "start": "2026-12-24T17:00",
-      "end": "2026-12-24T20:00",
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T01:00",
       "address": "251 Crescent St, Fort Myers Beach, FL 33931",
-      "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule"
-    },
-    {
-      "kind": "free",
-      "band": "TC and the Troublemakers",
-      "venue": "Margaritaville Beach Resort (License to Chill Sunset Terrace)",
-      "town": "Fort Myers Beach",
-      "when": "Fri Dec 25 · 7 PM",
-      "start": "2026-12-25T19:00",
-      "end": "2026-12-25T22:00",
-      "address": "251 Crescent St, Fort Myers Beach, FL 33931",
-      "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule"
-    },
-    {
-      "kind": "free",
-      "band": "Matt Lee Crew",
-      "venue": "The Beach Bar",
-      "town": "Fort Myers Beach",
-      "when": "Sat Dec 26 · 1 PM",
-      "start": "2026-12-26T13:00",
-      "end": "2026-12-26T17:00",
-      "source": "https://thebeachbarfmb.com/livemusic/category/live-music/"
-    },
-    {
-      "kind": "free",
-      "band": "Wayward Souls",
-      "venue": "Bayside Park",
-      "town": "Fort Myers Beach",
-      "when": "Sun Dec 27 · 4 PM",
-      "start": "2026-12-27T16:00",
-      "end": "2026-12-27T19:00",
-      "source": "https://www.fortmyersbeach.org/events/bayside-concert-series/",
-      "tag": "Bayside Park Concert Series"
-    },
-    {
-      "kind": "free",
-      "band": "Laurie Star and Salty Waters",
-      "venue": "The Beach Bar",
-      "town": "Fort Myers Beach",
-      "when": "Tue Dec 29 · 1 PM",
-      "start": "2026-12-29T13:00",
-      "end": "2026-12-29T17:00",
-      "source": "https://thebeachbarfmb.com/livemusic/category/live-music/"
-    },
-    {
-      "kind": "free",
-      "band": "The Tommy Z Band",
-      "venue": "The Beach Bar",
-      "town": "Fort Myers Beach",
-      "when": "Fri Jan 1 · 1 PM",
-      "start": "2027-01-01T13:00",
-      "end": "2027-01-01T17:00",
-      "source": "https://thebeachbarfmb.com/livemusic/category/live-music/"
-    },
-    {
-      "kind": "free",
-      "band": "The Pitbull Blues Band & Biscuit Miller",
-      "venue": "The Beach Bar",
-      "town": "Fort Myers Beach",
-      "when": "Sat Jan 2 · 1 PM",
-      "start": "2027-01-02T13:00",
-      "end": "2027-01-02T17:00",
-      "source": "https://thebeachbarfmb.com/livemusic/category/live-music/"
+      "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule",
+      "tag": "New Year's Eve"
     },
     {
       "kind": "free",
@@ -95,16 +34,41 @@
       "start": "2027-01-03T16:00",
       "end": "2027-01-03T19:00",
       "source": "https://www.fortmyersbeach.org/events/bayside-concert-series/",
-      "tag": "Bayside Park Concert Series"
+      "tag": "Bayside Park Concert Series",
+      "free": true
+    },
+    {
+      "kind": "concert",
+      "band": "Gulf Coast Jazz Collective",
+      "venue": "Music & Arts Community Center",
+      "town": "Fort Myers",
+      "when": "Thu Jan 14 · 7 PM",
+      "start": "2027-01-14T19:00",
+      "end": "2027-01-14T22:00",
+      "source": "https://gulfcoastsymphony.org/concert/gulf-coast-jazz-collective-herbie-hancock-tribute/",
+      "tickets": "https://my.gulfcoastsymphony.org/2191",
+      "tag": "Maiden Voyage: The Many Worlds of Herbie Hancock",
+      "with": "Paul Gavin"
     },
     {
       "kind": "free",
-      "band": "Monallo",
+      "band": "Chasing Denver",
       "venue": "Margaritaville Beach Resort (License to Chill Theatre)",
       "town": "Fort Myers Beach",
-      "when": "Fri Jan 8 · 7 PM",
-      "start": "2027-01-08T19:00",
-      "end": "2027-01-08T22:00",
+      "when": "Fri Jan 15 · 6 PM",
+      "start": "2027-01-15T18:00",
+      "end": "2027-01-15T21:00",
+      "address": "251 Crescent St, Fort Myers Beach, FL 33931",
+      "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule"
+    },
+    {
+      "kind": "free",
+      "band": "22N Ultimate Party Band",
+      "venue": "Margaritaville Beach Resort (License to Chill Theatre)",
+      "town": "Fort Myers Beach",
+      "when": "Sat Jan 16 · 7 PM",
+      "start": "2027-01-16T19:00",
+      "end": "2027-01-16T22:00",
       "address": "251 Crescent St, Fort Myers Beach, FL 33931",
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule"
     }

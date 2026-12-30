@@ -1,7 +1,20 @@
 {
   "_readme": "What's Good Local weekly show feed for the Nature Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "shows": [
+    {
+      "kind": "free",
+      "band": "Memphis Unplugged",
+      "venue": "KC Wine Bistro",
+      "town": "Crystal River",
+      "when": "Sun Jan 3 · 1 PM",
+      "start": "2027-01-03T13:00",
+      "end": "2027-01-03T16:00",
+      "address": "564 N Citrus Ave, Crystal River, FL 34428",
+      "source": "https://www.discovercrystalriverfl.com/events/sunday-fun-day-with-memphis-unplugged/",
+      "tag": "Sunday Fun Day",
+      "free": true
+    },
     {
       "kind": "free",
       "band": "Lisa Kay & The GoldTop Band",
@@ -35,6 +48,18 @@
       "end": "2027-01-10T17:00",
       "address": "139 N Ozello Trail, Crystal River, FL 34429",
       "source": "https://www.discovercrystalriverfl.com/events/kennadee-at-pecks-old-port-cove-3/",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Suzie Casta",
+      "venue": "KC Wine Bistro",
+      "town": "Crystal River",
+      "when": "Fri Jan 15 · 6 PM",
+      "start": "2027-01-15T18:00",
+      "end": "2027-01-15T21:00",
+      "address": "564 N Citrus Ave, Crystal River, FL 34428",
+      "source": "https://www.discovercrystalriverfl.com/events/suzie-casta-6/",
       "free": true
     }
   ]

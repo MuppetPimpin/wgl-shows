@@ -1,80 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Naples & Marco Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Matty Jollie",
-      "venue": "Celebration Park",
-      "town": "Naples",
-      "when": "Wed Dec 23 · 6 PM",
-      "start": "2026-12-23T18:00",
-      "end": "2026-12-23T21:00",
-      "source": "https://www.gulfsider.com/events/fl/naples/december-2026/"
-    },
-    {
-      "kind": "free",
-      "band": "Danny Sinoff",
-      "venue": "The London Club",
-      "town": "Naples",
-      "when": "Thu Dec 24 · 5 PM",
-      "start": "2026-12-24T17:00",
-      "end": "2026-12-24T20:00",
-      "address": "221 9th St S, Naples, FL 34102",
-      "source": "https://www.gulfsider.com/events/fl/naples/december-2026/"
-    },
-    {
-      "kind": "free",
-      "band": "Parks & Wreck",
-      "venue": "Seed to Table",
-      "town": "Naples",
-      "when": "Thu Dec 24 · 7 PM",
-      "start": "2026-12-24T19:00",
-      "end": "2026-12-24T22:00",
-      "source": "https://www.gulfsider.com/events/fl/naples/december-2026/"
-    },
-    {
-      "kind": "free",
-      "band": "Gypsy Blue",
-      "venue": "Seed to Table",
-      "town": "Naples",
-      "when": "Sat Dec 26 · 4 PM",
-      "start": "2026-12-26T16:00",
-      "end": "2026-12-26T19:00",
-      "source": "https://www.gulfsider.com/events/fl/naples/december-2026/"
-    },
-    {
-      "kind": "free",
-      "band": "David Ross Band",
-      "venue": "Zeppe's Tavern",
-      "town": "Naples",
-      "when": "Sat Dec 26 · 5 PM",
-      "start": "2026-12-26T17:00",
-      "end": "2026-12-26T20:00",
-      "address": "895 Wiggins Pass Rd, Naples, FL 34110",
-      "source": "https://zeppestavern.com/events/david-ross-band-zeppes-tavern-naples-6/"
-    },
-    {
-      "kind": "free",
-      "band": "SLG Band",
-      "venue": "Jack's Seafood Bar & Grill",
-      "town": "Naples",
-      "when": "Sat Dec 26 · 9 PM",
-      "start": "2026-12-26T21:00",
-      "end": "2026-12-27T00:00",
-      "source": "https://www.gulfsider.com/events/fl/naples/december-2026/"
-    },
-    {
-      "kind": "free",
-      "band": "Glenn Kroeten",
-      "venue": "The London Club",
-      "town": "Naples",
-      "when": "Sun Dec 27 · 5 PM",
-      "start": "2026-12-27T17:00",
-      "end": "2026-12-27T20:00",
-      "address": "221 9th St S, Naples, FL 34102",
-      "source": "https://www.gulfsider.com/events/fl/naples/december-2026/"
-    },
     {
       "kind": "free",
       "band": "Rebecca Richardson Trio",
@@ -88,12 +15,46 @@
     },
     {
       "kind": "free",
+      "band": "Parks & Wreck",
+      "venue": "Seed to Table",
+      "town": "Naples",
+      "when": "Thu Dec 31 · 7 PM",
+      "start": "2026-12-31T19:00",
+      "end": "2026-12-31T22:00",
+      "source": "https://www.gulfsider.com/events/fl/naples/december-2026/"
+    },
+    {
+      "kind": "free",
+      "band": "Marco Midnight",
+      "venue": "The Blue Monkey Bar and Grille",
+      "town": "Naples",
+      "when": "Thu Dec 31 · 7 PM",
+      "start": "2026-12-31T19:00",
+      "end": "2026-12-31T22:00",
+      "address": "7550 Mission Hills Dr, Naples, FL 34119",
+      "source": "https://www.gulfsider.com/events/fl/naples/december-2026/"
+    },
+    {
+      "kind": "free",
+      "band": "Danny Sinoff Trio",
+      "venue": "The London Club",
+      "town": "Naples",
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T00:00",
+      "address": "221 9th St S, Naples, FL 34102",
+      "tag": "New Year's Eve",
+      "source": "https://www.gulfsider.com/events/fl/naples/december-2026/"
+    },
+    {
+      "kind": "free",
       "band": "Alive Duo",
       "venue": "Jack's Seafood Bar & Grill",
       "town": "Naples",
       "when": "Thu Dec 31 · 9 PM",
       "start": "2026-12-31T21:00",
       "end": "2027-01-01T00:00",
+      "tag": "New Year's Eve",
       "source": "https://www.gulfsider.com/events/fl/naples/december-2026/"
     },
     {
@@ -109,24 +70,23 @@
     },
     {
       "kind": "free",
-      "band": "Josh Proctor Band",
-      "venue": "Zeppe's Tavern",
+      "band": "Matt Chadwick",
+      "venue": "The London Club",
       "town": "Naples",
-      "when": "Sat Jan 2 · 5 PM",
-      "start": "2027-01-02T17:00",
-      "end": "2027-01-02T20:00",
-      "address": "895 Wiggins Pass Rd, Naples, FL 34110",
-      "source": "https://zeppestavern.com/events/josh-proctor-band-zeppes-tavern-naples-9/"
+      "when": "Fri Jan 1 · 7:30 PM",
+      "start": "2027-01-01T19:30",
+      "end": "2027-01-01T22:30",
+      "address": "221 9th St S, Naples, FL 34102",
+      "source": "https://www.gulfsider.com/events/fl/naples/january-2027/"
     },
     {
       "kind": "free",
-      "band": "Tessie Hornus",
-      "venue": "The London Club",
+      "band": "Gypsy Blue",
+      "venue": "Seed to Table",
       "town": "Naples",
-      "when": "Sat Jan 2 · 5 PM",
-      "start": "2027-01-02T17:00",
-      "end": "2027-01-02T20:00",
-      "address": "221 9th St S, Naples, FL 34102",
+      "when": "Sat Jan 2 · 4 PM",
+      "start": "2027-01-02T16:00",
+      "end": "2027-01-02T19:00",
       "source": "https://www.gulfsider.com/events/fl/naples/january-2027/"
     },
     {
@@ -141,17 +101,6 @@
     },
     {
       "kind": "free",
-      "band": "Marco Midnight",
-      "venue": "The Blue Monkey Bar and Grille",
-      "town": "Naples",
-      "when": "Thu Jan 7 · 7 PM",
-      "start": "2027-01-07T19:00",
-      "end": "2027-01-07T22:00",
-      "address": "7550 Mission Hills Dr, Naples, FL 34119",
-      "source": "https://www.gulfsider.com/events/fl/naples/january-2027/"
-    },
-    {
-      "kind": "free",
       "band": "Robert Garcia Band",
       "venue": "Zeppe's Tavern",
       "town": "Naples",
@@ -160,6 +109,63 @@
       "end": "2027-01-08T20:00",
       "address": "895 Wiggins Pass Rd, Naples, FL 34110",
       "source": "https://zeppestavern.com/events/robert-garcia-band-zeppes-tavern-naples/"
+    },
+    {
+      "kind": "free",
+      "band": "Naples Dixieland Jazz Band",
+      "venue": "Cambier Park Bandshell",
+      "town": "Naples",
+      "when": "Sun Jan 10 · 2 PM",
+      "start": "2027-01-10T14:00",
+      "end": "2027-01-10T16:00",
+      "address": "755 8th Ave S, Naples, FL 34102",
+      "tag": "Cambier Park concert",
+      "source": "https://www.fifthavenuesouth.com/events-calendar"
+    },
+    {
+      "kind": "free",
+      "band": "Cobby Brzeski",
+      "venue": "The London Club",
+      "town": "Naples",
+      "when": "Wed Jan 13 · 5 PM",
+      "start": "2027-01-13T17:00",
+      "end": "2027-01-13T20:00",
+      "address": "221 9th St S, Naples, FL 34102",
+      "source": "https://www.gulfsider.com/events/fl/naples/january-2027/"
+    },
+    {
+      "kind": "free",
+      "band": "Strange Acoustics Band",
+      "venue": "Zeppe's Tavern",
+      "town": "Naples",
+      "when": "Fri Jan 15 · 5 PM",
+      "start": "2027-01-15T17:00",
+      "end": "2027-01-15T20:00",
+      "address": "895 Wiggins Pass Rd, Naples, FL 34110",
+      "source": "https://zeppestavern.com/events/strange-acoustics-band-zeppes-tavern-naples-3/"
+    },
+    {
+      "kind": "free",
+      "band": "Mike Lieser Band",
+      "venue": "Zeppe's Tavern",
+      "town": "Naples",
+      "when": "Sat Jan 16 · 5 PM",
+      "start": "2027-01-16T17:00",
+      "end": "2027-01-16T20:00",
+      "address": "895 Wiggins Pass Rd, Naples, FL 34110",
+      "source": "https://zeppestavern.com/events/mike-lieser-band-zeppes-tavern-naples/"
+    },
+    {
+      "kind": "free",
+      "band": "Naples Concert Band",
+      "venue": "Cambier Park Bandshell",
+      "town": "Naples",
+      "when": "Sun Jan 17 · 2 PM",
+      "start": "2027-01-17T14:00",
+      "end": "2027-01-17T16:00",
+      "address": "755 8th Ave S, Naples, FL 34102",
+      "tag": "Cambier Park concert",
+      "source": "https://www.fifthavenuesouth.com/events-calendar"
     }
   ]
 }
