@@ -1,23 +1,23 @@
 {
   "_readme": "What's Good Local casino bus feed: upcoming Good Time Tours trips from Pensacola to Biloxi. Built every morning by .github/workflows/casino-bus.yml from the Casino Trips sheet (Pensacola tab + Other pickups tab); see casino-bus/CLAUDE.md.",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "hub": "https://whatsgoodlocal.com/casino-bus-trips/",
   "reserve_phone": "(850) 476-0046 ext. 0",
   "next": {
-    "date": "2026-12-30",
-    "day": "Wednesday",
+    "date": "2026-12-31",
+    "day": "Thursday",
     "casino": "IP Casino",
     "casino_page": "https://whatsgoodlocal.com/casinos/ip-casino-biloxi/",
-    "departs": "9:00 AM",
-    "start": "2026-12-30T09:00",
-    "leave_casino": "4:30 PM",
-    "returns": "6:30 PM",
+    "departs": "5:00 PM",
+    "start": "2026-12-31T17:00",
+    "leave_casino": "1:00 AM",
+    "returns": "3:00 AM",
     "fare": "$30",
     "free_play": "$20",
     "free_buffet": false,
     "pickup": "Pensacola",
     "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-    "notes": ""
+    "notes": "New Year's Eve must pre pay"
   },
   "pickups": [
     "Loxley",
@@ -26,22 +26,6 @@
     "Pensacola"
   ],
   "trips": [
-    {
-      "date": "2026-12-30",
-      "day": "Wednesday",
-      "casino": "IP Casino",
-      "casino_page": "https://whatsgoodlocal.com/casinos/ip-casino-biloxi/",
-      "departs": "9:00 AM",
-      "start": "2026-12-30T09:00",
-      "leave_casino": "4:30 PM",
-      "returns": "6:30 PM",
-      "fare": "$30",
-      "free_play": "$20",
-      "free_buffet": false,
-      "pickup": "Pensacola",
-      "pickup_address": "Good Time Tours, 8084 North Davis Hwy, Pensacola",
-      "notes": ""
-    },
     {
       "date": "2026-12-31",
       "day": "Thursday",
