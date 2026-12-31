@@ -1,6 +1,6 @@
 {
   "_readme": "What's Good Local UFC schedule. All times Central. Written by the Monday/Thursday scheduled task; see ufc/CLAUDE.md in github.com/MuppetPimpin/wgl-shows.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-31",
   "events": [
     {
       "date": "2027-01-16",
@@ -102,8 +102,8 @@
       "date": "2027-02-27",
       "event": "UFC Fight Night",
       "kind": "fight_night",
-      "main": "",
-      "main_short": "",
+      "main": "Rafael Fiziev vs. Esteban Ribovics",
+      "main_short": "Fiziev vs. Ribovics",
       "title_fight": null,
       "co_main": null,
       "venue": "Meta APEX",
