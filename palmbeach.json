@@ -1,59 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Palm Beaches. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Jon Zeeman Band",
-      "venue": "Guanabanas",
-      "town": "Jupiter",
-      "when": "Sat Dec 26 · 8 PM",
-      "start": "2026-12-26T20:00",
-      "end": "2026-12-26T23:00",
-      "address": "960 N A1A, Jupiter, FL 33477",
-      "source": "https://www.guanabanas.com/show/jon-zeeman-band/",
-      "details": "21 and over",
-      "free": true
-    },
-    {
-      "kind": "concert",
-      "band": "Wayne Baker Brooks",
-      "venue": "Arts Garage",
-      "town": "Delray Beach",
-      "when": "Sat Dec 26 · 8 PM",
-      "start": "2026-12-26T20:00",
-      "end": "2026-12-26T22:00",
-      "address": "94 NE 2nd Ave, Delray Beach, FL 33444",
-      "source": "https://artsgarage.org/event/an-evening-of-chicago-blues-with-wayne-baker-brooks-3/",
-      "tickets": "https://artsgarage.org/event/an-evening-of-chicago-blues-with-wayne-baker-brooks-3/",
-      "tag": "An Evening of Chicago Blues",
-      "details": "Tickets $54–$59"
-    },
-    {
-      "kind": "concert",
-      "band": "Bryan Eng Trio",
-      "venue": "Arts Garage",
-      "town": "Delray Beach",
-      "when": "Sun Dec 27 · 7 PM",
-      "start": "2026-12-27T19:00",
-      "end": "2026-12-27T20:30",
-      "address": "94 NE 2nd Ave, Delray Beach, FL 33444",
-      "source": "https://artsgarage.org/events/",
-      "tickets": "https://artsgarage.org/event/bryan-eng-trio-2/",
-      "details": "Tickets $56.50–$61.50"
-    },
-    {
-      "kind": "free",
-      "band": "Jason Montero",
-      "venue": "Square Grouper Tiki Bar",
-      "town": "Jupiter",
-      "when": "Mon Dec 28 · 8 PM",
-      "start": "2026-12-28T20:00",
-      "end": "2026-12-28T23:00",
-      "address": "1111 Love St, Jupiter, FL 33477",
-      "source": "https://squaregrouper.net/venue/jupiter-inlet/",
-      "free": true
-    },
     {
       "kind": "concert",
       "band": "Havoc305 Band",
@@ -64,9 +12,20 @@
       "end": "2027-01-01T03:00",
       "address": "29 SE 2nd Ave, Delray Beach, FL 33444",
       "source": "https://downtowndelraybeach.com/do/south-floridas-biggest-new-years-eve-2027-party",
-      "with": "DJ Krys Kyle, DJ OG",
       "tag": "New Year's Eve party",
-      "details": "General admission $125 through Eventbrite; doors 6:30 PM; 21 and over"
+      "details": "Doors 6:30 PM. General admission $125, with DJs between sets. Tickets through Eventbrite."
+    },
+    {
+      "kind": "free",
+      "band": "Guavatron",
+      "venue": "Guanabanas",
+      "town": "Jupiter",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2026-12-31T23:59",
+      "address": "960 N A1A, Jupiter, FL 33477",
+      "source": "https://www.guanabanas.com/show/guavatron/",
+      "tag": "New Year's Eve"
     },
     {
       "kind": "free",
@@ -77,8 +36,23 @@
       "start": "2026-12-31T20:00",
       "end": "2026-12-31T23:30",
       "address": "1111 Love St, Jupiter, FL 33477",
-      "source": "https://squaregrouper.net/venue/jupiter-inlet/",
+      "source": "https://squaregrouper.net/event/no-big-deal-4/",
       "tag": "New Year's Eve"
+    },
+    {
+      "kind": "concert",
+      "band": "JP Soars",
+      "venue": "Bamboo Room",
+      "town": "Lake Worth Beach",
+      "when": "Thu Dec 31 · 8 PM",
+      "start": "2026-12-31T20:00",
+      "end": "2026-12-31T23:00",
+      "address": "25 S J St, Lake Worth Beach, FL 33460",
+      "source": "https://jpsoars.com/tour",
+      "tickets": "https://www.eventbrite.com/e/2004705450969",
+      "tag": "New Year's Eve",
+      "details": "Outdoor show. Tickets through Eventbrite.",
+      "with": "Matt Schofield, Rockin Jake"
     },
     {
       "kind": "free",
@@ -90,21 +64,31 @@
       "end": "2027-01-01T00:00",
       "address": "100 N Clematis St, West Palm Beach, FL 33401",
       "source": "https://www.wpb.org/Residents/Community-Events/Events/Holiday-in-Paradise/Schedule-of-Holiday-Events",
-      "with": "DJ Reflex",
-      "tag": "Sandi's New Year's Eve",
-      "details": "Free admission; Ferris wheel rides $5; fireworks",
-      "free": true
+      "free": true,
+      "tag": "City New Year's Eve party",
+      "details": "Free. With DJ Reflex; fireworks over the Intracoastal at midnight."
     },
     {
       "kind": "free",
-      "band": "Clement Aubrey and Full ah Vibes",
-      "venue": "Guanabanas",
+      "band": "Miss Dympseys Class",
+      "venue": "Square Grouper Tiki Bar",
       "town": "Jupiter",
       "when": "Fri Jan 1 · 8 PM",
       "start": "2027-01-01T20:00",
-      "end": "2027-01-01T22:00",
+      "end": "2027-01-01T23:00",
+      "address": "1111 Love St, Jupiter, FL 33477",
+      "source": "https://squaregrouper.net/event/miss-dempseys-band/"
+    },
+    {
+      "kind": "free",
+      "band": "Yacht Lava",
+      "venue": "Guanabanas",
+      "town": "Jupiter",
+      "when": "Sat Jan 2 · 8 PM",
+      "start": "2027-01-02T20:00",
+      "end": "2027-01-02T22:00",
       "address": "960 N A1A, Jupiter, FL 33477",
-      "source": "https://www.guanabanas.com/show/clement-aubrey-and-full-ah-vibes/",
+      "source": "https://www.guanabanas.com/show/yacht-lava/",
       "free": true
     },
     {
@@ -116,33 +100,21 @@
       "start": "2027-01-02T20:00",
       "end": "2027-01-02T22:00",
       "address": "94 NE 2nd Ave, Delray Beach, FL 33444",
-      "source": "https://artsgarage.org/events/",
-      "tickets": "https://artsgarage.org/event/ultimate-floyd-tribute-an-evening-with-pink-floyd/",
+      "source": "https://artsgarage.org/event/ultimate-floyd-tribute-an-evening-with-pink-floyd/",
       "tag": "Pink Floyd tribute",
-      "details": "Tickets $56.50–$61.50"
+      "details": "Tickets $56.50–$61.50."
     },
     {
-      "kind": "free",
-      "band": "Andrew Morris",
-      "venue": "Square Grouper Tiki Bar",
-      "town": "Jupiter",
-      "when": "Wed Jan 6 · 8 PM",
-      "start": "2027-01-06T20:00",
-      "end": "2027-01-06T23:00",
-      "address": "1111 Love St, Jupiter, FL 33477",
-      "source": "https://squaregrouper.net/venue/jupiter-inlet/page/2/",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Hurricane Breeze",
-      "venue": "Square Grouper Tiki Bar",
-      "town": "Jupiter",
-      "when": "Thu Jan 7 · 8 PM",
-      "start": "2027-01-07T20:00",
-      "end": "2027-01-07T23:00",
-      "address": "1111 Love St, Jupiter, FL 33477",
-      "source": "https://squaregrouper.net/venue/jupiter-inlet/page/2/"
+      "kind": "concert",
+      "band": "AC Lincoln: Jazz in Motion",
+      "venue": "Arts Garage",
+      "town": "Delray Beach",
+      "when": "Sun Jan 3 · 7 PM",
+      "start": "2027-01-03T19:00",
+      "end": "2027-01-03T22:00",
+      "address": "94 NE 2nd Ave, Delray Beach, FL 33444",
+      "source": "https://artsgarage.org/event/ac-lincoln-jazz-in-motion/",
+      "details": "Tickets $61.50–$66.50."
     },
     {
       "kind": "free",
@@ -154,35 +126,67 @@
       "end": "2027-01-08T23:00",
       "address": "960 N A1A, Jupiter, FL 33477",
       "source": "https://www.guanabanas.com/show/jp-soars-and-the-red-hots/",
-      "details": "21 and over",
       "free": true
     },
     {
       "kind": "free",
-      "band": "Johnny Dread",
-      "venue": "Guanabanas",
+      "band": "Wonderama",
+      "venue": "Square Grouper Tiki Bar",
       "town": "Jupiter",
+      "when": "Fri Jan 8 · 8 PM",
+      "start": "2027-01-08T20:00",
+      "end": "2027-01-08T23:00",
+      "address": "1111 Love St, Jupiter, FL 33477",
+      "source": "https://squaregrouper.net/event/wonderama-19/"
+    },
+    {
+      "kind": "concert",
+      "band": "We Are Yacht Rock",
+      "venue": "Arts Garage",
+      "town": "Delray Beach",
       "when": "Sat Jan 9 · 8 PM",
       "start": "2027-01-09T20:00",
-      "end": "2027-01-09T23:00",
+      "end": "2027-01-09T22:00",
+      "address": "94 NE 2nd Ave, Delray Beach, FL 33444",
+      "source": "https://artsgarage.org/event/we-are-yacht-rock/",
+      "tag": "70s and 80s soft rock tribute",
+      "details": "Tickets $59–$64."
+    },
+    {
+      "kind": "free",
+      "band": "Bonefly",
+      "venue": "Square Grouper Tiki Bar",
+      "town": "Jupiter",
+      "when": "Fri Jan 15 · 8 PM",
+      "start": "2027-01-15T20:00",
+      "end": "2027-01-15T23:00",
+      "address": "1111 Love St, Jupiter, FL 33477",
+      "source": "https://squaregrouper.net/event/bonefly-5/"
+    },
+    {
+      "kind": "free",
+      "band": "Grass Is Dead",
+      "venue": "Guanabanas",
+      "town": "Jupiter",
+      "when": "Sat Jan 16 · 8 PM",
+      "start": "2027-01-16T20:00",
+      "end": "2027-01-16T22:00",
       "address": "960 N A1A, Jupiter, FL 33477",
-      "source": "https://www.guanabanas.com/show/johnny-dread/",
-      "details": "21 and over",
+      "source": "https://www.guanabanas.com/show/grass-is-dead/",
       "free": true
     },
     {
       "kind": "concert",
-      "band": "Tom Glynn",
+      "band": "Serpentine Fire",
       "venue": "Arts Garage",
       "town": "Delray Beach",
-      "when": "Sun Jan 10 · 7 PM",
-      "start": "2027-01-10T19:00",
-      "end": "2027-01-10T20:30",
+      "when": "Sat Jan 16 · 8 PM",
+      "start": "2027-01-16T20:00",
+      "end": "2027-01-16T22:00",
       "address": "94 NE 2nd Ave, Delray Beach, FL 33444",
-      "source": "https://artsgarage.org/event/tom-glynn-in-american-tune-simon-croce-taylor-4/",
-      "tickets": "https://artsgarage.org/event/tom-glynn-in-american-tune-simon-croce-taylor-4/",
-      "tag": "American Tune: Simon, Croce & Taylor",
-      "details": "Tickets $59–$64"
+      "source": "https://artsgarage.org/event/serpentine-fire-a-tribute-to-earth-wind-and-fire/",
+      "tag": "Earth, Wind & Fire tribute",
+      "details": "Tickets $94."
     }
   ]
 }

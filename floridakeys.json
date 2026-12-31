@@ -1,128 +1,100 @@
 {
   "_readme": "What's Good Local weekly show feed for the Florida Keys. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "shows": [
+    {
+      "kind": "free",
+      "band": "Cliff Cody",
+      "venue": "Hog's Breath Saloon",
+      "town": "Key West",
+      "when": "Thu Dec 31 · 4 PM",
+      "start": "2026-12-31T16:00",
+      "end": "2026-12-31T19:00",
+      "address": "400 Front St, Key West, FL 33040",
+      "source": "https://keywesttourist.com/live-entertainment"
+    },
     {
       "kind": "free",
       "band": "Reggae Lou & The Kind Buds",
       "venue": "Sunset Pier",
       "town": "Key West",
-      "when": "Thu Dec 24 · 5 PM",
-      "start": "2026-12-24T17:00",
-      "end": "2026-12-24T20:00",
+      "when": "Thu Dec 31 · 5 PM",
+      "start": "2026-12-31T17:00",
+      "end": "2026-12-31T20:00",
       "address": "0 Duval St, Key West, FL 33040",
-      "source": "https://keywesttourist.com/live-entertainment"
+      "source": "https://keywesttourist.com/live-entertainment",
+      "tag": "Last sunset of 2026"
     },
     {
       "kind": "free",
-      "band": "Gent Treadly",
+      "band": "The Carousers",
+      "venue": "Lorelei Restaurant & Cabana Bar",
+      "town": "Islamorada",
+      "when": "Thu Dec 31 · 5 PM",
+      "start": "2026-12-31T17:00",
+      "end": "2026-12-31T21:00",
+      "address": "96 Madeira Rd, Islamorada, FL 33036",
+      "source": "https://www.loreleicabanabar.com/entertainment/the-carousers-new-years-eve/",
+      "tag": "New Year's Eve"
+    },
+    {
+      "kind": "free",
+      "band": "Spred The Dub",
       "venue": "Green Parrot Bar",
       "town": "Key West",
-      "when": "Thu Dec 24 · 5:30 PM",
-      "start": "2026-12-24T17:30",
-      "end": "2026-12-24T20:30",
+      "when": "Thu Dec 31 · 5:30 PM",
+      "start": "2026-12-31T17:30",
+      "end": "2027-01-01T01:00",
       "address": "601 Whitehead St, Key West, FL 33040",
-      "source": "https://keywesttourist.com/live-entertainment",
-      "details": "Sets at 5:30, 8:30 and 10:30 PM. Also Fri Dec 25 at 5:30, 9 and 11 PM."
-    },
-    {
-      "kind": "free",
-      "band": "Meghan Barter",
-      "venue": "Sloppy Joe's Bar",
-      "town": "Key West",
-      "when": "Thu Dec 24 · 5:30 PM",
-      "start": "2026-12-24T17:30",
-      "end": "2026-12-24T20:30",
-      "address": "201 Duval St, Key West, FL 33040",
-      "source": "https://keywesttourist.com/live-entertainment"
-    },
-    {
-      "kind": "free",
-      "band": "Waynard Sheller",
-      "venue": "Schooner Wharf Bar",
-      "town": "Key West",
-      "when": "Thu Dec 24 · 6:30 PM",
-      "start": "2026-12-24T18:30",
-      "end": "2026-12-24T21:30",
-      "address": "202 William St, Key West, FL 33040",
-      "source": "https://www.keywesttourist.com/bars-saloons/schooner-wharf-bar-grill/",
-      "details": "The Waynard Sheller Band also plays Fri Dec 25 at 6:30 PM."
+      "source": "https://www.keywesttourist.com/bars-saloons/green-parrot-bar/",
+      "tag": "New Year's Eve",
+      "details": "Sets at 5:30, 9:30 and 11:30 PM."
     },
     {
       "kind": "free",
       "band": "Durtbags",
       "venue": "Durty Harry's",
       "town": "Key West",
-      "when": "Thu Dec 24 · 8:30 PM",
-      "start": "2026-12-24T20:30",
-      "end": "2026-12-24T23:30",
+      "when": "Thu Dec 31 · 8:30 PM",
+      "start": "2026-12-31T20:30",
+      "end": "2026-12-31T23:30",
       "address": "208 Duval St, Key West, FL 33040",
       "source": "https://keywesttourist.com/live-entertainment"
     },
     {
       "kind": "free",
-      "band": "Gent Treadly ft. Stanley Jordan",
-      "venue": "Green Parrot Bar",
+      "band": "Audio Graffiti",
+      "venue": "Sloppy Joe's Bar",
       "town": "Key West",
-      "when": "Sat Dec 26 · 5:30 PM",
-      "start": "2026-12-26T17:30",
-      "end": "2026-12-26T20:30",
-      "address": "601 Whitehead St, Key West, FL 33040",
-      "source": "https://www.keywesttourist.com/bars-saloons/green-parrot-bar/",
-      "details": "Sets at 5:30, 9 and 11 PM"
-    },
-    {
-      "kind": "concert",
-      "band": "Scott Kirby",
-      "venue": "Key West Theater",
-      "town": "Key West",
-      "when": "Sat Dec 26 · 7 PM",
-      "start": "2026-12-26T19:00",
-      "end": "2026-12-26T22:00",
-      "address": "512 Eaton St, Key West, FL 33040",
-      "source": "https://www.axs.com/events/1419478",
-      "tickets": "https://www.axs.com/events/1419478",
-      "with": "Gabriel Donohue",
-      "tag": "36 Years of Songs and Stories",
-      "details": "Back Stage Listening Room. Doors 6 PM. 21 and over. Also Sun Jan 3 at 7 PM with Noah Robertson."
+      "when": "Thu Dec 31 · 10 PM",
+      "start": "2026-12-31T22:00",
+      "end": "2027-01-01T01:00",
+      "address": "201 Duval St, Key West, FL 33040",
+      "source": "https://keywesttourist.com/live-entertainment",
+      "tag": "New Year's Eve"
     },
     {
       "kind": "free",
-      "band": "Sam Carlson Sound",
+      "band": "Mama Fuma",
       "venue": "Green Parrot Bar",
       "town": "Key West",
-      "when": "Sun Dec 27 · 1 PM",
-      "start": "2026-12-27T13:00",
-      "end": "2026-12-27T16:00",
+      "when": "Fri Jan 1 · 5:30 PM",
+      "start": "2027-01-01T17:30",
+      "end": "2027-01-02T00:00",
       "address": "601 Whitehead St, Key West, FL 33040",
       "source": "https://www.keywesttourist.com/bars-saloons/green-parrot-bar/",
-      "details": "Sets at 1 and 3 PM"
+      "details": "Sets at 5:30, 9 and 11 PM."
     },
     {
       "kind": "free",
-      "band": "Cliff Cody",
-      "venue": "Hog's Breath Saloon",
-      "town": "Key West",
-      "when": "Mon Dec 28 · 4 PM",
-      "start": "2026-12-28T16:00",
-      "end": "2026-12-28T19:00",
-      "address": "400 Front St, Key West, FL 33040",
-      "source": "https://www.keywesttourist.com/bars-saloons/hogs-breath-saloon/",
-      "details": "Also Tue Dec 29, Wed Dec 30 and Thu Dec 31 at 4 PM."
-    },
-    {
-      "kind": "concert",
-      "band": "The Restless Natives",
-      "venue": "Key West Theater",
-      "town": "Key West",
-      "when": "Fri Jan 1 · 8 PM",
-      "start": "2027-01-01T20:00",
-      "end": "2027-01-01T23:00",
-      "address": "512 Eaton St, Key West, FL 33040",
-      "source": "https://www.axs.com/fr/events/1465618",
-      "tickets": "https://www.axs.com/fr/events/1465618",
-      "tag": "Allman Brothers Band tribute",
-      "details": "Doors 7 PM. 21 and over."
+      "band": "Uncle Rico",
+      "venue": "Lorelei Restaurant & Cabana Bar",
+      "town": "Islamorada",
+      "when": "Sat Jan 2 · 5 PM",
+      "start": "2027-01-02T17:00",
+      "end": "2027-01-02T21:00",
+      "address": "96 Madeira Rd, Islamorada, FL 33036",
+      "source": "https://www.loreleicabanabar.com/entertainment/uncle-rico-12/"
     },
     {
       "kind": "concert",
@@ -134,9 +106,20 @@
       "end": "2027-01-02T23:00",
       "address": "512 Eaton St, Key West, FL 33040",
       "source": "https://www.axs.com/events/1475852",
-      "tickets": "https://www.axs.com/events/1475852",
-      "with": "Featuring Gibb Droll and Jason Hann",
-      "details": "Doors 7 PM. 21 and over."
+      "with": "Gibb Droll, Jason Hann",
+      "details": "Doors 7 PM. Tickets through AXS."
+    },
+    {
+      "kind": "free",
+      "band": "Donna The Buffalo",
+      "venue": "Green Parrot Bar",
+      "town": "Key West",
+      "when": "Mon Jan 4 · 5:30 PM",
+      "start": "2027-01-04T17:30",
+      "end": "2027-01-05T00:00",
+      "address": "601 Whitehead St, Key West, FL 33040",
+      "source": "https://www.keywesttourist.com/bars-saloons/green-parrot-bar/",
+      "details": "Sets at 5:30, 9 and 11 PM."
     },
     {
       "kind": "free",
@@ -148,23 +131,19 @@
       "end": "2027-01-05T20:30",
       "address": "601 Whitehead St, Key West, FL 33040",
       "source": "https://events.keysweekly.com/shakedown-citi-at-green-parrot-bar-grateful-dead-tribute-mxjgtuul",
-      "tag": "Grateful Dead tribute",
-      "free": true
+      "free": true,
+      "tag": "Grateful Dead tribute"
     },
     {
-      "kind": "concert",
-      "band": "Florida Keys Celtic Festival",
-      "venue": "Marathon Community Park",
-      "town": "Marathon",
-      "when": "Sat Jan 9 · 10 AM",
-      "start": "2027-01-09T10:00",
-      "end": "2027-01-09T17:00",
-      "address": "200 36th St, Marathon, FL 33050",
-      "source": "https://www.eventeny.com/events/floridakeyscelticfestival-28343/",
-      "tickets": "https://www.eventeny.com/events/floridakeyscelticfestival-28343/",
-      "with": "Albannach, Screaming Orphans, Sean Heely Band, Piper Jones Band, Police Pipe & Drum of Florida",
-      "tag": "Two-day festival",
-      "details": "10 AM to 5 PM both days, also Sun Jan 10. Tickets $13 to $25 plus fees. Free shuttles from St. Columba Episcopal Church and Marathon High School."
+      "kind": "free",
+      "band": "ShinDig",
+      "venue": "Lorelei Restaurant & Cabana Bar",
+      "town": "Islamorada",
+      "when": "Fri Jan 8 · 5 PM",
+      "start": "2027-01-08T17:00",
+      "end": "2027-01-08T21:00",
+      "address": "96 Madeira Rd, Islamorada, FL 33036",
+      "source": "https://www.loreleicabanabar.com/entertainment/shindig-19/"
     },
     {
       "kind": "concert",
@@ -176,8 +155,18 @@
       "end": "2027-01-13T23:00",
       "address": "512 Eaton St, Key West, FL 33040",
       "source": "https://www.axs.com/events/1684138",
-      "tickets": "https://www.axs.com/events/1684138",
-      "details": "Doors 7 PM. 21 and over."
+      "details": "Doors 7 PM. Tickets through AXS."
+    },
+    {
+      "kind": "free",
+      "band": "Brothers Of Others",
+      "venue": "Lorelei Restaurant & Cabana Bar",
+      "town": "Islamorada",
+      "when": "Sat Jan 16 · 5 PM",
+      "start": "2027-01-16T17:00",
+      "end": "2027-01-16T21:00",
+      "address": "96 Madeira Rd, Islamorada, FL 33036",
+      "source": "https://www.loreleicabanabar.com/entertainment/brothers-of-others-20/"
     }
   ]
 }

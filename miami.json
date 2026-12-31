@@ -1,53 +1,10 @@
 {
   "_readme": "What's Good Local weekly show feed for Miami & Miami Beach. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "shows": [
     {
       "kind": "free",
-      "band": "Donald Chan",
-      "venue": "The Betsy Hotel, The Piano Bar",
-      "town": "Miami Beach",
-      "when": "Thu Dec 24 · 6 PM",
-      "start": "2026-12-24T18:00",
-      "end": "2026-12-24T23:00",
-      "address": "1440 Ocean Drive, Miami Beach, FL 33139",
-      "source": "https://www.miamiandbeaches.com/event/jazz-at-the-betsy-donald-chan/44548",
-      "free": true,
-      "tag": "Jazz at The Betsy",
-      "details": "Solo piano. No cover or minimum."
-    },
-    {
-      "kind": "free",
-      "band": "LeNard Rutledge Duo",
-      "venue": "The Betsy Hotel, The Piano Bar",
-      "town": "Miami Beach",
-      "when": "Sat Dec 26 · 6 PM",
-      "start": "2026-12-26T18:00",
-      "end": "2026-12-27T00:00",
-      "address": "1440 Ocean Drive, Miami Beach, FL 33139",
-      "source": "https://www.miamiandbeaches.com/event/overture-to-overtown-jazz-legacy-series-lenard-rutledge-duo/44283",
-      "free": true,
-      "tag": "Overture to Overtown Jazz Legacy Series",
-      "details": "Vocalist LeNard Rutledge with pianist Jaui Schneider. No cover or minimum."
-    },
-    {
-      "kind": "free",
-      "band": "Rambling String Band",
-      "venue": "Lummus Park",
-      "town": "Miami Beach",
-      "when": "Sun Dec 27 · 5 PM",
-      "start": "2026-12-27T17:00",
-      "end": "2026-12-27T19:30",
-      "address": "Ocean Drive between 14th Street and 14th Place, Miami Beach, FL 33139",
-      "source": "https://www.miamiandbeaches.com/event/rambling-string-band/44074",
-      "free": true,
-      "tag": "Ocean Drive Promenade Series",
-      "details": "On the lawn along Ocean Drive. Moves indoors to The Betsy Hotel if it rains."
-    },
-    {
-      "kind": "free",
       "band": "Orchestra Miami",
-      "with": "AfroBeta",
       "venue": "Collins Park Beach",
       "town": "Miami Beach",
       "when": "Thu Dec 31 · 8 PM",
@@ -56,8 +13,9 @@
       "address": "2100 Collins Ave, Miami Beach, FL 33139",
       "source": "https://www.miamiandbeaches.com/event/orchestra-miamis-2026-nye-celebration/44243",
       "free": true,
-      "tag": "New Year's Eve celebration",
-      "details": "String quartet at 8 PM, full orchestra with AfroBeta at 10 PM, fireworks at midnight. On the sand at 21st Street. Free general admission; paid priority and VIP seating available."
+      "with": "AfroBeta",
+      "tag": "New Year's Eve on the sand",
+      "details": "General admission is free; paid priority seating available."
     },
     {
       "kind": "free",
@@ -68,10 +26,10 @@
       "start": "2026-12-31T20:00",
       "end": "2027-01-01T02:00",
       "address": "1513 SW 8th St, Miami, FL 33135",
-      "source": "https://www.salsavida.com/event/florida/miami/new-years-eve-at-ball-and-chain-2026/",
+      "source": "https://speakeasygo.com/Ball-%26-Chain/New-Years-Eve-Party-at-Ball-and-Chain?eid=EVE-VXP5DP",
       "free": true,
       "tag": "New Year's Eve party",
-      "details": "Live salsa, with DJ Danis LaClave and DJ Mandy. Free general admission with RSVP; VIP packages available. 21+ after 8 PM."
+      "details": "Free with RSVP. Live salsa and DJs. 21+ after 8 PM."
     },
     {
       "kind": "concert",
@@ -83,38 +41,24 @@
       "end": "2027-01-01T00:30",
       "address": "7275 Collins Ave, Miami Beach, FL 33141",
       "source": "https://miamibeachbandshell.com/event/lettuce/",
-      "tickets": "https://wl.eventim.us/event/lettuce/698649?afflky=MiamiBeachBandshell",
-      "tag": "New Year's Eve, night one of two",
-      "details": "Doors 8 PM. Tickets through Eventim."
+      "tag": "New Year's Eve, night one of two"
     },
     {
       "kind": "free",
-      "band": "Miami Beach Classical Music Festival Youth Program and Alumni Singers",
-      "venue": "Lummus Park",
+      "band": "Leonard Reina",
+      "venue": "The Betsy Hotel, The Piano Bar",
       "town": "Miami Beach",
-      "when": "Fri Jan 1 · 6 PM",
-      "start": "2027-01-01T18:00",
-      "end": "2027-01-01T19:30",
-      "address": "12th Street and Ocean Drive, Miami Beach, FL 33139",
-      "source": "https://www.miamibeachfl.gov/celebrate-the-holidays-in-miami-beach/",
-      "tag": "New Year's Day Celebration",
-      "details": "Outdoor concert in the City's OnStage! series."
+      "when": "Sat Jan 2 · 6 PM",
+      "start": "2027-01-02T18:00",
+      "end": "2027-01-02T23:59",
+      "address": "1440 Ocean Drive, Miami Beach, FL 33139",
+      "source": "https://www.thebetsyhotel.com/event-calendar/jazz-betsy-leonard-reina-104",
+      "free": true,
+      "tag": "Jazz at The Betsy",
+      "details": "No cover, no minimum."
     },
     {
-      "kind": "concert",
-      "band": "Lettuce",
-      "venue": "Miami Beach Bandshell",
-      "town": "Miami Beach",
-      "when": "Fri Jan 1 · 8:15 PM",
-      "start": "2027-01-01T20:15",
-      "end": "2027-01-01T23:15",
-      "address": "7275 Collins Ave, Miami Beach, FL 33141",
-      "source": "https://miamibeachbandshell.com/event/lettuce-2",
-      "tag": "Night two of two",
-      "details": "Doors 7 PM. Tickets through Eventim."
-    },
-    {
-      "kind": "concert",
+      "kind": "free",
       "band": "Smooth Jazz Syndicate",
       "venue": "Adrienne Arsht Center, Thomson Plaza for the Arts",
       "town": "Miami",
@@ -123,8 +67,35 @@
       "end": "2027-01-03T21:30",
       "address": "1300 Biscayne Blvd, Miami, FL 33132",
       "source": "https://www.miamiandbeaches.com/event/live-on-the-plaza-smooth-jazz-syndicate/42819",
-      "tag": "Live on the Plaza",
-      "details": "Tickets from $29.25."
+      "tag": "Live on the Plaza"
+    },
+    {
+      "kind": "free",
+      "band": "Tal Cohen",
+      "venue": "Ball & Chain",
+      "town": "Miami",
+      "when": "Mon Jan 4 · 6 PM",
+      "start": "2027-01-04T18:00",
+      "end": "2027-01-04T21:00",
+      "address": "1513 SW 8th St, Miami, FL 33135",
+      "source": "https://www.ballandchainmiami.com/events",
+      "free": true,
+      "tag": "Live jazz",
+      "details": "Free with RSVP."
+    },
+    {
+      "kind": "free",
+      "band": "Calixto Oviedo",
+      "venue": "Ball & Chain",
+      "town": "Miami",
+      "when": "Tue Jan 5 · 6 PM",
+      "start": "2027-01-05T18:00",
+      "end": "2027-01-05T21:00",
+      "address": "1513 SW 8th St, Miami, FL 33135",
+      "source": "https://www.ballandchainmiami.com/events",
+      "free": true,
+      "tag": "Live jazz",
+      "details": "Free with RSVP."
     },
     {
       "kind": "concert",
@@ -135,20 +106,83 @@
       "start": "2027-01-08T19:00",
       "end": "2027-01-08T22:00",
       "address": "7275 Collins Ave, Miami Beach, FL 33141",
-      "source": "https://miamibeachbandshell.com/event/the-california-honeydrops/",
-      "details": "Doors 6 PM. Tickets through Eventbrite."
+      "source": "https://miamibeachbandshell.com/event/the-california-honeydrops/"
     },
     {
       "kind": "concert",
-      "band": "Shakedown Citi",
+      "band": "Sertab Erener",
       "venue": "Miami Beach Bandshell",
       "town": "Miami Beach",
-      "when": "Sat Jan 9 · 7 PM",
-      "start": "2027-01-09T19:00",
-      "end": "2027-01-09T22:00",
+      "when": "Fri Jan 15 · 8 PM",
+      "start": "2027-01-15T20:00",
+      "end": "2027-01-15T22:00",
       "address": "7275 Collins Ave, Miami Beach, FL 33141",
-      "source": "https://miamibeachbandshell.com/event/shakedown-citi/",
-      "details": "Grateful Dead repertoire. Doors 6 PM. Tickets through Eventim."
+      "source": "https://miamibeachbandshell.com/event/sertab-erener/"
+    },
+    {
+      "kind": "free",
+      "band": "Troy Anderson & The Hot Five",
+      "venue": "Jazz Age Stage at Lummus Park",
+      "town": "Miami Beach",
+      "when": "Sat Jan 16 · 4 PM",
+      "start": "2027-01-16T16:00",
+      "end": "2027-01-16T18:00",
+      "address": "Ocean Drive at 12th Street, Miami Beach, FL 33139",
+      "source": "https://artdecoweekend.org/music",
+      "free": true,
+      "tag": "Art Deco Weekend"
+    },
+    {
+      "kind": "free",
+      "band": "The Glenn Miller Orchestra",
+      "venue": "Jazz Age Stage at Lummus Park",
+      "town": "Miami Beach",
+      "when": "Sat Jan 16 · 8 PM",
+      "start": "2027-01-16T20:00",
+      "end": "2027-01-16T22:00",
+      "address": "Ocean Drive at 12th Street, Miami Beach, FL 33139",
+      "source": "https://artdecoweekend.org/music",
+      "free": true,
+      "tag": "Art Deco Weekend headliner"
+    },
+    {
+      "kind": "concert",
+      "band": "Delfeayo Marsalis & the Uptown Jazz Orchestra",
+      "venue": "Miami Beach Bandshell",
+      "town": "Miami Beach",
+      "when": "Sat Jan 16 · 8 PM",
+      "start": "2027-01-16T20:00",
+      "end": "2027-01-16T23:00",
+      "address": "7275 Collins Ave, Miami Beach, FL 33141",
+      "source": "https://miamibeachbandshell.com/event/delfeayo-marsalis-the-uptown-jazz-orchestra/",
+      "tag": "South Beach Jazz Festival"
+    },
+    {
+      "kind": "free",
+      "band": "Swing All Stars",
+      "venue": "Jazz Age Stage at Lummus Park",
+      "town": "Miami Beach",
+      "when": "Sun Jan 17 · 3:30 PM",
+      "start": "2027-01-17T15:30",
+      "end": "2027-01-17T17:00",
+      "address": "Ocean Drive at 12th Street, Miami Beach, FL 33139",
+      "source": "https://artdecoweekend.org/music",
+      "free": true,
+      "tag": "Art Deco Weekend",
+      "details": "Free with RSVP. Short swing dance lessons between sets."
+    },
+    {
+      "kind": "free",
+      "band": "Allyson Briggs (Fleur Seule) Quintet",
+      "venue": "Jazz Age Stage at Lummus Park",
+      "town": "Miami Beach",
+      "when": "Sun Jan 17 · 6 PM",
+      "start": "2027-01-17T18:00",
+      "end": "2027-01-17T20:00",
+      "address": "Ocean Drive at 12th Street, Miami Beach, FL 33139",
+      "source": "https://artdecoweekend.org/music",
+      "free": true,
+      "tag": "Art Deco Weekend"
     }
   ]
 }

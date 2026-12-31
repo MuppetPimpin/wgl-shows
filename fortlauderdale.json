@@ -1,91 +1,76 @@
 {
   "_readme": "What's Good Local weekly show feed for Fort Lauderdale. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "shows": [
     {
       "kind": "free",
-      "band": "Danny Garcia Duo",
-      "venue": "Lucky Fish (Pompano Beach Fishing Village)",
-      "town": "Pompano Beach",
-      "when": "Thu Dec 24 · 6 PM",
-      "start": "2026-12-24T18:00",
-      "end": "2026-12-24T21:00",
-      "source": "https://funlauderdale.com/events/reviewed-pick-danny-garcia-duo-2026-12-24",
-      "tag": "Christmas Eve",
-      "details": "Outdoors beside the Pompano Beach pier."
-    },
-    {
-      "kind": "free",
-      "band": "Stevan Carter",
-      "venue": "Briny Irish Pub",
-      "town": "Pompano Beach",
-      "when": "Thu Dec 24 · 7:30 PM",
-      "start": "2026-12-24T19:30",
-      "end": "2026-12-24T23:30",
-      "address": "3440 E Atlantic Blvd, Pompano Beach, FL 33062",
-      "source": "https://funlauderdale.com/events/reviewed-pick-briny-stevan-carter-2026-12-24",
-      "tag": "Christmas Eve"
-    },
-    {
-      "kind": "free",
-      "band": "Just Duet",
-      "venue": "Fishtales On 33rd",
+      "band": "Mechanical Hearts",
+      "venue": "Elbo Room",
       "town": "Fort Lauderdale",
-      "when": "Thu Dec 24 · 8 PM",
-      "start": "2026-12-24T20:00",
-      "end": "2026-12-24T23:00",
-      "address": "3355 NE 33rd St, Fort Lauderdale, FL 33308",
-      "source": "https://happeningnext.com/event/christmas-eve-with-just-duet-at-fishtales-eid3a0eeu4uli",
-      "tag": "Christmas Eve",
-      "details": "Reservations: (954) 689-2344."
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T00:00",
+      "address": "241 S Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33316",
+      "source": "https://www.elboroom.com/band-schedule/",
+      "free": true,
+      "tag": "New Year's Eve"
     },
     {
       "kind": "free",
-      "band": "Frank Ricci",
-      "venue": "101 Ocean",
-      "town": "Lauderdale-by-the-Sea",
-      "when": "Fri Dec 25 · 6:30 PM",
-      "start": "2026-12-25T18:30",
-      "end": "2026-12-25T22:00",
-      "address": "101 Commercial Blvd, Lauderdale-by-the-Sea, FL 33308",
-      "source": "https://funlauderdale.com/events/recurring-101-ocean-sets%3A%3A2026-12-25",
-      "tag": "Beachfront restaurant"
-    },
-    {
-      "kind": "free",
-      "band": "Mike Fuller & The Agency",
+      "band": "100 Miles Out",
       "venue": "Briny Irish Pub",
       "town": "Pompano Beach",
-      "when": "Fri Dec 25 · 9 PM",
-      "start": "2026-12-25T21:00",
-      "end": "2026-12-26T01:00",
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T01:00",
       "address": "3440 E Atlantic Blvd, Pompano Beach, FL 33062",
-      "source": "https://funlauderdale.com/events/reviewed-pick-briny-mike-fuller-2026-12-25"
+      "source": "https://thebrinyirishpub.com/live-music-schedule/",
+      "tag": "New Year's Eve"
     },
     {
       "kind": "free",
-      "band": "Yacht Lava",
+      "band": "Adam Jason Band",
+      "venue": "Briny Irish Pub",
+      "town": "Pompano Beach",
+      "when": "Fri Jan 1 · 9 PM",
+      "start": "2027-01-01T21:00",
+      "end": "2027-01-02T01:00",
+      "address": "3440 E Atlantic Blvd, Pompano Beach, FL 33062",
+      "source": "https://thebrinyirishpub.com/live-music-schedule/"
+    },
+    {
+      "kind": "free",
+      "band": "Tasty Vibrations",
       "venue": "Tarpon River Brewing",
       "town": "Fort Lauderdale",
-      "when": "Sat Dec 26 · 8 PM",
-      "start": "2026-12-26T20:00",
-      "end": "2026-12-26T23:00",
+      "when": "Sat Jan 2 · 8 PM",
+      "start": "2027-01-02T20:00",
+      "end": "2027-01-02T23:00",
       "address": "280 SW 6th St, Fort Lauderdale, FL 33301",
-      "source": "https://funlauderdale.com/events/reviewed-pick-tarpon-river-yacht-lava-2026-12-26",
-      "tag": "Yacht rock",
-      "details": "No cover. 1970s and 1980s yacht rock.",
+      "source": "https://tarponriverbrewing.com/events",
       "free": true
     },
     {
       "kind": "free",
-      "band": "Scott Munns",
-      "venue": "Briny Irish Pub",
+      "band": "Sailor Ripley",
+      "venue": "Elbo Room",
+      "town": "Fort Lauderdale",
+      "when": "Sat Jan 2 · 9 PM",
+      "start": "2027-01-02T21:00",
+      "end": "2027-01-03T00:00",
+      "address": "241 S Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33316",
+      "source": "https://www.elboroom.com/band-schedule/",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Rich Tench",
+      "venue": "Dangerous Minds Brewing Co",
       "town": "Pompano Beach",
-      "when": "Sun Dec 27 · 7:30 PM",
-      "start": "2026-12-27T19:30",
-      "end": "2026-12-27T23:30",
-      "address": "3440 E Atlantic Blvd, Pompano Beach, FL 33062",
-      "source": "https://funlauderdale.com/events/reviewed-pick-briny-scott-munns-2026-12-27"
+      "when": "Sun Jan 3 · 4 PM",
+      "start": "2027-01-03T16:00",
+      "end": "2027-01-03T19:00",
+      "source": "https://dangerousmindsbrewing.com/Events"
     },
     {
       "kind": "free",
@@ -96,7 +81,19 @@
       "start": "2027-01-03T16:30",
       "end": "2027-01-03T20:30",
       "address": "241 S Fort Lauderdale Beach Blvd, Fort Lauderdale, FL 33316",
-      "source": "https://events.extrachill.com/events/starbyrds-at-elbo-room-2"
+      "source": "https://www.elboroom.com/band-schedule/",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Scott Munns",
+      "venue": "Briny Irish Pub",
+      "town": "Pompano Beach",
+      "when": "Sun Jan 3 · 7:30 PM",
+      "start": "2027-01-03T19:30",
+      "end": "2027-01-03T23:30",
+      "address": "3440 E Atlantic Blvd, Pompano Beach, FL 33062",
+      "source": "https://thebrinyirishpub.com/live-music-schedule/"
     },
     {
       "kind": "free",
@@ -107,8 +104,7 @@
       "start": "2027-01-07T20:00",
       "end": "2027-01-07T23:00",
       "address": "3320 NE 33rd St, Fort Lauderdale, FL 33308",
-      "source": "https://jpsoars.com/tour",
-      "tag": "Blues"
+      "source": "https://jpsoars.com/tour"
     },
     {
       "kind": "free",
@@ -120,9 +116,9 @@
       "end": "2027-01-08T22:00",
       "address": "41 NE 1st St, Pompano Beach, FL 33060",
       "source": "https://pompanobeachfl.gov/events/untapped",
-      "tag": "Old Town Untapped",
-      "details": "Free. Docent-led art tours 8 to 8:45 PM.",
-      "free": true
+      "free": true,
+      "tag": "Monthly street festival",
+      "details": "Free. Food trucks, craft beer and local vendors."
     },
     {
       "kind": "free",
@@ -131,26 +127,23 @@
       "town": "Pompano Beach",
       "when": "Fri Jan 8 · 7 PM",
       "start": "2027-01-08T19:00",
-      "end": "2027-01-08T22:00",
+      "end": "2027-01-08T21:00",
       "address": "Atlantic Blvd & N Pompano Beach Blvd, Pompano Beach, FL 33062",
       "source": "https://pompanobeachfl.gov/events/music-under-the-stars",
-      "tag": "Music Under the Stars",
-      "details": "R&B, Motown, funk, pop, disco and blues. Free outdoor city concert series.",
-      "free": true
+      "tag": "Music under the Stars",
+      "details": "Bring chairs and blankets."
     },
     {
-      "kind": "concert",
-      "band": "Forbidden Love: The Love Story of Bobby Darin & Connie Francis",
-      "with": "Vanessa Racci and Charlie Romo",
-      "venue": "Pompano Beach Cultural Center",
-      "town": "Pompano Beach",
-      "when": "Sat Jan 9 · 2 PM",
-      "start": "2027-01-09T14:00",
-      "end": "2027-01-09T17:00",
-      "address": "50 W Atlantic Blvd, Pompano Beach, FL 33060",
-      "source": "https://cms.pompanobeachfl.gov/events/forbidden-love-the-love-story-of-bobby-darin-connie-francis",
-      "tag": "Bobby Darin and Connie Francis tribute",
-      "details": "Tickets from $45. Musical with live musicians."
+      "kind": "free",
+      "band": "JUKE",
+      "venue": "Tarpon River Brewing",
+      "town": "Fort Lauderdale",
+      "when": "Sat Jan 9 · 8 PM",
+      "start": "2027-01-09T20:00",
+      "end": "2027-01-09T23:00",
+      "address": "280 SW 6th St, Fort Lauderdale, FL 33301",
+      "source": "https://tarponriverbrewing.com/events",
+      "free": true
     },
     {
       "kind": "free",
@@ -161,8 +154,33 @@
       "start": "2027-01-09T20:00",
       "end": "2027-01-09T23:00",
       "address": "227 S Federal Hwy, Pompano Beach, FL",
-      "source": "https://jpsoars.com/tour",
-      "tag": "Blues"
+      "source": "https://jpsoars.com/tour"
+    },
+    {
+      "kind": "free",
+      "band": "Up With It",
+      "venue": "Tarpon River Brewing",
+      "town": "Fort Lauderdale",
+      "when": "Fri Jan 15 · 8 PM",
+      "start": "2027-01-15T20:00",
+      "end": "2027-01-15T23:00",
+      "address": "280 SW 6th St, Fort Lauderdale, FL 33301",
+      "source": "https://tarponriverbrewing.com/events",
+      "free": true,
+      "tag": "1970s jazz and funk"
+    },
+    {
+      "kind": "free",
+      "band": "PRATO",
+      "venue": "Tarpon River Brewing",
+      "town": "Fort Lauderdale",
+      "when": "Sat Jan 16 · 8 PM",
+      "start": "2027-01-16T20:00",
+      "end": "2027-01-16T23:00",
+      "address": "280 SW 6th St, Fort Lauderdale, FL 33301",
+      "source": "https://tarponriverbrewing.com/events",
+      "free": true,
+      "tag": "Reggae rock"
     }
   ]
 }
