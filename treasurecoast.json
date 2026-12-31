@@ -1,45 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Treasure Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Sounds of Seattle (grunge tribute)",
-      "venue": "Terra Fermata",
-      "town": "Stuart",
-      "when": "Sat Dec 26 · 7 PM",
-      "start": "2026-12-26T19:00",
-      "end": "2026-12-26T22:00",
-      "with": "Leo Lee Band",
-      "details": "Tickets $10. Doors 6 PM. 21+.",
-      "tickets": "https://www.terrafermata.com/event/468770/sounds-of-seattle-grunge-tribute-leo-lee-band-opening",
-      "source": "https://www.terrafermata.com/event/468770/sounds-of-seattle-grunge-tribute-leo-lee-band-opening"
-    },
-    {
-      "kind": "concert",
-      "band": "Pure Zeppelin",
-      "venue": "Lyric Theatre",
-      "town": "Stuart",
-      "when": "Sat Dec 26 · 7:30 PM",
-      "start": "2026-12-26T19:30",
-      "end": "2026-12-26T22:30",
-      "tag": "Led Zeppelin tribute",
-      "address": "59 SW Flagler Ave, Stuart, FL 34994",
-      "tickets": "https://www.lyrictheatre.com/show/11990-x-radio-fm-presents-pure-zeppelin",
-      "source": "https://www.lyrictheatre.com/show/11990-x-radio-fm-presents-pure-zeppelin"
-    },
-    {
-      "kind": "free",
-      "band": "The Rockin' Jake Band",
-      "venue": "Rock'n Riverwalk (Riverwalk Stage)",
-      "town": "Stuart",
-      "when": "Sun Dec 27 · 1 PM",
-      "start": "2026-12-27T13:00",
-      "end": "2026-12-27T16:00",
-      "tag": "Blues rock",
-      "address": "49 SW Seminole St, Stuart, FL 34994",
-      "source": "https://www.rocknriverwalk.com/event-calendar/2026/10/25/the-real-deal-band-fxmf4-labak-gbzsd-8dnbh-c96zt-dzfx3-l5k8w-9wjtw"
-    },
     {
       "kind": "free",
       "band": "StonyFools",
@@ -47,10 +9,11 @@
       "town": "Stuart",
       "when": "Thu Dec 31 · 7:30 PM",
       "start": "2026-12-31T19:30",
-      "end": "2026-12-31T23:45",
+      "end": "2027-01-01T00:00",
       "with": "Up With It",
       "tag": "New Year's Eve",
-      "details": "$10 advance plus $2 fee, $20 at the door. Doors 6:30 PM. 21+.",
+      "details": "Up With It 7:30–9:30 PM, StonyFools 10 PM–midnight. $10 advance plus $2 fee, $20 at the door. Doors 6:30 PM. 21+.",
+      "address": "26 SE 6th St, Stuart, FL 34994",
       "tickets": "https://www.terrafermata.com/event/470207/stonyfools-up-with-it-new-years-eve",
       "source": "https://www.terrafermata.com/event/470207/stonyfools-up-with-it-new-years-eve"
     },
@@ -62,7 +25,8 @@
       "when": "Fri Jan 1 · 7 PM",
       "start": "2027-01-01T19:00",
       "end": "2027-01-01T22:00",
-      "details": "$25 advance, $35 at the door. Doors 6 PM.",
+      "details": "$25 advance, $35 at the door. Doors 6 PM. 21+.",
+      "address": "26 SE 6th St, Stuart, FL 34994",
       "tickets": "https://www.terrafermata.com/event/468755/donna-the-buffalo",
       "source": "https://www.terrafermata.com/event/468755/donna-the-buffalo"
     },
@@ -75,20 +39,8 @@
       "start": "2027-01-03T13:00",
       "end": "2027-01-03T16:00",
       "tag": "Blues rock",
-      "source": "https://www.rocknriverwalk.com/event-calendar/2026/12/11/hurricane-hawk-amp-the-invaders"
-    },
-    {
-      "kind": "free",
-      "band": "Spiral Light",
-      "venue": "Terra Fermata",
-      "town": "Stuart",
-      "when": "Sun Jan 3 · 6 PM",
-      "start": "2027-01-03T18:00",
-      "end": "2027-01-03T21:00",
-      "tag": "Grateful Dead night",
-      "details": "$10 advance, $15 at the door. Doors 5 PM.",
-      "tickets": "https://www.terrafermata.com/event/468760/spiral-light-grateful-dead-night",
-      "source": "https://www.terrafermata.com/event/468760/spiral-light-grateful-dead-night"
+      "address": "SW St. Lucie Ave, Stuart, FL 34994",
+      "source": "https://www.rocknriverwalk.com/event-calendar"
     },
     {
       "kind": "free",
@@ -99,17 +51,6 @@
       "start": "2027-01-07T17:30",
       "end": "2027-01-07T20:30",
       "tag": "Beatles tribute",
-      "address": "3250 Riverside Park Dr, Vero Beach, FL 32963",
-      "source": "https://www.riversidetheatre.com/loop-music-calendar"
-    },
-    {
-      "kind": "free",
-      "band": "Kacy Lolita",
-      "venue": "Riverside Theatre (The Loop)",
-      "town": "Vero Beach",
-      "when": "Fri Jan 8 · 5:30 PM",
-      "start": "2027-01-08T17:30",
-      "end": "2027-01-08T20:30",
       "address": "3250 Riverside Park Dr, Vero Beach, FL 32963",
       "source": "https://www.riversidetheatre.com/loop-music-calendar"
     },
@@ -126,16 +67,18 @@
       "source": "https://www.riversidetheatre.com/loop-music-calendar"
     },
     {
-      "kind": "concert",
-      "band": "Leo Kottke",
-      "venue": "Lyric Theatre",
+      "kind": "free",
+      "band": "Brothers After All",
+      "venue": "Terra Fermata",
       "town": "Stuart",
-      "when": "Sat Jan 9 · 7 PM",
-      "start": "2027-01-09T19:00",
+      "when": "Sat Jan 9 · 7:30 PM",
+      "start": "2027-01-09T19:30",
       "end": "2027-01-09T22:00",
-      "address": "59 SW Flagler Ave, Stuart, FL 34994",
-      "tickets": "https://www.lyrictheatre.com/show/11860-leo-kottke",
-      "source": "https://www.lyrictheatre.com/show/11860-leo-kottke"
+      "tag": "Allman Brothers tribute",
+      "details": "Tickets from $19.01. Doors 6 PM. 21+.",
+      "address": "26 SE 6th St, Stuart, FL 34994",
+      "tickets": "https://www.terrafermata.com/event/468446/brothers-after-all-allman-brothers-tribute",
+      "source": "https://www.terrafermata.com/event/468446/brothers-after-all-allman-brothers-tribute"
     },
     {
       "kind": "free",
@@ -145,7 +88,9 @@
       "when": "Sun Jan 10 · 1 PM",
       "start": "2027-01-10T13:00",
       "end": "2027-01-10T16:00",
-      "source": "https://www.rocknriverwalk.com/event-calendar/2026/12/11/hurricane-hawk-amp-the-invaders-aeelm"
+      "tag": "Southern rock",
+      "address": "SW St. Lucie Ave, Stuart, FL 34994",
+      "source": "https://www.rocknriverwalk.com/event-calendar"
     },
     {
       "kind": "concert",
@@ -174,15 +119,75 @@
     },
     {
       "kind": "free",
-      "band": "Teletonics",
+      "band": "Chatterbox Trio",
       "venue": "Riverside Theatre (The Loop)",
       "town": "Vero Beach",
-      "when": "Thu Jan 14 · 5:30 PM",
-      "start": "2027-01-14T17:30",
-      "end": "2027-01-14T20:30",
-      "tag": "Blues, country, rock and roll",
+      "when": "Fri Jan 15 · 5:30 PM",
+      "start": "2027-01-15T17:30",
+      "end": "2027-01-15T20:30",
+      "tag": "Acoustic, with fiddle and percussion",
       "address": "3250 Riverside Park Dr, Vero Beach, FL 32963",
       "source": "https://www.riversidetheatre.com/loop-music-calendar"
+    },
+    {
+      "kind": "free",
+      "band": "Hi Mileage",
+      "venue": "Riverside Theatre (The Loop)",
+      "town": "Vero Beach",
+      "when": "Sat Jan 16 · 5:30 PM",
+      "start": "2027-01-16T17:30",
+      "end": "2027-01-16T20:30",
+      "tag": "Rock and roll",
+      "address": "3250 Riverside Park Dr, Vero Beach, FL 32963",
+      "source": "https://www.riversidetheatre.com/loop-music-calendar"
+    },
+    {
+      "kind": "free",
+      "band": "Meltdown",
+      "venue": "Rock'n Riverwalk (Riverwalk Stage)",
+      "town": "Stuart",
+      "when": "Sun Jan 17 · 1 PM",
+      "start": "2027-01-17T13:00",
+      "end": "2027-01-17T16:00",
+      "tag": "Rock",
+      "address": "SW St. Lucie Ave, Stuart, FL 34994",
+      "source": "https://www.rocknriverwalk.com/event-calendar"
+    },
+    {
+      "kind": "free",
+      "band": "Grass Is Dead",
+      "venue": "Terra Fermata",
+      "town": "Stuart",
+      "when": "Sun Jan 17 · 7 PM",
+      "start": "2027-01-17T19:00",
+      "end": "2027-01-17T22:00",
+      "details": "Tickets TBA. Doors 6 PM. All ages.",
+      "address": "26 SE 6th St, Stuart, FL 34994",
+      "source": "https://www.terrafermata.com/event/470554/grass-is-dead"
+    },
+    {
+      "kind": "concert",
+      "band": "The Outlaws",
+      "venue": "Lyric Theatre",
+      "town": "Stuart",
+      "when": "Sun Jan 17 · 7 PM",
+      "start": "2027-01-17T19:00",
+      "end": "2027-01-17T22:00",
+      "address": "59 SW Flagler Ave, Stuart, FL 34994",
+      "tickets": "https://www.lyrictheatre.com/show/12074-an-evening-with-the-outlaws",
+      "source": "https://www.lyrictheatre.com/show/12074-an-evening-with-the-outlaws"
+    },
+    {
+      "kind": "concert",
+      "band": "Tinsley Ellis",
+      "venue": "Lyric Theatre",
+      "town": "Stuart",
+      "when": "Thu Jan 21 · 7 PM",
+      "start": "2027-01-21T19:00",
+      "end": "2027-01-21T22:00",
+      "address": "59 SW Flagler Ave, Stuart, FL 34994",
+      "tickets": "https://www.lyrictheatre.com/show/11970-tinsley-ellis",
+      "source": "https://www.lyrictheatre.com/show/11970-tinsley-ellis"
     }
   ]
 }

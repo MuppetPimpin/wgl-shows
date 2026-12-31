@@ -1,44 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Space Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-24",
+  "updated": "2026-12-31",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Joshua Keels",
-      "venue": "Crowne Plaza Melbourne Oceanfront",
-      "town": "Indialantic",
-      "when": "Fri Dec 25 · 5 PM",
-      "start": "2026-12-25T17:00",
-      "end": "2026-12-25T20:00",
-      "address": "2605 N Hwy A1A, Indialantic, FL 32903",
-      "source": "https://allevents.in/indialantic/sol-shine-syndicate-presents-joshua-keels-live-on-christmas-day-at-the-crowne-plaza-oceanfront/200031082011759",
-      "tag": "Christmas Day"
-    },
-    {
-      "kind": "free",
-      "band": "Luna Pearl",
-      "venue": "Lou's Blues",
-      "town": "Indialantic",
-      "when": "Sat Dec 26 · 9 PM",
-      "start": "2026-12-26T21:00",
-      "end": "2026-12-27T00:00",
-      "address": "3191 N Hwy A1A, Indialantic, FL 32903",
-      "source": "https://allevents.in/indialantic/luna-pearl-at-lous-blues/200031346746630"
-    },
-    {
-      "kind": "concert",
-      "band": "Felix J. Deneau, Jr. in \"Back to the Dean Martin Show\"",
-      "with": "Chief Cherry & His Red Beans and Rice",
-      "venue": "Heidi's Jazz Club",
-      "town": "Cocoa Beach",
-      "when": "Wed Dec 30 · 7 PM",
-      "start": "2026-12-30T19:00",
-      "end": "2026-12-30T22:00",
-      "address": "7 N Orlando Ave, Cocoa Beach, FL 32931",
-      "source": "https://allevents.in/cocoa-beach/felix-j-deneau-jr-in-back-to-the-dean-martin-show/100002003225304812",
-      "tag": "Dean Martin tribute",
-      "details": "Tickets from $18.39 (bar seating)."
-    },
     {
       "kind": "concert",
       "band": "Jennifer Santana",
@@ -54,6 +17,19 @@
     },
     {
       "kind": "concert",
+      "band": "SWITCH ft. ANA",
+      "venue": "Lou's Blues",
+      "town": "Indialantic",
+      "when": "Thu Dec 31 · 8:30 PM",
+      "start": "2026-12-31T20:30",
+      "end": "2026-12-31T23:30",
+      "address": "3191 N Hwy A1A, Indialantic, FL 32903",
+      "source": "https://allevents.in/indialantic/nye-at-lous-blues-with-switch-ft-ana/200031318210323",
+      "tag": "New Year's Eve",
+      "details": "Tickets $45 cash or $50 card, sold in person at Lou's Blues."
+    },
+    {
+      "kind": "concert",
       "band": "Ron Teixeira Trio featuring Hella Ayelet Gal",
       "venue": "Heidi's Jazz Club",
       "town": "Cocoa Beach",
@@ -66,17 +42,101 @@
       "details": "Doors 8:30 PM. $160 per person plus tax and a $30 per-person gratuity."
     },
     {
+      "kind": "free",
+      "band": "Phoenix Band",
+      "venue": "George & Dragon English Tavern",
+      "town": "Cocoa",
+      "when": "Thu Dec 31 · 9 PM",
+      "start": "2026-12-31T21:00",
+      "end": "2027-01-01T00:00",
+      "address": "502 Brevard Ave, Cocoa, FL 32922",
+      "source": "https://allevents.in/cocoa/phoenix-band/200031296962131",
+      "tag": "New Year's Eve"
+    },
+    {
+      "kind": "free",
+      "band": "Missing Link",
+      "venue": "Grills Seafood Deck & Tiki Bar",
+      "town": "Cape Canaveral",
+      "when": "Fri Jan 1 · 6 PM",
+      "start": "2027-01-01T18:00",
+      "end": "2027-01-01T22:00",
+      "address": "505 Glen Cheek Dr, Cape Canaveral, FL 32920",
+      "source": "https://allevents.in/cocoa-beach/missing-link-grills-at-the-port-and-new-years-2027/200031375803350",
+      "tag": "New Year's Day"
+    },
+    {
+      "kind": "free",
+      "band": "Alibi",
+      "venue": "Hunkerdown Hideaway",
+      "town": "Cocoa Beach",
+      "when": "Fri Jan 1 · 7 PM",
+      "start": "2027-01-01T19:00",
+      "end": "2027-01-01T23:00",
+      "address": "7 S Atlantic Ave, Suite C, Cocoa Beach, FL 32931",
+      "source": "https://allevents.in/cocoa-beach/new-year-party-with-alibi/200031278710854",
+      "tag": "Classic rock, blues and pop"
+    },
+    {
+      "kind": "free",
+      "band": "Soul Shot Band",
+      "venue": "Hunkerdown Hideaway",
+      "town": "Cocoa Beach",
+      "when": "Sat Jan 2 · 1 PM",
+      "start": "2027-01-02T13:00",
+      "end": "2027-01-02T16:00",
+      "address": "7 S Atlantic Ave, Suite C, Cocoa Beach, FL 32931",
+      "source": "https://allevents.in/cocoa-beach/celebrate-2027-with-soul-shot-band-hunkerdown-hideaway-saturday-january-2nd-2027/200031224988330"
+    },
+    {
+      "kind": "free",
+      "band": "Mike Steele and Chris Towson",
+      "venue": "Lou's Blues",
+      "town": "Indialantic",
+      "when": "Sat Jan 2 · 1 PM",
+      "start": "2027-01-02T13:00",
+      "end": "2027-01-02T17:00",
+      "address": "3191 N Hwy A1A, Indialantic, FL 32903",
+      "source": "https://allevents.in/indialantic/mike-steele-and-chris-towson-at-lous-blues/200031398913754",
+      "tag": "Afternoon duo"
+    },
+    {
+      "kind": "free",
+      "band": "Mixtape Kids",
+      "venue": "Lou's Blues",
+      "town": "Indialantic",
+      "when": "Sat Jan 2 · 9 PM",
+      "start": "2027-01-02T21:00",
+      "end": "2027-01-03T00:00",
+      "address": "3191 N Hwy A1A, Indialantic, FL 32903",
+      "source": "https://allevents.in/indialantic/90s-night-live-mixtape-kids-at-lous-blues/200031398912947",
+      "tag": "80s and 90s covers",
+      "details": "Free show. Ages 21 and up.",
+      "free": true
+    },
+    {
       "kind": "concert",
-      "band": "Sybil Gage",
+      "band": "Irina Freckle & The Ron Teixeira Trio",
       "venue": "Heidi's Jazz Club",
       "town": "Cocoa Beach",
-      "when": "Thu Jan 7 · 7 PM",
-      "start": "2027-01-07T19:00",
-      "end": "2027-01-07T22:00",
+      "when": "Sun Jan 10 · 7 PM",
+      "start": "2027-01-10T19:00",
+      "end": "2027-01-10T21:00",
       "address": "7 N Orlando Ave, Cocoa Beach, FL 32931",
-      "source": "https://allevents.in/cocoa-beach/sybil-gage-sizzling-speakeasy-jazz-and-juke-joint-blues/100002007430779500",
-      "tag": "Jazz and blues",
-      "details": "$30 minimum spend per guest."
+      "source": "https://allevents.in/cocoa-beach/irina-freckle-and-the-ron-teixeira-trio/100002004551834498",
+      "tag": "Jazz",
+      "details": "Reserved table or bar seating. $30 minimum spend per guest."
+    },
+    {
+      "kind": "free",
+      "band": "Innuendo",
+      "venue": "Lou's Blues",
+      "town": "Indialantic",
+      "when": "Sat Jan 16 · 9 PM",
+      "start": "2027-01-16T21:00",
+      "end": "2027-01-17T01:00",
+      "address": "3191 N Hwy A1A, Indialantic, FL 32903",
+      "source": "https://allevents.in/indialantic/innuendo-live-at-lous-blues/200031330074652"
     }
   ]
 }
