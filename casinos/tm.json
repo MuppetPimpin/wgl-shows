@@ -1,10 +1,10 @@
 {
  "_readme": "Ticketmaster events at the casinos WGL covers. Built daily by .github/workflows/casino-tm.yml (casinos/tm_build.py). Do not edit by hand.",
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "days": 180,
  "counts": {
-  "hard-rock": 8,
-  "beau-rivage": 26,
+  "hard-rock": 7,
+  "beau-rivage": 27,
   "ip": 12,
   "golden-nugget": 0,
   "boomtown": 0,
@@ -12,22 +12,6 @@
  },
  "errors": [],
  "events": [
-  {
-   "casino": "hard-rock",
-   "kind": "Show",
-   "event": "New Year's Eve Party 2027",
-   "venue": "Hard Rock Live Biloxi",
-   "start_date": "2026-12-31",
-   "end_date": "2026-12-31",
-   "time": "9 PM",
-   "start": "2026-12-31T21:00",
-   "genre": "Holiday",
-   "price_from": null,
-   "img": "https://s1.ticketm.net/dam/e/0b3/8d378322-2dd7-4d94-98c8-9e0cbceb70b3_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "tickets": "https://www.ticketmaster.com/new-years-eve-party-2027-biloxi-mississippi-12-31-2026/event/1B00656E92E565D4",
-   "source": "https://www.ticketmaster.com/new-years-eve-party-2027-biloxi-mississippi-12-31-2026/event/1B00656E92E565D4",
-   "tm_id": "G5viZ_pB3yp9f"
-  },
   {
    "casino": "beau-rivage",
    "kind": "Concert",
@@ -747,6 +731,22 @@
    "tickets": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-27-2027/event/1B006588BB7ADEE2",
    "source": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-27-2027/event/1B006588BB7ADEE2",
    "tm_id": "G5viZ_bxDrcDx"
+  },
+  {
+   "casino": "beau-rivage",
+   "kind": "Show",
+   "event": "The Wizard of Oz",
+   "venue": "Beau Rivage Theatre",
+   "start_date": "2027-06-29",
+   "end_date": "2027-06-29",
+   "time": "7 PM",
+   "start": "2027-06-29T19:00",
+   "genre": "Theatre",
+   "price_from": null,
+   "img": "https://s1.ticketm.net/dam/e/18f/1d83a4b9-f48e-466c-a43b-7c487fcd718f_SOURCE",
+   "tickets": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-29-2027/event/1B006588BB80DEEC",
+   "source": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-29-2027/event/1B006588BB80DEEC",
+   "tm_id": "G5viZ_bxDOuDi"
   }
  ]
 }
