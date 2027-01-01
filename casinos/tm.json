@@ -4,7 +4,7 @@
  "days": 180,
  "counts": {
   "hard-rock": 7,
-  "beau-rivage": 27,
+  "beau-rivage": 26,
   "ip": 12,
   "golden-nugget": 0,
   "boomtown": 0,
@@ -12,22 +12,6 @@
  },
  "errors": [],
  "events": [
-  {
-   "casino": "beau-rivage",
-   "kind": "Concert",
-   "event": "The Molly Ringwalds",
-   "venue": "Beau Rivage Theatre",
-   "start_date": "2026-12-31",
-   "end_date": "2026-12-31",
-   "time": "10:30 PM",
-   "start": "2026-12-31T22:30",
-   "genre": "",
-   "price_from": null,
-   "img": "https://s1.ticketm.net/dam/a/3b0/d730ab76-f6c0-4da9-b81d-a083317893b0_1595221_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "tickets": "https://www.ticketmaster.com/the-molly-ringwalds-biloxi-mississippi-12-31-2026/event/1B006522E3CC0A17",
-   "source": "https://www.ticketmaster.com/the-molly-ringwalds-biloxi-mississippi-12-31-2026/event/1B006522E3CC0A17",
-   "tm_id": "G5viZ_35NSZI9"
-  },
   {
    "casino": "beau-rivage",
    "kind": "Concert",
