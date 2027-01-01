@@ -1,88 +1,18 @@
 {
   "_readme": "What's Good Local weekly show feed for Santa Barbara. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "shows": [
     {
-      "kind": "free",
-      "band": "Raven & Goose",
-      "venue": "Carrillo Recreation Center Ballroom",
-      "town": "Santa Barbara",
-      "when": "Fri Dec 25 · 6 PM",
-      "start": "2026-12-25T18:00",
-      "end": "2026-12-25T21:00",
-      "address": "100 E Carrillo St, Santa Barbara, CA 93101",
-      "source": "https://www.independent.com/events/free-annual-christmas-day-contra-dance-with-raven-goose",
-      "tag": "Christmas Day contra dance",
-      "details": "Live band for a contra dance with caller Cheryl Graubart. Beginner lesson 5:45 PM. Free.",
-      "free": true
-    },
-    {
       "kind": "concert",
-      "band": "Heads All",
-      "venue": "SOhO Restaurant & Music Club",
-      "town": "Santa Barbara",
-      "when": "Sun Dec 27 · 5 PM",
-      "start": "2026-12-27T17:00",
-      "end": "2026-12-27T20:00",
-      "address": "1221 State St, Suite 205, Santa Barbara, CA 93101",
-      "source": "https://tickets.sohosb.com/e/heads-all-happy-hour-jingle-jam",
-      "tickets": "https://tickets.sohosb.com/e/heads-all-happy-hour-jingle-jam/tickets",
-      "tag": "Happy Hour Jingle Jam",
-      "details": "Doors 4:30 PM. 21+."
-    },
-    {
-      "kind": "concert",
-      "band": "Whatever Forever",
-      "venue": "SOhO Restaurant & Music Club",
-      "town": "Santa Barbara",
-      "when": "Thu Dec 31 · 7:45 PM",
-      "start": "2026-12-31T19:45",
-      "end": "2026-12-31T22:45",
-      "address": "1221 State St, Suite 205, Santa Barbara, CA 93101",
-      "source": "https://tickets.sohosb.com/e/whatever-forever-new-years-eve-soho-music-club-sb",
-      "tickets": "https://tickets.sohosb.com/e/whatever-forever-new-years-eve-soho-music-club-sb/tickets",
-      "tag": "New Year's Eve Time Warp",
-      "details": "Dinner set 7:45 PM, dance set 9:45 PM. GA doors 9 PM. 21+."
-    },
-    {
-      "kind": "concert",
-      "band": "Matt Fetbrandt",
-      "venue": "The Red Piano",
-      "town": "Santa Barbara",
-      "when": "Thu Dec 31 · 8 PM",
-      "start": "2026-12-31T20:00",
-      "end": "2026-12-31T23:00",
-      "address": "519 State St, Santa Barbara, CA 93101",
-      "source": "https://theredpiano.com/new-years-eve",
-      "tickets": "https://theredpiano.com/new-years-eve",
-      "tag": "New Year's Eve",
-      "details": "Doors 7 PM. Midnight champagne toast and balloon drop. 21+."
-    },
-    {
-      "kind": "concert",
-      "band": "Santa Barbara Symphony",
-      "venue": "The Granada Theatre",
-      "town": "Santa Barbara",
-      "when": "Thu Dec 31 · 8:30 PM",
-      "start": "2026-12-31T20:30",
-      "end": "2026-12-31T22:00",
-      "address": "1214 State St, Santa Barbara, CA 93101",
-      "source": "https://thesymphony.org/concerts-events/orchestra-concerts/new-years-eve-2027-with-the-symphony/",
-      "tag": "New Year's Eve with The Symphony",
-      "details": "Disco program with guest conductor Sean Mayes. Tickets from $35."
-    },
-    {
-      "kind": "concert",
-      "band": "The Grand Band",
+      "band": "The Grand Band with Colin Richardson",
       "venue": "The Grand On State",
       "town": "Santa Barbara",
-      "when": "Thu Dec 31 · 9:45 PM",
-      "start": "2026-12-31T21:45",
-      "end": "2027-01-01T00:45",
+      "when": "Sat Jan 2 · 8 PM",
+      "start": "2027-01-02T20:00",
+      "end": "2027-01-02T23:00",
       "address": "1218 State St, Santa Barbara, CA 93101",
-      "source": "https://www.independent.com/events/late-new-years-eve-at-the-grand",
-      "tag": "Late New Year's Eve",
-      "details": "$75–$115."
+      "source": "https://www.thegrandonstate.com/events/the-grand-band-swings-with-colin-richardson-on-sax-vocals-2027-01-02",
+      "details": "Jazz standards. Doors 7:30 PM. $37–$45."
     },
     {
       "kind": "concert",
@@ -106,9 +36,9 @@
       "start": "2027-01-07T19:00",
       "end": "2027-01-07T21:30",
       "address": "1218 State St, Santa Barbara, CA 93101",
-      "source": "https://www.independent.com/events/lois-mahalia-at-the-grand-first-thursday",
+      "source": "https://www.thegrandonstate.com/events/lois-mahalia-2027-01-07",
       "tag": "First Thursday jazz",
-      "details": "$39–$49."
+      "details": "With Brian Mann, Randy Tico and Richard Weller. $39–$49."
     },
     {
       "kind": "free",
@@ -121,6 +51,18 @@
       "address": "102 E Yanonali St, Santa Barbara, CA 93101",
       "source": "https://www.validationale.com/events",
       "tag": "Funk Zone"
+    },
+    {
+      "kind": "concert",
+      "band": "Jackson & Jackson and Friends",
+      "venue": "The Alcazar Theatre",
+      "town": "Carpinteria",
+      "when": "Fri Jan 8 · 7 PM",
+      "start": "2027-01-08T19:00",
+      "end": "2027-01-08T21:00",
+      "address": "4916 Carpinteria Ave, Carpinteria, CA 93013",
+      "source": "https://www.tickettailor.com/events/thealcazar/2449987",
+      "tickets": "https://www.tickettailor.com/events/thealcazar/2449987"
     },
     {
       "kind": "concert",
@@ -151,15 +93,83 @@
     },
     {
       "kind": "concert",
-      "band": "Django Cats",
+      "band": "The Mountain Goats (solo)",
+      "venue": "Lobero Theatre",
+      "town": "Santa Barbara",
+      "when": "Tue Jan 12 · 7:30 PM",
+      "start": "2027-01-12T19:30",
+      "end": "2027-01-12T22:30",
+      "address": "33 E Canon Perdido St, Santa Barbara, CA 93101",
+      "source": "https://santabarbaraca.com/events/mountain-goats-solo-show/",
+      "tickets": "https://www.lobero.org/events/the-mountain-goats/",
+      "details": "$50–$100."
+    },
+    {
+      "kind": "free",
+      "band": "Mauve Pocket",
+      "venue": "Carr Winery",
+      "town": "Santa Barbara",
+      "when": "Fri Jan 15 · 7 PM",
+      "start": "2027-01-15T19:00",
+      "end": "2027-01-15T21:00",
+      "address": "414 N Salsipuedes St, Santa Barbara, CA 93103",
+      "source": "https://santabarbaraca.com/events/barrel-room-sessions-mauve-pocket/",
+      "tag": "Barrel Room Sessions",
+      "details": "21+.",
+      "free": true
+    },
+    {
+      "kind": "concert",
+      "band": "Which One's Pink",
+      "venue": "SOhO Restaurant & Music Club",
+      "town": "Santa Barbara",
+      "when": "Sat Jan 16 · 9 PM",
+      "start": "2027-01-16T21:00",
+      "end": "2027-01-17T00:00",
+      "address": "1221 State St, Suite 205, Santa Barbara, CA 93101",
+      "source": "https://tickets.sohosb.com/e/which-ones-pink-best-pink-floyd-music-ever-soho-4",
+      "tag": "Pink Floyd tribute",
+      "details": "Doors 7:30 PM. 21+."
+    },
+    {
+      "kind": "concert",
+      "band": "Tom Ball & Kenny Sultan",
       "venue": "The Grand On State",
       "town": "Santa Barbara",
-      "when": "Thu Jan 14 · 7 PM",
-      "start": "2027-01-14T19:00",
-      "end": "2027-01-14T21:30",
+      "when": "Thu Jan 21 · 7 PM",
+      "start": "2027-01-21T19:00",
+      "end": "2027-01-21T21:30",
       "address": "1218 State St, Santa Barbara, CA 93101",
-      "source": "https://www.independent.com/events/django-cats-at-the-grand",
-      "details": "Gypsy jazz with Craig Sharmat, Brian Mann and Kim Collins. $37–$45."
+      "source": "https://www.thegrandonstate.com/events/tom-ball-kenny-sultan-a-night-of-acoustic-roots-and-blues-celebrating-our-two-local-legends-2027-01-21",
+      "tag": "Acoustic blues",
+      "details": "$28–$52."
+    },
+    {
+      "kind": "concert",
+      "band": "Jesse Cook",
+      "venue": "Lobero Theatre",
+      "town": "Santa Barbara",
+      "when": "Fri Jan 22 · 7:30 PM",
+      "start": "2027-01-22T19:30",
+      "end": "2027-01-22T22:30",
+      "address": "33 E Canon Perdido St, Santa Barbara, CA 93101",
+      "source": "https://www.lobero.org/events/jesse-cook-2/",
+      "tickets": "https://www.lobero.org/events/jesse-cook-2/",
+      "details": "Reserved seating. $34–$69."
+    },
+    {
+      "kind": "concert",
+      "band": "Splintered Sunlight",
+      "venue": "SOhO Restaurant & Music Club",
+      "town": "Santa Barbara",
+      "when": "Fri Jan 22 · 8 PM",
+      "start": "2027-01-22T20:00",
+      "end": "2027-01-22T23:00",
+      "address": "1221 State St, Suite 205, Santa Barbara, CA 93101",
+      "source": "https://tickets.sohosb.com/e/splintered-sunlight-grateful-dead-tribute-with-sha",
+      "with": "Shaky Feelin'",
+      "tag": "Grateful Dead tribute",
+      "details": "Doors 7 PM. 21+."
     }
   ]
 }

@@ -1,99 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Los Angeles beaches. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Usual Suspects",
-      "venue": "The Lighthouse Cafe",
-      "town": "Hermosa Beach",
-      "when": "Fri Dec 25 · 8 PM",
-      "start": "2026-12-25T20:00",
-      "end": "2026-12-25T23:00",
-      "address": "30 Pier Ave, Hermosa Beach, CA 90254",
-      "source": "https://www.thelighthousecafe.net/",
-      "tag": "Christmas night",
-      "details": "21+."
-    },
-    {
-      "kind": "concert",
-      "band": "Wall of Sound",
-      "venue": "Deep End Live",
-      "town": "Redondo Beach",
-      "when": "Sat Dec 26 · 8 PM",
-      "start": "2026-12-26T20:00",
-      "end": "2026-12-26T23:00",
-      "address": "100 Fisherman's Wharf, Redondo Beach, CA 90277",
-      "source": "https://deependlive.com/event/wall-of-sound/deep-end-live/redondo-beach-california/",
-      "tickets": "https://www.etix.com/ticket/p/70650011/wall-of-sound-redondo-beach-deep-end-live?partner_id=100",
-      "details": "Grateful Dead tribute. Doors 7 PM. 21+."
-    },
-    {
-      "kind": "free",
-      "band": "Hemmens Band",
-      "venue": "Harvelle's",
-      "town": "Santa Monica",
-      "when": "Sat Dec 26 · 9:30 PM",
-      "start": "2026-12-26T21:30",
-      "end": "2026-12-27T00:30",
-      "address": "1432 4th St, Santa Monica, CA 90401",
-      "source": "https://santamonica-harvelles-com.seatengine.com/shows/398756",
-      "details": "Doors 8 PM. 21+, two-drink minimum. Tickets online or at the door."
-    },
-    {
-      "kind": "free",
-      "band": "Rockstallion",
-      "venue": "The Lighthouse Cafe",
-      "town": "Hermosa Beach",
-      "when": "Sun Dec 27 · 3 PM",
-      "start": "2026-12-27T15:00",
-      "end": "2026-12-27T18:00",
-      "address": "30 Pier Ave, Hermosa Beach, CA 90254",
-      "source": "https://www.thelighthousecafe.net/",
-      "tickets": "https://rockstallionhermosa.eventbrite.com",
-      "details": "Limited free tickets through Eventbrite. 21+."
-    },
-    {
-      "kind": "concert",
-      "band": "Rock Legends Reimagined: Led Zeppelin in Jazz",
-      "venue": "The Venice West",
-      "town": "Venice",
-      "when": "Sun Dec 27 · 8 PM",
-      "start": "2026-12-27T20:00",
-      "end": "2026-12-27T23:00",
-      "address": "1717 Lincoln Blvd, Venice, CA 90291",
-      "source": "https://www.thevenicewest.com/calendar",
-      "tickets": "https://www.tixr.com/groups/thevenicewest/events/rock-legends-reimagined-led-zeppelin-in-jazz-214256"
-    },
-    {
-      "kind": "concert",
-      "band": "No Duh",
-      "venue": "The Venice West",
-      "town": "Venice",
-      "when": "Thu Dec 31 · 8 PM",
-      "start": "2026-12-31T20:00",
-      "end": "2026-12-31T23:00",
-      "address": "1717 Lincoln Blvd, Venice, CA 90291",
-      "source": "https://www.thevenicewest.com/calendar",
-      "with": "Sassy Chassis",
-      "tag": "New Year's Eve",
-      "tickets": "https://www.tixr.com/groups/thevenicewest/events/no-duh-no-doubt-tribute-new-year-s-eve-w-sassy-chassis-217418",
-      "details": "No Doubt tribute."
-    },
-    {
-      "kind": "free",
-      "band": "The No Chasers",
-      "venue": "Harvelle's",
-      "town": "Santa Monica",
-      "when": "Thu Dec 31 · 9:30 PM",
-      "start": "2026-12-31T21:30",
-      "end": "2027-01-01T00:30",
-      "address": "1432 4th St, Santa Monica, CA 90401",
-      "source": "https://santamonica-harvelles-com.seatengine.com/shows/394965",
-      "with": "Paco Taco",
-      "tag": "New Year's Eve",
-      "details": "Champagne toast at midnight. Reservations available. Doors 8 PM. 21+, two-drink minimum."
-    },
     {
       "kind": "concert",
       "band": "Steely Dead",
@@ -116,7 +24,7 @@
       "start": "2027-01-02T21:30",
       "end": "2027-01-03T00:30",
       "address": "1432 4th St, Santa Monica, CA 90401",
-      "source": "https://santamonica-harvelles-com.seatengine.com/shows/400101",
+      "source": "https://santamonica.harvelles.com/events/149258",
       "details": "Doors 8 PM. 21+, two-drink minimum. Tickets online or at the door."
     },
     {
@@ -154,7 +62,7 @@
       "start": "2027-01-08T21:30",
       "end": "2027-01-09T00:30",
       "address": "1432 4th St, Santa Monica, CA 90401",
-      "source": "https://santamonica-harvelles-com.seatengine.com/shows/402068",
+      "source": "https://santamonica.harvelles.com/events/150095",
       "details": "Doors 8 PM. 21+, two-drink minimum. Tickets online or at the door."
     },
     {
@@ -170,6 +78,18 @@
       "with": "The Spinouts",
       "tickets": "https://www.etix.com/ticket/p/84662612/the-halloween-jack-wthe-spinouts-redondo-beach-deep-end-live?partner_id=100",
       "details": "Doors 7 PM. 21+."
+    },
+    {
+      "kind": "free",
+      "band": "Horns Up",
+      "venue": "Rock & Brews",
+      "town": "Redondo Beach",
+      "when": "Sat Jan 9 · 8 PM",
+      "start": "2027-01-09T20:00",
+      "end": "2027-01-09T22:00",
+      "address": "143 International Boardwalk, Redondo Beach, CA 90277",
+      "source": "https://www.rockandbrews.com/redondo-beach-promotions",
+      "details": "AC/DC tribute."
     },
     {
       "kind": "free",
@@ -197,6 +117,83 @@
       "source": "https://www.mccabes.com/product/molly-miller-trio/",
       "tickets": "https://www.mccabes.com/product/molly-miller-trio/",
       "details": "$25 plus fee."
+    },
+    {
+      "kind": "concert",
+      "band": "The 415s",
+      "venue": "Deep End Live",
+      "town": "Redondo Beach",
+      "when": "Fri Jan 15 · 8 PM",
+      "start": "2027-01-15T20:00",
+      "end": "2027-01-15T23:00",
+      "address": "100 Fisherman's Wharf, Redondo Beach, CA 90277",
+      "source": "https://deependlive.com/event/the-415s-w-flowbis-la-penita/deep-end-live/redondo-beach-california/",
+      "with": "Flowbis, La Penita",
+      "tickets": "https://www.etix.com/ticket/p/80035779/the-415s-wflowbis-la-penita-redondo-beach-deep-end-live?partner_id=100",
+      "details": "Doors 7 PM. $18.15 to $36.15. 21+."
+    },
+    {
+      "kind": "free",
+      "band": "King Chris",
+      "venue": "Harvelle's",
+      "town": "Santa Monica",
+      "when": "Fri Jan 15 · 9:30 PM",
+      "start": "2027-01-15T21:30",
+      "end": "2027-01-16T00:30",
+      "address": "1432 4th St, Santa Monica, CA 90401",
+      "source": "https://santamonica.harvelles.com/events/150096",
+      "tag": "Soultopia Show",
+      "details": "Doors 8 PM. 21+, two-drink minimum. Tickets online or at the door."
+    },
+    {
+      "kind": "free",
+      "band": "The Spazmatics",
+      "venue": "Rock & Brews",
+      "town": "Redondo Beach",
+      "when": "Sat Jan 16 · 8 PM",
+      "start": "2027-01-16T20:00",
+      "end": "2027-01-16T22:00",
+      "address": "143 International Boardwalk, Redondo Beach, CA 90277",
+      "source": "https://www.rockandbrews.com/redondo-beach-promotions",
+      "details": "1980s new wave covers."
+    },
+    {
+      "kind": "free",
+      "band": "61 Candles",
+      "venue": "The Lighthouse Cafe",
+      "town": "Hermosa Beach",
+      "when": "Sun Jan 17 · 2 PM",
+      "start": "2027-01-17T14:00",
+      "end": "2027-01-17T17:00",
+      "address": "30 Pier Ave, Hermosa Beach, CA 90254",
+      "source": "https://www.thelighthousecafe.net/",
+      "tickets": "https://61candleshermosa.eventbrite.com",
+      "details": "1980s covers. Limited free tickets through Eventbrite. 21+."
+    },
+    {
+      "kind": "concert",
+      "band": "Queen of Rock",
+      "venue": "The Venice West",
+      "town": "Venice",
+      "when": "Tue Jan 19 · 8 PM",
+      "start": "2027-01-19T20:00",
+      "end": "2027-01-19T23:00",
+      "address": "1717 Lincoln Blvd, Venice, CA 90291",
+      "source": "https://thevenicewest.com/calendar",
+      "tickets": "https://www.tixr.com/groups/thevenicewest/events/queen-of-rock-tina-turner-tribute--219419",
+      "details": "Tina Turner tribute."
+    },
+    {
+      "kind": "free",
+      "band": "The Brobots",
+      "venue": "Harvelle's",
+      "town": "Santa Monica",
+      "when": "Fri Jan 22 · 9:30 PM",
+      "start": "2027-01-22T21:30",
+      "end": "2027-01-23T00:30",
+      "address": "1432 4th St, Santa Monica, CA 90401",
+      "source": "https://santamonica.harvelles.com/events",
+      "details": "Doors 8 PM. 21+, two-drink minimum. Tickets online or at the door."
     }
   ]
 }

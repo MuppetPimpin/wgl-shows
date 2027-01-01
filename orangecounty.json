@@ -1,75 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Orange County. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "shows": [
-    {
-      "kind": "concert",
-      "band": "Common Sense",
-      "venue": "Ivan'z House at Mozambique",
-      "town": "Laguna Beach",
-      "address": "1740 S. Coast Hwy, 2nd Floor, Laguna Beach, CA 92651",
-      "when": "Sat Dec 26 · 8:30 PM",
-      "start": "2026-12-26T20:30",
-      "end": "2026-12-26T23:30",
-      "source": "https://ivanzhouselive.com/",
-      "tickets": "https://www.ticketweb.com/event/common-sense-ivanz-house-at-mozambique-tickets/14406854?pl=mzb",
-      "details": "Tickets $42.17."
-    },
-    {
-      "kind": "concert",
-      "band": "Yachtzee",
-      "venue": "Ivan'z House at Mozambique",
-      "town": "Laguna Beach",
-      "address": "1740 S. Coast Hwy, 2nd Floor, Laguna Beach, CA 92651",
-      "when": "Sun Dec 27 · 7 PM",
-      "start": "2026-12-27T19:00",
-      "end": "2026-12-27T22:00",
-      "source": "https://ivanzhouselive.com/",
-      "tickets": "https://www.ticketweb.com/event/yachtzee-ivanz-house-at-mozambique-tickets/14433414?pl=mzb",
-      "details": "Tickets $12.83 to $30.84."
-    },
-    {
-      "kind": "concert",
-      "band": "Mike Staggs & The Soul",
-      "venue": "Campus JAX",
-      "town": "Newport Beach",
-      "address": "3950 Campus Dr, Newport Beach, CA 92660",
-      "when": "Tue Dec 29 · 5:30 PM",
-      "start": "2026-12-29T17:30",
-      "end": "2026-12-29T20:30",
-      "source": "https://www.campusjax.com/events/event/1231",
-      "details": "Doors 4:30 PM. Free for groups of 8 or more who call ahead."
-    },
-    {
-      "kind": "concert",
-      "band": "Donavon Frankenreiter",
-      "venue": "The Coach House",
-      "town": "San Juan Capistrano",
-      "address": "33157 Camino Capistrano, San Juan Capistrano, CA 92675",
-      "when": "Thu Dec 31 · 8 PM",
-      "start": "2026-12-31T20:00",
-      "end": "2026-12-31T23:00",
-      "source": "https://thecoachhouse.com/concert-schedule/14309424/donavon-frankenreiter",
-      "with": "Saxon Weiss",
-      "tag": "New Year's Eve",
-      "details": "Doors 6 PM. $58 cash, $67.74 online.",
-      "tickets": "https://www.ticketweb.com/event/donavon-frankenreiter-the-coach-house-tickets/14309424?pl=coach&REFID=coach"
-    },
-    {
-      "kind": "concert",
-      "band": "SlapBak",
-      "venue": "Ivan'z House at Mozambique",
-      "town": "Laguna Beach",
-      "address": "1740 S. Coast Hwy, 2nd Floor, Laguna Beach, CA 92651",
-      "when": "Thu Dec 31 · 9 PM",
-      "start": "2026-12-31T21:00",
-      "end": "2027-01-01T00:30",
-      "source": "https://ivanzhouselive.com/",
-      "with": "DJ Reesso",
-      "tag": "New Year's Eve celebration",
-      "tickets": "https://www.ticketweb.com/event/new-years-eve-celebration-at-ivanz-house-at-mozambique-tickets/14406834?pl=mzb",
-      "details": "Tickets $57.62."
-    },
     {
       "kind": "concert",
       "band": "L.A. Guns",
@@ -99,15 +31,42 @@
     },
     {
       "kind": "concert",
-      "band": "Tijuana Dogs",
-      "venue": "Campus JAX",
-      "town": "Newport Beach",
-      "address": "3950 Campus Dr, Newport Beach, CA 92660",
-      "when": "Fri Jan 8 · 8 PM",
-      "start": "2027-01-08T20:00",
-      "end": "2027-01-08T22:00",
-      "source": "https://www.campusjax.com/events/event/1232",
-      "details": "Doors 6 PM."
+      "band": "Sweet Polyesta and the Disco Dudes",
+      "venue": "Ivan'z House at Mozambique",
+      "town": "Laguna Beach",
+      "address": "1740 S Coast Hwy, Laguna Beach, CA 92651",
+      "when": "Sat Jan 2 · 8:30 PM",
+      "start": "2027-01-02T20:30",
+      "end": "2027-01-02T23:30",
+      "source": "https://www.visitlagunabeach.com/events/sweet-polyesta-and-the-disco-dudes-at-ivan-z-house",
+      "details": "Second-floor music room at Mozambique. Tickets from $12.83.",
+      "tickets": "https://www.ticketweb.com/event/sweet-polyesta-and-the-disco-ivanz-house-at-mozambique-tickets/14452624"
+    },
+    {
+      "kind": "concert",
+      "band": "Mark Turnbull",
+      "with": "Lizzy and the Palm",
+      "venue": "Laguna Beach Cultural Arts Center",
+      "town": "Laguna Beach",
+      "address": "235 Forest Ave, Laguna Beach, CA 92651",
+      "when": "Tue Jan 5 · 7 PM",
+      "start": "2027-01-05T19:00",
+      "end": "2027-01-05T21:00",
+      "source": "https://www.tickettailor.com/events/lagunabeachlive/2327262",
+      "tag": "Beth's Tuesdays, presented by Laguna Beach Live!"
+    },
+    {
+      "kind": "concert",
+      "band": "133 Band",
+      "venue": "Ivan'z House at Mozambique",
+      "town": "Laguna Beach",
+      "address": "1740 S Coast Hwy, Laguna Beach, CA 92651",
+      "when": "Wed Jan 6 · 7 PM",
+      "start": "2027-01-06T19:00",
+      "end": "2027-01-06T22:00",
+      "source": "https://www.visitlagunabeach.com/events/133-band-at-ivan-z-house-dc6c",
+      "details": "Tickets from $7.18.",
+      "tickets": "https://www.ticketweb.com/event/133-band-ivanz-house-at-mozambique-tickets/14452664"
     },
     {
       "kind": "concert",
@@ -123,6 +82,31 @@
       "tag": "Tribute to Queen",
       "details": "Doors 6 PM. $35 cash, $44.05 online.",
       "tickets": "https://www.ticketweb.com/event/queen-nation-the-coach-house-tickets/14360954?pl=coach&REFID=coach"
+    },
+    {
+      "kind": "concert",
+      "band": "Twisted Gypsy",
+      "venue": "Ivan'z House at Mozambique",
+      "town": "Laguna Beach",
+      "address": "1740 S Coast Hwy, Laguna Beach, CA 92651",
+      "when": "Fri Jan 8 · 8:30 PM",
+      "start": "2027-01-08T20:30",
+      "end": "2027-01-08T23:30",
+      "source": "https://www.visitlagunabeach.com/events/fleetwood-mac-tribute-by-twisted-gypsy-at-ivan-z-house",
+      "tag": "Fleetwood Mac tribute",
+      "details": "Tickets from $30.84.",
+      "tickets": "https://www.ticketweb.com/event/fleetwood-mac-tribute-ivanz-house-at-mozambique-tickets/14452684"
+    },
+    {
+      "kind": "free",
+      "band": "Pinch Me",
+      "venue": "Shelter Distilling",
+      "town": "Dana Point",
+      "when": "Sat Jan 9 · 8 PM",
+      "start": "2027-01-09T20:00",
+      "end": "2027-01-09T23:00",
+      "source": "https://www.reverbnation.com/pinchmeband/events",
+      "tag": "Dance party"
     },
     {
       "kind": "concert",
@@ -149,6 +133,44 @@
       "source": "https://thecoachhouse.com/concert-schedule/14392704/jake-shimabukuro",
       "details": "Doors 6 PM. $48 cash, $57.44 online.",
       "tickets": "https://www.ticketweb.com/event/jake-shimabukuro-the-coach-house-tickets/14392704?pl=coach&REFID=coach"
+    },
+    {
+      "kind": "concert",
+      "band": "Ana Popovic",
+      "venue": "The Coach House",
+      "town": "San Juan Capistrano",
+      "address": "33157 Camino Capistrano, San Juan Capistrano, CA 92675",
+      "when": "Fri Jan 15 · 7 PM",
+      "start": "2027-01-15T19:00",
+      "end": "2027-01-15T22:00",
+      "source": "https://songkick.com/concerts/43335746-ana-popovic-at-coach-house",
+      "tag": "Blues guitarist"
+    },
+    {
+      "kind": "concert",
+      "band": "Elena Gilliam & The George Gilliam Quintet",
+      "venue": "Campus JAX",
+      "town": "Newport Beach",
+      "address": "3950 Campus Dr, Newport Beach, CA 92660",
+      "when": "Sun Jan 17 · 6:30 PM",
+      "start": "2027-01-17T18:30",
+      "end": "2027-01-17T20:00",
+      "source": "https://visitnewportbeach.com/events/elena-gilliam-the-george-gilliam-quintet-celebrating-the-dream-with-jazz-6th-annual-celebration-of-martin-luther-king-jr-at-campus-jax/",
+      "tag": "Celebrating the Dream with Jazz: Martin Luther King Jr. tribute",
+      "details": "Doors 5 PM."
+    },
+    {
+      "kind": "concert",
+      "band": "Journey Revival",
+      "venue": "Campus JAX",
+      "town": "Newport Beach",
+      "address": "3950 Campus Dr, Newport Beach, CA 92660",
+      "when": "Fri Jan 22 · 8 PM",
+      "start": "2027-01-22T20:00",
+      "end": "2027-01-22T21:30",
+      "source": "https://visitnewportbeach.com/events/journey-revival-at-campus-jax/",
+      "tag": "Journey tribute",
+      "details": "Doors 6 PM."
     }
   ]
 }

@@ -1,70 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Monterey & Santa Cruz. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Rachel Spung & The Soul Service",
-      "venue": "Crow's Nest (Breakwater Bar & Grill)",
-      "town": "Santa Cruz",
-      "when": "Sat Dec 26 · 8 PM",
-      "start": "2026-12-26T20:00",
-      "end": "2026-12-26T23:00",
-      "address": "2218 East Cliff Dr, Santa Cruz, CA 95062",
-      "source": "https://crowsnest-santacruz.com/live-entertainment/",
-      "details": "Contemporary R&B and soul. $8 cover."
-    },
-    {
-      "kind": "concert",
-      "band": "Man or Astro-Man?",
-      "venue": "Moe's Alley",
-      "town": "Santa Cruz",
-      "when": "Sun Dec 27 · 8 PM",
-      "start": "2026-12-27T20:00",
-      "end": "2026-12-27T23:00",
-      "address": "1535 Commercial Way, Santa Cruz, CA 95065",
-      "source": "https://moesalley.com/tm-event/moes-alley-presents-man-or-astro-man/",
-      "with": "The Boars",
-      "details": "Doors 7 PM. $25 advance, $30 day of show. 21+."
-    },
-    {
-      "kind": "free",
-      "band": "Billy Reese",
-      "venue": "Crow's Nest (Breakwater Bar & Grill)",
-      "town": "Santa Cruz",
-      "when": "Wed Dec 30 · 8 PM",
-      "start": "2026-12-30T20:00",
-      "end": "2026-12-30T23:00",
-      "address": "2218 East Cliff Dr, Santa Cruz, CA 95062",
-      "source": "https://crowsnest-santacruz.com/live-entertainment/",
-      "details": "Honky tonk, blues and rock. $3 cover."
-    },
-    {
-      "kind": "concert",
-      "band": "The Lemon Twigs",
-      "venue": "Moe's Alley",
-      "town": "Santa Cruz",
-      "when": "Wed Dec 30 · 8 PM",
-      "start": "2026-12-30T20:00",
-      "end": "2026-12-30T23:00",
-      "address": "1535 Commercial Way, Santa Cruz, CA 95065",
-      "source": "https://moesalley.com/tm-event/folkyeah-presents-the-lemon-twigs-w-tchotchke/",
-      "with": "Tchotchke",
-      "details": "Presented by (((folkYEAH!))). Doors 7 PM. $32 advance, $36 day of show. 21+."
-    },
-    {
-      "kind": "free",
-      "band": "Fishhook",
-      "venue": "Crow's Nest (Breakwater Bar & Grill)",
-      "town": "Santa Cruz",
-      "when": "Thu Dec 31 · 9 PM",
-      "start": "2026-12-31T21:00",
-      "end": "2027-01-01T00:00",
-      "address": "2218 East Cliff Dr, Santa Cruz, CA 95062",
-      "source": "https://crowsnest-santacruz.com/live-entertainment/",
-      "tag": "New Year's Eve",
-      "details": "$20 cover, includes party favors and a champagne toast."
-    },
     {
       "kind": "free",
       "band": "Vintage Point",
@@ -155,6 +92,19 @@
     },
     {
       "kind": "concert",
+      "band": "Jean-Yves Thibaudet",
+      "venue": "Sunset Center",
+      "town": "Carmel",
+      "when": "Sun Jan 10 · 3 PM",
+      "start": "2027-01-10T15:00",
+      "end": "2027-01-10T18:00",
+      "address": "San Carlos St & 9th Ave, Carmel-by-the-Sea, CA 93921",
+      "source": "https://www.carmelmusic.org/events/jean-yves-thibaudet",
+      "tag": "Carmel Music Society",
+      "details": "Solo piano. Tickets $45 to $60."
+    },
+    {
+      "kind": "concert",
       "band": "Ana Popovic",
       "venue": "Moe's Alley",
       "town": "Santa Cruz",
@@ -189,6 +139,61 @@
       "address": "1134 Soquel Ave, Santa Cruz, CA 95062",
       "source": "https://www.thecrepeplace.com/shows-list/the-litch-brothers-wednesday-january-13-8pm-15",
       "details": "Bluegrass. $15."
+    },
+    {
+      "kind": "concert",
+      "band": "Sister Nancy & The Steady Rock Band",
+      "venue": "Moe's Alley",
+      "town": "Santa Cruz",
+      "when": "Thu Jan 14 · 8 PM",
+      "start": "2027-01-14T20:00",
+      "end": "2027-01-14T23:00",
+      "address": "1535 Commercial Way, Santa Cruz, CA 95065",
+      "source": "https://moesalley.com/tm-event/folkyeah-presents-sister-nancy/",
+      "with": "Reggae Angels",
+      "details": "Presented by (((folkYEAH!))). Doors 7 PM. $52 advance, $57 day of show. 21+.",
+      "tickets": "https://www.ticketweb.com/event/folkyeah-presents-sister-nancy-moes-alley-tickets/14383074"
+    },
+    {
+      "kind": "concert",
+      "band": "Kurt Rosenwinkel & Gerald Clayton",
+      "venue": "Kuumbwa Jazz Center",
+      "town": "Santa Cruz",
+      "when": "Fri Jan 15 · 7 PM",
+      "start": "2027-01-15T19:00",
+      "end": "2027-01-15T22:00",
+      "address": "320-2 Cedar St, Santa Cruz, CA 95060",
+      "source": "https://www.kuumbwajazz.org/calendar/gerald-clayton-kurt-rosenwinkel/",
+      "details": "Doors and dinner 6 PM. $46.62 advance, $52.50 door. All ages.",
+      "tickets": "https://www.kuumbwajazz.org/event-tickets/gerald-clayton-kurt-rosenwinkel-1-15-27/"
+    },
+    {
+      "kind": "concert",
+      "band": "Lara Downes",
+      "venue": "Kuumbwa Jazz Center",
+      "town": "Santa Cruz",
+      "when": "Thu Jan 21 · 7 PM",
+      "start": "2027-01-21T19:00",
+      "end": "2027-01-21T22:00",
+      "address": "320-2 Cedar St, Santa Cruz, CA 95060",
+      "source": "https://www.kuumbwajazz.org/calendar/lara-downes/",
+      "tag": "Solo piano",
+      "details": "Doors and dinner 6 PM. $52.45 advance, $57.75 door. All ages.",
+      "tickets": "https://www.kuumbwajazz.org/event-tickets/lara-downes-1-21-27/"
+    },
+    {
+      "kind": "concert",
+      "band": "Andy McKee",
+      "venue": "Kuumbwa Jazz Center",
+      "town": "Santa Cruz",
+      "when": "Fri Jan 22 · 7 PM",
+      "start": "2027-01-22T19:00",
+      "end": "2027-01-22T22:00",
+      "address": "320-2 Cedar St, Santa Cruz, CA 95060",
+      "source": "https://www.kuumbwajazz.org/calendar/andy-mckee/",
+      "tag": "Acoustic guitar",
+      "details": "Doors and dinner 6 PM. $34.97 advance, $36.75 door. All ages.",
+      "tickets": "https://www.kuumbwajazz.org/event-tickets/andy-mckee-1-22-27/"
     }
   ]
 }

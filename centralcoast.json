@@ -1,49 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for the Central Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Noach Tangeras Band",
-      "venue": "The Siren",
-      "town": "Morro Bay",
-      "when": "Sat Dec 26 · 2 PM",
-      "start": "2026-12-26T14:00",
-      "end": "2026-12-26T17:00",
-      "address": "900 Main St, Morro Bay, CA 93442",
-      "source": "https://thesirenmorrobay.com/event/bill-worrell-w-cody-blackbird-band/",
-      "tag": "Afternoon show",
-      "details": "Free show. Seating first come, first served. 21+.",
-      "free": true
-    },
-    {
-      "kind": "concert",
-      "band": "The Sweet Spots",
-      "venue": "Libertine Brewing Company",
-      "town": "San Luis Obispo",
-      "when": "Thu Dec 31 · 8 PM",
-      "start": "2026-12-31T20:00",
-      "end": "2026-12-31T23:00",
-      "address": "1234 Broad St, San Luis Obispo, CA 93401",
-      "source": "https://www.my805tix.com/e/new-years-eve-at-libertine",
-      "tickets": "https://www.my805tix.com/e/new-years-eve-at-libertine",
-      "tag": "New Year's Eve",
-      "details": "$40 includes entry, champagne bar and small bites buffet; $10 cover without. 21+."
-    },
-    {
-      "kind": "concert",
-      "band": "Steely Dead",
-      "venue": "SLO Brew Rock (The Rock SLO)",
-      "town": "San Luis Obispo",
-      "when": "Thu Dec 31 · 8 PM",
-      "start": "2026-12-31T20:00",
-      "end": "2027-01-01T02:00",
-      "address": "855 Aerovista Place, San Luis Obispo, CA 93401",
-      "source": "https://www.my805tix.com/e/nye2027",
-      "tickets": "https://www.my805tix.com/e/nye2027",
-      "tag": "NYE 2027: Electric Shakedown",
-      "details": "New Year's Eve party with house music rooms. Doors 8 PM. $80–$125, includes 3 drink tickets. 21+."
-    },
     {
       "kind": "free",
       "band": "Sami and the Groove",
@@ -69,6 +27,18 @@
       "address": "855 Aerovista Place, San Luis Obispo, CA 93401",
       "source": "https://www.my805tix.com/e/lemon-twigs",
       "details": "Presented by (((folkYEAH!))). Doors 8 PM. $33 advance, $40 at the door. All ages."
+    },
+    {
+      "kind": "free",
+      "band": "The G2 Project",
+      "venue": "Anderson Social",
+      "town": "San Luis Obispo",
+      "when": "Thu Jan 7 · 6:30 PM",
+      "start": "2027-01-07T18:30",
+      "end": "2027-01-07T21:30",
+      "address": "951 Monterey St, San Luis Obispo, CA 93401",
+      "source": "https://andersonsocial.pages.dev/music/8d726001-3228-46f3-87a4-e9253a20ed10",
+      "details": "$5 cover."
     },
     {
       "kind": "concert",
@@ -111,6 +81,18 @@
       "free": true
     },
     {
+      "kind": "free",
+      "band": "Tipsy Gypsy Duo",
+      "venue": "Anderson Social",
+      "town": "San Luis Obispo",
+      "when": "Sun Jan 10 · 6:30 PM",
+      "start": "2027-01-10T18:30",
+      "end": "2027-01-10T21:30",
+      "address": "951 Monterey St, San Luis Obispo, CA 93401",
+      "source": "https://andersonsocial.pages.dev/music/25c2cf6a-0632-4831-b8cb-6ae608e9b0be",
+      "details": "$10 cover."
+    },
+    {
       "kind": "concert",
       "band": "Ana Popović",
       "venue": "The Siren",
@@ -122,6 +104,44 @@
       "source": "https://thesirenmorrobay.com/event/ana-popovic/",
       "tickets": "https://tickets.goodmedicinepresents.com/e/ana-popovic",
       "details": "Blues guitarist and singer. Doors 6:30 PM. $32–$35. 21+."
+    },
+    {
+      "kind": "free",
+      "band": "The Great Divide",
+      "venue": "The Siren",
+      "town": "Morro Bay",
+      "when": "Fri Jan 15 · 7:30 PM",
+      "start": "2027-01-15T19:30",
+      "end": "2027-01-15T22:30",
+      "address": "900 Main St, Morro Bay, CA 93442",
+      "source": "https://thesirenmorrobay.com/event/the-great-divide-a-tribute-to-phish-free-show/",
+      "tag": "Phish tribute",
+      "details": "Free show. 21+.",
+      "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Pat Kelley Duo",
+      "venue": "Anderson Social",
+      "town": "San Luis Obispo",
+      "when": "Sat Jan 16 · 6:30 PM",
+      "start": "2027-01-16T18:30",
+      "end": "2027-01-16T21:30",
+      "address": "951 Monterey St, San Luis Obispo, CA 93401",
+      "source": "https://andersonsocial.pages.dev/music/c62e8bbd-9dcf-4d40-90bf-510263bc6679",
+      "details": "Jazz guitarist Pat Kelley. $10 cover."
+    },
+    {
+      "kind": "free",
+      "band": "Jamaal Baptiste",
+      "venue": "Anderson Social",
+      "town": "San Luis Obispo",
+      "when": "Thu Jan 21 · 6:30 PM",
+      "start": "2027-01-21T18:30",
+      "end": "2027-01-21T21:30",
+      "address": "951 Monterey St, San Luis Obispo, CA 93401",
+      "source": "https://andersonsocial.pages.dev/music/f5ba2c05-4ed5-4f48-b962-342a6c1aac7a",
+      "details": "Jazz pianist. $5 cover."
     }
   ]
 }
