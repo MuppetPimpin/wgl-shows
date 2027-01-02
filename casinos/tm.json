@@ -1,10 +1,10 @@
 {
  "_readme": "Ticketmaster events at the casinos WGL covers. Built daily by .github/workflows/casino-tm.yml (casinos/tm_build.py). Do not edit by hand.",
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "days": 180,
  "counts": {
   "hard-rock": 7,
-  "beau-rivage": 26,
+  "beau-rivage": 27,
   "ip": 12,
   "golden-nugget": 0,
   "boomtown": 0,
@@ -731,6 +731,22 @@
    "tickets": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-29-2027/event/1B006588BB80DEEC",
    "source": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-29-2027/event/1B006588BB80DEEC",
    "tm_id": "G5viZ_bxDOuDi"
+  },
+  {
+   "casino": "beau-rivage",
+   "kind": "Show",
+   "event": "The Wizard of Oz",
+   "venue": "Beau Rivage Theatre",
+   "start_date": "2027-06-30",
+   "end_date": "2027-06-30",
+   "time": "7 PM",
+   "start": "2027-06-30T19:00",
+   "genre": "Theatre",
+   "price_from": null,
+   "img": "https://s1.ticketm.net/dam/e/d7c/d9a85864-81a3-4bd1-a817-be0f5bc50d7c_SOURCE",
+   "tickets": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-30-2027/event/1B006588BB85DEF5",
+   "source": "https://www.ticketmaster.com/the-wizard-of-oz-biloxi-mississippi-06-30-2027/event/1B006588BB85DEF5",
+   "tm_id": "G5viZ_bxD-qDg"
   }
  ]
 }
