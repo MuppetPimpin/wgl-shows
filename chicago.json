@@ -1,56 +1,7 @@
 {
   "_readme": "What's Good Local weekly show feed for Chicago Lakefront. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-26",
+  "updated": "2027-01-02",
   "shows": [
-    {
-      "kind": "free",
-      "band": "Joel Paterson Organ Quartet",
-      "with": "Oscar Wilson",
-      "venue": "Green Mill Cocktail Lounge",
-      "town": "Chicago",
-      "when": "Sat Dec 26 · 8 PM",
-      "start": "2026-12-26T20:00",
-      "end": "2026-12-27T00:00",
-      "address": "4802 N Broadway, Chicago, IL 60640",
-      "source": "https://greenmilljazz.com/"
-    },
-    {
-      "kind": "concert",
-      "band": "Stephen Hull Experience",
-      "venue": "Rosa's Lounge",
-      "town": "Chicago",
-      "when": "Sat Dec 26 · 9:30 PM",
-      "start": "2026-12-26T21:30",
-      "end": "2026-12-27T00:30",
-      "address": "3420 W Armitage Ave, Chicago, IL 60647",
-      "source": "https://www.rosaslounge.com/shows/397163",
-      "details": "$20 advance, $25 at the door if available."
-    },
-    {
-      "kind": "concert",
-      "band": "Patricia Barber",
-      "venue": "Winter's Jazz Club",
-      "town": "Chicago",
-      "when": "Wed Dec 30 · 6:30 PM",
-      "start": "2026-12-30T18:30",
-      "end": "2026-12-30T21:30",
-      "address": "465 N McClurg Ct, Chicago, IL 60611",
-      "source": "https://www.wintersjazzclub.com/events/patricia-barber-40",
-      "details": "Sets at 6:30 and 8:30 PM. $10 per person, per set drink minimum."
-    },
-    {
-      "kind": "free",
-      "band": "Mike Wheeler",
-      "with": "Nicholas Alexander Band",
-      "venue": "Kingston Mines",
-      "town": "Chicago",
-      "when": "Wed Dec 30 · 7:30 PM",
-      "start": "2026-12-30T19:30",
-      "end": "2026-12-30T23:59",
-      "address": "2548 N Halsted St, Chicago, IL 60614",
-      "source": "https://kingstonmines.com/mobilecalendar/",
-      "details": "Bands trade hour-long sets until 2 AM."
-    },
     {
       "kind": "concert",
       "band": "John Primer & The Real Deal Blues Band",
@@ -58,10 +9,23 @@
       "town": "Chicago",
       "when": "Sat Jan 2 · 9:30 PM",
       "start": "2027-01-02T21:30",
-      "end": "2027-01-03T00:30",
+      "end": "2027-01-02T23:00",
       "address": "3420 W Armitage Ave, Chicago, IL 60647",
       "source": "https://www.rosaslounge.com/shows/399210",
-      "details": "$25 advance, $30 at the door if available."
+      "details": "Doors 8 PM. Second show at 11 PM."
+    },
+    {
+      "kind": "free",
+      "band": "Omar Coleman",
+      "venue": "Kingston Mines",
+      "town": "Chicago",
+      "when": "Sun Jan 3 · 6:30 PM",
+      "start": "2027-01-03T18:30",
+      "end": "2027-01-03T19:30",
+      "address": "2548 N Halsted St, Chicago, IL 60614",
+      "source": "https://kingstonmines.com/mobilecalendar/",
+      "tag": "North Stage",
+      "details": "Bands trade hour-long sets until 1 AM."
     },
     {
       "kind": "concert",
@@ -70,10 +34,10 @@
       "town": "Chicago",
       "when": "Wed Jan 6 · 7:30 PM",
       "start": "2027-01-06T19:30",
-      "end": "2027-01-06T22:00",
+      "end": "2027-01-06T22:30",
       "address": "4544 N Lincoln Ave, Chicago, IL 60625",
-      "source": "https://oldtownschool.org/Concerts/",
-      "tag": "Do-It-Yourself Parranda! for Three Kings Day",
+      "source": "https://www.oldtownschool.org/Concerts/",
+      "tag": "Three Kings Day parranda",
       "details": "Maurer Hall."
     },
     {
@@ -88,7 +52,7 @@
       "address": "700 S Wabash Ave, Chicago, IL 60605",
       "source": "https://buddyguy.com/january-info/",
       "tag": "January residency",
-      "details": "21+. Opener 7:30 PM, Buddy Guy 9 PM. Doors 5 PM."
+      "details": "Opener 7:30 PM, Buddy Guy 9 PM. 21+. Reserved seats $150, standing room $85."
     },
     {
       "kind": "free",
@@ -103,29 +67,15 @@
     },
     {
       "kind": "concert",
-      "band": "Buddy Guy",
-      "with": "Billy Branch and The Sons of Blues",
-      "venue": "Buddy Guy's Legends",
+      "band": "Lil' Ed Williams All-Stars",
+      "venue": "Rosa's Lounge",
       "town": "Chicago",
-      "when": "Sat Jan 9 · 8:30 PM",
-      "start": "2027-01-09T20:30",
-      "end": "2027-01-09T23:30",
-      "address": "700 S Wabash Ave, Chicago, IL 60605",
-      "source": "https://buddyguy.com/january-info/",
-      "tag": "January residency",
-      "details": "21+. Opener 8:30 PM, Buddy Guy 10 PM. Doors 5 PM."
-    },
-    {
-      "kind": "concert",
-      "band": "Clif Wallace Big Band",
-      "venue": "Winter's Jazz Club",
-      "town": "Chicago",
-      "when": "Sun Jan 10 · 5:30 PM",
-      "start": "2027-01-10T17:30",
-      "end": "2027-01-10T21:00",
-      "address": "465 N McClurg Ct, Chicago, IL 60611",
-      "source": "https://www.wintersjazzclub.com/events/clif-wallace-big-band",
-      "details": "Sets at 5:30 and 7:30 PM. $10 per person, per set drink minimum."
+      "when": "Sat Jan 9 · 9:30 PM",
+      "start": "2027-01-09T21:30",
+      "end": "2027-01-09T23:00",
+      "address": "3420 W Armitage Ave, Chicago, IL 60647",
+      "source": "https://www.rosaslounge.com/shows/399236",
+      "details": "Doors 8 PM. Second show at 11 PM."
     },
     {
       "kind": "free",
@@ -141,28 +91,29 @@
       "details": "21+."
     },
     {
-      "kind": "concert",
-      "band": "Richard Daza y Caribe Son",
-      "venue": "Old Town School of Folk Music",
+      "kind": "free",
+      "band": "Chicago Cellar Boys",
+      "venue": "Green Mill Cocktail Lounge",
       "town": "Chicago",
-      "when": "Wed Jan 13 · 7:30 PM",
-      "start": "2027-01-13T19:30",
-      "end": "2027-01-13T22:00",
-      "address": "4544 N Lincoln Ave, Chicago, IL 60625",
-      "source": "https://oldtownschool.org/Concerts/",
-      "details": "Maurer Hall."
+      "when": "Tue Jan 12 · 8 PM",
+      "start": "2027-01-12T20:00",
+      "end": "2027-01-13T00:00",
+      "address": "4802 N Broadway, Chicago, IL 60640",
+      "source": "https://greenmilljazz.com/"
     },
     {
       "kind": "free",
-      "band": "Sheryl Youngblood Blues Band",
-      "venue": "Blue Chicago",
+      "band": "Mike Wheeler",
+      "with": "Gerry Hundt Band",
+      "venue": "Kingston Mines",
       "town": "Chicago",
-      "when": "Thu Jan 14 · 8 PM",
-      "start": "2027-01-14T20:00",
-      "end": "2027-01-14T23:00",
-      "address": "536 N Clark St, Chicago, IL 60654",
-      "source": "https://www.bluechicago.com/",
-      "details": "21+."
+      "when": "Thu Jan 14 · 8:30 PM",
+      "start": "2027-01-14T20:30",
+      "end": "2027-01-14T21:30",
+      "address": "2548 N Halsted St, Chicago, IL 60614",
+      "source": "https://kingstonmines.com/mobilecalendar/",
+      "tag": "Main Stage",
+      "details": "Gerry Hundt Band on the North Stage at 7:30 PM. Bands trade hour-long sets until 4 AM."
     },
     {
       "kind": "free",
@@ -177,16 +128,68 @@
     },
     {
       "kind": "concert",
-      "band": "Carlos Johnson Band",
-      "venue": "Rosa's Lounge",
+      "band": "Marques Carroll Quintet",
+      "venue": "Winter's Jazz Club",
       "town": "Chicago",
-      "when": "Sat Jan 16 · 9:30 PM",
-      "start": "2027-01-16T21:30",
-      "end": "2027-01-17T00:30",
-      "address": "3420 W Armitage Ave, Chicago, IL 60647",
-      "source": "https://www.rosaslounge.com/shows/399238",
-      "tag": "Carlos Johnson birthday show",
-      "details": "$25 advance or at the door if available."
+      "when": "Sat Jan 16 · 7:30 PM",
+      "start": "2027-01-16T19:30",
+      "end": "2027-01-16T23:00",
+      "address": "465 N McClurg Ct, Chicago, IL 60611",
+      "source": "https://www.wintersjazzclub.com/events/marques-carroll-quintet-maestro-q-celebrating-the-music-of-quincy-jones-2",
+      "tag": "Music of Quincy Jones",
+      "details": "Tickets $30–$40."
+    },
+    {
+      "kind": "concert",
+      "band": "Peter Asher & Jeremy Clyde",
+      "venue": "Old Town School of Folk Music",
+      "town": "Chicago",
+      "when": "Sun Jan 17 · 7 PM",
+      "start": "2027-01-17T19:00",
+      "end": "2027-01-17T22:00",
+      "address": "4544 N Lincoln Ave, Chicago, IL 60625",
+      "source": "https://www.oldtownschool.org/Concerts/",
+      "details": "Maurer Hall."
+    },
+    {
+      "kind": "concert",
+      "band": "On A Winter's Night",
+      "with": "Lucy Kaplansky, Cliff Eberhardt, Patty Larkin, John Gorka",
+      "venue": "Old Town School of Folk Music",
+      "town": "Chicago",
+      "when": "Thu Jan 21 · 8 PM",
+      "start": "2027-01-21T20:00",
+      "end": "2027-01-21T23:00",
+      "address": "4544 N Lincoln Ave, Chicago, IL 60625",
+      "source": "https://www.oldtownschool.org/Concerts/",
+      "details": "Maurer Hall."
+    },
+    {
+      "kind": "concert",
+      "band": "Derrick Gardner & The Jazz Prophets",
+      "venue": "Winter's Jazz Club",
+      "town": "Chicago",
+      "when": "Fri Jan 22 · 7:30 PM",
+      "start": "2027-01-22T19:30",
+      "end": "2027-01-22T23:00",
+      "address": "465 N McClurg Ct, Chicago, IL 60611",
+      "source": "https://www.wintersjazzclub.com/events/derrick-gardner-the-jazz-prophets-pays-tribute-to-art-blakey-the-jazz-messengers",
+      "tag": "Tribute to Art Blakey",
+      "details": "Tickets $30–$40."
+    },
+    {
+      "kind": "concert",
+      "band": "Buddy Guy",
+      "with": "Isaiah Sharkey",
+      "venue": "Buddy Guy's Legends",
+      "town": "Chicago",
+      "when": "Sat Jan 23 · 8:30 PM",
+      "start": "2027-01-23T20:30",
+      "end": "2027-01-23T23:30",
+      "address": "700 S Wabash Ave, Chicago, IL 60605",
+      "source": "https://buddyguy.com/january-info/",
+      "tag": "January residency",
+      "details": "Opener 8:30 PM, Buddy Guy 10 PM. 21+. Reserved seats $150, standing room $85."
     }
   ]
 }

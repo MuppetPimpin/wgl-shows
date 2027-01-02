@@ -1,101 +1,30 @@
 {
   "_readme": "What's Good Local weekly show feed for New York City & Long Island. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-26",
+  "updated": "2027-01-02",
   "shows": [
     {
       "kind": "free",
-      "band": "Penny, Inoculated City & Friends",
-      "venue": "Freddy's Bar",
+      "band": "Charlie Sigler Trio",
+      "with": "Will Gorman, Alvester Garnett",
+      "venue": "Ornithology Jazz Club",
       "town": "Brooklyn",
-      "when": "Sat Dec 26 · 8 PM",
-      "start": "2026-12-26T20:00",
-      "end": "2026-12-26T23:59",
-      "address": "627 5th Ave, Brooklyn, NY 11215",
-      "source": "https://www.freddysbar.com/events",
-      "details": "Punk bill with two guest bands."
+      "when": "Sat Jan 2 · 9 PM",
+      "start": "2027-01-02T21:00",
+      "end": "2027-01-03T00:00",
+      "source": "https://ornithologyjazzclub.com/brooklyn-ornithology-jazz-club-events",
+      "tag": "Guitar, organ and drums"
     },
     {
       "kind": "free",
-      "band": "Itai Kriss & Telavana",
+      "band": "Wayne Tucker & The Bad Mothas",
       "venue": "Bar LunÀtico",
       "town": "Brooklyn",
-      "when": "Sat Dec 26 · 9 PM",
-      "start": "2026-12-26T21:00",
-      "end": "2026-12-26T23:30",
+      "when": "Sun Jan 3 · 9 PM",
+      "start": "2027-01-03T21:00",
+      "end": "2027-01-03T23:30",
       "address": "486 Halsey St, Brooklyn, NY 11233",
       "source": "https://www.barlunatico.com/music",
       "details": "Sets at 9 and 10:15 PM. $10 cash suggested donation."
-    },
-    {
-      "kind": "free",
-      "band": "Eagle Colt Combo",
-      "venue": "Freddy's Bar",
-      "town": "Brooklyn",
-      "when": "Sun Dec 27 · 5 PM",
-      "start": "2026-12-27T17:00",
-      "end": "2026-12-27T19:30",
-      "address": "627 5th Ave, Brooklyn, NY 11215",
-      "source": "https://www.freddysbar.com/events",
-      "tag": "Fourth Sunday house jazz band, front room"
-    },
-    {
-      "kind": "free",
-      "band": "AMBALEMA",
-      "venue": "Pete's Candy Store",
-      "town": "Brooklyn",
-      "when": "Sun Dec 27 · 9:30 PM",
-      "start": "2026-12-27T21:30",
-      "end": "2026-12-28T00:30",
-      "address": "709 Lorimer St, Brooklyn, NY 11211",
-      "source": "https://www.petescandystore.com/calendar",
-      "details": "21+. $10 suggested donation."
-    },
-    {
-      "kind": "free",
-      "band": "Peter Bernstein",
-      "venue": "Ornithology Jazz Club",
-      "town": "Brooklyn",
-      "when": "Tue Dec 29 · 6:30 PM",
-      "start": "2026-12-29T18:30",
-      "end": "2026-12-29T20:30",
-      "source": "https://ornithologyjazzclub.com/brooklyn-ornithology-jazz-club-events",
-      "tag": "Solo guitar"
-    },
-    {
-      "kind": "free",
-      "band": "Earbones",
-      "venue": "Bar LunÀtico",
-      "town": "Brooklyn",
-      "when": "Wed Dec 30 · 9 PM",
-      "start": "2026-12-30T21:00",
-      "end": "2026-12-30T23:30",
-      "address": "486 Halsey St, Brooklyn, NY 11233",
-      "source": "https://www.barlunatico.com/music",
-      "details": "Brazilian forró. Sets at 9 and 10:15 PM. $10 cash suggested donation."
-    },
-    {
-      "kind": "free",
-      "band": "Brooklyn Circle",
-      "with": "Stacy Dillard, Diallo House, Ismail Lawal",
-      "venue": "Ornithology Jazz Club",
-      "town": "Brooklyn",
-      "when": "Wed Dec 30 · 9 PM",
-      "start": "2026-12-30T21:00",
-      "end": "2026-12-31T00:00",
-      "source": "https://ornithologyjazzclub.com/brooklyn-ornithology-jazz-club-events"
-    },
-    {
-      "kind": "concert",
-      "band": "Saha Gnawa",
-      "venue": "Bar LunÀtico",
-      "town": "Brooklyn",
-      "when": "Thu Dec 31 · 8 PM",
-      "start": "2026-12-31T20:00",
-      "end": "2026-12-31T22:30",
-      "address": "486 Halsey St, Brooklyn, NY 11233",
-      "source": "https://www.barlunatico.com/music",
-      "tag": "New Year's Eve",
-      "details": "Advance tickets sold out; the venue expects a few walk-up tickets. Doors 7 PM, $35 food and drink minimum. Second show at 11 PM."
     },
     {
       "kind": "free",
@@ -111,7 +40,20 @@
     },
     {
       "kind": "free",
+      "band": "Yacouba Sissoko & Siya",
+      "venue": "Bar LunÀtico",
+      "town": "Brooklyn",
+      "when": "Mon Jan 4 · 9 PM",
+      "start": "2027-01-04T21:00",
+      "end": "2027-01-04T23:30",
+      "address": "486 Halsey St, Brooklyn, NY 11233",
+      "source": "https://www.barlunatico.com/music",
+      "details": "Kora-led Malian band. Sets at 9 and 10:15 PM. $10 cash suggested donation."
+    },
+    {
+      "kind": "free",
       "band": "Gentlewife",
+      "with": "Sam Obrist, Valentine with Antarcticans",
       "venue": "Pete's Candy Store",
       "town": "Brooklyn",
       "when": "Fri Jan 8 · 9 PM",
@@ -123,15 +65,15 @@
     },
     {
       "kind": "free",
-      "band": "Squirrels From Hell",
-      "venue": "Pete's Candy Store",
+      "band": "César Orozco & SonAhead",
+      "venue": "Bar LunÀtico",
       "town": "Brooklyn",
-      "when": "Sat Jan 9 · 8 PM",
-      "start": "2027-01-09T20:00",
-      "end": "2027-01-09T23:00",
-      "address": "709 Lorimer St, Brooklyn, NY 11211",
-      "source": "https://www.petescandystore.com/calendar",
-      "details": "21+. $10 suggested donation."
+      "when": "Sat Jan 9 · 9 PM",
+      "start": "2027-01-09T21:00",
+      "end": "2027-01-09T23:59",
+      "address": "486 Halsey St, Brooklyn, NY 11233",
+      "source": "https://www.barlunatico.com/music",
+      "details": "Cuban timba. Sets at 9 and 10:15 PM. $10 cash suggested donation."
     },
     {
       "kind": "free",
@@ -158,7 +100,32 @@
     },
     {
       "kind": "free",
+      "band": "BIGYUKI X Jharis Yokley",
+      "venue": "Bar LunÀtico",
+      "town": "Brooklyn",
+      "when": "Thu Jan 14 · 9 PM",
+      "start": "2027-01-14T21:00",
+      "end": "2027-01-14T23:30",
+      "address": "486 Halsey St, Brooklyn, NY 11233",
+      "source": "https://www.barlunatico.com/music",
+      "details": "Sets at 9 and 10:15 PM. $10 cash suggested donation."
+    },
+    {
+      "kind": "free",
+      "band": "Jones Doom, Jeremy Tsuei, Jackson Cross, Eli Gately",
+      "venue": "Freddy's Bar",
+      "town": "Brooklyn",
+      "when": "Fri Jan 15 · 8 PM",
+      "start": "2027-01-15T20:00",
+      "end": "2027-01-15T20:45",
+      "address": "627 5th Ave, Brooklyn, NY 11215",
+      "source": "https://www.freddysbar.com/events",
+      "tag": "Jazz quartet"
+    },
+    {
+      "kind": "free",
       "band": "ASTRLPLNE",
+      "with": "Rose Lee",
       "venue": "Freddy's Bar",
       "town": "Brooklyn",
       "when": "Sat Jan 16 · 8 PM",
@@ -167,6 +134,43 @@
       "address": "627 5th Ave, Brooklyn, NY 11215",
       "source": "https://www.freddysbar.com/events",
       "tag": "Dream rock"
+    },
+    {
+      "kind": "free",
+      "band": "Chloe Louise & the Backwoods Thieves",
+      "venue": "Pete's Candy Store",
+      "town": "Brooklyn",
+      "when": "Sun Jan 17 · 10:30 PM",
+      "start": "2027-01-17T22:30",
+      "end": "2027-01-18T01:30",
+      "address": "709 Lorimer St, Brooklyn, NY 11211",
+      "source": "https://www.petescandystore.com/calendar",
+      "details": "21+. $10 suggested donation."
+    },
+    {
+      "kind": "free",
+      "band": "David Gibson Quartet",
+      "with": "Cameron Campbell, Joseph Lepore, Jay Sawyer",
+      "venue": "Ornithology Jazz Club",
+      "town": "Brooklyn",
+      "when": "Tue Jan 19 · 9 PM",
+      "start": "2027-01-19T21:00",
+      "end": "2027-01-20T00:00",
+      "source": "https://ornithologyjazzclub.com/brooklyn-ornithology-jazz-club-events",
+      "tag": "Trombone-led quartet"
+    },
+    {
+      "kind": "concert",
+      "band": "The Nerds",
+      "venue": "The Rockaway Hotel",
+      "town": "Rockaway Beach",
+      "when": "Sat Jan 23 · 6 PM",
+      "start": "2027-01-23T18:00",
+      "end": "2027-01-23T22:00",
+      "address": "108-10 Rockaway Beach Dr, Queens, NY 11694",
+      "source": "https://dice.fm/event/yoqwvx-the-nerds-rockaway-beach-ny-23rd-jan-the-rockaway-hotel-new-york-city-tickets",
+      "tickets": "https://dice.fm/event/yoqwvx-the-nerds-rockaway-beach-ny-23rd-jan-the-rockaway-hotel-new-york-city-tickets",
+      "details": "Tickets on DICE."
     }
   ]
 }
