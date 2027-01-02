@@ -219,20 +219,6 @@
     },
     {
       "league": "CFB",
-      "date": "2027-01-01",
-      "time": "19:00",
-      "away": "Texas",
-      "home": "Wake Forest",
-      "away_rank": 5,
-      "home_rank": 4,
-      "where": "Pasadena, CA (Rose Bowl)",
-      "tv": "ESPN",
-      "streaming": false,
-      "big": true,
-      "source": "https://www.espn.com/college-football/schedule/_/week/1/year/2026/seasontype/3"
-    },
-    {
-      "league": "CFB",
       "date": "2027-01-02",
       "time": "11:00",
       "away": "Oklahoma",
@@ -244,6 +230,20 @@
       "streaming": false,
       "big": false,
       "source": "https://www.espn.com/college-football/schedule/_/week/1/year/2026/seasontype/3"
+    },
+    {
+      "league": "CFB",
+      "date": "2027-01-02",
+      "time": "15:00",
+      "away": "Texas",
+      "home": "Wake Forest",
+      "away_rank": 5,
+      "home_rank": 4,
+      "where": "Pasadena, CA (Rose Bowl)",
+      "tv": "ABC",
+      "streaming": false,
+      "big": true,
+      "source": "https://sports.yahoo.com/college-football/articles/texas-vs-wake-forest-rose-193126934.html"
     },
     {
       "league": "NFL",

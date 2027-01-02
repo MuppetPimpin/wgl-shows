@@ -1,18 +1,17 @@
 {
   "_readme": "What's Good Local weekly show feed for Fort Myers Beach & Sanibel. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "shows": [
     {
       "kind": "free",
-      "band": "One80 Band",
-      "venue": "Margaritaville Beach Resort",
+      "band": "The Pitbull Blues Band & Biscuit Miller",
+      "venue": "The Beach Bar",
       "town": "Fort Myers Beach",
-      "when": "Thu Dec 31 · 9 PM",
-      "start": "2026-12-31T21:00",
-      "end": "2027-01-01T01:00",
-      "address": "251 Crescent St, Fort Myers Beach, FL 33931",
-      "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule",
-      "tag": "New Year's Eve"
+      "when": "Sat Jan 2 · 1 PM",
+      "start": "2027-01-02T13:00",
+      "end": "2027-01-02T17:00",
+      "address": "1668 I St, Fort Myers Beach, FL 33931",
+      "source": "https://thebeachbarfmb.com/music/live-music-at-the-beach-bar-with-the-pitbull-blues-band-biscuit-miller/"
     },
     {
       "kind": "free",
@@ -36,6 +35,64 @@
       "source": "https://www.fortmyersbeach.org/events/bayside-concert-series/",
       "tag": "Bayside Park Concert Series",
       "free": true
+    },
+    {
+      "kind": "free",
+      "band": "Rachelle Coba",
+      "venue": "The Beach Bar",
+      "town": "Fort Myers Beach",
+      "when": "Wed Jan 6 · 1 PM",
+      "start": "2027-01-06T13:00",
+      "end": "2027-01-06T17:00",
+      "address": "1668 I St, Fort Myers Beach, FL 33931",
+      "source": "https://thebeachbarfmb.com/music/live-music-at-the-beach-bar-with-rachelle-coba-9/"
+    },
+    {
+      "kind": "free",
+      "band": "Monallo",
+      "venue": "Margaritaville Beach Resort (License to Chill Theatre)",
+      "town": "Fort Myers Beach",
+      "when": "Fri Jan 8 · 7 PM",
+      "start": "2027-01-08T19:00",
+      "end": "2027-01-08T22:00",
+      "address": "251 Crescent St, Fort Myers Beach, FL 33931",
+      "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule"
+    },
+    {
+      "kind": "free",
+      "band": "Jimmy Adler Band",
+      "venue": "The Beach Bar",
+      "town": "Fort Myers Beach",
+      "when": "Sat Jan 9 · 1 PM",
+      "start": "2027-01-09T13:00",
+      "end": "2027-01-09T17:00",
+      "address": "1668 I St, Fort Myers Beach, FL 33931",
+      "source": "https://thebeachbarfmb.com/music/live-music-at-the-beach-bar-with-the-jimmy-adler-band/"
+    },
+    {
+      "kind": "concert",
+      "band": "Brother Chris Clermont",
+      "venue": "BIG ARTS Sanibel",
+      "town": "Sanibel",
+      "when": "Sat Jan 9 · 7:30 PM",
+      "start": "2027-01-09T19:30",
+      "end": "2027-01-09T22:30",
+      "address": "900 Dunlop Rd, Sanibel, FL 33957",
+      "source": "https://bigarts.org/event/bb-and-me/",
+      "tickets": "https://my.bigarts.org/5470/5471",
+      "tag": "B.B. & Me: When Love Comes to Town"
+    },
+    {
+      "kind": "concert",
+      "band": "Benise",
+      "venue": "Music & Arts Community Center",
+      "town": "Fort Myers",
+      "when": "Tue Jan 12 · 7 PM",
+      "start": "2027-01-12T19:00",
+      "end": "2027-01-12T22:00",
+      "source": "https://gulfcoastsymphony.org/concert/benise-spanish-nights-by-candlelight/",
+      "tickets": "https://my.gulfcoastsymphony.org/2407",
+      "tag": "Spanish Nights by Candlelight"
     },
     {
       "kind": "concert",
@@ -62,6 +119,18 @@
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule"
     },
     {
+      "kind": "concert",
+      "band": "Mark Sanders",
+      "venue": "Music & Arts Community Center",
+      "town": "Fort Myers",
+      "when": "Fri Jan 15 · 7:30 PM",
+      "start": "2027-01-15T19:30",
+      "end": "2027-01-15T22:30",
+      "source": "https://gulfcoastsymphony.org/concert/mark-sanders-life-love-lyrics/",
+      "tickets": "https://my.gulfcoastsymphony.org/2373",
+      "tag": "Life, Love & Lyrics"
+    },
+    {
       "kind": "free",
       "band": "22N Ultimate Party Band",
       "venue": "Margaritaville Beach Resort (License to Chill Theatre)",
@@ -71,6 +140,43 @@
       "end": "2027-01-16T22:00",
       "address": "251 Crescent St, Fort Myers Beach, FL 33931",
       "source": "https://www.margaritavilleresorts.com/margaritaville-beach-resort-fort-myers-beach/things-to-do/entertainment-schedule"
+    },
+    {
+      "kind": "concert",
+      "band": "The Boulevards",
+      "venue": "BIG ARTS Sanibel",
+      "town": "Sanibel",
+      "when": "Sat Jan 16 · 7:30 PM",
+      "start": "2027-01-16T19:30",
+      "end": "2027-01-16T22:30",
+      "address": "900 Dunlop Rd, Sanibel, FL 33957",
+      "source": "https://bigarts.org/event/the-boulevards/",
+      "tickets": "https://my.bigarts.org/5479/5480",
+      "tag": "1950s and early '60s rock and roll"
+    },
+    {
+      "kind": "free",
+      "band": "Matt Lee Crew",
+      "venue": "The Beach Bar",
+      "town": "Fort Myers Beach",
+      "when": "Sun Jan 17 · 1 PM",
+      "start": "2027-01-17T13:00",
+      "end": "2027-01-17T17:00",
+      "address": "1668 I St, Fort Myers Beach, FL 33931",
+      "source": "https://thebeachbarfmb.com/music/live-music-at-the-beach-bar-with-matt-lee-crew-4/"
+    },
+    {
+      "kind": "concert",
+      "band": "Ensemble Mélange",
+      "venue": "BIG ARTS Sanibel",
+      "town": "Sanibel",
+      "when": "Thu Jan 21 · 7:30 PM",
+      "start": "2027-01-21T19:30",
+      "end": "2027-01-21T22:30",
+      "address": "900 Dunlop Rd, Sanibel, FL 33957",
+      "source": "https://bigarts.org/event/ensemble-melange/",
+      "tickets": "https://my.bigarts.org/5463/5560",
+      "tag": "Chamber music"
     }
   ]
 }

@@ -1,18 +1,28 @@
 {
   "_readme": "What's Good Local weekly show feed for the Forgotten Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-30",
+  "updated": "2027-01-02",
   "shows": [
     {
       "kind": "free",
-      "band": "Venture",
-      "venue": "Taproot",
-      "town": "Port St. Joe",
-      "when": "Thu Dec 31 · 8 PM",
-      "start": "2026-12-31T20:00",
-      "end": "2027-01-01T00:00",
-      "address": "212 Monument Ave, Port St. Joe, FL 32456",
-      "source": "https://allevents.in/port-saint-joe/venture-rocks-the-new-year/200031203485612",
-      "tag": "New Year's Eve"
+      "band": "Flabbergasted Band",
+      "venue": "High Five Dive Bar",
+      "town": "Apalachicola",
+      "when": "Sat Jan 2 · 7 PM",
+      "start": "2027-01-02T19:00",
+      "end": "2027-01-02T21:00",
+      "address": "131 Commerce St, Apalachicola, FL 32320",
+      "source": "https://fcoastevents.com/apalachicola/"
+    },
+    {
+      "kind": "free",
+      "band": "Dabbit Quartet",
+      "venue": "Apalachicola Yacht Club",
+      "town": "Apalachicola",
+      "when": "Sat Jan 2 · 7 PM",
+      "start": "2027-01-02T19:00",
+      "end": "2027-01-02T22:00",
+      "address": "170 Water St, Apalachicola, FL 32320",
+      "source": "https://fcoastevents.com/apalachicola/"
     },
     {
       "kind": "concert",
@@ -27,6 +37,145 @@
       "tickets": "https://allevents.in/port-saint-joe/rat-pack-now/200031309704214",
       "tag": "Sinatra, Martin and Davis tribute",
       "details": "Doors 7:30 PM. General admission $40, preferred seating $75."
+    },
+    {
+      "kind": "free",
+      "band": "Sticky Tim",
+      "venue": "Haughty Heron",
+      "town": "Port St. Joe",
+      "when": "Sat Jan 2 · 8 PM",
+      "start": "2027-01-02T20:00",
+      "end": "2027-01-02T23:00",
+      "source": "https://fcoastevents.com/port-st-joe/"
+    },
+    {
+      "kind": "free",
+      "band": "Nicole Rayne & Sheldon Anderson",
+      "venue": "High Five Dive Bar",
+      "town": "Apalachicola",
+      "when": "Sun Jan 3 · 3 PM",
+      "start": "2027-01-03T15:00",
+      "end": "2027-01-03T17:00",
+      "address": "131 Commerce St, Apalachicola, FL 32320",
+      "source": "https://fcoastevents.com/apalachicola/"
+    },
+    {
+      "kind": "free",
+      "band": "Evan Barber",
+      "venue": "Scallop RePUBlic",
+      "town": "Port St. Joe",
+      "when": "Thu Jan 7 · 6 PM",
+      "start": "2027-01-07T18:00",
+      "end": "2027-01-07T21:00",
+      "address": "411 Cape San Blas Rd, Port St. Joe, FL 32456",
+      "source": "https://fcoastevents.com/cape-san-blas/"
+    },
+    {
+      "kind": "free",
+      "band": "Eric Pfeifer, Frank Jones & the Fathoms",
+      "venue": "Apalachicola Yacht Club",
+      "town": "Apalachicola",
+      "when": "Fri Jan 8 · 7 PM",
+      "start": "2027-01-08T19:00",
+      "end": "2027-01-08T22:00",
+      "address": "170 Water St, Apalachicola, FL 32320",
+      "source": "https://fcoastevents.com/apalachicola/"
+    },
+    {
+      "kind": "free",
+      "band": "Up To No Good",
+      "venue": "Scallop RePUBlic",
+      "town": "Port St. Joe",
+      "when": "Sat Jan 9 · 6 PM",
+      "start": "2027-01-09T18:00",
+      "end": "2027-01-09T21:00",
+      "address": "411 Cape San Blas Rd, Port St. Joe, FL 32456",
+      "source": "https://fcoastevents.com/cape-san-blas/"
+    },
+    {
+      "kind": "concert",
+      "band": "Dina Kasman",
+      "venue": "Trinity Episcopal Church",
+      "town": "Apalachicola",
+      "when": "Sun Jan 10 · 4 PM",
+      "start": "2027-01-10T16:00",
+      "end": "2027-01-10T18:00",
+      "address": "79 6th St, Apalachicola, FL 32320",
+      "source": "https://allevents.in/apalachicola/dina-kasman/100002005574643748",
+      "tickets": "https://allevents.in/apalachicola/dina-kasman/100002005574643748",
+      "tag": "Classical piano",
+      "details": "General admission $23."
+    },
+    {
+      "kind": "free",
+      "band": "Heather Ré",
+      "venue": "Paddy's Raw Bar",
+      "town": "St. George Island",
+      "when": "Thu Jan 14 · 4 PM",
+      "start": "2027-01-14T16:00",
+      "end": "2027-01-14T20:00",
+      "address": "240 E 3rd St, St. George Island, FL 32328",
+      "source": "https://fcoastevents.com/st-george-island/"
+    },
+    {
+      "kind": "free",
+      "band": "The Sevens",
+      "venue": "Belle's Winery and Saloon",
+      "town": "Apalachicola",
+      "when": "Fri Jan 15 · 5 PM",
+      "start": "2027-01-15T17:00",
+      "end": "2027-01-15T19:00",
+      "address": "252 Water St, Apalachicola, FL 32320",
+      "source": "https://fcoastevents.com/apalachicola/"
+    },
+    {
+      "kind": "free",
+      "band": "John Sutton",
+      "venue": "Paddy's Raw Bar",
+      "town": "St. George Island",
+      "when": "Fri Jan 15 · 6 PM",
+      "start": "2027-01-15T18:00",
+      "end": "2027-01-15T20:00",
+      "address": "240 E 3rd St, St. George Island, FL 32328",
+      "source": "https://fcoastevents.com/st-george-island/",
+      "tag": "Solo set"
+    },
+    {
+      "kind": "free",
+      "band": "Dana Hunt & Jeff Silvey",
+      "venue": "Apalachicola Margaret Key Public Library",
+      "town": "Apalachicola",
+      "when": "Wed Jan 20 · 6 PM",
+      "start": "2027-01-20T18:00",
+      "end": "2027-01-20T19:30",
+      "address": "80 12th St, Apalachicola, FL 32320",
+      "source": "https://www.floridasforgottencoast.com/event/winter-music-series-w-dana-hunt-jeff-silvey/",
+      "tag": "Winter Music Series",
+      "details": "Free, with limited seating.",
+      "free": true
+    },
+    {
+      "kind": "concert",
+      "band": "Jeff Black",
+      "venue": "Trinity Episcopal Church",
+      "town": "Apalachicola",
+      "when": "Fri Jan 22 · 6 PM",
+      "start": "2027-01-22T18:00",
+      "end": "2027-01-22T20:00",
+      "address": "79 6th St, Apalachicola, FL 32320",
+      "source": "https://www.inconcertapalachicola.org/event-details/jeff-black",
+      "tag": "INConcert Series"
+    },
+    {
+      "kind": "free",
+      "band": "The Krickets",
+      "venue": "Apalachicola Yacht Club",
+      "town": "Apalachicola",
+      "when": "Fri Jan 22 · 7 PM",
+      "start": "2027-01-22T19:00",
+      "end": "2027-01-22T22:00",
+      "address": "170 Water St, Apalachicola, FL 32320",
+      "source": "https://fcoastevents.com/apalachicola/"
     }
   ]
 }
