@@ -1,142 +1,54 @@
 {
   "_readme": "What's Good Local weekly show feed for Myrtle Beach & the Grand Strand. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "shows": [
     {
       "kind": "free",
-      "band": "Smoke and Mirrors",
-      "venue": "Murphy's on the Beach",
+      "band": "BJ Craven",
+      "venue": "LuLu's North Myrtle Beach",
       "town": "North Myrtle Beach",
-      "when": "Sat Dec 26 · 6:30 PM",
-      "start": "2026-12-26T18:30",
-      "end": "2026-12-26T22:30",
-      "address": "2302 N Ocean Blvd, North Myrtle Beach, SC 29582",
-      "source": "https://allevents.in/north-myrtle-beach/smoke-and-mirrors-rocking-murphys-on-the-beach/200031263065629"
+      "when": "Sat Jan 2 · 4 PM",
+      "start": "2027-01-02T16:00",
+      "end": "2027-01-02T20:00",
+      "address": "4954 Hwy 17 S, North Myrtle Beach, SC",
+      "source": "https://lulusfunfoodmusic.com/event/bj-craven-north-myrtle-beach/2027-01-02/"
     },
     {
       "kind": "free",
-      "band": "Joe's on Call",
-      "venue": "OD Arcade & Lounge",
-      "town": "North Myrtle Beach",
-      "when": "Sat Dec 26 · 7:30 PM",
-      "start": "2026-12-26T19:30",
-      "end": "2026-12-26T23:30",
-      "address": "100 S Ocean Blvd, North Myrtle Beach, SC 29582",
-      "source": "https://www.odarcadeandlounge.com/"
+      "band": "Sweetgrass Band",
+      "venue": "Waterway Cafe",
+      "town": "Little River",
+      "when": "Sat Jan 2 · 7 PM",
+      "start": "2027-01-02T19:00",
+      "end": "2027-01-02T22:00",
+      "address": "4480 Mineola Ave, Little River, SC",
+      "source": "https://allevents.in/little-river/saturday-night-at-waterway-cafe/200031363231823",
+      "details": "Party and dance band playing songs from the 1970s to today."
     },
     {
       "kind": "free",
-      "band": "HWY 17",
-      "venue": "Dead Dog Saloon",
-      "town": "Murrells Inlet",
-      "when": "Sat Dec 26 · 8 PM",
-      "start": "2026-12-26T20:00",
-      "end": "2026-12-26T23:00",
-      "address": "4079 Highway 17 Business, Murrells Inlet, SC 29576",
-      "source": "https://allevents.in/murrells-inlet/hwy-17-christmas-after-party-at-the-dead-dog-saloon/200031344220911",
-      "tag": "'80s Christmas after party",
-      "details": "MarshWalk."
-    },
-    {
-      "kind": "free",
-      "band": "David Fair",
-      "venue": "Drunken Jack's Restaurant & Lounge",
-      "town": "Murrells Inlet",
-      "when": "Mon Dec 28 · 5 PM",
-      "start": "2026-12-28T17:00",
-      "end": "2026-12-28T20:00",
-      "address": "4031 Highway 17 Business, Murrells Inlet, SC 29576",
-      "source": "https://allevents.in/murrells-inlet/drunken-jacks-restaurant-and-lounge/200031296469819",
-      "details": "Acoustic set. MarshWalk."
-    },
-    {
-      "kind": "free",
-      "band": "Acoustic Matt & Kelly",
-      "venue": "Big Fish",
+      "band": "Sweet Sweet",
+      "with": "Cameron Nesbitt & Allie Gibbs, Wild Bill Weimmer",
+      "venue": "Fresh Brewed Coffee House",
       "town": "Myrtle Beach",
-      "when": "Mon Dec 28 · 7 PM",
-      "start": "2026-12-28T19:00",
-      "end": "2026-12-28T22:00",
-      "address": "1321 Celebrity Circle, Myrtle Beach, SC 29577",
-      "source": "https://allevents.in/myrtle-beach/acoustic-matt-and-kelly-at-big-fish/200031359067209",
-      "details": "Broadway at the Beach."
+      "when": "Sat Jan 2 · 7 PM",
+      "start": "2027-01-02T19:00",
+      "end": "2027-01-02T22:00",
+      "address": "919 Broadway St, Myrtle Beach, SC 29577",
+      "source": "https://allevents.in/myrtle-beach/fresh-tunes-44-sweet-sweet-cameron-nesbitt-and-allie-gibbs-and-wild-bill-weimmer/200031346152529",
+      "tag": "Fresh Tunes #44 original music showcase"
     },
     {
       "kind": "free",
-      "band": "Rick & Lesa",
-      "venue": "Duplin Winery",
-      "town": "North Myrtle Beach",
-      "when": "Tue Dec 29 · 4:30 PM",
-      "start": "2026-12-29T16:30",
-      "end": "2026-12-29T19:30",
-      "address": "4650 Highway 17 S, North Myrtle Beach, SC 29582",
-      "source": "https://allevents.in/north-myrtle-beach/rick-and-lesa-at-duplin-winery-nmb-happy-new-years-eve-eve-eve/200031373019920",
-      "tag": "New Year's Eve Eve Eve",
-      "details": "On the porch."
-    },
-    {
-      "kind": "free",
-      "band": "Force Five Band",
-      "venue": "Captain Archie's",
-      "town": "North Myrtle Beach",
-      "when": "Wed Dec 30 · 6 PM",
-      "start": "2026-12-30T18:00",
-      "end": "2026-12-30T22:00",
-      "address": "2200 Little River Neck Rd, North Myrtle Beach, SC 29582",
-      "source": "https://allevents.in/little-river/force-five-band-returns-to-captain-archies/200031237501824",
-      "details": "Classic rock."
-    },
-    {
-      "kind": "free",
-      "band": "Rebellium",
-      "venue": "The Javelina Texas Bar & Grill",
-      "town": "Murrells Inlet",
-      "when": "Thu Dec 31 · 8 PM",
-      "start": "2026-12-31T20:00",
-      "end": "2026-12-31T23:00",
-      "address": "10785 SC-707, Murrells Inlet, SC 29576",
-      "source": "https://allevents.in/murrells-inlet/new-years-eve-with-rebellium-javelina/200030973556318",
-      "tag": "New Year's Eve"
-    },
-    {
-      "kind": "free",
-      "band": "The Paul Grimshaw Band",
-      "venue": "Big Fish",
+      "band": "Nor'Eastah",
+      "venue": "810 Entertainment – Market Common",
       "town": "Myrtle Beach",
-      "when": "Thu Dec 31 · 8:30 PM",
-      "start": "2026-12-31T20:30",
-      "end": "2027-01-01T00:00",
-      "address": "1321 Celebrity Circle, Myrtle Beach, SC 29577",
-      "source": "https://allevents.in/myrtle-beach/new-years-eve-with-the-paul-grimshaw-band/200031253257429",
-      "tag": "New Year's Eve",
-      "details": "Broadway at the Beach. No cover.",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Mr. Pink",
-      "venue": "810 Entertainment",
-      "town": "Myrtle Beach",
-      "when": "Thu Dec 31 · 9 PM",
-      "start": "2026-12-31T21:00",
-      "end": "2027-01-01T00:15",
+      "when": "Sat Jan 2 · 8:10 PM",
+      "start": "2027-01-02T20:10",
+      "end": "2027-01-02T23:10",
       "address": "1220 Moser Dr, Myrtle Beach, SC",
-      "source": "https://allevents.in/myrtle-beach/mr-pink-nye-show-810/200031198257834",
-      "tag": "New Year's Eve",
-      "details": "The Market Common. '80s and '90s hits."
-    },
-    {
-      "kind": "concert",
-      "band": "The Embers",
-      "venue": "Fat Harold's Beach Club",
-      "town": "North Myrtle Beach",
-      "when": "Fri Jan 1 · 2 PM",
-      "start": "2027-01-01T14:00",
-      "end": "2027-01-01T18:00",
-      "address": "212 Main St, North Myrtle Beach, SC 29582",
-      "source": "https://www.fatharolds.com/wp-content/uploads/2026/11/IMG_20261116_1547242.jpg",
-      "tag": "New Year's Day",
-      "details": "Part of Fat Harold's New Year's 2027 ticket ($40 per person after Dec 15)."
+      "source": "https://allevents.in/myrtle-beach/noreastah-mb-variety-band-live-at-810-entertainment-market-common/200031175406411",
+      "details": "Variety band playing rock, pop and country from the 1970s to today."
     },
     {
       "kind": "free",
@@ -147,8 +59,20 @@
       "start": "2027-01-02T21:00",
       "end": "2027-01-03T00:00",
       "address": "231 Main St, North Myrtle Beach, SC 29582",
-      "source": "https://allevents.in/north-myrtle-beach/chasing-rachel-ducks-night-life/200031366837818",
-      "details": "Ocean Drive."
+      "source": "https://allevents.in/north-myrtle-beach/chasing-rachel-ducks-night-life/200031366837818"
+    },
+    {
+      "kind": "free",
+      "band": "Randy Johnston",
+      "venue": "Local Eat Drink Celebrate",
+      "town": "Pawleys Island",
+      "when": "Sun Jan 3 · 12 PM",
+      "start": "2027-01-03T12:00",
+      "end": "2027-01-03T15:00",
+      "address": "10880 Ocean Hwy, Pawleys Island, SC 29585",
+      "source": "https://allevents.in/pawleys-island/blues-brunch-with-randy-johnston/200031289838801",
+      "tag": "Blues brunch",
+      "details": "Reservations suggested."
     },
     {
       "kind": "free",
@@ -158,8 +82,20 @@
       "when": "Fri Jan 8 · 4 PM",
       "start": "2027-01-08T16:00",
       "end": "2027-01-08T20:00",
-      "address": "4954 Hwy 17 S, North Myrtle Beach, SC 29582",
-      "source": "https://lulusfunfoodmusic.com/venue/north-myrtle-beach/"
+      "address": "4954 Hwy 17 S, North Myrtle Beach, SC",
+      "source": "https://lulusfunfoodmusic.com/event/will-jackson-north-myrtle-beach-2-2-2/"
+    },
+    {
+      "kind": "free",
+      "band": "Paramount Junction Duo",
+      "venue": "Island Bar & Grill",
+      "town": "Surfside Beach",
+      "when": "Fri Jan 8 · 6:30 PM",
+      "start": "2027-01-08T18:30",
+      "end": "2027-01-08T21:30",
+      "address": "2272 Glenns Bay Rd, Surfside Beach, SC",
+      "source": "https://allevents.in/surfside-beach/paramount-junction-duo-live-at-island-bar-surfside/200031239299754",
+      "details": "Country covers, originals and requests."
     },
     {
       "kind": "free",
@@ -173,6 +109,29 @@
       "source": "https://allevents.in/little-river/chasing-rachel-the-dirty-armadillo/200031367489246"
     },
     {
+      "kind": "free",
+      "band": "Chainsaw Annie",
+      "venue": "Pawleys Island Tavern",
+      "town": "Pawleys Island",
+      "when": "Sat Jan 9 · 8 PM",
+      "start": "2027-01-09T20:00",
+      "end": "2027-01-10T00:00",
+      "address": "10635 Ocean Hwy, Pawleys Island, SC 29585",
+      "source": "https://allevents.in/pawleys-island/chainsaw-annie-live-at-the-pawleys-island-tavern/200031394232526",
+      "details": "Blues and rock band."
+    },
+    {
+      "kind": "free",
+      "band": "Old Glory",
+      "venue": "Pawleys Island Tavern",
+      "town": "Pawleys Island",
+      "when": "Thu Jan 14 · 7 PM",
+      "start": "2027-01-14T19:00",
+      "end": "2027-01-14T23:00",
+      "address": "10635 Ocean Hwy, Pawleys Island, SC 29585",
+      "source": "https://allevents.in/pawleys-island/old-glory-at-the-pit/200031416302145"
+    },
+    {
       "kind": "concert",
       "band": "Slippery When Wet",
       "venue": "Vizionz Lounge and Live Music Bar",
@@ -180,10 +139,43 @@
       "when": "Fri Jan 15 · 9 PM",
       "start": "2027-01-15T21:00",
       "end": "2027-01-16T02:00",
-      "address": "1901 Mr. Joe White Ave, Myrtle Beach, SC",
+      "address": "1901 Mr. Joe White Ave, Myrtle Beach, SC 29577",
       "source": "https://allevents.in/myrtle-beach/slippery-when-wet-the-ultimate-bon-jovi-tribute-band/100002005197716348",
+      "tickets": "https://allevents.in/myrtle-beach/slippery-when-wet-the-ultimate-bon-jovi-tribute-band/100002005197716348",
       "tag": "Bon Jovi tribute",
-      "details": "Tickets from $13."
+      "details": "Advance tickets $12.51–$23.18."
+    },
+    {
+      "kind": "free",
+      "band": "Crossroads",
+      "venue": "The Javelina Texas Bar & Grill",
+      "town": "Murrells Inlet",
+      "when": "Sun Jan 17 · 3 PM",
+      "start": "2027-01-17T15:00",
+      "end": "2027-01-17T18:00",
+      "address": "10785 SC-707, Murrells Inlet, SC 29576",
+      "source": "https://allevents.in/murrells-inlet/cross-roads-at-the-javelina-texas-bar-and-grill/200031383627627"
+    },
+    {
+      "kind": "free",
+      "band": "Chasing Rachel",
+      "venue": "Captain Archie's",
+      "town": "Little River",
+      "when": "Fri Jan 22 · 6:30 PM",
+      "start": "2027-01-22T18:30",
+      "end": "2027-01-22T21:30",
+      "source": "https://allevents.in/north-myrtle-beach/chasing-rachel-captain-archies/200031366838134"
+    },
+    {
+      "kind": "free",
+      "band": "Paramount Junction Duo",
+      "venue": "Pine Lakes Tavern",
+      "town": "Myrtle Beach",
+      "when": "Fri Jan 22 · 8:30 PM",
+      "start": "2027-01-22T20:30",
+      "end": "2027-01-22T23:30",
+      "address": "5201 N Kings Hwy, Myrtle Beach, SC 29577",
+      "source": "https://allevents.in/myrtle-beach/paramount-junction-duo-live-at-pine-lakes-tavern/200031246345957"
     }
   ]
 }

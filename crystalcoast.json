@@ -1,85 +1,17 @@
 {
   "_readme": "What's Good Local weekly show feed for the Crystal Coast. Written by the weekly scheduled task; see CLAUDE.md.",
-  "updated": "2026-12-25",
+  "updated": "2027-01-01",
   "shows": [
     {
       "kind": "free",
-      "band": "Donivan Carter Acoustic Trio",
-      "venue": "Backstreet Pub",
-      "town": "Beaufort",
-      "when": "Sat Dec 26 · 9 PM",
-      "start": "2026-12-26T21:00",
-      "end": "2026-12-27T00:00",
-      "address": "124 Middle Ln, Beaufort, NC 28516",
-      "source": "https://allevents.in/beaufort/donivan-carter-acoustic-trio/200031359670715",
-      "details": "No cover.",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Ray Wag",
-      "venue": "Gaffer's",
-      "town": "Emerald Isle",
-      "when": "Sun Dec 27 · 1 PM",
-      "start": "2026-12-27T13:00",
-      "end": "2026-12-27T16:00",
-      "address": "9106-A Coast Guard Rd, Emerald Isle, NC 28594",
-      "source": "https://gaffersemeraldisle.com/events/",
-      "details": "Acoustic set."
-    },
-    {
-      "kind": "free",
-      "band": "Robert McDuffy",
-      "venue": "Smoke on the Water Bonfire at the Circle",
-      "town": "Atlantic Beach",
-      "when": "Wed Dec 30 · 6 PM",
-      "start": "2026-12-30T18:00",
-      "end": "2026-12-30T21:00",
-      "address": "W Atlantic Blvd, Atlantic Beach, NC 28512",
-      "source": "https://allevents.in/atlantic-beach/smoke-on-the-water-bonfire/200030539127141",
-      "tag": "Town bonfire",
-      "details": "Annual Town of Atlantic Beach bonfire on the beach at the Circle. Free admission; no tickets required.",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Trainwreck",
-      "venue": "Gaffer's",
-      "town": "Emerald Isle",
-      "when": "Thu Dec 31 · 7:30 PM",
-      "start": "2026-12-31T19:30",
-      "end": "2026-12-31T22:30",
-      "address": "9106-A Coast Guard Rd, Emerald Isle, NC 28594",
-      "source": "https://allevents.in/emerald-isle/gaffers-annual-new-years-eve-party-ft-trainwreck/200031185430320",
-      "tag": "New Year's Eve",
-      "details": "No cover.",
-      "free": true
-    },
-    {
-      "kind": "free",
-      "band": "Shambles",
-      "venue": "Backstreet Pub",
-      "town": "Beaufort",
-      "when": "Thu Dec 31 · 9 PM",
-      "start": "2026-12-31T21:00",
-      "end": "2027-01-01T01:00",
-      "address": "124 Middle Ln, Beaufort, NC 28516",
-      "source": "https://allevents.in/beaufort/shamble-new-years-eve-bash/200031357884112",
-      "tag": "New Year's Eve",
-      "details": "Blues and rock, 9 PM to 1 AM."
-    },
-    {
-      "kind": "free",
-      "band": "Barefoot Wade",
-      "venue": "Gaffer's",
-      "town": "Emerald Isle",
-      "when": "Fri Jan 1 · 1 PM",
-      "start": "2027-01-01T13:00",
-      "end": "2027-01-01T16:00",
-      "address": "9106-A Coast Guard Rd, Emerald Isle, NC 28594",
-      "source": "https://gaffersemeraldisle.com/events/",
-      "tag": "New Year's Day",
-      "details": "One-man Caribbean loop act."
+      "band": "Thorn Band",
+      "venue": "Jack's Waterfront Bar",
+      "town": "Morehead City",
+      "when": "Fri Jan 1 · 9 PM",
+      "start": "2027-01-01T21:00",
+      "end": "2027-01-02T01:00",
+      "address": "513 Evans St, Morehead City, NC 28557",
+      "source": "https://www.jacksonthewaterfront.com/jacks-events"
     },
     {
       "kind": "free",
@@ -89,25 +21,59 @@
       "when": "Sat Jan 2 · 6 PM",
       "start": "2027-01-02T18:00",
       "end": "2027-01-02T21:00",
-      "address": "9106-A Coast Guard Rd, Emerald Isle, NC 28594",
-      "source": "https://gaffersemeraldisle.com/events/",
-      "details": "Cover band."
+      "address": "9106 Coast Guard Rd Ste A, Emerald Isle, NC 28594",
+      "source": "https://gaffersemeraldisle.com/events/"
     },
     {
       "kind": "free",
-      "band": "Matty and Bo",
+      "band": "Bo and Matty Begg",
       "venue": "Jack's Waterfront Bar",
       "town": "Morehead City",
       "when": "Sun Jan 3 · 2 PM",
       "start": "2027-01-03T14:00",
       "end": "2027-01-03T17:00",
       "address": "513 Evans St, Morehead City, NC 28557",
-      "source": "https://allevents.in/morehead-city/matty-and-bo-at-jacks-acoustic/200031346884121",
-      "details": "Acoustic set."
+      "source": "https://www.jacksonthewaterfront.com/jacks-events",
+      "details": "Acoustic set"
     },
     {
       "kind": "free",
-      "band": "Hank & Asher",
+      "band": "Kaden Jones",
+      "venue": "Gaffer's",
+      "town": "Emerald Isle",
+      "when": "Sat Jan 9 · 6 PM",
+      "start": "2027-01-09T18:00",
+      "end": "2027-01-09T21:00",
+      "address": "9106 Coast Guard Rd Ste A, Emerald Isle, NC 28594",
+      "source": "https://gaffersemeraldisle.com/events/"
+    },
+    {
+      "kind": "free",
+      "band": "Sheldon Benton",
+      "venue": "Jack's Waterfront Bar",
+      "town": "Morehead City",
+      "when": "Sun Jan 10 · 2 PM",
+      "start": "2027-01-10T14:00",
+      "end": "2027-01-10T17:00",
+      "address": "513 Evans St, Morehead City, NC 28557",
+      "source": "https://www.jacksonthewaterfront.com/jacks-events"
+    },
+    {
+      "kind": "free",
+      "band": "Barefoot Wade Band and guests",
+      "venue": "Cru Bar & Wine Store",
+      "town": "Beaufort",
+      "when": "Sun Jan 10 · 5 PM",
+      "start": "2027-01-10T17:00",
+      "end": "2027-01-10T20:00",
+      "address": "120 Turner St, Beaufort, NC 28516",
+      "source": "https://allevents.in/beaufort/dead-of-winter-jam-a-celebration-of-music-from-the-grateful-dead/200031371529458",
+      "tag": "Dead of Winter Jam",
+      "details": "Grateful Dead tribute hosted by the Barefoot Wade Band with local musicians. Benefit for the Adaptive Surf Project."
+    },
+    {
+      "kind": "free",
+      "band": "Hank & Asher (Brothers in Bluegrass)",
       "venue": "Bogue Banks Public Library",
       "town": "Pine Knoll Shores",
       "when": "Thu Jan 14 · 5:15 PM",
@@ -115,8 +81,29 @@
       "end": "2027-01-14T18:30",
       "address": "320 Salter Path Rd, Pine Knoll Shores, NC 28512",
       "source": "https://allevents.in/salter-path/hank-and-asher-brothers-in-bluegrass-concert-at-bbpl/200031282782329",
-      "tag": "Bluegrass",
-      "details": "Bluegrass and old-time duo: Asher Brinson and Hank Bowman."
+      "details": "Bluegrass and old-time duo. Sponsored by the Friends of the Bogue Banks Public Library."
+    },
+    {
+      "kind": "free",
+      "band": "Bob Laverty Band",
+      "venue": "Gaffer's",
+      "town": "Emerald Isle",
+      "when": "Sat Jan 16 · 6 PM",
+      "start": "2027-01-16T18:00",
+      "end": "2027-01-16T21:00",
+      "address": "9106 Coast Guard Rd Ste A, Emerald Isle, NC 28594",
+      "source": "https://gaffersemeraldisle.com/events/"
+    },
+    {
+      "kind": "free",
+      "band": "Robbie Alton",
+      "venue": "Gaffer's",
+      "town": "Emerald Isle",
+      "when": "Sun Jan 17 · 1 PM",
+      "start": "2027-01-17T13:00",
+      "end": "2027-01-17T16:00",
+      "address": "9106 Coast Guard Rd Ste A, Emerald Isle, NC 28594",
+      "source": "https://gaffersemeraldisle.com/events/"
     }
   ]
 }
